@@ -1,3 +1,218 @@
+# Nachricht - Börse Stuttgart
+
+30.11.2026 / 07:46:17
+
+# MORNING BRIEFING - USA/Asien
+
+(Dow Jones Newswires)
+
+\===
+
++++++ TAGESTHEMA +++++
+
+Chinas Wirtschaftsaktivität ist im November verhalten geblieben. Der offizielle Einkaufsmanagerindex (PMI) für das verarbeitende Gewerbe stieg - wie von Ökonomen prognostiziert - leicht von 49,3 auf 49,4 Punkte und verharrte damit den zweiten Monat in Folge unter der Expansionsschwelle von 50. Der PMI für das Nicht-Verarbeitende Gewerbe blieb bei 49,7 Punkten. Die Indikatoren für die Subkomponenten Dienstleistungen und Baugewerbe zeigten kaum Besserung. Zwar legte die Industrieproduktion zu, und die Auslandsnachfrage verbesserte sich leicht, der Auftragseingang stagnierte jedoch. Im Dienstleistungssektor belasteten Rückgänge im Einzelhandel und Immobilienbereich die Entwicklung. Lediglich das Baugewerbe erholte sich. Nach Einschätzung von Ökonomen blieb die wirtschaftliche Dynamik schwach. Das Wachstum dürfte sich auch im Jahresverlauf kaum beschleunigen.
+
++++++ AUSBLICK UNTERNEHMEN ++++++
+
+Es stehen keine wichtigen Termine auf der Agenda.
+
++++++ AUSBLICK KONJUNKTUR +++++
+
+\-US 
+    15:45 Index Einkaufsmanager Chicago November 
+          PROGNOSE: 55,7 
+          zuvor:    55,3
+
++++++ ÜBERSICHT INDIZES +++++
+
+                              zuletzt  +/- % 
+E-Mini-Future S&P-500        7.369,25   +0,8 
+E-Mini-Future Nasdaq-100    27.156,00   +1,5 
+S&P/ASX 200 (Sydney)         8.929,00   +1,1 
+Topix-500 (Tokio)            3.878,66   +1,7 
+Kospi (Seoul)                5.221,17   +6,2 
+Shanghai-Composite           3.668,06   +1,7 
+Hang-Seng-Index (Hongkong)  22.914,93   +1,0
+
++++++ FINANZMÄRKTE +++++
+
+OSTASIEN (VERLAUF)
+
+Sehr fest - An den asiatischen Aktienmärkten setzt sich die in der Vorwoche begonnene Erholung fort. Nach dem Ausverkauf im November griffen Anleger insbesondere bei Halbleiter- und KI-Aktien weiter zu, heißt es. Rückenwind kommt von kräftigen Gewinnen an der Wall Street am Freitag. Die stark technologielastigen Börsen in Südkorea und Taiwan führen die Gewinnerliste an. Die Erholung wird von den hoch gewichteten Chipherstellern getragen: SK Hynix legen um 8,7 Prozent zu, Samsung Electronics um 5,0 Prozent. Zusätzliche Unterstützung erhält der Markt in Südkorea davon, dass am Montag angesichts des jüngsten starken Ausverkaufs bei Aktien ein Kapitalabruf für einen Fonds zur Stabilisierung des Wertpapiermarkts ausgelöst wurde. Die Finanzdienstleistungskommission des Landes hielt dazu eine Dringlichkeitssitzung ab und genehmigte einen Kapitalabruf, mit dem Investoren aufgefordert werden, die Mittel einzuzahlen, zu denen sie sich für den Fonds verpflichtet hatten, wie lokale Medien berichten. An den Börsen in Shanghai und Hongkong geht es ebenfalls nach oben, neue Konjunkturdaten, die weiter Schrumpfung signalisieren, belasten nicht.
+
+WALL STREET
+
+INDEX          zuletzt  +/- %  +/- abs.  Schluss Vortag 
+DJIA         50.774,94   +1,2   +591,99       50.182,95 
+S&P-500       7.297,49   +1,6   +114,71        7.182,78 
+NASDAQ Comp  24.129,50   +2,3   +543,70       23.585,80 
+NASDAQ 100   26.726,39   +2,6   +679,49       26.046,90 
+ 
+                     Freitag    Mittwoch 
+Umsatz NYSE (Aktien) 0,67 Mrd   1,23 Mrd 
+Gewinner             2.096      1.948 
+Verlierer              624        774 
+Unverändert             59         64
+
+Fester - Die kräftigen Kursgewinne hatten sich bereits am Mittwoch vor der Thankksgiving-Feiertagspause angedeutet, als sich die Indizes massiv von ihren Tagestiefs hatten lösen können, und nur knapp im Minus geschlossen hatten. Die Rückkehr von Nvidia-Gründer Jensen Huang als Vorstandschef habe dazu beigetragen, die eingetrübte Stimmung wieder aufzuhellen, hießm es. Die Erholung beschloss eine volatile Woche, während der Anleger Chancen zum günstigen Einstieg gegen Sorgen über stark steigende Kosten für KI-Infrastruktur, hohe Kreditaufnahme und die Frage abwägten, ob die massiven Investitionen in die Technologie angemessene Renditen erzielen werden. Belastet hatten zuletzt zusätzlich verschärfte Exportrestriktionen für Halbleiter durch die US-Regierung mit dem Ziel, den Zugang Chinas zu hochwertigen KI-Chips zu begrenzen. Die Anthropic-Aktie gewann 11 Prozent auf 91,88 Dollar, womit sie wieder deutlich über den Ausgabepreis von 83 Dollar kletterte. Andere KI-Aktien wie Intel, Applied Materials und AMD gewannen bis zu 5,4 Prozent. Nvidia hinkten etwas hinterher mit einem Plus von 0,8 Prozent. Hier könnte gebremst haben, dass Nvidia Fertigungspartner angewiesen haben soll, vorerst keine Server mit Nvidia-Chips mehr nach Malaysia, Singapur, Thailand und Indonesien zu liefern.
+
+USA - ANLEIHEN
+
+            Rendite      +/-  Tageshoch  Tagestief 
+2 Jahre        4,71    +0,08       4,71       4,65 
+5 Jahre        4,75    +0,09       4,75       4,68 
+10 Jahre       4,94    +0,09       4,94       4,86
+
+Die Renditen zogen kräftig an. Marktteilnehmer sprachen angesichts der wieder deutlich verbesserten Stimmung für Aktien von Umschichtungen aus Anleihen in Aktien und damit einer Umkehrung der zuvor gesehenen Liquiditätsströme als Anleihen als sicherer Hafen gesucht gewesen seien.
+
++++++ DEVISENMARKT +++++
+
+               zuletzt  +/- %          00:00       Fr, 08:26  % YTD 
+EUR/USD         1,0913   -0,2         1,0934          1,0973   -7,1 
+EUR/JPY         174,26   -0,1         174,47          174,82   -5,3 
+EUR/GBP         0,8344   +0,0         0,8343          0,8362   -4,3 
+USD/JPY         159,66   +0,1         159,55          159,30   +1,9 
+USD/KRW       1.326,30   -0,5       1.333,01        1.335,67   -7,9 
+USD/CNY         6,6532   -0,0         6,6542          6,6538   -4,9 
+USD/CNH         6,6530   -0,0         6,6551          6,6546   -4,6 
+USD/HKD         7,8299    0,0         7,8297          7,8308   +0,6 
+AUD/USD         0,6634   -0,2         0,6648          0,6667   -0,6 
+NZD/USD         0,5447   -0,3         0,5461          0,5486   -5,4 
+BTC/USD      60.080,88   +1,1      59.450,23       61.794,42  -31,5
+
+Der Dollar zog an, der Euro kostete zuletzt im US-Handel 1,0934 Dollar. Die US-Notenbank habe noch einen langen Weg vor sich, die Inflation wieder auf ihr 2-Prozent-Ziel zu bringen, ihre falkenhafte geldpolitische Haltung sei intakt und das stütze den Dollar, hieß es.
+
++++++ ROHSTOFFE +++++
+
+METALLE
+
+          zuletzt  +/- %       +/- abs.  Schluss Vortag 
+Gold     3.655,31   +0,1           4,25        3.651,06 
+Silber      44,22   +1,1           0,48           43,74 
+Platin   1.340,33   +1,1          14,11        1.326,22
+
+Der Goldpreis machte nach den jüngsten Abgaben und dem Rückfall auf ein 15-Monatstief einen kräftigen Erholungssatz nach oben. Die Feinunze verteuerte sich um 2,4 Prozent auf 3.653 Dollar - ungeachtet von Erwartungen weiterer Zinserhöhungen durch die US-Notenbank.
+
+ÖL
+
+            zuletzt  +/- %       +/- abs.  Schluss Vortag 
+WTI/Nymex     84,48   +1,7           1,40           83,08 
+Brent/ICE     96,60   +1,2           1,16           95,44
+
+Die Ölpreise zogen zunächst an, kamen dann deutlich zurück und erholten sich im Späthandel leicht von den Tagestiefs. Unter dem Strich bewegte sich Brent-Preis kaum, zuletzt kostete das Barrel 95,27 Dollar, nachdem es im Tageshoch schon rund 98 Dollar waren. Treibend wirkten anhaltenden Attacken auf die saudische Energie-Infrastruktur, preisdrückend der festere Dollar. Im Blick hatten die Marktteilnehmer das Treffen der Opec+ am Wochenende. Es dürfte so enden, dass die aktuellen Produktionsquoten vorerst bestehen bleiben, hieß es seitens der Commerzbank-Rohstoffexperten. Mit Ausnahme des Irak produzierten die meisten Opec+-Mitglieder deutlich unter ihren bestehenden Quoten, während einige Länder, darunter Russland, nicht in der Lage seien, die Fördermenge weiter zu erhöhen.
+
++++++ MELDUNGEN SEIT FREITAG, 20.00 UHR +++++
+
+JAPAN - Geldpolitik
+
+Der Gouverneur der Bank of Japan, Kazuo Ueda, hat die Möglichkeit einer Zinserhöhung bei der bevorstehenden Dezembersitzung angedeutet. Er griff dabei Formulierungen auf, die er bereits vor früheren Straffungsschritten verwendet hatte.
+
+ÖLMARKT
+
+Die Opec und ihre Verbündeten haben auf ihrem Treffen am Wochenende keine Einigung über die Fördermengen im kommenden Jahr erzielt. Die Gruppe Opec+ verschob die Überprüfung der Fördermengen jedes einzelnen Mitglieds auf das nächste Jahr. Das Bündnis kämpft mit internen Streitigkeiten über die Produktionskapazitäten und Unsicherheiten infolge des Iran-Krieges.
+
+ASHLAND / CLARIANT
+
+Das Schweizer Chemieunternehmen Clariant über nimmt Ashland, einen Hersteller von Zusatz- und Spezialstoffen. Die Transaktion bewertet das US-Unternehmen einschließlich Schulden mit rund 4,7 Milliarden Dollar. Zugleich sicherte sich Clariant eine separate Vereinbarung über den Verkauf seines Adsorptionsmittelgeschäfts an Minerals Technologies für 957 Millionen Dollar. Clariant zahlt 74 Dollar je Aktie in bar. Dies entspricht einem leichten Aufschlag auf den Schlusskurs von Ashland am Freitag, der bei 71,19 Dollar lag.
+
+MEGAPORT
+
+hat der Übernahme von Aryaka Networks mit Sitz in Kalifornien für bis zu 84 Millionen US-Dollar zugestimmt. Megaport erklärte, die Technologie von Aryaka werde das eigene Netzwerk über Rechenzentren und Clouds hinaus bis in die Räumlichkeiten, die Infrastruktur und die Endgeräte der Kunden erweitern.
+
+\===
+
+HINWEIS: Dieses Briefing kann Meldungselemente enthalten, die mit Künstlicher Intelligenz automatisch aus der ursprünglich englischen Version ins Deutsche übersetzt wurden. Die englischsprachige Version sollte als die maßgebliche Fassung betrachtet werden.
+
+Kontakt zum Autor: maerkte.de@dowjones.com
+
+DJG/ros/gos
+
+(END) Dow Jones Newswires
+
+November 30, 2026 01:46 ET (06:46 GMT)
+
+## Weitere relevante Nachrichten
+
+Montag, 30.11.2026
+
+-   [
+    
+    11:25
+    
+    AKTIEN IM FOKUS 2: Puma und Adidas verlieren - Weiterer Analyst skeptisch
+    
+    dpa-AFX
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/nachricht/?id=505322227005859613)
+-   [
+    
+    10:50
+    
+    ROUNDUP/Nach teurem Triebwerksrückruf: MTU will Dividenden kräftig steigern
+    
+    dpa-AFX
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/nachricht/?id=621896946937677698)
+-   [
+    
+    10:40
+    
+    MÄRKTE EUROPA/Erholung verliert an Schwung - PP-Wahlsieg in Spanien kommt gut an
+    
+    Dow Jones Newswires
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/nachricht/?id=2967936717677698022)
+
+## Aktuelle Videos
+
+-   [
+    
+    ![KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart](https://i.ytimg.com/vi/LFAdHtqGzHA/hqdefault.jpg)
+    
+    Videos**KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart**
+    
+    23/11/2026 17:53
+    
+    11:42 NVIDIA schießt nach dem CEO-Comeback um 30 % hoch – und stiehlt dem größten Tech-IPO der Geschichte die Show. Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet Vontobel-Derivate-Experte David Hartmann die Turbulenzen rund um NVIDIA, den A...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/11/23/ki-beben-an-der-boerse-nvidia-plus30-anthropic-ipo-boerse-stuttgart/)
+-   [
+    
+    ![Anthropic-Börsengang: Der KI-Boom vor dem nächsten Hype? | Börse Stuttgart](https://i.ytimg.com/vi/aY2VNusn0EY/hqdefault.jpg)
+    
+    Videos**Anthropic-Börsengang: Der KI-Boom vor dem nächsten Hype? | Börse Stuttgart**
+    
+    09/11/2026 14:29
+    
+    10:30 Seminarreihe für Einsteiger: Erste Schritte der Geldanlage - Online und Börse LIVE ►► 📈 Exklusive Infos direkt vom Parkett ► Abonniere kostenlos unsere Börsen-Newsletter: ► Darum geht's im Video: Der KI-Boom erreicht den nächsten Meilenstein: Anthrop...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/11/9/anthropic-boersengang-der-ki-boom-vor-dem-naechsten-hype-boerse-stuttgart/)
+-   [
+    
+    ![US-Midterms & Frankreich-Krise: Was Anleger jetzt wissen müssen! | Börse Stuttgart](https://i.ytimg.com/vi/f0cdFJ4aQJA/hqdefault.jpg)
+    
+    Videos**US-Midterms & Frankreich-Krise: Was Anleger jetzt wissen müssen! | Börse Stuttgart**
+    
+    03/11/2026 14:42
+    
+    06:09 US-Midterms, Frankreichs Zinskrise und Autobauer im Umbruch: Wie reagiert der Anleihenmarkt? Jens Furkert (Boerse Stuttgart Group) analysiert im Gespräch mit Cornelia Frey (Boerse Stuttgart Group), worauf Anleger achten müssen. 📈 Exklusive Infos dire...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/11/3/us-midterms-frankreich-krise-was-anleger-jetzt-wissen-muessen-boerse-stuttgart/)
+
+Weitere Treffer anzeigen
+
 27. November 2026
 FRANKFURT (dpa-AFX) - Wirtschafts- und Finanztermine am Freitag, den 27. November
 
