@@ -1,48 +1,130 @@
+
+
+00:50 JPN: Einzelhandelsumsatz 10/26
+00:50 JPN: Industrieproduktion 10/26 (vorläufig)
+02:30 CHN: PMI Verarbeitendes Gewerbe und Dienste 11/26
+06:00 JPN: Wohnungsbaubeginne 10/26
+08:00 SWE: Einzelhandelsumsatz 10/26
+08:00 DEU: Außenhandelspreise 10/26
+08:00 DEU: Umsatz im Einzelhandel 10/26
+Japan:
+Einzelhandelsumsatz (10/26): Stieg im Jahresvergleich überraschend deutlich um +3,6 % (Prognose war +2,7 %) und im Monatsvergleich um +1,8 %.
+Industrieproduktion (10/26, vorläufig): Sank unerwartet um -1,6 % im Monatsvergleich (erwartet war ein Plus von 2,0 %).
+Wohnungsbaubeginne (10/26): Brachen im Jahresvergleich um -10,0 % ein (erwartet war ein Rückgang von -6,9 %).
+China:
+Einkaufsmanagerindizes (PMI) (11/26): Der offizielle NBS-PMI für das verarbeitende Gewerbe stieg leicht von 49,3 auf 49,4 Punkte, verblieb damit aber knapp im Bereich der Kontraktion.
+ Der Nicht-Verarbeitende Sektor (Dienstleistungen) verharre unverändert bei 49,7 Punkten.
+ Der zusammengesetzte Gesamtindex erreichte genau die Wachstumsschwelle von 50,0 Zählern.
+Schweden:
+Einzelhandelsumsatz (10/26): Kletterte im Monatsvergleich um +0,4 % und legte im Jahresvergleich kräftig um +5,8 % zu.
+Deutschland:
+Außenhandelspreise (10/26): Die Importpreise legten aufgrund hoher Energiekosten im Monatsvergleich um +1,8 % zu.
+ Im Jahresvergleich sprangen sie um +12,2 % nach oben (Prognose war +11,7 %).
+Umsatz im Einzelhandel (10/26): Erholte sich im Monatsvergleich real um +0,5 %, verfehlte aber die Schätzungen von +1,5 % bis +1,6 % deutlich.
+ Im Vorjahresvergleich stand ein reales Minus von -2,1 % zu Buche
+
+09:00 CHE: BIP Q3/26
+09:00 CHE: KOF-Frühindikator 11/26
+09:00 AUT: Erzeugerpreise 10/26
+09:30 POL: Verbraucherpreise 11/26 (vorläufig)
+09:30 POL: BIP Q3/26 (2. Veröffentlichung)
+10:00 DEU: Verbraucherpreise Hessen, Bayern, Brandenburg, Sachsen, Baden-Württemberg, Nordrhein-Westfalen 11/26
+
+Hier sind die Ergebnisse der Konjunkturdaten von gestern, Montag, den 30. November 2026:
+Schweiz:
+BIP Q3/26: Das Bruttoinlandsprodukt ging im Quartalsvergleich überraschend um -0,1 % zurück (Prognose lag bei +0,2 %).
+ Im Jahresvergleich wuchs die Schweizer Wirtschaft um +2,7 %.
+KOF-Frühindikator 11/26: Das Konjunkturbarometer sank im November um 1,5 Zähler auf 106,1 Punkte, verbleibt damit aber weiterhin über dem mittelfristigen Durchschnitt.
+Österreich:
+Erzeugerpreise 10/26: Die Inflation auf Herstellerebene beschleunigte sich im Jahresvergleich kräftig auf +7,2 % (nach +6,0 % im September).
+ Haupttreiber waren die stark gestiegenen Energiepreise (+16,0 %).
+Polen:
+Verbraucherpreise 11/26 (vorläufig): Die jährliche Inflationsrate ging deutlicher als erwartet auf +3,1 % zurück (nach +3,5 % im Oktober).
+ Im Monatsvergleich sanken die Preise um -0,2 %.
+BIP Q3/26 (2. Veröffentlichung): Die finalen Daten bestätigten ein robustes Wirtschaftswachstum in einer Spanne von 3,5 % bis 4,1 % im Vorjahresvergleich.
+Deutschland:
+Verbraucherpreise (Bundesländer) 11/26: Die regionalen Daten der Bundesländer (wie Bayern, NRW und Hessen) bestätigten den allgemeinen Entlastungstrend.
+ Am Nachmittag meldete Destatis für ganz Deutschland einen Rückgang der vorläufigen Inflationsrate auf 2,6 % im Jahresvergleich (nach 2,8 % im Oktober
+
+10:00 ITA: Verbrauchervertrauen 11/26
+10:00 ITA: Produzentenvertrauen 11/26
+10:30 GBR: Hypothekenzusagen 10/26
+11:00 BEL: BIP Q3/26 (endgültig)
+11:00 ITA: Verbraucherpreise 11/26 (vorläufig)
+12:00 PRT: BIP Q3/26 (2. Veröffentlichung)
+
+Hier sind die Ergebnisse der Konjunkturdaten von gestern, Montag, den 30. November 2026:
+Italien (10:00 Uhr):
+Verbrauchervertrauen (11/26): Der Index stieg unerwartet von 90,3 auf 91,3 Punkte und übertraf die Prognose von 90,8 Punkten.
+Produzentenvertrauen / Verarbeitendes Gewerbe (11/26): Das Vertrauen im verarbeitenden Gewerbe sank leicht von 91,7 auf 91,1 Punkte, während das gesamte Geschäftsklima deutlich auf 93,9 Zähler nachgab.
+Verbraucherpreise (11/26, vorläufig) (11:00 Uhr): Die jährliche Inflationsrate verharre unverändert auf dem nationalen Index bei 5,5 % (EU-harmonisiert stabil bei 5,6 %).
+Großbritannien (10:30 Uhr):
+Hypothekenzusagen (10/26): Die Anzahl der Netto-Zusagen stieg leicht von 53.700 auf 54.400, womit die Markterwartungen von 53.000 übertroffen wurden.
+Belgien (11:00 Uhr):
+BIP Q3/26 (endgültig): Das Wirtschaftswachstum wurde im Quartalsvergleich mit +0,3 % bestätigt (nach +0,1 % im Vorquartal
+
+12:00 PRT: Verbraucherpreise 11/26 (vorläufig)
+12:00 IRL: Verbraucherpreise 11/26 (vorläufig)
+14:00 DEU: Verbraucherpreise 11/26 (vorläufig)
+15:45 USA: MNI Chicago PMI 11/26
+16:30 USA: Dallas Fed Verarbeitende Industrie 11/26
+
+Hier sind die Ergebnisse der Konjunkturdaten von gestern, Montag, den 30. November 2026:
+Inflation in Europa (12:00 Uhr & 14:00 Uhr):
+Portugal (Verbraucherpreise 11/26): Die jährliche Inflationsrate (CPI) schwächte sich im November auf +3,4 % ab (nach +3,8 % im Oktober).
+Irland (Verbraucherpreise 11/26): Die vorläufigen Daten für Irland lagen im unmittelbaren Datenstrom zum Veröffentlichungszeitpunkt noch nicht flächendeckend vor.
+Deutschland (Verbraucherpreise 11/26): Die vorläufige deutsche Inflationsrate (VPI) sank spürbar auf +2,6 % im Jahresvergleich (nach +2,8 % im Oktober).
+ Gegenüber dem Vormonat gingen die Preise um 0,5 % zurück.
+US-Konjunkturindizes am Nachmittag:
+USA (MNI Chicago PMI 11/26): Der Chicagoer Einkaufsmanagerindex stieg überraschend deutlich von 55,3 auf 57,4 Punkte und signalisiert den dritten Monat in Folge eine kräftige Expansion.
+ Die Erwartungen von 55,0 Punkten wurden übertroffen.
+USA (Dallas Fed Verarbeitende Industrie 11/26): Der Index für die allgemeine Geschäftstätigkeit in Texas brach unerwartet ein und sank von 13,4 auf 6,8 Punkte.
+ Er verfehlte die Prognose von 10,2 Punkten deutlich, bleibt aber knapp im Wachstumsbereich
+
+Der Hauptgrund für den Rückgang der deutschen Inflationsrate auf voraussichtlich 2,6 % im November 2026 war das Nachlassen des Preisdrucks im Energiesektor.
+Dazu beigetragen haben insbesondere:
+Sinkende Ölpreise und der Tankrabatt: Der zweite Monat des befristeten staatlichen Tankrabatts bremste den Preisauftrieb an den Zapfsäulen spürbar aus.
+Abkühlung bei den Energiepreisen: Obwohl die Energiepreise im Vorjahresvergleich mit einem Plus von voraussichtlich 9,6 % hoch blieben, schwächte sich die Teuerungsrate in diesem Sektor im Vergleich zu den Vormonaten deutlich ab.
+Rückgang der Kerninflation: Die Inflationsrate ohne Nahrungsmittel und Energie sank auf voraussichtlich 2,2 %, was auf eine breitere Entlastung außerhalb des volatilen Energiesektors hindeutet
+
 # Nachricht - Börse Stuttgart
 
-24.11.2026 / 07:40:51
+01.12.2026 / 06:31:12
 
-# MORNING BRIEFING - USA/Asien -2-
+# PRESSESPIEGEL/Unternehmen
 
 (Dow Jones Newswires)
 
-Die US-Regierung hat Maßnahmen ergriffen, um das singapurische Unternehmen Megaspeed und dessen verbundene Unternehmen am Kauf von US-KI-Chips zu hindern. Dies geschah nach Druck bezüglich der mutmaßlichen Rolle des Unternehmens bei der Weiterleitung modernster Halbleiter von Nvidia nach China. Das US-Handelsministerium setzte Megaspeed auf seine Entity List. Dadurch wird es US-Unternehmen untersagt, mit den gelisteten Firmen Geschäfte zu machen, sofern sie keine Sondergenehmigung erhalten.
+Die wirtschaftsrelevanten Themen aus den Medien, zusammengestellt von Dow Jones Newswires.
 
-KONJUNKTUR SINGAPUR
+RTL - RTL-Deutschland-Chef Stephan Schmitter weist Kritik am massiven Stellenabbau bei dem Kölner Medienkonzern zurück. "Nein, wir erleben keinen Kahlschlag. Die Medienbranche transformiert sich mit großer Geschwindigkeit", sagte Schmitter dem Handelsblatt. Nach dem Abbau von 600 Stellen im Programm "Shift" zu Beginn des Jahres fallen durch die Integration von Sky weitere 500 Stellen weg. Dabei gehe es um den Abbau von Doppelstrukturen, etwa in den Finanz- und Rechtsabteilungen sowie im Sport. Der Abbau verteile sich ungefähr gleich auf die Standorte Köln und München. Die 500 Stellen sollen bis Ende 2027 wegfallen, der Großteil bis Mitte des kommenden Jahres. "Darüber hinaus sind momentan keine weiteren großen Maßnahmen für 2027 geplant", sagte Schmitter. Weitere Einschnitte schließt er aber ausdrücklich nicht aus: "Wir müssen uns in den nächsten Jahren weiter permanent verändern und Bereiche anpassen, in denen es dann durchaus zu weiteren Abbaumaßnahmen kommen kann. Das gehört bei dieser Marktdynamik ab sofort zu unserem normalen Geschäftsbetrieb." (Handelsblatt)
 
-Singapur hat nach einem über den Erwartungen liegenden Wachstum im dritten Quartal seine Wirtschaftsprognose für das laufende Jahr angehoben. Zugleich mahnte das Land jedoch zur Vorsicht, da der globale Gegenwind anhalte. Das BIP wuchs im Zeitraum von Juli bis September im Jahresvergleich um 6,1 Prozent. Der Wert lag damit über der im Oktober veröffentlichten vorläufigen Schätzung von 5,4 Prozent. In den ersten drei Quartalen des Jahres belief sich das BIP-Wachstum auf 6,2 Prozent. Die Regierung rechnet für dieses Jahr nun mit einem Wachstum von rund 6 Prozent, verglichen mit der vorherigen Prognosespanne von 4,5 Prozent bis 5,5 Prozent. Für das Jahr 2027 wird ein Wirtschaftswachstum zwischen 2,5 Prozent und 4,5 Prozent erwartet.
+\- Alle Angaben ohne Gewähr.
 
-ADENTRA
+Kontakt zum Autor: unternehmen.de@dowjones.com
 
-hat die Übernahme von AccessSMT Holdings, einem kanadischen Türenlieferanten, für 230 Millionen kanadische Dollar in bar vereinbart.
-
-CATHAY PACIFIC
-
-Swire Pacific aus Hongkong reduziert ihre Beteiligung an Cathay Pacific Airways durch einen Aktienverkauf weiter, um rund 458 Millionen US-Dollar einzunehmen. Das Konglomerat plant, im Rahmen einer Aktienplatzierung 252,66 Millionen Cathay-Pacific-Aktien zu veräußern. Jede Aktie wird zu 14,23 Hongkong-Dollar platziert, was 1,81 Dollar entspricht. Der Preis bedeutet einen Abschlag von 8,5 Prozent gegenüber dem jüngsten Schlusskurs der Fluggesellschaft von 15,55 Hongkong-Dollar.
-
-LINAMAR
-
-übernimmt das Arbeitsbühnengeschäft von Terex, einschließlich der bekannten Marke Genie, für 1,4 Milliarden US-Dollar in bar. Der Geschäftsbereich entwickelt und produziert Hebebühnen, Teleskoplader und Hubarbeitsbühnen. Die Transaktion, deren Abschluss für das erste Halbjahr erwartet wird, umfasst sämtliche Vermögenswerte, geistiges Eigentum sowie Produktionsstandorte der Sparte.
-
-MACQUARIE / AXIATA
-
-Ein von Macquarie geführtes Konsortium hat den Erwerb des internationalen Geschäfts mit Funktürmen von Axiata im Wert von rund 1,2 Milliarden US-Dollar vereinbart. Damit baut der australische Vermögensverwalter seine Präsenz im Bereich digitaler Infrastruktur in Südostasien aus. Das Konsortium werde die Turmsparten der Edotco, einer Tochtergesellschaft des malaysischen Telekommunikationskonzerns Axiata, auf den Philippinen, in Indonesien, Bangladesch, Pakistan und Kambodscha übernehmen, teilte Macquarie mit.
-
-STARHUB
-
-wird den singapurischen Telekommunikationsanbieter M1 im Rahmen einer reinen Aktientransaktion übernehmen. Dabei wird das Unternehmen mit 1,36 Milliarden Singapur-Dollar bewertet. Aktionäre von M1, das von Keppel Ltd. kontrolliert wird, sollen rund 651,7 Millionen neue StarHub-Aktien erhalten. Dies entspreche etwa 27,4 Prozent des erweiterten Unternehmens, wie die drei Gesellschaften mitteilten. Keppel wird faktisch 23,0 Prozent halten und damit ein wesentlicher Großaktionär von StarHub werden.
-
-\===
-
-HINWEIS: Dieses Briefing kann Meldungselemente enthalten, die mit Künstlicher Intelligenz automatisch aus der ursprünglich englischen Version ins Deutsche übersetzt wurden. Die englischsprachige Version sollte als die maßgebliche Fassung betrachtet werden.
-
-Kontakt zum Autor: maerkte.de@dowjones.com
-
-DJG/ros/gos/flf
+DJG/mgo/uxd
 
 (END) Dow Jones Newswires
 
-November 24, 2026 01:40 ET (06:40 GMT)
+December 01, 2026 00:31 ET (05:31 GMT)
+
+## Wertpapiere im Kontext
+
+-   [
+    
+    ### RTL Group S.A.
+    
+    #### +0,00 %
+    
+    G \-B \-
+    
+    WKN 861149
+    
+    0 Trades
+    
+    ](/de-de/produkte/aktien/stuttgart/861149-rtl-group/)
+    
 
 ## Weitere relevante Nachrichten
 
@@ -90,384 +172,1864 @@ November 24, 2026 01:40 ET (06:40 GMT)
 
 Weitere Treffer anzeigen
 
+--- FILE: CQ Morning Briefing/Recess update SCOTUS justices to testify before Congress.mp3 ---
+Good morning. I'm Christina Karish and it's Wednesday, July 8th. This is CQ Roll Call's
+morning briefing, and here are the top three headlines you need to start today.
+Supreme Court Justices Amy Coney Barrett and Elena Kagan are scheduled to appear next week
+before Senate and House Appropriators. It'll be the first time since 2019 that justices will face
+lawmakers. The justices will testify before both chambers' financial service appropriation
+subcommittees on July 14th to discuss the High Court's fiscal 2027 budget, but the justices
+will likely face questions about the cases before them in recent years. This year's term featured
+decisions that rebuffed President Trump's tariff regime and his attempt to redefine citizenship
+through executive order, along with decisions that supercharged the ongoing redistricting wars
+and gave presidents more power to fire federal officials. Next, the Senate could take up its
+fiscal 2027 defense authorization bill as soon as next week, and equipment repair is among the areas
+of debate among lawmakers. Senators Elizabeth Warren and Tim Sheehy have championed a so-called right
+to repair provision in their chamber's bill. It would give the military services more control over
+the data they need to maintain their systems more rapidly than they do today, and at a lower cost.
+Civilian and uniformed leaders from Defense Secretary Pete Hegseth on down have supported
+shifting control over data rights from industry to the government. The goal is to increase competition,
+reduce prices, and ensure troops can fix their equipment on the battlefield.
+And finally, sweeping moves to address sexual misconduct at the Capitol may not be coming
+anytime soon, given the slow pace of change in Congress, but the Congressional Progressive
+Staff Association said even, quote, low-hanging fruit could make a difference.
+Staff safety is crucial, reads a Tuesday letter to lawmakers. The resignation of Representatives
+Tony Gonzalez and Eric Swalwell amid misconduct allegations sparked calls for a broader reckoning
+around culture on the Hill. Check cq.com for developing policy news. And for all of us in the CQ
+Roll Call Newsroom, I'm Christina Karish. Thanks for listening.
+------------------------------------------
+--- FILE: Die Lage/Demokraten wählen Senatsführer. Berliner SPD wirbt für Rot-Grün-Rot. Collien Fernandes zieht Bilanz.mp3 ---
+Hallo und guten Morgen aus Berlin. Heute ist Dienstag, der 1. Dezember 2026.
+Die demokratischen US-Senatoren wählen ihren Anführer.
+Berliner SPD-Mitglieder werben für die Rot-Grün-Rote-Koalition.
+Und die Schauspielerin Colleen Fernandes zieht Bilanz.
+Mein Name ist Stefan Kuzmani und das ist die Lage am Dienstagmorgen.
+Die US-Demokraten haben die Midterms gewonnen und wie effektiv sie ihre neue Macht gegen die Trump-Regierung einsetzen werden,
+wird wohl maßgeblich davon abhängen, wen sich die gewählten demokratischen Senatorinnen und Senatoren heute zu ihrem Sprecher wählen,
+dem künftigen Mehrheitsführer des Senats.
+Zur Wahl steht der bisherige Amtsinhaber Chuck Schumer, 76 Jahre alt, seit 27 Jahren Senator, seit 45 Jahren im Kongress, seit über 50 Jahren Berufspolitiker.
+Er gilt als Kandidat des Establishments.
+Progressive Demokratinnen und Demokraten halten ihn für zu nachgiebig und zu kompromissbereit mit den Republikanern.
+Kürzlich machte ein Videoclip von ihm die Runde, der ihn tief gebeugt und schlurfend zeigt.
+Nicht gerade das, was man sich unter Aufbruch und Kampfbereitschaft vorstellt.
+Schumas Gegenkandidat ist Chris Van Hollen, auch schon 67 Jahre alt, ein Senator aus Maryland.
+Er hat angekündigt, Untersuchungen zur Korruption in der Trump-Regierung anzustoßen und den Iran-Krieg nicht länger finanzieren zu wollen.
+Außerdem will er die militärische Unterstützung für Israel prüfen.
+Auch das macht ihn beim linken Parteiflügel beliebt.
+Womit wir auch schon wieder in Berlin wären,
+wo Linke, Grüne und SPD weiterhin und jetzt unbeschwert von einer gewissen Personalie über einen Koalitionsvertrag verhandeln.
+Einer solchen Koalition müssten die jeweiligen Parteimitglieder dann noch zustimmen.
+Und nun werben Mitglieder der Berliner SPD schon vorsorglich bei ihren Parteifreunden um Zustimmung.
+Eine rot-grün-rote Koalition sei, Zitat, eine echte Chance für Berlin,
+heißt es in einem offenen Brief, der meinem Kollegen Hannes Schrader vorliegt.
+Die Schnittmengen seien riesig, heißt es darin.
+Und die meisten Punkte aus dem Sondierungspapier habe die Berliner SPD, Zitat,
+bereits als politische Forderungen beschlossen.
+Die SPD-Mitglieder in der Hauptstadt haben es nicht leicht.
+Zuerst fährt ihre Partei bei der Abgeordnetenwahl ein historisch schlechtes Ergebnis ein.
+Dann rät ihnen Parteiprominenz von der Ex-Regierenden und noch Wirtschaftssenatorin Franziska Giffey
+bis hin zum Beliebtheitskönig Boris Pistorius dringend von der Koalition ab.
+Und jetzt sollen sie doch dafür stimmen, weil es andere Parteifreunde sagen?
+Da weiß man doch gar nicht mehr, was man als guter Genosse machen soll.
+Ich will da wirklich niemanden hereinreden, aber anmerken mag ich schon,
+dass mir eine Formulierung aus dem Pro-Koalitionsbrief doch etwas sauer aufstößt.
+Jedes Gegenargument werde aufgebauscht, heißt es darin und, Zitat,
+jeder Horst aus Bayern meint sich dazu äußern zu müssen.
+Das halte ich als Berliner mit bayerischen Wurzeln nicht nur für arg provinziell und billig identitätspolitisch,
+sondern auch für eine etwas gewagte Formulierung angesichts der Tatsache,
+dass Elif Ehralp eine gebürtige Münchnerin ist.
+Soll sich die designierte Regierende etwa nicht mehr zu ihrer eigenen Koalition äußern dürfen?
+Das ginge dann doch etwas zu weit.
+Im März hat die Schauspielerin Colin Fernandes im Spiegel ihrem Ex-Mann Christian Ulmen
+sexualisierte digitale Gewalt vorgeworfen.
+Er habe sie virtuell vergewaltigt, weil er in ihrem Namen pornografische Fotos und Videos verschickt haben soll,
+die den Eindruck erweckten, es handle sich um Fernandes.
+Außerdem wirft sie ihm körperliche Gewalt vor.
+Diesen Vorwurf weisen Ulmen und seine Anwälte zurück.
+Die Vorwürfe der digitalen Gewalt haben sie im Kern unbestritten gelassen.
+Jetzt hat Colin Fernandes mit meiner Kollegin Juliane Löffler
+und meinem Kollegen Max Hoppenstind-Heinrichs darüber gesprochen,
+wie sie die Zeit nach der Veröffentlichung erlebt hat.
+Fernandes berichtet von großer Solidarität, die sie vor allem von Frauen erfahren hat
+und von Hass und Unverschämtheiten von Männern.
+Manche verlangen von ihr etwa Links zu Pornovideos von ihr, bevor sie ihr Glauben mögen.
+Die bittere Realität unserer Gesellschaft zeigt sich aber vor allem
+in den vielen Botschaften von Frauen, die Fernandes bekommen hat.
+Zitat
+Berichtet Fernandes und weiter
+Und hier noch meine Verlierer des Tages.
+Das sind heute alle Sterngucker der Welt.
+Denn geht es nach Elon Musk, dann sehen wir womöglich in einigen Jahren keinen einzigen Stern mehr am Nachthimmel,
+sondern nur noch die bis zu einer Million KI-Satelliten,
+die der Tech-Potentat in die Umlaufbahn jagen will.
+Falls also jemand noch nach einem guten Grund gesucht hat, Musk in die Schranken zu weisen,
+das wäre er.
+Und das war die Lage am Dienstagmorgen.
+Kommen Sie gut durch.
+Mein Name ist Stefan Kuzmani und mich hören Sie morgen wieder.
+Was heute sonst noch wichtig ist.
+Noch vor zwei Wochen hatte Donald Trump die guten Beziehungen zu Chinas Staatschef Xi betont.
+Jetzt berichtet die US-Regierung allerdings über Maßnahmen Pekings,
+die Aktivitäten amerikanischer Firmen vor Ort deutlich riskanter machen.
+Nidal Hassan ermordete 2009 auf der US-Basis Fort Hood 13 Menschen
+und sollte dafür an diesem Donnerstag hingerichtet werden.
+Nun hat ein Richter die Vollstreckung gestoppt.
+Sehr zum Ärger der Trump-Regierung.
+Beim Miss France-Wettbewerb 2027 tritt erstmals eine Mutter an.
+Mandy Goudal ist 38 Jahre alt und hat zwei Kinder.
+Noch vor einigen Jahren wäre ihre Kandidatur nicht möglich gewesen.
+Und jetzt wünschen wir Ihnen einen schönen Tag.
+Mein Name ist Jana Klonikowski.
+Wenn sich Spione in Geheimdienste einschleusen,
+wenn Staatsfeinde einen Umsturz planen oder wenn Scammer zuschlagen,
+dann ist immer die Frage, wie war das denn bitte möglich?
+Ich bin Sandra Sperber und bei Firewall erzähle ich in jeder Folge von einem Angriff auf ein System.
+Damit meine ich die Systeme, die unsere Welt am Laufen halten.
+Und es geht eben um die Momente, in denen sie versagen.
+Warum? Das hört ihr bei Firewall.
+------------------------------------------
+--- FILE: Handelsblatt Today – Der Finanzpodcast mit News zu Börse, Aktien und Geldanlage/Kraftwerk-Desaster Gasnetz-Anschlüsse fehlen SpaceX-Fusion mit Tesla noch 2026.mp3 ---
+Hallo und herzlich willkommen zu einer neuen Folge von Handelsblatt Today.
+Wir sprechen börsentäglich über wichtige Nachrichten und ihre Bedeutung für die Finanzwelt.
+Heute ist Montag, der 30. November und ich bin Ben Mendelssohn.
+Deutschland hat ein neues Energieproblem.
+Denn wenn der Wind nicht weht und die Sonne nicht scheint,
+dann werden in ein paar Jahren sogenannte Reservekraftwerke benötigt,
+die diese Stromlücke schließen sollen.
+Doch wie das Handelsblatt heute exklusiv berichtet,
+wird es für einige der gerade erst neu vergebenen Reservekraftwerke nach aktueller Planung
+keinen Anschluss geben ans Gasnetz.
+Diese Kraftwerke müssten also über Züge oder LKWs beliefert werden.
+Ob das realistisch ist und welche anderen Probleme es gibt
+bei der Kraftwerkstrategie von Wirtschaftsministerin Katharina Reiche,
+das bespreche ich gleich nach dem Marktbericht mit unserem Energiereporter Klaus Stratmann.
+Und im Marktbericht sprechen wir heute unter anderem über den Wahlsieg des rechten Lagers in Spanien,
+über die geplante Fusion von Tesla und SpaceX,
+die vielleicht schon vor Jahresende kommen könnte
+und über die aktuellen Inflationszahlen für Deutschland.
+Und damit starten wir in die neue Woche und in diese Folge mit dem Marktbericht.
+Dafür begrüße ich jetzt meine Kollegin Laura Delamotte,
+die für uns heute beobachtet, was sich so an den Märkten tut.
+Hallo Laura.
+Hallo Ben.
+Laura, in der letzten Woche, da haben sich die Märkte etwas erholt.
+In welcher Stimmung sind denn die Märkte in Europa und in den USA heute in die Woche gestartet?
+Ja, also in Europa, da feiern sie irgendwie noch ein bisschen Advent oder so.
+Also gehandelt wird jedenfalls nicht so eifrig.
+Der Euro-Stock liegt gerade mal 0,4 Prozent im Plus.
+Aber die US-Börsen haben mit voller Kraft eröffnet.
+Der Dow Jones und der S&P haben beide über 1 Prozent zugelegt und die Nasdaq sogar über 2 Prozent.
+Okay, Advent gefeiert und auch gewählt wurde in Spanien.
+Da ist Ministerpräsident Pedro Sánchez heute zurückgetreten,
+nachdem gestern bei der Wahl die konservative Partido Popular zur Wahlsiegerin wurde
+und nun eine Regierung bilden könnte mit einer rechtspopulistischen Partei.
+Gibt es auf dieses Wahlergebnis in Spanien Reaktionen an den Märkten?
+Ja, also die rechtspopulistische Partei VOX, die ist ja schon in vier Regionalregierungen beteiligt
+und es gibt da keine Brandmauer in Spanien.
+Also es sieht jetzt eben danach aus, dass das so ein konservatives, rechtspopuläres Bündnis werden könnte.
+Wäre übrigens das erste Mal seit der Franco-Diktatur.
+Die hat ja 1975 aufgehört.
+Also ja, steuert auch Spanien wie andere europäische Länder auch schon da in eine rechtspopulistische Richtung.
+Gut, ja, wie kommt das an?
+Also die Rechten haben versprochen, dass sie die Einwanderung beschränken wollen.
+Das war zuletzt aber eher so ein Konjunkturtreiber.
+Und sie wollen die Schulden begrenzen und gleichzeitig Steuern senken.
+Ja, das klingt eher erst mal nach so einem heißen Wahlversprechen.
+Mal gucken, ob sich das bewahrheiten kann.
+Ja, nichtsdestotrotz wurden aber die Ergebnisse an den Märkten tendenziell eher positiv aufgenommen.
+Also der IBEX 35, das ist so der wichtigste Index an der Mateta-Börse, hat 1,7 Prozent im Plus gestartet und dann die Gewinne ein bisschen abgegeben.
+Liegt aber am Nachmittag immer noch 0,3 Prozent im Plus.
+Und die spanischen Anleihen waren heute auch ein bisschen mehr gefragt.
+Die Kurse für die zehnjährigen Bonds stiegen, sodass die Rendite um fünf Basispunkte nachgab.
+Aber mal schauen, wie sich das dann entwickelt, wenn die Politiker dann wirklich am Drücker sind und dann ihre Politik auch versuchen umzusetzen.
+Ja, mal gucken, wie sich das entwickelt. Was sich auf jeden Fall auch entwickelt, ist das Preisniveau.
+In Deutschland gab es jetzt heute neue Inflationszahlen und auch neue Zahlen zu den Importpreisen.
+Wie fallen die so aus?
+Ja, also das Inflationsniveau ist jetzt nochmal leicht gefallen von 2,8 Prozent auf 2,6 Prozent.
+Das haben wir auch in anderen europäischen Ländern schon gesehen.
+Und morgen wird die Vorabschätzung für die nächste Euro-Inflation kommen, also für die gesamte Eurozone.
+Die dürfte auch ein bisschen niedriger ausfallen und das ist ganz interessant.
+Denn trotzdem wollen die EZB-Notenbanker am 17. Dezember nochmal Zinsen erhöhen.
+Also ja, auch mal schauen, ob sich da auf den letzten Meter noch von abringen lassen.
+Aber momentan gehen an den Finanzmärkten alle danach aus.
+Also die letzten Reden, die die so gehalten haben, da haben die das auch immer so in die Richtung angedeutet.
+Gut, schauen wir mal.
+Und ansonsten die Importpreise, die sind aber deutlich gestiegen, um 12 Prozent sogar.
+Ja, das alles hat den DAX jetzt nicht sonderlich beeindruckt.
+Er ist noch ganz freundlich gestartet, aber jetzt am Nachmittag ging auch die Puste aus und liegt jetzt 0,2 Prozent im Plus.
+Okay, jetzt waren wir schon in Europa, in Deutschland, Spanien und auch in den USA.
+Schauen wir vielleicht auch noch kurz nach Asien.
+Da schreibt unser China-Korrespondent Martin Benninghoff, dass sich die Aktienmärkte nach einem schwachen Monat jetzt wieder erholen.
+Allen voran in Japan, Südkorea und China.
+Was sind da die Gründe?
+Ja, also die Börsen in Japan und Südkorea sind stark getrieben weiter von der Erholung der Tech-Werte.
+Die legen ja so einen Zickzack-Kurs hin und heute ging es also wieder mal stark aufwärts.
+Samsung hat sieben Prozent gewonnen, SK Heinex sogar elf und Kiosha zwölf Prozent.
+Und dementsprechend gingen dann auch die Börsen in Südkorea und Japan über ein Prozent ins Plus.
+In China gab es heute zwar schwache Konjunkturdaten.
+Der Einkaufsmanager-Index liegt da immer noch unter der 50-Punkte-Marke, die ja so das Wachstum signalisiert.
+Aber der Ministerpräsident Li Qiang hat am Freitag schon gefordert, dass staatlich geschützte Investoren den Aktienmarkt stärker stabilisieren sollen.
+Und auch Pensionsfonds und Versicherer sollen mehr Geld in die Börse stecken.
+Und das interpretieren Marktbeobachter halt so, dass der Staat da schon die Talfahrt in den Börsen stoppen will.
+Seit Jahresbeginn hat ja der CSI 300 Index in China über 17 Prozent verloren.
+Also ja, da werden die langsam unruhig.
+Ja, alles klar. Dann würde ich gerne noch mit dir auf ein paar Einzelwerte schauen.
+Und zwar zum Beispiel auf SpaceX und Tesla. Die könnten noch in diesem Jahr fusionieren.
+Wie genau könnte das funktionieren und wie schnell könnte das passieren?
+Ja, genau. Das sind ja zwei Unternehmen, die von Elon Musk geführt werden.
+Und das Wall Street Journal hat heute berichtet, dass diese Fusion schon um den Jahreswechsel geschehen könnte.
+Also dann doch schneller, als manche vielleicht erwartet hätten.
+Und das wäre der größte Firmenzusammenschluss aller Zeiten.
+Denn SpaceX ist momentan 1,8 Billionen Dollar wert und Tesla immerhin auch 1,4 Billionen.
+Also wirkliche Schwergewichte.
+Die Analysten gehen jetzt davon aus, dass Tesla-Aktionären eine Prämie von 20 Prozent oder mehr geboten werden müsste.
+Und ja, deswegen entwickelten sich die Aktien heute auch entsprechend.
+Tesla hatte erst vorbestig sogar vier Prozent gewonnen.
+Jetzt liegen sie so bei 2,5 Prozent.
+SpaceX war erst mal im Minus, aber ist jetzt auch bei plus ein Prozent.
+Größter Tagesverlierer im DAX ist MTU.
+Was stört denn die Anleger bei dem Triebwerkhersteller aus München?
+Ja, die hatten heute einen Kapitalmarkt-Tag, so nennt man das.
+Da werden immer die wichtigsten Analysten und Investoren eingeladen.
+Und dann wird natürlich auch darüber berichtet, was da so erzählt wurde.
+Und MTU hat heute angekündigt, dass sie zwar ihre Prognose für 2030 einhalten werden, also der Konzernumsatz soll erreicht werden.
+Aber die Umsätze im Militärgeschäft sollen nur noch im mittleren einstelligen Prozentbereich wachsen,
+während vorher ein mittlerer bis hoher einstelliger Prozentbereich angekündigt war.
+Also auf solche Details achten die Börsianer und haben die MTU-Aktie deswegen auf Talfahrt geschickt.
+Die hat minus vier Prozent verloren.
+Okay, im mittleren einstelligen Bereich, also im Minus.
+Andersrum mittlerer einstelliger Bereich im Plus.
+So sieht es aus bei der Aktie von Siemens Energy.
+Die hatten gute Nachrichten heute zu verzeichnen.
+Welche genau?
+Ja, die haben einen Großauftrag aus Saudi-Arabien vermeldet heute.
+Siemens Energy wird 1,4 Milliarden Euro bekommen dafür,
+dass sie nach Saudi-Arabien Hoch- und Höchstspannungstransformatoren sowie Drosselspulen liefern.
+Und Siemens Energy wird dafür auch noch ein Werk in Daman weiter ausbauen.
+Und dann hat man da auch noch mehr Kapazitäten für noch mehr Geschäfte.
+Und das kam an der Börse gut an.
+Die Aktie von Siemens Energy liegt jetzt 2,9 Prozent im Plus.
+Alles klar.
+Transformatoren und Drosselspuren, das ist schon mal vom Vokabular her genau die richtige Überleitung zu meiner Schalte.
+Gleich mit unserem Energiereporter Klaus Stratmann.
+Laura, danke dir schon mal für den Marktbericht.
+Sehr gerne.
+Und wie immer für euch an dieser Stelle der wichtige Hinweis.
+Alles, was wir in diesem Podcast besprechen, ist keine Anlageempfehlung, sondern die drei in eurer Information.
+Für mögliche Verluste übernehmen wir keine Haftung und an möglichen Gewinnen werden wir auch nicht beteiligt.
+Und jetzt noch eine Frage an euch da draußen.
+Was haben Robert Habeck, der verstorbene Papst Franziskus und US-Außenminister Marco Rubio gemeinsam?
+Das klingt erstmal wie der Anfang von einem schlechten Witz, aber tatsächlich haben alle drei sich mit den Ideen der renommierten Ökonomin Mariana Mazzucato beschäftigt.
+Ihre neueste Idee, ein besserer Kapitalismus, der gemeinwohlorientiert ist.
+Wie das gehen soll, das erzählt Mazzucato meiner Kollegin Nicole Bastian, die ihr auch aus diesem Podcast kennt, in der aktuellen Folge von unserer Interview-Reihe Today, das Interview.
+Die Folge findet ihr hier im gleichen Podcast-Kanal auf Englisch oder Deutsch.
+Zum Hören braucht ihr ein Handelsblatt-Abo.
+Und dafür habe ich jetzt noch ein starkes Angebot für alle von euch, die noch kein Handelsblatt-Abo haben oder ihren Liebsten vielleicht eins schenken wollen zu Weihnachten.
+Für den maximalen Durchblick bei Politik, Wirtschaft und Finanzmärkten.
+Das Jahresabo vom Handelsblatt gibt es jetzt mit 50% Rabatt.
+Das Angebot gilt nur für kurze Zeit, also schaut doch mal rein auf handelsblatt.com slash 50.
+Nach einer kurzen Unterbrechung geht es gleich weiter. Bleiben Sie dran.
+Planen Sie ein Unternehmen zu kaufen, zum Beispiel im Zuge einer Unternehmensnachfolge?
+Ich bin Anton May, Head of Acquisition and Transition Finance der Hypo Vereinsbank und mein Team berät Sie bei allen Fragen rund um die Akquisitionsfinanzierung.
+Unabhängig davon, ob MBI, MBO, Owner Buyout oder im Rahmen einer Buy- und Build-Strategie.
+Wir blicken gemeinsam auf Ihre Vision als Unternehmer und bleiben langfristig als strategische Partner an Ihrer Seite.
+Sprechen Sie mich an unter anton.may.unicredit.de
+Es gibt wieder News zur deutschen Stromversorgung. Leider aber nicht unbedingt gute Nachrichten, denn für einige der gerade vergebenen Reservekraftwerke in Brandenburg fehlen die Anschlüsse ans Gasnetz.
+Und es sind wohl auch keine Anschlüsse geplant. Das berichtet zumindest unser Handelsblatt-Reporter Klaus Stratmann heute exklusiv.
+Er nennt das Ganze ein Kraftwerk-Desaster und er schreibt, dass es mehr offene Fragen als überzeugende Antworten gibt.
+Konkret geht es um den Stromerzeuger Leag aus der Lausitz, der bei einer Auktion Anfang November den Zuschlag für sieben von elf Reservekraftwerken bekommen hat.
+Die sollen spätestens 2031 in Betrieb genommen werden, aber wie gesagt, stand jetzt ohne Netzanschluss.
+Dröseln wir das Ganze ein bisschen auf, was das heißt und wie es dazu überhaupt kommen konnte mit Klaus Stratmann, unserem Berliner Energiereporter beim Handelsblatt.
+Moin Klaus.
+Hallo Ben.
+Klaus, Reservekraftwerke, die sind ja dafür da, die Lücken in der Stromversorgung zu schließen, wenn die Erneuerbaren nicht liefern.
+Also der berühmte Satz, wenn die Sonne nicht scheint und der Wind nicht weht.
+Kannst du uns vielleicht mal so ungefähr sagen, wie viel müssten denn diese Reservekraftwerke ungefähr liefern?
+Ja, da gibt es unterschiedliche Kalkulationen, je nachdem, wie auch der Zuwachs bei den Erneuerbaren voranschreitet.
+Aber die Betreiber kalkulieren so mit 500 Stunden im Jahr bis zu 2000 im Jahr von den 8760 Stunden, die ein Jahr hat.
+Also das kann man nicht präzise sagen, ist auch vom Wetter abhängig zum Beispiel.
+Aber es geht nicht nur um ein paar Stunden im Jahr, sondern schon eher um ein paar hundert Stunden.
+Okay, wenn du jetzt sagst mehrere hundert Stunden Versorgung im Jahr, was bedeutet das dann für die Gaskapazitäten?
+Also wenn wir hören, die sechs LEAG-Standorte, die nicht ans Gas sind, angeschlossen sind und wohl auch nicht werden,
+dann bleiben ja zur Versorgung von diesen Standorten, von diesen Kraftwerken nur noch Straße und Schiene.
+Wie viel müsste da geliefert werden, um die Kraftwerke in Volllast zu betreiben?
+Ja, da gibt es ein paar Berechnungen aus der Branche. Wir reden von 630 Tonnen Gas pro Stunde.
+Das ist eine ganze Menge. Also wenn über drei Gigawatt Gaskapazwerke da in Betrieb wären.
+Und je nach Zugröße, wenn man das jetzt in LNG-Zügen bemisst, dann wären es alle anderthalb bis zwei Stunden ein Güterzug mit LNG-Kesselwagen,
+also mit verflüssigtem Erdgas, Kesselwagen mit verflüssigtem Erdgas.
+Okay, ein voller Güterzug pro anderthalb Stunden oder zwei Stunden und das beim Netz der Deutschen Bahn, das klingt anspruchsvoll.
+Ja, also wenn man da mit Leuten aus der Branche spricht, die winken ab.
+Also das gilt als völlig unrealistisch.
+Wenn man bei LEAG danach fragt, dann sagen die einem, ja wir haben das doch nicht genau durchkalkuliert, was es bedeutet in Güterzügen, in Logistikaufwand.
+Also die können das nicht genau benennen.
+Aber was Sie zumindest sagen ist, Stand jetzt gehen Sie davon aus, es ist nicht unbedingt notwendig, ans Gasnetz angeschlossen zu sein.
+Gab es das denn schon mal, dass ein Gaskraftwerk in Betrieb gegangen ist, ohne Anschluss ans Gasnetz?
+Also das scheint ohne Beispiel zu sein. Es gibt nach meiner Kenntnis und nach dem, was mir Leute aus der Branche sagen,
+keinen Fall, wo es ein Gaskraftwerk gibt, das keinen Gasanschluss hat und das dann über die Schiene oder per Straße versorgt wird.
+Wo es das mal geben kann, möglicherweise sind kleinere Blockheizkraftwerke für Industrieparks oder für Wohnquartiere, die da Strom und Wärme liefern.
+Aber das ist eine ganz andere Dimension, da reden wir nicht über ausgewachsene große Gaskraftwerke.
+Aber was heißt das dann konkret? Also kommt dann doch noch eine Leitung zum Gaskraftwerk, die gebaut wird in den nächsten Jahren?
+Oder wird das einfach nicht in Volllast betrieben? Das kann ja auch nicht die Lösung sein.
+Das kann nicht die Lösung sein, wenn man mit dem Gasnetzbetreiber spricht, der für die Standorte zuständig ist.
+Dann bekommt man auch eine ausreichende Antwort.
+Also dort sieht man sich jedenfalls nicht in der Pflicht, bis 2031, wenn diese Gaskraftwerke in Betrieb gehen sollen, die Anschlüsse geliefert zu haben.
+Also das ist äußerst vage.
+Und das wäre wahrscheinlich auch keine triviale Angelegenheit.
+Ich habe so ungefähr im Vorgespräch gehört, auf jeden Fall ein paar Dutzend Kilometer wären das schon, die da zurückgelegt werden müssen und auch nicht gerade eine kleine Leitung.
+Ja, genau. Wir reden natürlich jetzt nicht über einen Gasanschluss wie zu Hause, sondern über Pipelines mit einem großen Durchmesser.
+Und da muss man natürlich die entsprechenden Genehmigungsverfahren durchziehen.
+Man muss das auch dann erstmal hinkriegen oder hinlegen.
+Die Kapazitäten sind auch nicht unbegrenzt und jederzeit verfügbar.
+Also das ist jetzt nicht komplett trivial.
+Und es gibt auch noch ein paar Grundstückseigentümer, die man auch noch irgendwie enteignen müsste und denen Entschädigungen zahlen.
+Spannend auf jeden Fall.
+Da ist schon die Frage dann, wie soll das am Ende funktionieren mit der Strategie.
+Lass uns auch noch sprechen über etwas anderes, was spannend ist und auch kritisiert wird, nämlich die Technologie hinter diesen Gaskraftwerken.
+Da werden ja Kohlekraftwerke zu Gaskraftwerken umgewandelt.
+Die grundsätzliche Technologie dahinter bleibt aber bestehen.
+Es kommt jetzt nur sozusagen zum Wechsel vom Brennstoff, also zum sogenannten Fuel Switch.
+Wie steht denn dieser Fuel Switch so da, was die Kosten angeht und auch die Effizienz?
+Ja, das ist zunächst mal recht günstig und das hat auch das Bundeswirtschaftsministerium und auch die Bundesnetzagentur, die die Zuschläge erteilt hat, betont.
+Die Kosten für diesen Umbau, also für diesen Brennstoffwechsel von Braunkohle auf Erdgas sind recht niedrig.
+Aber die Anlagen, die dann entstehen, sind ja im Prinzip die alten Anlagen, die nur mit neuem Brennstoff betrieben werden und die sind nicht besonders effizient.
+Also die Wirkungsgrade sind deutlich niedriger, als wenn man wirklich ein neues Gaskraftwerk bauen würde mit modernster Technologie.
+Das wäre zwar wesentlich teurer, die Investition wäre höher, aber man würde dann weniger Gas verbrauchen und weniger CO2 emittieren.
+Wenn man die alten Anlagen nur mit neuem Brennstoff betreibt, sind die CO2-Emissionen hoch und die Brennstoffkosten hoch,
+weil man wegen des niedrigen Wirkungsgrades eine Menge Brennstoff, eine Menge Erdgas also einsetzen muss.
+Was heißt das konkret, wenn du es beziffern müsstest, beim Unterschied vom Wirkungsgrad?
+Ja, bei modernen Gas- und Dampfturbinen, da reden wir über einen Wirkungsgrad von 65 Prozent in etwa.
+Das sind die modernen, guten, großen Anlagen.
+Wenn wir über den Brennstoffwechsel reden, dann sind wir eher unter 40 Prozent oder um die 40 Prozent im günstigsten Fall, aber nicht wesentlich darüber.
+Nach einer kurzen Unterbrechung geht es gleich weiter. Bleiben Sie dran!
+Sie suchen einen Investor, wollen Ihre Firma veräußern oder planen einen Unternehmenskauf, zum Beispiel im Rahmen einer Bei- und Bild-Strategie?
+Dann ist Dealsync bei Unicredit die richtige Wahl.
+Unsere preisgekrönte KI-Matching-Plattform bringt Käufer, Verkäufer und Investoren auf die Zielgerade zu einem Deal.
+Ich bin Anton May, Head of Acquisition and Transition Finance der Hypo-Vereinsbank.
+Profitieren Sie von der Geschwindigkeit und dem internationalen Netzwerk einer Großbank, ohne Vorabkosten.
+Mehr dazu auf hvb.de.
+Manchmal braucht es nur einen Perspektivwechsel.
+So sehen Künstler, was andere noch nicht entdeckt haben.
+Auch bei der Geldanlage kann ein neuer Blick Chancen eröffnen.
+Seit über 30 Jahren entwickelt und verwaltet Carmeniak Investmentfonds mit dem Ziel, Vermögen langfristig zu entwickeln.
+Denn Chancen liegen oft dort, wo andere nicht hinschauen.
+Carmeniak. Active by Conviction. Independent by Nature.
+Kapitalanlagen bergen Risiken.
+Diese Informationen stellen keine Anlageberatung dar.
+Okay, das heißt günstig, weil sie sind schon da, aber wiederum langfristig, was die Klimafolgen angeht und die Folgekosten, vielleicht nicht die günstigste Lösung.
+Ganz genau.
+Da müssen wir noch über einen anderen Aspekt sprechen und zwar über die Vergabe an sich.
+Ich habe ja schon gesagt, Anfang November wurden da elf ausgeschriebene Reservekraftwerke vergeben.
+Sieben sind an LEAG gegangen, drei an RWE, macht zehn von elf.
+Und laut dem Bundeskartellamt sind das 99 Prozent der ausgeschriebenen Leistungen.
+Also da wäre dann das letzte Kraftwerk wohl ein sehr kleines.
+Und diese 99 Prozent, die gehen eben an die beiden größten Stromerzeuger.
+Insofern haben die Kartellwächter da deutliche Kritik an der eigentlichen Vergabe geübt.
+Teilst du diese Kritik?
+Ja, die ist nachvollziehbar, die Kritik.
+Und vor allen Dingen, diese Gefahr wurde schon im Vorfeld auch gesehen.
+Also es hieß also, gestaltet die Ausschreibung doch bitte so, dass nicht ausgerechnet die Marktführer dann den Zuschlag bekommen,
+sondern dass noch eine gewisse Anbietervielfalt erhalten bleibt und dass auch Wettbewerb in diesen Markt kommt.
+Es geht ja dann um steuerbare Kraftwerkskapazitäten und die sind dann ganz stark in der Hand von Unternehmen wie RWE und LEAG.
+Und die sind dann von ihrer Marktmacht her doch sehr relevant.
+Und es war vorher ganz klar auch schon die Rede davon, dass genau das passieren könnte.
+Und die entsprechenden Warnungen hat man aber nicht ernst genommen.
+Man hätte ja zum Beispiel einfach eine Begrenzung einsetzen können.
+Man hätte sagen können, jeder Anbieter darf nur höchstens, sagen wir mal, eine bestimmte Megawatt-Zahl an Leistungen bieten.
+Aber solche Obergrenzen hat es nicht gegeben und das hat sich dann genau in den Ergebnissen niedergeschlagen.
+Und wenn wir diese Kritik jetzt ernst nehmen, kann denn Wirtschaftsministerin Katharina Reiche das bei der nächsten Ausschreibung besser machen?
+Es gibt ja noch ein paar Ausschreibungsverfahren. Oder wo ist das Problem?
+Das Problem ist, die zweite Ausschreibungsrunde hat bereits begonnen.
+Da kann man also nichts mehr im Nachhinein ändern.
+Und für weitere Ausschreibungen, die dann noch folgen werden, müsste man das Gesetz nochmal anpacken.
+Und das wird niemand machen wollen.
+Und es war ein sehr schwieriger Prozess überhaupt, bis zu diesem Gesetz zu kommen, in dem diese Ausschreibungen definiert sind.
+Und die Zeit drängt.
+Man muss jetzt zu Ergebnissen kommen und man muss dafür sorgen, dass ab Anfang des kommenden Jahrzehnts die entsprechenden Kapazitäten da sind.
+Und jetzt das Ganze fast nochmal aufzumachen, ich schätze, das ist politisch sehr schwierig.
+Klaus, vielen Dank für das Gespräch.
+Sehr gerne.
+Und den Link zum ganzen Artikel von Klaus Stratmann packe ich euch in die Shownotes.
+Und das war's schon wieder mit Handelsbar Today für heute.
+Redaktionsschluss war wie immer um 16 Uhr.
+Und falls ihr noch Fragen oder Feedback für uns habt, dann schreibt uns gern per Mail, über WhatsApp, Telegram oder Signal.
+Oder ihr lasst uns einen Kommentar da auf der Podcast-Plattform eurer Wahl.
+Für die Produktion der Sendung ein herzliches Dankeschön an Max Rex und natürlich danke ich auch euch fürs Zuhören.
+Macht's gut und bis bald.
+Manchmal braucht es nur einen Perspektivwechsel.
+So sehen Künstler, was andere noch nicht entdeckt haben.
+Auch bei der Geldanlage kann ein neuer Blick Chancen eröffnen.
+Seit über 30 Jahren entwickelt und verwaltet Carmeniak Investmentfonds mit dem Ziel, Vermögen langfristig zu entwickeln.
+Denn Chancen liegen oft dort, wo andere nicht hinschauen.
+Carmeniak. Active by Conviction. Independent by Nature.
+Kapitalanlagen bergen Risiken.
+Diese Informationen stellen keine Anlageberatung dar.
+------------------------------------------
+--- FILE: Marketplace Tech/States are betting on AI to catch SNAP errors.mp3 ---
+This Marketplace podcast is brought to you by Wealth Enhancement, who asks,
+does your advisor only sell the house brand, or what's actually right for you?
+As an independent fiduciary, our advice answers only to your goals, not a product quota.
+See what you may have been missing.
+Get your Wealth Blueprint at no cost at wealthenhancement.com slash blueprint.
+As a Marketplace listener, you know the value of a dollar.
+Today's your opportunity to make that dollar go even further.
+It's Giving Tuesday, and today only, generous Marketplace supporter Dr. Joe Rush is matching all gifts up to $70,000.
+Double your investment in Marketplace and keep the economic news you value free and accessible to listeners everywhere.
+Your gift is matched on Giving Tuesday.
+Donate now at Marketplace.org or click the link in the show notes.
+The Big Beautiful Bill Act is pushing states to scrutinize food stamp applications.
+And some are doing it with, you guessed it, AI.
+From American Public Media, this is Marketplace Tech.
+I'm Megan McCarty Carino.
+Under the Trump administration's stricter rules for SNAP benefits, states face penalties if food stamp programs make too many payment errors.
+Now states are spending millions on untested AI systems to help scan applications and detect potential mistakes before benefits go out.
+But automating safety net programs comes with risks, says Rebecca Plevin.
+She's a reporter at CalMatters and recently wrote about this for Proof News.
+We identified a couple states that are already adopting AI in their SNAP programs.
+Michigan, Nevada, West Virginia.
+They're collectively pouring millions of dollars into this AI-powered technology.
+And these AI tools, they're supposed to analyze case files, flag potential errors in SNAP.
+And then spokespeople for the states that are adopting this tech, they told me that the new AI tools don't approve or deny SNAP benefits.
+The spokespeople said that caseworkers will continue to make all eligibility and benefit decisions.
+So how are these AI vendors sort of selling their products to state agencies?
+What kind of promises are they making?
+Yeah, they're basically saying that these tools will help caseworkers identify errors faster and they can identify errors before SNAP applications are approved.
+In Nevada, the deputy administrator for Nevada's Division of Social Services, she said in a promotional video for one of these SNAP tools that, you know, before they were searching for the errors,
+they were looking for them, they were hoping to find them.
+But now, like, the tool can generate a report that simply says, start here.
+So they're pitching these tools as supporting caseworkers and reducing the burden of them having to manually review cases.
+What kind of errors are we talking about here?
+What kind of stuff might get flagged?
+Overpayments, underpayments.
+If someone's income temporarily changes and someone doesn't report that, that can be considered an error.
+SNAP rules are very, they're like, they're very labyrinthine.
+I've had someone to say that the SNAP rules are as complicated as the tax code.
+And so they're really complicated rules and errors are pretty common in SNAP.
+So what kinds of concerns have been raised about states using this kind of technology?
+Critics of AI use and public benefits point to past problems with automation.
+One of the bigger examples of that comes from Michigan.
+In 2013, Michigan's Unemployment Agency implemented a new automated system.
+It promised to improve customer service, increase data accuracy, reduce operating costs.
+But the system was a disaster.
+During its first two years, this fraud detection tool, it was known as MIDAS, wrongfully accused 40,000 people of unemployment fraud.
+It resulted in thousands of improper denials.
+People's wages were garnished.
+After being falsely accused of unemployment fraud, an estimated 1,100 Michiganders filed for bankruptcy.
+And so the experts I spoke to, they said that government technology projects often go wrong in really significant ways,
+and they can harm residents who rely on these critical public benefits.
+We'll be right back.
+This Marketplace podcast is brought to you by Wealth Enhancement, who asks,
+Does your advisor treat you like a client or a commission?
+At some firms, advisors earn more by selling you their own products.
+As fiduciaries, we're held to one standard, your goals.
+Get a second opinion on your plan to see opportunities you may have been missing.
+Get your Wealth Blueprint on us at wealthenhancement.com slash blueprint.
+This podcast is sponsored by Made-In Cookware.
+Many of Made-In's most loyal customers have something in common.
+They're some of the world's top chefs.
+Chefs who know they can trust Made-In in their busy kitchens.
+Why?
+Because Made-In is crafted by multi-generational artisans around the world.
+Knives forged in Tears, France.
+Stainless clad crafted in Italy.
+Cast iron from here in America.
+No wonder it's the cookware that chefs actually use.
+Visit madeincookware.com.
+You're listening to Marketplace Tech.
+I'm Megan McCarty Carino.
+We're back with Rebecca Plevin, a reporter at CalMatters,
+who recently wrote about states automating snap application error detection for proof news.
+When we're talking about, you know, the error rate that the federal government is looking at here,
+it doesn't necessarily take into account applications that are wrongly denied.
+So the incentive is sort of to get the error rate down.
+One way you could do that is just by being much more aggressive about denials,
+whether they're warranted or not.
+I mean, how does the AI system kind of play into that?
+What the spokespeople for the states that I spoke with,
+what they said is that these tools, again, are,
+that they're not making eligibility decisions,
+that they're just flagging errors.
+They're flagging potential errors, flagging potential inconsistencies,
+and then caseworkers will continue to make all eligibility and benefit decisions.
+But, you know, critics still point out that there's other problems there.
+You know, in Michigan, we were in contact with the ACLU of Michigan.
+Their concern is that these tools can disparately impact vulnerable populations who rely on snap benefits.
+And they say that even with a human making these decisions,
+that the technology can cause automation bias,
+and that can affect, you know, the decisions that the humans are making down the line.
+It seems like we keep hearing about this sort of scenario of using AI
+to eke out efficiencies in, you know, kind of domains where resources are really constrained.
+I'm thinking of healthcare, health insurance, which you've also covered.
+I mean, clearly, these are domains that need to find efficiencies.
+But what are the tradeoffs in turning to technology that may not be tested like this to find them?
+Yeah, I mean, I think that's the big question is, you know, these tools promise cost savings.
+They promise efficiency.
+And I think, you know, when states are, you know, are facing this deadline,
+the tools just seem like the answer.
+You know, government technology, this technology created for governments is often, you know, under-tested.
+It's maybe not developed or tested by the caseworkers who use it, you know.
+So, like, what could go wrong when you inject AI technology into public benefits
+and, like, these benefits that people just really depend on?
+That's Rebecca Plevin at CalMatters.
+Her reporting on AI-powered error detection appears in Proof News.
+Jesus Alvarado produced this episode.
+I'm Megan McCarty Carino, and that's Marketplace Tech.
+This is APM.
+Every customer wants the VIP treatment as if they have their own personal concierge.
+Decagon helps companies create personalized concierge-style customer experiences
+powered by AI agents across chat, email, voice, and SMS.
+They're available 24-7, feel natural to talk to, and resolve customer requests on their own
+so businesses keep up without losing their personal touch.
+And because workflows can be updated using natural language,
+teams can make changes themselves without long, complex engineering cycles.
+That means less time managing workflows, more time focused on customers and ROI in weeks.
+Also, Decagon gives your team full visibility into what's happening across every conversation
+so it's easier to spot trends and improve the experience over time.
+Ready to transform your customer support?
+Go to decagon.ai slash marketplace to see what Decagon can do for your team.
+That's decagon.ai slash marketplace to check it out.
+------------------------------------------
+--- FILE: OHNE AKTIEN WIRD SCHWER/Polnisches Amazon steigt 115%. Krebsdurchbruch bei Summit. Alphabet & Anthropic steigen..mp3 ---
+Das polnische Amazon ist eine der besten europäischen Aktien dieses Jahr.
+Wie das geht, schauen wir uns gleich an.
+Außerdem gibt es das britische Flixbus, das Comeback von Anthropic und einen riesen Krebsdurchbruch.
+Mein Name ist Noah Leidinger, heute ist Dienstag, der 1. Dezember und das ist ohne Aktien wird schwer.
+Unterstützt wird dieser Podcast von Scalable Capital, die eine eigene KI-Integration haben.
+Das heißt, ihr könnt direkt JetGPT, Claude, was auch immer mit Scalable verbinden
+und dann Analysen über euer Portfolio fahren oder zum Beispiel auch Aktien kaufen und verkaufen.
+Mehr Infos gibt es in der Beschreibung.
+Risikohinweis. Die Inhalte dienen ausschließlich der allgemeinen Information
+und sind zum einen ohne Gewehr und zum anderen keine Empfehlung zum Kauf oder Verkauf bestimmter Finanzinstrumente.
+Es handelt sich hier nicht um Anlageberatung. Ihr entscheidet selber, was ihr macht.
+Nehmen wir mal eine Firma, die nur ein einziges Produkt hat und das Produkt läuft alle paar Monate ab,
+weil die Konkurrenz aufholt und das gleiche einfach günstiger anbietet
+und die Firma lebt also davon, dass sie sehr schnell bessere Varianten von dem Produkt rausbringt.
+Wenn die Firma dann ankündigt, dass ihr neuestes Produkt sich um sechs Wochen nach hinten verschieben wird,
+dann sind das erstmal ziemlich schlechte Nachrichten.
+Und genau das ist ja eigentlich die Situation von Anthropic.
+Die haben überspitzt gesagt, so lange eine starke Marktposition, solange sie das führende KI-Modell haben.
+Gestern haben sie aber gesagt, dass sie aus Sicherheitsgründen den Trainingsstart von ihrem neuesten KI-Modell mindestens sechs Wochen nach hinten schieben.
+Es gab zwar keine Sicherheitsprobleme damit, aber die Modelle sind wohl so viel stärker, dass sie noch vorsichtiger sein wollen
+und trotzdem, obwohl das ja eigentlich schlechte Nachrichten sind, hat die Aktie gestern wieder um die 10% zugelegt.
+Kann daran liegen, dass die Stimmung bei den KI-Aktien generell wieder besser war
+oder es liegt vielleicht auch ein bisschen an der News an sich.
+Irgendwie zeigt die Meldung nämlich ja erstens auch, dass sich Anthropic relativ sicher fühlt
+und nicht das Gefühl hat, dass OpenAI jetzt zum Beispiel in den nächsten sechs Wochen an ihnen vorbeizieht.
+Und es zeigt eben auch, dass die Modelle weiter immer mächtiger werden.
+Neben Anthropic sind gestern wegen der KI-Stimmung jedenfalls auch andere KI-Aktien gestiegen,
+vor allem Chip-Firmen, zum Beispiel Broadcom, TSMC, Samsung und so weiter.
+Aber es gab, wie so oft in den letzten Tagen, eine Ausnahme.
+Nvidia hat nämlich wieder viel schlechter performt als die ganzen anderen.
+Das könnte daran liegen, dass Jensen Wang diese Woche in Washington unterwegs ist.
+Morgen wird er hinter verschlossenen Türen befragt, am Donnerstag dann öffentlich vom Kongress.
+Es geht da vor allem um seine Affäre zu dieser mutmaßlichen chinesischen Spionin,
+um die Frage, ob er wusste, dass sie Spionin war, was er natürlich verneinen wird,
+aber auch um die Frage, selbst wenn er nicht davon wusste,
+hat er ihr geholfen, Chips illegal nach China zu bringen.
+Es wäre schon überraschend, wenn da jetzt irgendwelche großen Enthüllungen rauskommen,
+aber total unrealistisch, dass sich das nochmal relevant auf die Aktie von Nvidia auswirkt,
+vor allem am Donnerstag, wo die Anhörung ja öffentlich ist.
+Ganz unrealistisch finde ich das auch nicht.
+Aber bevor wir jetzt lang darüber spekulieren,
+schauen wir lieber auf zwei spannende KI-News, die schon Fakt sind.
+Einmal geht es um die japanische Firma Ibiden.
+Die Aktie ist gestern um die 10% gestiegen.
+Und die treuen Hörer erinnern sich vielleicht,
+dass wir in der Folge vom 22. Juni schon mal über Ibiden gesprochen haben,
+zusammen mit AT&S aus Österreich.
+Beide gehören nämlich zu den ganz wenigen Anbietern von so einem speziellen Substrat,
+das bei High-End-KI-Chips sehr viel gebraucht wird
+und wo es gerade einen massiven Engpass gibt.
+Deswegen sind die beiden Aktien dieses Jahr auch extrem gut gelaufen.
+Und Ibiden will jetzt massiv die Produktion ausbauen
+und zwei neue Fabriken für insgesamt 6 Milliarden Dollar bauen.
+Das klingt jetzt bei den Trilliarden, um die es sonst in der KI-Welt geht,
+nicht nach so viel, aber das ist immer noch eine Nischenindustrie
+und man sieht ganz gut daran, wie viel das ist,
+wenn man sich anschaut, dass Ibiden selber vor zwei Jahren gerade 3 Milliarden wert war.
+Jetzt bauen sie Fabriken einfach mal für das Doppelte.
+Und so oder so sind das natürlich gute Nachrichten für die gesamte KI-Industrie,
+weil damit zumindest ein Engpass bei diesen Substraten perspektivisch ein bisschen kleiner wird.
+Und auch gut für die KI-Industrie ist ein Bericht von Bloomberg,
+laut dem es für einen neuen 4 Milliarden Dollar Kredit vom Cloud-Anbieter CoreWeave
+mehr Nachfrage gibt als eben die 4 Milliarden.
+Und es gab in den letzten Wochen ja sehr viel Sorge um die Finanzierung
+gerade von diesen kleineren KI-Playern wie CoreWeave.
+Insofern sind das auch gute News.
+Noch bessere News gab es in der Pharma-Welt.
+Ich habe die letzten Tage ja öfter darüber geredet,
+dass die sich dieses Jahr insgesamt extrem gut entwickelt hat.
+Es gab viele Durchbrüche, es gab viele steigende Aktien
+und gestern ist dann die Aktie von Summit Therapeutics um die 90% gestiegen.
+90% Kursanstieg an einem Tag ist so oder so viel,
+aber es geht hier nicht um eine Firma, die irgendwie paar Hundert Millionen wert ist,
+sondern es geht um eine Firma, die 16 Milliarden wert ist.
+Summit hat gestern also an einem Tag 8 Milliarden Dollar Börsenwert zugelegt.
+Hintergrund ist, dass Summit ein Medikament hat, das Keytruder ablösen soll.
+Keytruder ist aktuell das Medikament in der Welt mit dem meisten Umsatz,
+gehört dem amerikanischen Konzern Merck und ist eben auch das führende Krebsmedikament.
+Und Summit hat da ein Konkurrenzprodukt.
+Das wurde auch schon ein paar Mal getestet in verschiedenen Studien.
+Es gab auch schon ein paar Mal gute Ergebnisse.
+Bisher gab es die aber vor allem in chinesischen Studien.
+Jetzt gab es aber eine internationale Phase 3-Studie,
+wo Keytruder und das Medikament von Summit bei Lungenkrebs verglichen worden sind
+und Summit hat deutlich besser abgeschnitten.
+Entsprechend eben die Kursreaktion,
+dass die Aktie von Merck auf die Meldung nicht stark reagiert,
+liegt übrigens daran, dass die Patente von Keytruder eh demnächst ablaufen
+und bis sich Summit da wirklich durchsetzt,
+wird es noch ein paar Jahre dauern, wenn überhaupt.
+Und gut ist die News übrigens auch für Biontech.
+Die arbeiten an einem ähnlichen Wirkstoff
+und die Aktie hat gestern 4% zugelegt.
+Und zum Schluss noch zwei spannende Fakten zum Börsenmonat November.
+Ein ganz spannendes Signal bei Aktien ist ja immer,
+ob die eigenen Manager von der Firma die eigenen Aktien kaufen oder verkaufen.
+Wenn man sich mal im S&P 500 das Verhältnis zwischen Insiderkäufen
+und Insiderverkäufen anschaut,
+dann ist es im November auf 0,56 gestiegen.
+Das ist das beste Verhältnis seit Mai 2025.
+Insider haben also einfach gesagt die Kursschwäche der letzten Monate genutzt
+und Aktien nachgekauft.
+Auch nachgekauft haben Hedgefondsmanager.
+Das erste Mal seit einem Monat haben die letzte Woche
+unterm Strich mehr amerikanische Aktien gekauft, als sie verkauft haben.
+Die werden da also wieder positiver.
+Aber zwei Sachen sind da ganz spannend.
+Erstens kommt es vor allem dadurch zustande,
+dass sie ETFs und Fonds kaufen.
+Bei Einzelaktien ist es also nicht ganz so krass.
+Und es bezieht sich eigentlich nur auf die USA.
+Und PS, eine Sache habe ich oben bei den KI-News noch ausgelassen.
+Und zwar hat die Aktie von Alphabet gestern über 5% zugelegt.
+Woran es genau gelegen hat, ist ein bisschen schwer zu sagen.
+Es ging auf jeden Fall ein Bericht vom Business Insider viral,
+die interne Dokumente von Alphabet gesehen haben.
+Und die wollen Google wohl zu einem KI-Agenten umbauen,
+wo man dann nicht nur Fragen stellt,
+sondern der wirklich proaktiv einen kennt, weiß, was man will
+und dann verschiedene Sachen macht.
+Also sowas wie Recherchen machen, shoppen gehen oder zum Beispiel auch Reisen buchen.
+In Großbritannien machen eigentlich seit 30 Jahren private Betreiber den Zugbetrieb
+und auch den Busbetrieb.
+Das wird aber gerade geändert.
+Und es gibt eine Firma, die davon extrem stark getroffen wird,
+nämlich die First Group.
+Eigentlich also schlechte Nachrichten.
+Die Aktie steigt aber trotzdem.
+Dieses Jahr hat sie schon 20% zugelegt.
+Und was da los ist, wie das sein kann, hat sich Christopher angeschaut.
+First Group kommt aus Aberdeen in Schottland.
+Seit 1989 haben Manager und Mitarbeiter dort die städtische Busgesellschaft übernommen.
+Danach hat der Konzern viele Bus- und Zugfirmen zugekauft.
+In Amerika sogar 2007 Greyhound.
+2021 hat First dann das Amerika-Geschäft verkauft.
+Greyhound übrigens an Flixbus.
+Heute fährt First fast nur noch in Großbritannien
+mit fast 1,5 Millionen Fahrgästen pro Tag.
+Ja, und genau da wird verstaatlicht.
+Aber die Verstaatlichung der Bahn klingt erstmal dramatischer, als sie ist.
+First hat bei den Zügen schon länger nur eine Gebühr fürs Betreiben bekommen.
+Ticketeinnahmen und Risiko waren beim Start.
+Weil die Tickets aber über die Bücher von First gelaufen sind,
+wird der offizielle Umsatz von zuletzt knapp 6 Milliarden Euro
+auf weniger als die Hälfte schrumpfen.
+Bei den Bussen dürfen Städte und Regionen ihre Netze jetzt selbst planen.
+Die Behörde legt Fahrplan und Preise fest, kassiert die Tickets
+und die Busfirmen fahren nur noch im Auftrag.
+Auch First ist davon betroffen, profitiert aber sogar.
+In der Region um Leeds kauft die Behörde First fünf Depots
+und 330 Busse für rund 130 Millionen Euro ab.
+Gleichzeitig fährt First aber ab 2027 einen Teil der Linien im Auftrag weiter.
+Die Marge ist dabei zwar kleiner, dafür braucht First weniger Kapital
+und trägt kein Risiko, ob genug Passagiere fahren.
+Inzwischen ist rund die Hälfte vom Umsatz auch über Verträge abgesichert.
+Und über neue Aufträge soll der Umsatz weiter wachsen.
+Seit Mai fährt First zum Beispiel die London Overground.
+Das bringt rund 350 Millionen Euro im Jahr.
+In den nächsten fünf Jahren werden in England und Wales
+außerdem Busnetze mit fast 2 Milliarden Euro Jahresumsatz neu vergeben.
+Und zwar auch da, wo First bisher gar nicht fährt.
+Am spannendsten ist aber der dritte Teil.
+Das sind nämlich private Züge.
+Die fahren also zusätzlich für First selbst, also ohne Geld vom Staat.
+Und das Aushängeschild hier heißt LUMO.
+Das fährt seit 2021 schon zwischen London und Edinburgh.
+Es gibt nur eine Klasse und günstige Tickets.
+Und genau diese Einfachheit und der günstige Preis sind eben die Strategie.
+Und die funktioniert.
+An der Ostküste sind die privaten Züge von First im Schnitt zu zwei Dritteln ausgelastet ungefähr.
+Im Fernverkehr ist sonst eher weniger als die Hälfte.
+Seit Mai fährt LUMO auch auf einer zweiten Strecke.
+Von London nach Stirling in Schottland.
+Und 2028 soll Wales hier dazukommen.
+Fairerweise gibt es ein politisches Risiko.
+Künftig soll die neue Staatsbahn nämlich entscheiden, wer die Schiene nutzen darf.
+Eine neue LUMO-Strecke hat die Aufsicht im Oktober schon zum zweiten Mal abgelehnt.
+An der Börse ist First Group knapp 1,5 Milliarden Euro wert.
+2022 wollte übrigens ein Finanzinvestor für ungefähr diese Summe die Firma kaufen.
+Für First wird das aber zu wenig.
+Die Bewertung ist das Elffache vom erwarteten Gewinn.
+Dazu gibt es noch rund 3% Dividendenrendite.
+Wir werden hier im Podcast oft gefragt, wie wir spannende Aktien finden.
+Für einen Podcast oder generell.
+Und oft ist es ehrlicherweise Zufall.
+Wir lesen irgendwo drüber oder man sieht im Alltag Produkte oder Logos.
+Schaut dann, welche Firma dahinter steckt.
+Oft suchen wir aber natürlich auch ein bisschen gezielter.
+Zum Beispiel beim Abnehm-Spritzen-Boom.
+Haben wir nicht nur geschaut, wer verkauft Abnehm-Spritzen.
+Also Novo Nordisk und Ila Lili.
+Sondern wir haben uns auch angeschaut, wer macht eigentlich die Spritzen.
+Wo die Medikamente dann drin stecken.
+Und welche Firmen könnten da profitieren.
+Und dann gibt es noch einen ganz rationalen Weg, wie man Aktien finden kann.
+Nämlich mit Aktien-Screenern.
+Da kann man dann einfach filtern, welche Aktien gut oder schlecht gelaufen sind in diesem Jahr.
+Welche eine hohe Marge haben.
+Welche stark wachsen und so weiter.
+Und da habe ich mir jetzt passend zum Jahresabschluss nochmal angeschaut, welche europäische Aktie mit über 10 Milliarden Börsenwert, die auch schon profitabel ist, also schon eine gestandene Firma, dieses Jahr die beste Performance hat.
+Und ganz oben auf dieser Liste ist nichts mit KI oder Biotech, sondern ein einfacher Online-Händler aus Polen, nämlich Allegro.
+Die Aktie ist dieses Jahr 115% gestiegen und das, obwohl wir bei unserer letzten Analyse von Allegro im April 2025 drüber gesprochen haben, dass Temo in Polen das erste Mal mehr Nutzer hatte als eben Allegro.
+Aber sie setzen sich da weiter durch, genau wie sie sich seit Jahren gegen Amazon in Polen durchsetzen.
+Und Allegro setzt sich nicht nur gegen die Konkurrenten durch, sondern im Gegensatz zu den Händlern, die man bei uns kennt, zum Beispiel Zalando, wachsen sie auch wirklich noch extrem stark.
+2025 gab es schon 10% Wachstum, in den ersten neun Monaten dieses Jahres schon fast 20%, bei Zalando waren es zum Vergleich gerade mal 5%.
+Das liegt auch daran, dass Allegro junge internationale Märkte hat, wo sie noch nicht so lange aktiv sind, da sind sie über 30% gewachsen.
+Krasser finde ich aber eigentlich, dass sie in Polen, wo sie ja schon Marktführer sind, immer noch mit deutlich über 10% wachsen.
+Das schaffen sie auf der einen Seite, indem sie mehr neue Kunden kriegen, logischerweise, aber das meiste Wachstum kommt tatsächlich daher, dass die Kunden immer mehr einkaufen.
+Und dann haben sie auch so Themen wie Werbung, damit verdient Amazon ja auch schon massenhaft Geld.
+Und bei Allegro wächst dieses Werbebusiness 30% und macht in Polen schon über 10% vom Umsatz aus.
+Und das hat natürlich sehr hohe Margen, weil es Allegro ja so gut wie nichts kostet, wenn sie einfach irgendwo auf die Seite Werbung hinpacken.
+Und zu diesem ganzen Wachstum kommt dann noch, dass die Margen steigen.
+Das liegt unter anderem auch daran, dass sie gerade weniger für Marketing ausgeben als vor einem Jahr, obwohl sie ja im Umsatz deutlich größer geworden sind.
+Und das liegt wiederum an Temo. Ich habe ja vorhin darüber gesprochen.
+Die haben aber Probleme durch die neuen Zollregeln gekriegt, investieren deswegen deutlich weniger in Marketing und deswegen nimmt auch der Druck bei Allegro ab.
+Fairerweise muss man ja auch sagen, dass Allegro statt dem Marketing immer mehr und mehr die Take Rate nutzt.
+Also wie viel sie von den Händlern abkriegen, die über Allegro verkaufen, das haben sie dieses Jahr sogar leicht gesenkt in Polen, wodurch sie eben mehr Händler kriegen und die Händler teilweise auch die Preise senken, was dann wieder mehr Kunden bringt.
+Das ist also ein Grund für das Wachstum und natürlich auch einer, den man nicht immer weiter treiben kann.
+Aber man muss auch sagen, der Umsatz steckt ja trotzdem, obwohl die Take Rate kleiner geworden ist und der Gewinn steckt auch weiter.
+Insofern sehe ich da erstmal noch kein Problem.
+Wenn wir jetzt nochmal auf die Bewertung schauen, hat Allegro letztes Jahr um die 350 Millionen Euro Gewinn gemacht.
+An der Börse sind sie gerade 15 Milliarden Euro wert. Das ist also fast das 40-fache und damit schon ziemlich teuer.
+Aber wenn man sich Analystenschätzungen anschaut, dann rechnen die schon 2028 eher mit 800 Millionen Euro Gewinn.
+Das wäre dann ein KGV von unter 20 und ab 2029 soll auch das internationale Geschäft, das gerade noch Geld verbrennt, endlich profitabel werden.
+Das ist jetzt also keine Bewertung, wo man dieses Wachstum einfach geschenkt bekommt von der Börse, sondern schon ziemlich risikoreich, wenn sie das Wachstum eben nicht halten können.
+Aber wenn sie es halten können, dann gibt es auch bei der aktuellen Bewertung noch Luft nach oben.
+Proden ist die am schnellsten wachsende Wirtschaft in Europa. Seit mittlerweile 40 Jahren.
+Das war Ohne Aktien wird schwer, produziert von Potsdas bei OMR. Folgt uns gern, wenn euch der Podcast hier gefällt.
+Und lasst uns eine gute Bewertung da am besten. Wir hören uns morgen wieder. Bis dahin. Alles Gute. Adios.
+------------------------------------------
+--- FILE: Reuters World News/Spain's election upheaval, Duterte on trial and an AI hacking surge (Update).mp3 ---
+Hi, I'm Kim Vanell in Whanganui, New Zealand.
+And I'm Jonah Green in New York.
+It's Monday, November 30th.
+Today, Spain's Pedro Sanchez quits after losing a snap election,
+with talks beginning to have the far right in national government
+for the first time since the Franco era.
+Progressive Democrats call for a change in leadership in Congress.
+Ex-Philippine leader Rodrigo Duterte pleads not guilty to crimes against humanity.
+And cybersecurity companies are forced to turn down clients
+as they struggle to keep up with hacks by agentic AI.
+This is Reuters World News,
+bringing you everything you need to know from the front lines
+in 10 minutes, seven days a week.
+Spain's caretaker Prime Minister Pedro Sanchez
+announcing he is stepping down as secretary general of his socialist party
+after losing the country's snap election.
+After eight years in power,
+the lawmakers said it was time for a new beginning,
+after the Conservative People's Party won the election without achieving a majority.
+After celebrations in Madrid,
+the party and leader Alberto Núñez Fejo
+are expected to begin talks with the far right Vox
+to start forming a coalition.
+Negotiations are expected to be thorny,
+but the two parties already have experience
+working together in four Spanish regions.
+Correspondent Victoria Valdersey is in Madrid.
+So what we can expect is for far right Vox
+to push for a formal coalition
+which gives them ministers,
+which gives them a role in cabinet,
+which makes Santiago Abascal,
+the president of Vox,
+the vice president of Spain.
+Vox's agenda is focused around deregulation,
+much like the Elon Musk,
+a doge department in the Trump administration,
+and a re-migration,
+which is the idea of sending back any migrants in Spain,
+not only who have a criminal record,
+but who live off benefits or who are unemployed.
+So we have a situation now
+where a far right party,
+for the first time in Spain's democratic history
+since the death of Francisco Franco in 1975,
+Spain's former dictator,
+is able to wield significant power
+over national government,
+sometimes with ideas that clash
+with the current sort of legal framework
+of Spanish and European politics.
+And Victoria says this result
+sends a message beyond Madrid.
+Sanchez was the last left-leaning leader
+of a major European economy.
+He was a sort of poster boy
+for the progressive agenda globally.
+He was known for standing up to Trump,
+for opposing the war in Iran,
+for defending Palestine,
+for standing up for the climate agenda.
+And I think there'll be a lot of reckoning
+going on in socialist ranks,
+not just in Spain,
+but across Europe
+and potentially across the globe
+about why it is that their message
+no longer resonated with voters here in Spain.
+I plead not clear.
+Thank you very much.
+You may see charges.
+Former Philippine leader Rodrigo Duterte
+denying charges of murder
+and attempted murder
+at the opening of his
+international criminal court trial.
+Prosecutors say the 81-year-old
+created, funded, and armed death squads
+responsible for thousands
+of extrajudicial killings.
+The Philippine law enforcement agency
+has acknowledged over 6,000 deaths.
+Duterte's legal team says
+there was no statewide policy
+and the former president
+cannot be held responsible
+for murders attributed
+to police and armed groups.
+He was arrested last year
+and taken to The Hague.
+The trial is expected
+to run well into next year
+with a verdict unlikely before 2028.
+In the US,
+Democrats are preparing to choose
+who will lead them
+when they take control
+of the Senate next year.
+Chuck Schumer,
+the longtime Democratic Senate leader,
+wants to keep the job.
+But some progressives say
+the Democrats' midterm victory
+is exactly the moment
+for a generational change
+in leadership.
+Senator Chris Van Hollen
+is challenging Schumer
+for majority leader,
+arguing voters want Democrats
+to break with the status quo
+and give newer voices
+more influence.
+Schumer, though,
+says he's confident
+he'll keep the job
+when Senate Democrats
+vote on Tuesday.
+Look, I'm confident
+I'll be the next leader,
+have the votes,
+and we're all going to
+roll up our sleeves
+and we are going to focus
+on lowering costs,
+ending corruption.
+Congressional correspondent
+David Morgan says
+the race reflects
+a broader debate
+over the future direction
+of the Democratic Party.
+Chuck Schumer is 76.
+He entered the Senate
+at the end of the Clinton era
+and he's been the Democratic leader
+for a decade.
+And so he faces this challenge
+from a more progressive candidate,
+Senator Chris Van Hollen
+of Maryland,
+who is only 67
+but still represents
+new leadership
+to many people.
+Chris Van Hollen
+has been saying
+that one thing
+that voters don't want,
+particularly Democratic voters,
+is a return
+to business as usual.
+And so he has made
+an attempt
+to cast
+Chuck Schumer
+as a candidate
+who would continue
+to go down
+the same road.
+Now, however,
+he still faces
+skepticism
+from some of his
+members,
+especially on the
+progressive side,
+who want to see
+a more aggressive
+legislative initiative
+than what they think
+that Senator Schumer
+will provide.
+In France,
+former President
+Nicolas Sarkozy
+has been sentenced
+to five years in jail.
+A Paris court
+upheld his criminal
+conspiracy conviction
+over attempts
+to raise campaign funds
+from Libya,
+but found him
+not guilty
+of corruption
+due to presidential
+immunity at the time.
+Sarkozy will not
+start his sentence
+immediately.
+He has always
+denied guilt.
+Saudi Arabia
+says the war
+in Yemen
+could end tomorrow
+if the Iran-aligned
+Houthis agree
+to a UN-backed
+peace plan.
+But the Saudi-led
+coalition says
+it will keep up
+military pressure
+until they come
+to the negotiating table.
+In a sit-down interview
+with the spokesperson
+for the Saudi-led
+coalition,
+Major General
+Toki al-Maliki
+said Riyadh
+had drawn a red line
+around the Yemeni
+government's interim
+capital, Aden.
+They are 60 km
+away from Aden,
+but I think
+the Houthis
+will make
+a big mistake
+if he attack
+the interim
+capital, Aden.
+Adding that
+the coalition
+will do
+whatever it takes
+to protect
+the city
+from Houthi
+fighters
+who are less
+than 40 miles
+away.
+A wave
+of AI-powered
+cyber attacks
+is overwhelming
+parts of the
+cyber security
+industry.
+Cyber security
+correspondent
+Raphael Satter
+says the surge
+is being driven
+by agentic AI.
+So what we've seen
+over the past few
+months is an
+absolute tidal wave
+of breaches
+and hacks
+and that's been
+driven by what
+researchers call
+agentic AI.
+So the AI
+that you and I
+probably most often
+interact with
+is going to be
+a chatbot, right?
+Agentic AI
+is a little bit
+different in the
+sense that it's
+like a chatbot
+that's been
+given tools.
+So rather than
+coach you through
+the process of
+for example
+building a
+program,
+agentic AI
+can go ahead
+and do it
+itself.
+Reuters surveyed
+cyber security
+firms and found
+many reporting
+sharp increases
+in attacks
+with some up
+30 to 100%
+from a year
+earlier.
+Raphael says
+one executive
+told him his
+company turned
+away as many
+potential clients
+in a single
+day as it
+had in the
+entire first
+half of the
+year.
+Not every
+firm is
+seeing the
+same trend
+but Raphael
+says many
+in the
+industry
+believe AI
+is currently
+giving attackers
+the advantage.
+What we've
+seen thus
+far is
+that AI
+tools are
+tipping the
+balance in
+favour of
+attackers.
+There's a
+big debate
+happening right
+now over
+whether that
+will continue
+to be the
+case long
+term with
+many people
+investing a
+lot of time
+and energy
+and money
+into making
+what are
+sometimes in
+the industry
+called blue
+team
+AIs.
+So these
+are AI
+agents that
+will help
+defend your
+networks.
+I think
+the time
+will tell
+whether AI
+really tips
+the balance
+in favour
+of attackers
+versus defenders.
+For more
+on any of
+the stories
+from today
+as well as
+more analysis
+and news
+shaping our
+world
+check out
+Reuters.com
+or the
+Reuters app.
+There's a
+link in the
+description to
+download it
+and start
+getting pure
+news straight
+from the
+source.
+Don't forget
+to follow
+us on
+your favourite
+podcast player.
+If you're
+listening on
+a smart
+speaker just
+ask for the
+latest news
+from Reuters
+seven days a
+week.
+We'll be back
+tomorrow with
+our daily
+headline show.
+------------------------------------------
+--- FILE: The Journal/Anthropic’s Newly Minted Millionaires.mp3 ---
+Anthropik's initial public offering earlier this month was momentous for a few reasons.
+It was the first of the major AI labs to go public.
+It was the second company in history to IPO at a valuation of over a trillion dollars.
+And it created an unbelievable amount of wealth for its employees and early investors.
+This is a massive wealth creation event today.
+We're going to see a lot of new millionaires and billionaires.
+We're talking about thousands of people just within the company themselves.
+Who just like that became millionaires, making the rest of us, including myself, extremely, extremely jealous.
+How many employees are at Anthropik?
+As of September, there were 5,300.
+And the estimates that we got at the IPO price implied that 5,100 were millionaires on paper.
+And more than that, 600 were likely to be sitting on holdings exceeding $100 million.
+Wow.
+What?
+Talk about a payday.
+Yeah.
+This is an incredible moment.
+And this is the largest IPO of all time.
+Kate Clark has been writing about the geyser of money that Anthropik's IPO has unleashed.
+Why do you find this moment so interesting?
+Oh my gosh, for so many reasons.
+I mean, I think it's actually really hard to even fathom the scale and speed at which this has all happened.
+The amount of money that people are making from this IPO, I think, will completely transform the Silicon Valley ecosystem.
+Welcome to The Journal, our show about money, business, and power.
+I'm Ryan Knudsen.
+It's Monday, November 30th.
+Coming up on the show, the crazy wealth effect of Anthropik's IPO.
+This episode of The Journal is presented to you by Accenture.
+Spotify advertising is most effective when brands are connected to the moments and fandoms that define culture.
+Spotify and Accenture are working together to make this possible, using automation, analytics, and smarter workflows to simplify campaign delivery and access better data across the business.
+Because what works for 10 markets doesn't work for 150.
+That's why Accenture builds systems that absorb the complexity, so campaigns can thrive at any scale.
+Learn more at Accenture.com slash Spotify.
+For adults with Crohn's disease or ulcerative colitis symptoms, every choice matters.
+Tremphaya offers self-injection or intravenous infusion from the start.
+Tremphaya is administered as injections under the skin or infusions through a vein every four weeks, followed by injections under the skin every four or eight weeks.
+If your doctor decides that you can self-inject Tremphaya, proper training is required.
+Tremphaya is a prescription medicine used to treat adults with moderately to severely active Crohn's disease and adults with moderately to severely active ulcerative colitis.
+Serious allergic reactions, increased risk of infections or lower ability to fight them, and liver problems may occur.
+Before treatment, get checked for infections and tuberculosis.
+Tell your doctor if you have an infection, flu-like symptoms, or need a vaccine.
+Explore what's possible.
+Ask your doctor about Tremphaya today.
+Call 1-800-526-7736 to learn more or visit TremphayaRadio.com.
+Anthropic was founded in 2021.
+And if you take the founders at their word, they didn't start the company with the main goal of getting rich.
+They say they created Anthropic because they wanted to develop AI with a greater focus on safety than open AI, where they had all been working before.
+They claimed that they would build really powerful AI models, but they would do it more safely, more reliably, it would be more trustworthy, and it would potentially be a lot less harmful.
+So that was their big selling point in those early days, and they attracted a lot of people quickly who were philosophically aligned and who, you know, also felt very passionately about AI safety.
+The founders set up Anthropic as a public benefit corporation, meaning it has to have a mission beyond just making money.
+So they did structure themselves in a way that would require them to balance shareholder profit with social good.
+Many of the founders and early employees also subscribed to a philosophy known as effective altruism.
+It's a specific approach to philanthropy that's gained a lot of traction in Silicon Valley.
+But alongside the altruistic ethos, Anthropic also offered a lot of the good old-fashioned financial incentives that are common across the tech industry, like giving employees equity in the company.
+I mean, it's always a draw.
+I think when you go to work at a startup, it's really risky, right?
+Like you have an option to go work at Microsoft or Google if you want to work in the tech industry.
+So why choose to work at a startup?
+I mean, you have to really, of course, believe in the mission.
+You want to believe in the founders, but you're actually also promised a stake in the company.
+And if you join very early on, that can be a really meaningful stake.
+That's, I think, was absolutely the reason that people did join early was certainly like the promise of getting a stake in this business, which promised to be like the next open AI or, you know, in this case now, the front runner of the AI boom.
+In addition to company stock, AI researchers could command huge salaries, too.
+So Sam Altman on his brother's podcast, he says that Zuckerberg is offering $100 million sign-on bonuses to poach top open AI talent.
+I know in more recent times that Anthropic was known for very, very, very large pay packages, for sure.
+I mean, there was no other way to compete, especially if you're going for those top AI researchers.
+You know, the PhDs, the people that are really working hands-on training these models, those are the hottest talent.
+And Anthropic had no choice but to pay them, you know, both in equity and cash.
+While its safety-first ethos was helpful for drawing in employees, it made it a little harder for the company to get investors, especially in the early days.
+If you go back in time, even just three years, it was hard for Anthropic to raise money.
+Early on, it was individual investors.
+It was billionaires who were interested in the company, like you have an Eric Schmidt who invested early on.
+The former CEO of Google.
+Yeah, and then as it matured, it was able to attract institutional investors, kind of like the big firms that have been behind the likes of Google, Facebook, all of the big Silicon Valley names.
+They eventually did pile in to Anthropic.
+So that's a range of Lightspeed Venture Partners, Sequoia Capital, Menlo Ventures, Excel.
+These are kind of household names in Silicon Valley that you typically do see in a big private tech company.
+Over time, Anthropic also attracted investments from other tech giants like Amazon, Google, and NVIDIA.
+Those companies were very critical to Anthropic's rise, not only because they provided hardware or cloud computing services that the company needed,
+but also because they provided them with a lot of capital, which Anthropic desperately needed in order to keep growing at the pace it was growing.
+And then, earlier this month, everyone who had bet on Anthropic, the employees and the investors, got a really nice payday.
+It is the largest stock market debut of all time.
+Anthropic, the company behind the Cloud AI chatbot, is now a publicly traded company.
+Anthropic's IPO is different because the company went public at such a mind-boggling price, $1.5 trillion.
+This dwarfs most other IPOs.
+Facebook was worth around $100 billion when it went public, for instance.
+Which means that even a small stake in Anthropic is worth a lot.
+The founders only own about 3% each, but that percentage is enough to be worth around $18 billion at the time of the IPO.
+There were around 600 employees whose equity was worth at least $100 million each at the IPO price.
+And nearly 3,000 employees have stakes worth at least $10 million.
+And for some of the company's earliest investors, the numbers are equally eye-popping.
+One good example of that is a firm called Sound Ventures, which was co-founded by the actor Ashton Kutcher several years ago.
+And actually, that firm is invested in both Anthropic and OpenAI.
+But their stake at the IPO price was worth over $7 billion.
+Sound Ventures initially invested around $435 million.
+I mean, this is, again, just proof if you were willing to have bet on Anthropic before everyone else piled in, which Sound Ventures did.
+They invested a few years ago before those breakout moments.
+And as a result, they are seeing a massive payday.
+So, a lot of people are celebrating.
+Yes, there was champagne at the Nasdaq.
+Yes, investors were hugging each other, high-fiving each other.
+They were celebrating.
+I mean, I think some people just do see this as a win for the industry as a whole.
+And maybe they just want the opportunity to celebrate a little.
+There was one I spoke to who is going to have guests at his home in Silicon Valley later this month.
+And there'll be caviar.
+There'll be champagne.
+There'll be sake.
+Just to kind of, like, ring in this moment and talk about what it means for venture capital.
+Because this is what venture capitalists dream of.
+These are the outcomes that they hope for.
+And you don't see outcomes like this very often.
+But the question of what to do and how to feel about all this money is rippling through Silicon Valley.
+So, people who work at Anthropic are hesitant to even wear company swag around town.
+I think there are a lot of concerns about security of those employees.
+But also, it's just not part of the culture to be, like, particularly braggy or celebratory.
+I've read that some of the people who've invested or worked at Anthropic and have equity there are feeling a bit conflicted, actually.
+Because there's this, you know, strong concern among many who've worked there that this technology could potentially bring about the end of humanity.
+Yeah, actually, that is true.
+And it's very interesting.
+So, one of the earliest investors in the company is a guy named Jan Tallinn.
+He's a co-founder of Skype.
+And that's where he made his money.
+Used that to invest in Anthropic in the very first round.
+And he is one of those people that has grappled with that investment.
+And he's very worried about existential risks of AI, you know, of AI potentially eliminating humanity.
+And there are others like him who are now very, very concerned and, like, I think, you know, have to grapple with the fact that they did help this company rise.
+And this company is a key part of this race toward artificial general intelligence.
+And that race is potentially, they fear that race could cause some pretty drastic and terrible outcomes.
+Several investors and early employees have said they will donate some or all of their Anthropic wealth to charitable causes.
+Like Facebook co-founder Dustin Moskowitz and his wife Carrie Tuna have transferred all of their stake in the company to an undisclosed nonprofit.
+And the Amadei siblings have pledged that 80% of the money they've made through Anthropic will be donated to philanthropy.
+For some, the idea of not donating AI money feels controversial.
+Jacob Coxon, the AI researcher who quit Anthropic in September and went viral for his posts about the risks of AI, took heat earlier this month after he said in an interview that he planned on keeping the money.
+It's nice money. Like, I like it.
+But you could take the moral high ground.
+Yeah, I could. I could.
+But you're not.
+I'm not, no.
+Why not?
+I like money, bro. I'm like...
+Coxon owns a stake in OpenAI.
+Which is expected to go public next year.
+After the interview, he pledged to donate his equity.
+And he told us that his comments were, quote, admittedly unartful.
+And, quote, a bad attempt at humor.
+Up next, how this money is expected to transform Silicon Valley.
+When you shop Pickup at Smith's, you can expect the savings you love and fresh groceries selected just for you.
+Our associates are committed to getting every detail right, carefully handpicking your items,
+checking for quality and freshness, and packing your order with care.
+Because bringing you fresh, quality groceries is what we do best.
+And right now, enjoy $20 off your first online order of $75 or more.
+Restrictions apply.
+See site for details.
+Smith's.
+Fresh for everyone.
+Going big during Black Friday at Lowe's.
+Shop limited-time deals while you can.
+Save $160 on a Traeger Pro 22 pellet grill.
+Now only $389.
+Plus, save $230 on a 4-pack of DeWalt 20-volt max batteries.
+Now just $129.
+These are the kind of deals you wait for all season.
+Black Friday deals are on for a limited time.
+In-store and online at Lowe's.
+Valid through 12-2 while supplies last.
+Selection varies by location.
+San Francisco's Bay Area is already home to a lot of millionaires and billionaires.
+Still, the money people are making from Anthropics IPO is a lot to flood in all at once.
+Kate says there are several ways this money will start showing up.
+One, you are going to see a lot of the money being made going right back in to Silicon Valley,
+into that tech ecosystem, back into startups, back into funding the next Anthropic.
+In other words, employees will be like, I'm going to use my money to invest in other companies.
+Yeah, I think that employees may use the money to invest in other companies.
+They also might use the money to start their own companies, self-fund those companies.
+It will definitely have a big impact on the AI ecosystem because you will see the rise of new players.
+It'll also have a big impact on the Bay Area's housing market.
+That has already been the case.
+Homes are selling, you know, at ridiculous prices far over market value because Anthropic employees or OpenAI employees or other people who have gotten rich from the AI boom are able to make insane offers.
+Yeah, you want that $7 million for that house?
+How about 10?
+Exactly.
+Or how about 15?
+Like, the numbers are truly insane.
+And I think, but I'm interested to see, too, like, if it shows up in other ways.
+Like, I don't expect this is the kind of cohort of people who are going to be buying Lamborghinis and driving, you know, fancy sports cars around town.
+It's just not really the culture of San Francisco.
+But I don't know.
+Is there any concern for Anthropic?
+It has, the Dolphins employees are now so rich that they don't have to work anymore.
+People do argue that when you cash out, you lose motivation, which seems like, seems pretty fair.
+And I imagine does happen quite a lot.
+I think you are going to see people who made a lot of money kind of just disappear in a sense that, like, they don't need to work anymore and they're not going to.
+Kate says the effect of altruism movement is also likely to get a boost, with lots of money being directed toward causes like AI safety.
+What do you make of the fact that so much wealth is being created by just one industry?
+There are a lot of concerns about the concentration of wealth.
+You know, there's all these people in the AI world in Silicon Valley who are making a lot of money right now.
+And, you know, what happens is it's a lot of the same people.
+I mean, like I mentioned in Eric Schmidt, for example, this is someone who was already a billionaire.
+And there are many billionaires who are making a lot of money in the Anthropic IPO and I think, you know, along Anthropics' journey.
+So, I think, of course, there are worries about that.
+And I think there are certainly, like, for example, repercussions politically.
+Like, where are all these people going to be donating?
+Like, what campaigns are they going to be supporting?
+I think those are all the big questions that we're thinking about now that this IPO has actually happened.
+So, do you think this Anthropic IPO is a one-off?
+Or are there more mega-IPOs like this that are going to be coming down the pipeline?
+So, OpenAI is expected to go public early next year.
+OpenAI already has a valuation of over $1 trillion.
+If it were to go public, it would anticipate, expect, hope for a higher valuation than that.
+What you will see if the markets stabilize and the stock continues to perform well, you will see more so-called AI-native companies try to go public in the next couple of years.
+And those will be, you know, in the hundreds of billions of dollars range, but they will not be trillion-dollar market cap companies.
+So, we're going to see some big ones for sure.
+We're going to see bigger tech IPOs than we've ever seen.
+But I don't think that there are very many more Anthropics and OpenAIs.
+So, what do we make of this just an enormous wealth creation event for a small number of people?
+I mean, I think the scale and speed of this is just extraordinary.
+Companies are reaching these enormous valuations faster than we've ever seen before, which means employees of these companies are getting rich faster than we've ever seen before.
+Yeah. I mean, this is a company that didn't exist a decade ago, and now it's worth more than a trillion dollars.
+Yeah. And it's a company that people thought was an underdog two years ago, you know?
+I mean, it's—the narrative has changed so, so quickly.
+And, you know, the AI boom has just been incredibly—everything has happened incredibly, incredibly fast.
+And Anthropics Rise is just another example of that.
+That's all for today. Monday, November 30th.
+The Journal is a co-production of Spotify and The Wall Street Journal.
+If you like our show, follow us on Spotify or wherever you get your podcasts.
+We're out every weekday afternoon.
+Thanks for listening. See you tomorrow.
+Some people just see groceries. We see memorable holiday dinners.
+With Smith's Delivery and Pickup, your holiday favorites are just a few clicks away.
+And right now, you can get $20 off your first online order of $75 or more.
+It's an easy way to save on everything from fresh ingredients to seasonal favorites.
+All picked with care and backed by the quality you can trust.
+More holiday magic, less holiday errands.
+Smith's. Fresh for everyone.
+Restrictions apply. See site for details.
+------------------------------------------
+--- FILE: The Vox Markets Podcast/2544 Tharisa posts bumper revenues as expansion continues full steam.mp3 ---
+The Vox Markets Podcast. Nothing in this podcast is intended as investment advice and the people
+in this podcast may hold positions in the stocks they talk about. Do not buy anything
+based solely on a tip or recommendation. Please do your own research.
+A very robust set of full-year financial results from Theresa today here to talk us through
+the numbers and what happens now. Thiebus Perulis. Thiebus, hello. Very good to see you.
+Hi there, Alistair. Good to see you too.
+So we've had a very interesting year for Theresa. There's a lot going on. You're an
+established producer with a long track record and you've got two major projects under development
+as well. Talk us through the highlights then, Thiebus, the bullet point numbers.
+Yeah, absolutely. So I think firstly we delivered on our guidance for the financial year. We produced
+153,000 ounces of PGMs up 11% and 1.56 million tons of chrome, which is pretty much flat year on year.
+But importantly, we had a 60% increase in the platinum group metal basket price to some $2,607
+per ounce. Chrome at around $290 per tonne, up around 10% year on year. And this really yielded our very
+pleasing revenue number of $730.5 million, 21.2%. So a combination of appreciating commodity prices and
+improved production. This yielding EBITDA of $198.8 million on a published basis, flat year on year.
+But if we take the royalty reversal of $67.3 million on the back of that successful case we had with
+the Revenue Authority on an equivalent basis, an appreciation in EBITDA of 65.6%. And I think this
+is what generated very strong operating cash flows of $165.2 million, that up almost 76% year on year.
+And then importantly, as you mentioned, we've been investing in our future and in the unlocking
+generational resource base. And so we invested some $141 million between Teresa Underground and
+Carro Platinum. So free cash flow before that growth capital of $55.7 million. So very healthy
+performance. Important to note is that we move from a net cash position to a net debt position.
+And it's not a negative, it's by design, we've taken on additional debt facilities, we've taken on
+funding to enable us to accelerate and bring Carro Platinum into production this time next year,
+as well as advance the Teresa Underground. So that net debt of $38.8 million will grow as we spend more
+money in this next financial year. But again, pleasing to see that we've maintained our dividend policy
+of at least 15% of net profit after tax to be distributed to shareholders, with the board proposing
+a final dividend of 1.5 US cents, combined with the interim dividend, that gives us 4 US cents for the
+financial year, or for a headline earnings per share of 26.6 cents. So those are the numbers at a very
+high level, Alistair.
+Yeah, an impressive set of numbers really there, Fever. It's interesting to see the dividend,
+you know, going strong and the revenue number very high. What's it going to look like in future then?
+Because we talked just now about Carro and Teresa Underground, two big projects that really are going
+to change the shape of Teresa. You're spending money, you're going into debt, as you've mentioned,
+by design, that's all part of the plan. But what's it all for? What's it going to look like next year?
+Yeah, absolutely. So we are looking to more than double our business. And what do I mean by that?
+The Teresa Underground investment is a staged investment. We start with the Apollo Underground
+Complex, which is well underway. We've developed 634.5 meters as at the end of October. We've
+generated our first run of mine tons, some 52,000 tons in the last quarter of the financial year.
+And we see that volume increasing to about 1 million tons of development ore and run of mine
+or stoping ore in this next financial year, supplementing the open pit mining. But the
+guidance for 27 for the Teresa mine is to produce between 150,000 and 170,000 ounces of PGMs,
+slightly higher than this year, and then 1.5 to 1.65 million tons of chrome FY 2027. But as we progress
+underground, and we start delivering more fresh ore, by 2030 and beyond, we start improving our output
+from the Teresa mine to achieve 200,000 ounces of PGMs and 2 million tons of chrome concentrate.
+And that really going into fully underground operations by 2033, and then on a sustainable basis,
+unlocking 60 years life thereafter. So that's the reason why we're doing it, is we're unlocking this
+huge multi-generational resource and improving the efficiencies and the output at Teresa. So that's
+a three to five year horizon, but with improving output on an annual basis, as we get to that steady state
+number. At CARO, the story is a bit quicker, because we're well advanced with our construction,
+around halfway through project completion. We're targeting 220,000 to 230,000 ounces of PGMs, with around
+2,500 tons of copper and 2,400 tons of nickel on an annual basis. So very, very pleasing base metal
+credits there. And that growth profile, we start the plant commissioning in August next year, C1
+commissioning, moving towards first Orin Mill in October 2027. And then we've given ourselves six months
+to get to steady state production, that's throughput recovery and output. So by middle of 2028, we'll start
+seeing on an annualized basis, that 220,000 odd ounces coming out of chiroplatin. So within the two to
+three year horizon, more than doubling our PGM output, and at a sort of normalized basis, 420,000
+ounces of PGMs, and in excess of 2 million tons of chrome concentrate. So transformational, in terms
+of our growth strategy, moving from a single asset, single jurisdiction, to multi asset, multi jurisdiction
+as well. Transformational indeed, Feebus. Do you anticipate stretching the balance sheet a bit more
+during this transformational process? So we are fully funded. So the balance sheet, we have a liquidity
+of up to $550 million, which is more than enough headroom for both Cairo and the Teresa underground.
+I think what's key here is we will reach peak leverage or peak debt in this financial year. But very
+quickly thereafter, as Cairo comes into cash flow, we'll start the deleveraging process and get to a
+more normalized leverage level. You know, we often are asked, what are the risks? What happens if
+there's delays? I think we were very cognizant of the fact that we have taken time to get to this
+point. And we've built in enough headroom and buffer in terms of funding facilities, headroom,
+as well as market volatility, in terms of commodity prices, which, which can impact your cash flows.
+I mean, you mentioned commodity prices, Feebus, that's obviously the one variable which you can't
+really have any control over yourselves. What's your view of where things are going in terms of
+platinum and chrome and perhaps the wider markets? So I think it's interesting because the platinum
+group metals has extended far beyond just platinum and palladium, which have both been negatively
+impacted on this general macroeconomic selldown, you know, ETF liquidation, as well as gold,
+you know, retreating off its highs. And so it fits in that sort of investment, precious metal
+framework. When we look at the basket, we start looking at the minor metals, the iridiums, the
+rutheniums and the rhodiums. And we've seen how those have appreciated in the last 18 months
+and actually cushioned the impact of the lower platinum and palladium prices. So by comparison,
+we concluded the year on $2,600 an ounce, today's spot price for Teresa $2,385. So not as big a drop
+percentage wise, as you would see in palladium directly as an example. So it shows the importance
+of those minor metals. But looking beyond the noise and the cloud of the macroeconomic uncertainty,
+the fundamentals around supply cannot be overlooked. There's been a lack of investment of new production
+in terms of platinum group metals. And the projects that have been announced are expansionary projects
+from existing miners and are replacement ounce projects that don't increase the output. And if
+anything, they're all forecasting a declining output profile. So other than Ivan Platts and CARO,
+there are no new medium term answers coming into the market. So even if demand is subdued or flat,
+supply is the constraint which will support, I believe, a fairly stable pricing environment.
+On the chrome side, stainless steel is still the ultimate demand driver for chrome units. It's what
+makes stainless steel stainless. And we see forecast for stainless steel to grow 3.4% this year to 66
+million tons. And that additional 3.4% equates to one more Teresa miner. So it's an additional million
+tons of chrome that needs to come into the market. So we see a very solid foundation. South Africa
+supplying 80% plus of the Asian, Indonesian and Chinese stainless steel chrome requirements. We see a very strong
+nexus there still. And with stainless steel being a late cycle commodity, even with the macroeconomic
+issues, we're still seeing growth. So very supportive, I believe, of a stable pricing environment and potential to
+improve off the levels we're seeing now. The other big factor is we need to consider the strengthening of
+the dollar. We have a natural hedge in South Africa with a RAND-based economy. So we are seeing some
+relief on the softer prices in terms of the strengthening of the dollar and the weakening of the RAND.
+So lots of reasons to be cautiously optimistic about Teresa and its future then, Fivas. You've
+outlined many of them in this conversation. To close us out, perhaps just reiterate some of the
+major news items that we can expect in the coming months as we move into 27. It's going to be a big
+year for you guys, isn't it? What's going to be the sort of major things that investors should look out
+for? Yeah, absolutely. So I think if we just stay close to the Teresa mine, as we develop and progress
+the decline developments, the inclines onto the MG4 reef horizon, we'll start reporting on development
+tons and stoping tons coming out of that complex and just showing its scale and viability on a unit
+cost basis as well, I think is going to be very important to that very point. What is in our control
+our cost containment? So managing our costs tactically with underground scheduled to be
+cheaper than open-pit mining. So demonstrating that. And then some of the initiatives outside of
+mining, the Redox 1 megawatt class scale battery being installed at the training center, Teresa,
+you know, being set up for demonstration and commercialization and the second unit going into
+Europe. And then further afield into Zimbabwe, obviously progress on the construction, delivery of water
+and power to site, as well as major milestones as we deliver it. We are going to be hosting a capital
+markets day in March, where we'll dig much deeper into each of the business units and the various capital
+projects and allow the team to share their knowledge and expertise with a broader audience.
+Well, congratulations on a good-looking set of results today, Phoebus, and all the best. Best of
+luck to you guys as you continue to develop and produce. Thanks very much for joining us today.
+Thank you, Alistair. Take care.
+------------------------------------------
+--- FILE: Wall Street Breakfast/New FAA rule clouds Thanksgiving travel.mp3 ---
+Welcome to Seeking Alpha's Wall Street Breakfast, where we cover the top news for investors.
+Good morning. Today is Wednesday, November 25th, and I'm your host, Kim Kahn.
+Thanksgiving travel begins with a cloud over it, and not just from expected storms that
+threaten the Macy's Day Thanksgiving parade balloons. After the nationwide ground stopped
+12 days ago, system failures are top of mind. It's still unclear whether contractor error or
+faulty equipment caused the recent system meltdown. The FAA and its contractor, L3 Harris, are still
+investigating the root cause. The FAA has also just introduced stricter staffing requirements for
+a runway procedure known as a line-up and wait, raising concerns about potential departure delays.
+Line-up and wait allows pilots to taxi onto a runway and wait for takeoff clearance.
+The procedure helps controllers manage runway traffic and speed up departures by positioning
+aircraft ahead of takeoff. The new requirement, which took effect Tuesday, mandates that air
+traffic control towers have a dedicated supervisor overseeing the procedure. That supervisor cannot
+simultaneously perform another air traffic control duty. The FAA says the change is intended to
+strengthen runway safety by clarifying staffing requirements and reducing distractions, but
+airports facing staffing shortages may find it harder to assign a separate supervisor on some shifts.
+The TSA expects to screen approximately 17.6 million air travelers nationwide over the holiday week,
+including more than 3 million on Sunday, the busiest travel day.
+And it looks like investors are nervous about going long into the long weekend. Tuesday's risk-off move is
+accelerating this morning, with NASDAQ 100 futures down 2.5% before the bell. If that slide holds,
+the NASDAQ 100 would be up just 2% for the week as the holiday begins, a far cry from the peaks of
+Monday's Jensen return rally. But that's a big if, given the traditional end-of-day volatility that
+Wednesday before Thanksgiving sees as traders hit the roads, skies, and, let's be honest, bars,
+and volume dries up. S&P futures are down nearly 1.5%, and Dow futures are off 1%. Over in the bond
+market, treasury yields are down across the curve as worries about continued AI spending temper inflation
+expectations. That worry about AI ROI was palpable yesterday as debt tied to cloud computing provider
+core weave plunged to all-time lows. And mounting skepticism over the staying power of the AI boom
+has spilled into the broader hyperscaler credit market. All four of core weave's major notes tumbled
+to their weakest level since issuance on Tuesday, Bloomberg reported, citing trace data. The route
+and the debt coincided with wider stress across AI infrastructure credit. A basket of hyperscaler credit
+default swaps widened to a record 115.6 basis points. It's a busy economic calendar ahead of the
+holidays. At 8.30, there's the October personal income and spending numbers that comes with the
+Fed's favorite inflation gauge, the core PCE price index. Also at 8.30, there's a second estimate of
+Q3 GDP, October durable goods orders, and weekly initial jobless claims. And at 10 a.m., there's the
+October new home sales report. Folks, this will be my last Wall Street breakfast after more than a
+thousand shows. As we head into Thanksgiving, I want to sincerely thank everyone who made this podcast
+a success, not least of all our loyal listeners. I'll soon be talking to top strategists and analysts
+on Seeking Alpha's investing experts, and hope you could join me there. And stay tuned for a reboot of
+Wall Street Breakfast coming soon. That's all for today's Wall Street Breakfast. Look for links for
+stories in the show notes section. Don't forget, these episodes will be up with transcriptions at
+seekingalpha.com slash WSB. And for a full suite of news, analysis, ratings, and data on stocks and ETFs,
+go to seekingalpha.com slash subscriptions.
+------------------------------------------
+--- FILE: WSJ Tech News Briefing/How to Know an AI Bust Is Underway.mp3 ---
+What we noticed more is that we've moved AI off the screen into the physical world.
+That's Tangi Katlan, senior partner at McKinsey and director of the McKinsey Global Institute.
+AI, he says, no longer lives in a computer, but is tangible in robotics, engineering, space travel, and more.
+One of the 14 key points identified by McKinsey in its 2026 Technology Trends Outlook.
+At the break, join McKinsey to learn how these trends are shaping innovation and how leaders should respond.
+Welcome to Tech News Briefing.
+It's Monday, November 30th.
+I'm Julie Chang for The Wall Street Journal.
+The recent wild swings in NVIDIA stock, and in the stock market overall, have raised an uncomfortable question.
+What would happen to the economy if the AI boom goes bust?
+Over the past two years, the U.S. has become addicted to AI spending.
+And our economics reporter, Conrad Putsier, says that makes some economists worry that an AI downturn could be worse than the dot-com crash.
+He sat down with our colleague Pierre Bien-Aimé to break down what's at stake.
+Conrad, could you give me a measure of just how important AI is to the U.S. economy?
+AI spending is incredibly important to the U.S. economy right now.
+So according to one estimate, it accounts for about 2% of GDP right now, which doesn't sound a lot, right?
+It's only 2%, but 2% is actually massive for a single industry.
+So if you compare that to all the money that went into building out the Internet in the late 90s and early 2000s, that was around 1% of GDP.
+And so now we're at double that, just being spent on data centers.
+And you basically have to go back to the late 19th century to find the last time that the U.S. economy was so dependent on a single type of industry.
+Now, the one caveat here is that a lot of this is actually imported.
+Like if you think of all the stuff that goes into data centers, the most valuable part of that is chips, and most of those chips come from abroad, especially from Taiwan.
+So that actually adds a lot less to economic growth, but still, it's a really powerful economic engine right now.
+And are you really just talking about data centers as opposed to other aspects of the AI economy?
+Data centers are the part of the AI economy that are getting all the attention right now, and they're a huge economic boost.
+But what we shouldn't forget is the stock market effect, because stocks have gone up like crazy over the past couple of years, despite all those hiccups last week.
+And that's driven in large part by AI, right?
+If you look at stocks like NVIDIA or companies like Microsoft, which are benefiting tremendously from the AI boom, those shares have really driven the S&P 500, and that's made people wealthier.
+And as people get wealthier, they spend more money, and that's been a big driver of the economy as well.
+Right, the so-called wealth effect.
+How are economists thinking about what an AI bust could mean for the economy?
+You mentioned twice as big as some of the tech stocks and dependents from the early 2000s.
+Obviously, there was a bust there as well.
+All economists agree that an AI bust is going to be a problem for the U.S. economy, but that's where the agreement ends.
+So people can't really agree on how big of a problem this will actually be.
+You talk to some economists, and they basically say, well, this is just going to be like the dot-com boom, worst-case scenario, right?
+And if you remember the dot-com boom and bust in the late 90s, early 2000s, you had this tremendous stock market run-up driven by tech optimism, then the bubble popped, and then you had a recession that wasn't that bad compared to other recessions.
+Unemployment went to like 6%, which if you compare that to the Great Recession 2008, back then it was 10%.
+So, you know, as far as recessions go, not that bad.
+So the optimists are basically saying, worst case, it's like the dot-com bubble again.
+Now, the pessimists are basically saying that would be the best-case scenario.
+We'd be lucky if this is just as bad as the dot-com recession because back then it was just a stock market crash that led to this relatively mild recession.
+Now, we have way more investment going in data centers than we had investment in anything in the late 1990s and 2000s.
+We have all this borrowing that's becoming more of an issue now, right?
+Like a lot of data center construction now is being financed by these very opaque off-balance sheet loans.
+Often those loans are issued by private equity companies.
+We don't really know how much lending there is and who exactly is at risk if these loans default.
+And so you get some economists who are basically starting to worry, hey, maybe this could actually be worse than the dot-com recession.
+Maybe this could be, if not as bad as the 2008 recession, something in between the dot-com and 2008 financial crisis.
+And, of course, the truth is we just don't know, right?
+And a lot of it will depend on timing.
+I mean, if there were a crash this week, next week, and then we get a recession, that might actually be less painful than if we get one in two years.
+Because as more and more money goes into data centers and as data center builders borrow more, all that raises the stakes.
+And all that means is if we get a crash, the pain will be worse.
+Are the recent swings in tech stocks making you rethink your investments?
+If you're a listener on Spotify, let us know your thoughts in the comments.
+Coming up, what are some signs to look out for that we're in an AI bubble that's bursting?
+That's after the break.
+AI is delivering tremendous advances in areas like scientific discovery and engineering.
+But as Tanguy Katlan, senior partner in McKinsey and director of the McKinsey Global Institute notes,
+breakthroughs only happen when leaders set the table effectively.
+You can only optimize and improve the performance of the system if you improve every single component of the system.
+To really unlock the full potential of those technologies, you're going to need to start from a blank sheet and redesign the processes and trend.
+Later, Katlan explains how leaders identify the trends that matter most to their businesses.
+Do we know what an AI bust might look like?
+What some early indications of one might be?
+Is it kind of a sustained lack of profits from all these companies that have raised so much money?
+Yeah.
+I mean, it's always hard to figure out, you know, first of all, it's hard to figure out if you're in a bubble.
+And then it's hard to figure out, you know, if the bubble is finally popping.
+I mean, there's been some really interesting stories in our paper that have suggested that maybe the AI bubble has already popped.
+Right. So it's hard to say with certainty.
+But the way economists think about this is a crash would look something like this.
+You get a severe drop in stocks.
+Could be, you know, a 30 percent drop in the stock market.
+It could be a 50 percent drop in the stock market.
+And what we've seen is nothing close to that.
+Right. But it could be a start.
+And so that would be that would be the start of a crash.
+Right. And then the next domino to fall would be more or less a stop in new data center projects.
+So data center projects that are under construction will continue.
+But you basically have this pessimism that comes from falling stocks filter through into actual physical economy because hyperscalers will just stop building data centers because they don't think the profits are there anymore.
+And then once those two things have happened, drop in stock markets, stop in data center projects, then you'll get the ripple effects going through the economy.
+There's all these jobs that are tied to data center construction.
+So once those go away, unemployment will go up.
+There's all this wealth that's tied up in stocks that's driving consumer spending.
+So once stocks go down, you'll get less consumer spending.
+That means restaurants and bowling alleys and cruise operators make less money and then they lay people off.
+And then you get this sort of like classic ripple effect of a recession that kind of gets worse and worse.
+And then, of course, the big open question is the financial sector, right?
+Like we know that there is more debt tied to data centers.
+It's all kind of opaque.
+It's hard to figure out what exactly the risks are.
+But some economists are starting to get worried that maybe you get financial firms, lenders take a hit and that that might actually cause issues with the financial sector, which would certainly worsen a recession.
+So these fears aren't brand new, of course.
+There's kind of long been some worry about the U.S. economy's over-dependence on AI.
+But, of course, you took a closer look at this because of what's happened with NVIDIA stock recently following the firing and rehiring of its CEO, Jensen Wong.
+How has all of that changed the conversation that people are having about this?
+It hasn't really.
+So all this turmoil in stock markets, I don't think it's really changed how economists think about the risks here.
+If anything, it's just reinforced how vulnerable this boom is, right?
+This is an economic boom that's really based on demand from a handful of companies.
+And it's really driven in large part by stock markets, which in turn are really dependent on just a few stocks, right?
+And so I think what we've seen in the last few days is just how quickly things can change and really change this economic growth story.
+That was Journal Economics reporter Conrad Puzier speaking with our peer BNMA.
+And that's it for Tech News Briefing.
+If you're a listener on Spotify, be sure to leave us a comment.
+Today's show was produced by me, Julie Chang, with supervising producer Tali Arbel and deputy editor Chris Zinsley.
+We'll be back tomorrow with a new episode.
+Thanks for listening.
+Autonomy, absorption speed, cybersecurity, co-design of chips and models, unlocking the capacity that we need in the grid and energy.
+That's McKinsey's Tanguy Katlan, discussing five key themes outlined in McKinsey's 2026 Technology Trends Outlook,
+a comprehensive view of what's shaping today's tech landscape and where we might be tomorrow.
+Leaders, Katlan says, can examine the 14 trends McKinsey identifies and apply the learnings to their unique business context without chasing headlines.
+The competitive advantage comes from the intersection of proprietary data, workflows, and the ability to rewire the operating model,
+not from the trend that gets the most capital or gets the most attention in the press.
+It's how you're going to redesign your end-to-end workflows, take advantage of your own proprietary context and data,
+and the ability to rewire the operating model, that's where actually you win.
+For more, visit McKinsey.com.
+This content was created by Custom Content from WSJ, a unit of the Wall Street Journal Advertising Department.
+------------------------------------------
+--- FILE: WSJ Your Money Briefing/The Staggering Financial Toll of Caring for Aging Parents.mp3 ---
+Weren't agents supposed to take things off your plate?
+Building another to handle the others is a bit much.
+Don't make more work out of work.
+Gemini is one agent that knows all parts of your business and actually gets stuff done.
+You give it a project, close your laptop, and when you come back, the job's finished.
+No matter your industry or role, your agent has the skills to help every team stay in their flow.
+Seriously.
+Make work less work with Gemini on Google Cloud.
+Check response. Subscription required.
+The cost of aging in America is steep.
+Especially for folks trying to make sure their parents get the type of care they need.
+Amber Glenn, $7,500 a month.
+Bickford, $3,400.
+Glenwood, $4,000.
+And for the adult children who are taking on the responsibility of caring for their parents themselves.
+It's hard as a child because they've always taken care of you.
+And it's hard as their child to realize, like, okay, they don't actually know what they're doing anymore.
+Meanwhile, there's a huge and growing need for workers to staff nursing homes and provide the care at home that so many older Americans prefer.
+Like, I'm full.
+And people know that, like, if I'm busy, I know a lot of people.
+So they'll just always call me anyway.
+Your Money Briefing is still on a break.
+But with Thanksgiving bringing different generations together under one roof this week, we wanted to share a special bonus episode on the economics of growing old.
+I'm Anthony Bansi for The Wall Street Journal.
+Today, I'm speaking with two of my colleagues, WSJ reporter Tsiping Chen and Jean Whelan.
+Welcome to the show.
+Thanks.
+Sure thing.
+So I asked the two of you to come on today because you wrote two stories for our special series called The Economics of Growing Old that really made me think about the math of aging in America.
+Personally, I've probably had my head in the sand about this.
+Like, it's something I just don't want to think about because, you know, my mom, she's in her 70s.
+And while she's doing great right now, knock on wood, but I don't know what things will look like in the future.
+Like, what's the plan?
+Does America have a plan?
+The answer is no.
+A lot of Americans think that Medicare is going to pay for long-term care.
+There's a huge misconception out there that Medicare will pay for this, and Medicare doesn't, by and large.
+Medicaid will pay for long-term care, but only for seniors who are in dire financial straits.
+So a lot of families really are just not prepared to handle this enormous expense.
+So, Jean, you spoke with a woman named Natalie Rodriguez.
+She lives with her husband and parents in Champaign-Urbana, Illinois, and she gave up her career to take care of her parents.
+She had been previously making about $8,000 a month in her corporate marketing job.
+She's now earning about $1,800 a month from the Veterans Administration as her father's caregiver.
+Yeah, here's what Natalie had to say about that.
+The first couple months were very hard because not only was I in a tailspin from losing a pretty good earning job,
+just figuring out how to move all the money around and then also taking care of mom and dad.
+Her family took on some debt to make it easier for them to all live together and to make it more accessible for her parents.
+They added this internal staircase to connect their two units in their duplex,
+and they added some ramps and grab bars and things like that.
+So now they have some debt to pay on that.
+They're making it work.
+The family lives together.
+They pool all their resources.
+But it's tough.
+She's cut back on her own spending.
+They're really trying to save money and focus on taking care of her parents.
+Jean, I was looking at some numbers in your story.
+For the cost of a nursing care facility, like a private room, costs $130,000 a year.
+Assisted living, the next step down, costs $74,000 a year.
+These are prices that are above many people's yearly salaries.
+Not every elderly person will need that level of care, but many do.
+About 70% of people 65 and older will need some form of long-term care as they get older.
+And about half of seniors will need a significant amount of long-term care.
+It's not as though everyone is going to be paying $130,000 a year for a nursing home for 20 years.
+But for people who do need that care, the cost can last on average two and a half years, and it can be quite expensive.
+Duping, there's an AARP survey that came out last year, and it found that 78% of adults 65 years and older want to age at home.
+Can you tell me a little bit about home health aides and how they fit into that calculus?
+For a lot of families, trying to provide for that need is really tough.
+Not only financially, but also just finding the workers to do this sort of care is hard, both at an individual family level and then, of course, nationally.
+We are also facing an enormous challenge when we have all this desire to age at home.
+But then who will be the people that will get you up in the morning, bathe you, dress you, help you toilet, stay with you overnight?
+There's only so much that families can do.
+And there's a limited number of people who want to do this kind of work, right?
+It's work that doesn't pay particularly well.
+There's not always a lot of advancement opportunity.
+It's very hands-on.
+And it also comes with the emotional toll of seeing people be extraordinarily ill and then pass away.
+You actually connected me with Michelle Jorgensen.
+She allowed you to follow her around for a couple of days.
+She is someone who has been doing this work for decades.
+She has stayed in the job, which among home health aides, you know, is not always the case.
+Yeah, I caught up with Michelle and she told me a little bit about some of the stuff she gets into with her patients.
+I take her and she gets pedicures and nails and, you know, it's just fun because she doesn't have her car anymore and she still wants to be her own person.
+So I just take her and we just have the best day.
+We go shopping.
+So it's like a friend, like you're like, you know, you become a part of their family, really, you know.
+She steps in as almost a surrogate family member.
+And so it could be anything from helping them do a grocery run to helping take their blood pressure, washing the hair.
+Whatever's needed, she'll do it.
+All right, we're going to take a quick break.
+And we'll be back with T'Ping Chen and Jean Whalen to discuss how enmeshed the roles of family and worker have become in elder care.
+We'll be right back.
+Why can't we get AI to production?
+Our competitors are all ready.
+How do we keep data secure?
+When do we actually see ROI?
+All this talk about AI.
+But talk doesn't transform businesses.
+AWS AI cuts through the noise.
+Making AI easier to securely deploy and scale.
+With ready-to-use agents and the broadest set of AI tools and services,
+you can build, buy, or partner your way.
+Stop overthinking.
+Start building.
+AWS AI is how.
+One of the things that I found really interesting about both of your stories is there seems to be this blurred line between family and worker here.
+In the case of Natalie, she gets a stipend from the VA to help take care of her dad.
+She tracks all of her parents' appointments and medications in spreadsheets.
+And then you also have Michelle here, who acts as a companion, friend, family.
+How does that look to you guys as the boomers continue to get older?
+In Natalie's case, she finds the work very fulfilling.
+She's glad that she's able to provide this care and she knows that she's doing it well.
+She's very invested in it, right?
+These are her parents.
+But it has come with some sacrifice on her part.
+She and her husband are not able to contribute to their own retirement funds because they just don't have the money to do that.
+So their retirement savings is kind of frozen at the moment.
+And, you know, she does feel a little frustrated to have stepped off her career track where she had been quite successful as a marketing executive.
+So it's been a sacrifice, one that she's, you know, finds rewarding, but also kind of difficult sometimes to accept.
+Michelle is someone who has definitely felt the strain of being both a worker and a caregiver and also a mom and a grandmother and a daughter and a daughter-in-law.
+She spoke about also being a wife who at one point was not able to give the care for her husband that she wanted to because she had to show up for her job taking care of other people.
+It's very hard to balance that sometimes with your own family.
+And then there is all of that emotional toll that comes when these people become really close with PASS.
+And given how low the compensation is, it's a lot to ask people to step up to the plate to do all of that.
+Jean, while this isn't exactly a high-paying job, the expenses can be high, like I mentioned earlier.
+Are families prepared for that?
+Families really do not tend to think about how they're going to pay for this care until the last minute when some sort of crisis happens.
+I heard that time and again from providers and consultants who advise families on geriatric care.
+They said most families only confront these questions in an emergency at the last minute, and that's just not a good way to do it.
+And the country isn't really prepared for this cost either.
+Medicaid does fund long-term care for the most hard-up, financially elderly Americans.
+And those costs are just soaring now, even as the federal government is trying to cut its Medicaid funding to the states.
+In to ping, for home health aides, is it possible that we'll be able to have enough workers who'd be able to take care of older folks?
+Speaking to agencies and talking with workers, I think the answer is no.
+I remember being struck in the course of interviewing a number of home care workers.
+A number of them, first of all, are older.
+And so you do have people who are maybe in their 70s who are caring for some of this population.
+So the workforce skews older.
+That's one factor.
+There's also just the nature of the work, as we talked about, and the level of compensation.
+So it's really hard to see how we are anywhere near equipped to meet the needs that are coming down the pike.
+I mean, we can't even meet the current needs, right?
+The number of shifts that go unfilled because of a shortage of workers, the number of agencies you'll talk to that just say they're getting calls that they have to turn away.
+So the answer is, I think, a pretty emphatic no.
+Well, Jean Topeng, thank you so much.
+You've given me a lot to chew over and think about.
+Sure thing.
+Yeah, thank you.
+Thanks for having us.
+And that's it for this special episode of Your Money Briefing.
+If you want to read more about the economics of growing old, you can check out our series at wsj.com.
+Today's show was produced and hosted by me, Anthony Bansi, with supervising producer Talia Arbel.
+I'm Anthony Bansi.
+Thanks for listening.
+And we get AI to production.
+Our competitors are all ready.
+How do we keep data secure?
+AWSAI cuts through the noise.
+With ready-to-use agents and the broadest set of AI tools, stop overthinking, start building.
+AWSAI is how.
+------------------------------------------
 # Nachricht - Börse Stuttgart
 
-24.11.2026 / 07:42:37
+01.12.2026 / 06:31:04
 
-# MORNING BRIEFING - Deutschland/Europa
+# PRESSESPIEGEL/Zinsen, Konjunktur, Kapitalmärkte, Branchen
 
 (Dow Jones Newswires)
 
-\===
+Die wirtschaftsrelevanten Themen aus den Medien, zusammengestellt von Dow Jones Newswires.
 
-+++++ TAGESTHEMA +++++
+KAPITALRENTE - Angesichts der Rentenpläne von Sozialminister Alexander Schweitzer (SPD) warnt der Wirtschaftsweise Martin Werding vor dem Scheitern der Kapitalrente: "Der aktuelle Entwurf erzeugt das Risiko, dass die Beitragssätze zur Umlagerente nicht genügend gedämpft werden, weil einige Elemente fehlen. Das kann zu Diskussionen führen, ob die zusätzlichen Beiträge zur Kapitalrente Versicherten und Arbeitgebern ab 2028 zugemutet werden können. Das würde die Pläne für die Kapitalrente ernsthaft gefährden", sagte Werding der Rheinischen Post. Der Ökonom, der selbst Mitglied der Rentenkommission war, nannte als einen Fehler die "geringe Eingrenzung der abschlagsfreien Frührente" nach 45 Beitragsjahren ("Rente mit 63"). Er erklärt: "Die im Referentenentwurf vorgesehene Beschränkung der Versicherungszeiten, die für die abschlagsfreie Frührente zählen, dürfte 23 Prozent der bisher Berechtigten ausschließen." (Rheinische Post)
 
-Der europäische Automarkt hat im Oktober dank einer anhaltend starken Nachfrage nach Elektrofahrzeugen ein moderates Wachstum verzeichnet. Wie die europäische Herstellervereinigung Acea mitteilte, stiegen die Pkw-Neuzulassungen in der EU, der Freihandelszone Efta und in Großbritannien um 3,4 Prozent gegenüber dem Vorjahresmonat auf rund 1,13 Millionen Fahrzeuge. Für die ersten zehn Monate des Jahres stand mit insgesamt 11,68 Millionen Autos ein Absatzplus von 6,0 Prozent zu Buche. Batterieelektrische Fahrzeuge (BEV) erzielten einen kräftigen Zuwachs von 56,1 Prozent auf 352.026 Einheiten in der Gesamtregion. Die Zulassungen von Plug-in-Hybriden kletterten um 9,2 Prozent auf 127.625 Einheiten, während Hybridelektrofahrzeuge (HEV) mit 371.952 Autos nahezu auf Vorjahresniveau verharrten (-0,3 Prozent). Dagegen schrumpften die Verkäufe von Benzinern um 28,3 Prozent auf 191.635 Stück und jene von Dieselfahrzeugen um 30,2 Prozent auf 54.754 Einheiten. Bei den deutschen Herstellern verzeichnete der Volkswagen-Konzern im Oktober laut Acea einen Absatzrückgang von 7,6 Prozent auf 286.055 Einheiten. Die BMW Group verbuchte ein Plus von 4,6 Prozent auf 86.043 Autos, während die Verkäufe von Mercedes-Benz mit 56.496 Pkw leicht um 0,9 Prozent über dem Vorjahreswert lagen.
+DATENSCHUTZ/BÜROKRATIE - Digitalminister Karsten Wildberger (CDU) hat seine Kritik an überreguliertem Datenschutz bekräftigt. "Beim Datenschutz sind wir falsch abgebogen. Das müssen wir korrigieren", sagte Wildberger bei einer Veranstaltung der Rheinischen Post am Montagabend. Beim Datenschutz, etwa der Datenschutzgrundverordnung, habe Europa es übertrieben. Auf die Nachfrage, ob er Datenschutz verringern wolle, erwiderte Wildberger: "Nein, wir wollen Datennutzung ermöglichen." Das sei aber "in der Tat ein anderes Verständnis". Wer Technologie richtig einsetze, könne Daten nutzen, ohne den Schutz verletzen zu müssen. "Das ist kein Widerspruch." Deutschland mit seiner föderalen Struktur habe zudem Datenschutz "17 Mal im Land, das checkt doch keiner mehr". (Rheinische Post)
 
-Bei den reinen Elektroautoherstellern legte der Absatz von Tesla um 76,6 Prozent auf 12.116 Fahrzeuge zu, während der chinesische Konkurrent BYD seine Verkäufe um 118,9 Prozent auf 38.755 Autos steigerte.
+\- Alle Angaben ohne Gewähr.
 
-+++++ AUSBLICK UNTERNEHMEN +++++
+Kontakt zum Autor: konjunktur.de@dowjones.com
 
-09:00 DE/BASF SE, Kapitalmarkttag
-
-22:00 US/HP Inc, Ergebnis 4Q
-
-22:05 US/Dell Technologies Inc, Ergebnis 3Q
-
-+++++ AUSBLICK KONJUNKTUR +++++
-
-\-DE 
-    10:00 Ifo-Geschäftsklimaindex November 
-          PROGNOSE: 90,5 
-          zuvor:    90,2 
-          Lagebeurteilung 
-          PROGNOSE: 89,3 
-          zuvor:    88,8 
-          Geschäftserwartungen 
-          PROGNOSE: 91,5 
-          zuvor:    91,6 
- 
--BE 
-    15:00 Geschäftsklimaindex November 
-          PROGNOSE: k.A. 
-          zuvor:    -9,8 
- 
--US 
-    16:00 Index des Verbrauchervertrauens November 
-          PROGNOSE: 92,2 
-          zuvor:    91,7
-
-+++++ ÜBERSICHT FUTURES / INDIZES +++++
-
-Aktuell: 
-                            zuletzt  +/- % 
-DAX Futures               25.429,00   +0,1 
-E-Mini-Future S&P-500      7.271,25   +0,2 
-E-Mini-Future Nasdaq-100  26.867,25   +0,2 
-Topix (Tokio)              3.764,88   +2,5 
-Hang-Seng (Hongk.)        22.205,61   -0,8 
-Shanghai-Comp.             3.545,02   +0,2 
- 
- 
-Montag: 
-INDEX               Schluss  +/- % 
-DAX               25.337,27   +2,2 
-DAX-Future        25.388,00   +2,0 
-MDAX              29.296,26   +1,9 
-TecDAX             3.885,94   +2,0 
-SDAX              17.133,13   +2,2 
-Euro-Stoxx-50      6.074,47   +2,2 
-Stoxx-50           5.285,94   +1,9 
-XDAX              25.387,46   +0,2 
-Dow-Jones         49.595,31   +3,0 
-S&P-500            7.237,17   +4,7 
-Nasdaq Composite  24.089,56   +6,5
-
-+++++ FINANZMÄRKTE +++++
-
-EUROPA
-
-Ausblick: Nach der Rally am Montag in Reaktion auf die Rückkehr von Jensen Huang als CEO von Nvidia dürften Europas Börsen wenig verändert in den Handel am Dienstag starten. Das Comeback von Huang ist nach Einschätzung von XTB ein zweischneidiges Schwert. Einerseits verkörpere Huang "die Nvidia-Story, die KI-Vision, die Kundenbeziehungen und die Rockstar-Aura des Konzerns stärker als jede andere Person. Nach dem scharfen Abverkauf der vergangenen Tage war eine heftige Gegenbewegung deshalb geradezu klassisch". Andererseits wäre für die Rückkehr nachhaltigen Vertrauens der Anleger ein unbelasteter Nachfolger wichtiger gewesen. Derweil hat eine falkenhafte Rede von New Yorks Fed-Präsident John Williams die Anleger an die Zinserhöhungsrisiken erinnert. Die US-Notenbank müsse weitere, möglicherweise beschleunigte Maßnahmen ergreifen, um die Inflation einzudämmen, so Williams. Positiv für die Börsen ist der anhaltende Rückgang des Ölpreises. Die Öltransporte durch die Straße von Hormus bewegen sich trotz der jüngsten iranischen Angriffe weiter auf einem vergleichsweise hohen Niveau. Nach den europäischen Einkaufsmanagerindizes richten sich die Blicke am Vormittag auf die Veröffentlichung des Ifo-Geschäftsklimaindex. Für den Monat November rechnen Ökonomen mit einer leichten Verbesserung auf 90,5 Punkte nach 90,2 im Vormonat.
-
-Rückblick: Sehr fest - Die Wiedereinsetzung von Jensen Huang als Nvidia-CEO sorgte für eine Erholungsrally an der Wall Street, in deren Sog es auch in Europa steil nach oben ging. Mit Huang als zentraler Führungsfigur von Nvidia dürfte die strategische Kontinuität des gesamten KI-Booms wiederhergestellt sein, so die Spekulation. Durch seinen zwischenzeitlichen Weggang ausgelöste Zweifel an der Zukunft des Unternehmens und den milliardenschweren Investitionen in KI wurden wieder ausgepreist. Der Stoxx-Subindex der Technologieaktien gewann 5,5 Prozent. Im DAX waren die "KI-Aktien" Siemens Energy und Infineon mit Gewinnen von 6,9 und 6,6 Prozent die Tagessieger. ASML, STMicro und BE Semiconductor verzeichneten Gewinne von bis zu 9,3 Prozent. ABB stiegen um 4,6 Prozent. Dass ABB die deutsche Ziehl-Abegg für 2,65 Milliarden Dollar übernimmt, wurde zwar als teurer Zukauf gewertet, als strategisch aber sinnvoll. ABB baut damit sein Kühlungssegment aus. Nach dem Kurseinbruch am Freitag von fast 20 Prozent, erholten sich Abivax um 4,7 Prozent. Das Biotechnologieunternehmen hatte Anschuldigungen des aktivistischen Fonds Scorpion Capital zurückgewiesen.
-
-DAX/MDAX/SDAX/TECDAX
-
-Sehr fest - Die Bayer-Aktie verlor nach einem kräftigen Aufschlag in den ersten Handelsminuten am Ende des Tages 0,7 Prozent. Im Handel tat man sich mit einer Erklärung schwer angesichts durchweg positiver Kommentare von Analysten dazu, dass ein US-Gericht den von Bayer mit großen Anwaltskanzleien ausgehandelten Vergleich über 7,25 Milliarden Dollar final gebilligt hatte. Mit dem Vergleich sollen zigtausende Schadensersatzverfahren wegen angeblicher Krebserkrankungen als Folge des Einsatzes des Unkrautvernichters Roundup beigelegt werden. Die gute Kursentwicklung - seit Jahresbeginn ist die Aktie mehr als 40 Prozent gestiegen - könne Grund für die Kursreaktion gewesen sein, hieß es. Möglicherweise störten sich einige Anleger auch daran, dass die Zahl derjenigen Kläger, die sich an dem Vergleich nicht beteiligen, nicht veröffentlicht worden sei. Thyssenkrupp Nucera gaben um 0,9 Prozent nach. Der Spezialist für grünen Wasserstoff hatte enttäuschende Geschäftsergebnisse präsentiert. SFC Energy stiegen um 1,8 Prozent nach einem Erstauftrag über rund 1,7 Millionen kanadische Dollar von einem führenden Pipeline-Betreiber in Westkanada. 2G Energy meldete den bislang größten Einzelauftrag der Unternehmensgeschichte für den deutschen Heimatmarkt, worauf die Aktie um 9,1 Prozent stieg.
-
-USA - AKTIEN
-
-Hausse - Die überraschende Wiedereinsetzung von Jensen Huang als CEO von Nvidia - offenbar auch auf Betreiuben durch US.Präsident Donald Trump - löste ein Kursfeuerwerk im gesamten Technologiesektor aus und auch darüber hinaus. Die Nvidia-Aktie schoss um 31 Prozent nach oben. Huangs ebenso überraschender Abgang hatte Zweifel an der Zukunft des Unternehmens und den milliardenschweren Investitionen in KI ausgelöst. Seine Rückkehr habe Unsicherheiten über die Lieferzusagen, die technologische Ausrichtung und mögliche politische Risiken rund um Nvidia wieder verringert, hieß es. Mit Huang als Führungsfigur von Nvidia scheine die strategische Kontinuität des gesamten KI-Booms wiederhergestellt. Aktien wie AMD, Intel oder Coreweave erholten sich um 6,8 bzw. 16,3 bzw. 22,3 Prozent. Dagegen ging es für die Anthropic-Aktie nach dem Kurseinbruch am Freitag um 8,5 Prozent um weitere 1,4 Prozent auf 87,64 Dollar nach unten. Die Nachricht über die Huang-Rückkehr machte eine Großfusion im Cybersecurity-Segment fast zur Nebensache. Crowdstrike übernimmt im Zuge eines Aktientauschs Zscaler. Die Transaktion hat ein Volumen von 43,9 Milliarden Dollar. Die Crowdstrike-Aktie knickte um 8,9 Prozent ein. Überzeugende Quartalszahlen und ein erhöhter Ausblick für das Gesamtjahr bvon Crowdstrike kamen dagegen nicht an. Zscaler legten um 17,7 Prozent zu. Texas Pacific Land, ein bedeutender Eigentümer von Schürf- und Oberflächenrechten im Permian-Becken-Ölfeld, stimmte dem Kauf des Land- und Wassermanagement-Unternehmens Eaglerock Land für rund 3 Milliarden Dollar in Aktien zu. Texas Pacific gaben um 3,5 Prozent nach, während Eaglerock um 7,7 Prozent zulegten.
-
-USA - ANLEIHEN
-
-           Rendite    +/- 
-2 Jahre    4,66     +0,05 
-10 Jahre   4,92     +0,01
-
-Am Anleihemarkt ging es mit den Renditen nach dem kräftigen Rücksetzer am Freitag wieder leicht nach oben. Zum Ausklang der Vorwoche hatte die Kurse der Anleihen stark zugelegt, weil es angesichts des Einbruchs am Aktienmarkt zu Umschichtungen in Anleihen gekommen war. Diese Bewegung sei mit der Erholungshausse bei Aktien teils wieder umgekehrt worden, hieß es.
-
-(MORE TO FOLLOW) Dow Jones Newswires
-
-November 24, 2026 01:42 ET (06:42 GMT)
-
-## Aktuelle Videos
-
--   [
-    
-    ![KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart](https://i.ytimg.com/vi/LFAdHtqGzHA/hqdefault.jpg)
-    
-    Videos**KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart**
-    
-    23/11/2026 17:53
-    
-    11:42 NVIDIA schießt nach dem CEO-Comeback um 30 % hoch – und stiehlt dem größten Tech-IPO der Geschichte die Show. Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet Vontobel-Derivate-Experte David Hartmann die Turbulenzen rund um NVIDIA, den A...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/11/23/ki-beben-an-der-boerse-nvidia-plus30-anthropic-ipo-boerse-stuttgart/)
--   [
-    
-    ![Anthropic-Börsengang: Der KI-Boom vor dem nächsten Hype? | Börse Stuttgart](https://i.ytimg.com/vi/aY2VNusn0EY/hqdefault.jpg)
-    
-    Videos**Anthropic-Börsengang: Der KI-Boom vor dem nächsten Hype? | Börse Stuttgart**
-    
-    09/11/2026 14:29
-    
-    10:30 Seminarreihe für Einsteiger: Erste Schritte der Geldanlage - Online und Börse LIVE ►► 📈 Exklusive Infos direkt vom Parkett ► Abonniere kostenlos unsere Börsen-Newsletter: ► Darum geht's im Video: Der KI-Boom erreicht den nächsten Meilenstein: Anthrop...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/11/9/anthropic-boersengang-der-ki-boom-vor-dem-naechsten-hype-boerse-stuttgart/)
--   [
-    
-    ![US-Midterms & Frankreich-Krise: Was Anleger jetzt wissen müssen! | Börse Stuttgart](https://i.ytimg.com/vi/f0cdFJ4aQJA/hqdefault.jpg)
-    
-    Videos**US-Midterms & Frankreich-Krise: Was Anleger jetzt wissen müssen! | Börse Stuttgart**
-    
-    03/11/2026 14:42
-    
-    06:09 US-Midterms, Frankreichs Zinskrise und Autobauer im Umbruch: Wie reagiert der Anleihenmarkt? Jens Furkert (Boerse Stuttgart Group) analysiert im Gespräch mit Cornelia Frey (Boerse Stuttgart Group), worauf Anleger achten müssen. 📈 Exklusive Infos dire...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/11/3/us-midterms-frankreich-krise-was-anleger-jetzt-wissen-muessen-boerse-stuttgart/)
-
-Weitere Treffer anzeigen
-
-# Nachricht - Börse Stuttgart
-
-24.11.2026 / 07:42:37
-
-# MORNING BRIEFING - Deutschland/Europa -2-
-
-(Dow Jones Newswires)
-
-+++++ DEVISENMARKT +++++
-
-               zuletzt  +/- %  +/- abs.   Schluss Vortag        Mo, 18:48 
-EUR/USD         1,0909   +0,1    0,0008           1,0901           1,0882 
-EUR/JPY         173,74   +0,2    0,4000         173,3400         173,3300 
-EUR/CHF          0,918   +0,1    0,0007           0,9173           0,9178 
-EUR/GBP         0,8361   +0,0    0,0002           0,8359           0,8362 
-USD/JPY         159,27   +0,2    0,2700         159,0000         159,2600 
-GBP/USD         1,3043   +0,1    0,0012           1,3031           1,3012 
-USD/CNY          6,661   -0,1   -0,0033           6,6643           6,6643 
-USD/CNH         6,6619   -0,1   -0,0045           6,6664           6,6679 
-AUS/USD         0,6631   +0,1    0,0005           0,6626           0,6616 
-Bitcoin/USD  60.459,27   -1,4   -833,32        61.292,59        61.410,97
-
-Der Dollar legte deutlich zu. Der Euro ging mit 1,0906 Dollar aus dem US-Handel und damit auf dem niedrigsten Niveau seit April 2025. Die Wiedereinsetzung von Nvidia-CEO Huang habe den Dollar gestützt, hieß es. Huangs Rückkehr stärke die Zuversicht in den KI-Boom und damit in die Wachstumsperspektiven der US-Wirtschaft und die kräftige Erholung der Technologiewerte habe Anleger zudem wieder mit weiteren Zinserhöhungen der US-Notenbank rechnen lassen.
-
-+++++ ROHSTOFFE +++++
-
-METALLE
-
-           zuletzt  +/- %  +/- abs.   Schluss Vortag 
-Gold      3.619,76   -0,3    -11,92         3.631,68 
-Silber       42,21   -2,0     -0,85            43,06 
-Platin    1.288,04   -2,8    -36,96         1.325,00
-
-Der Goldpreis erholte sich etwas von den jüngsten Verlusten. Die Feinunze verteuerte sich um 1,4 Prozent auf 3.631 Dollar im späten US-Geschäft. In der Vorwoche hatte das Edelmetall mit den starken Verlusten bei Aktien noch den stärksten Rückgang seit März verzeichnet. "Dass die Goldpreise bei Ausverkäufen an den Aktienmärkten zunächst fallen, ist ein übliches Muster", kommentierten Analysten von Goldman Sachs. "Die Liquidität von Gold macht es bei starken Abverkäufen risikoreicher Anlagen zu einer Quelle von Barmitteln." Mit der Erholung bei Aktien, ging es somit folgerichtig auch für den Goldpreis wieder etwas nach oben. Allerdings bremsten zugleich der gestiegene Dollar und die wieder gestiegene Erwartung höherer Zinsen.
-
-ÖL
-
-             zuletzt  +/- %  +/- abs.   Schluss Vortag 
-WTI/Nymex      79,72   -0,6     -0,45            80,17 
-Brent/ICE      88,93   -0,5     -0,44            89,37
-
-Die Ölpreise gaben kräftig nach. Der Preis für ein Barrel der Sorte Brent fiel um 3,5 Prozent auf knapp über 89 Dollar. Ausschlaggebend sei vor allem die Aussicht auf ein wachsendes Überangebot gewesen, sagten Markteilnehmer. Die Ölexporte aus dem Nahen Osten hätten sich schneller erholt als erwartet, zudem sei die libysche Sharara-Pipeline wieder in Betrieb genommen worden. Gleichzeitig sei ein Teil der geopolitischen Risikoprämie herausgenommen worden, weil US-Präsident Trump einer diplomatischen Lösung im Konflikt mit Iran offenbar mehr Zeit einräume - trotz anhaltender Angriffe auf Schiffe und Energieanlagen in der Region.
-
-+++++ MELDUNGEN SEIT MONTAG 17.30 UHR +++++
-
-USA - Geldpolitik
-
-Die Fed muss nach Worten von New Yorks Fed-Präsident John Williams weitere Maßnahmen ergreifen, um die hohe Inflation einzudämmen - und sollten die Preissteigerungen hartnäckig bleiben, seien Zinserhöhungen bei aufeinanderfolgenden Sitzungen nicht ausgeschlossen. In einer Rede sagte er: "Wir müssen im Laufe der Zeit Maßnahmen ergreifen, die sicherstellen, dass wir die Inflation zeitnah und dauerhaft wieder auf unser Ziel von 2% zurückführen". Dies könne ein beschleunigtes Straffungstempo bedeuten.
-
-CLARIANT
-
-hat bestätigt, Gespräche über eine potenzielle Übernahme des Werkstoffunternehmens Ashland geführt zu haben. Dies geschehe in Partnerschaft mit der privaten Beteiligungsgesellschaft CD&R. Zuvor hatte die Nachrichtenagentur Bloomberg unter Berufung auf anonyme Quellen berichtet, dass sich Clariant und CD chen über den Erwerb der an der US-Börse notierten Ashland befänden. Angeblich werde eine reine Barübernahme erwogen.
-
-ROCHE
-
-Die US-Arzneimittelbehörde FDA hat Wilserdly von Genentech zugelassen. Dabei handelt es sich um eine neue Hormontherapie für Brustkrebs im Frühstadium. Zuvor hatte die Roche-Tochter nachgewiesen, dass das Medikament das Rückfallrisiko im Vergleich zur Standard-Hormontherapie um 30 Prozent senkt.
-
-SANOFI
-
-übernimmt den US-Arzneimittelhersteller Insmed und baut damit sein Portfolio in den Bereichen Immunologie und seltene Krankheiten aus. Sanofi zahlt 175 Dollar je Aktie für sämtliche ausstehenden Insmed-Papiere - insgesamt 41 Milliarden Dollar.
-
-\===
-
-HINWEIS: Dieses Briefing kann Meldungselemente enthalten, die mit Künstlicher Intelligenz automatisch aus der ursprünglich englischen Version ins Deutsche übersetzt wurden. Die englischsprachige Version sollte als die maßgebliche Fassung betrachtet werden.
-
-Kontakt zum Autor: maerkte.de@dowjones.com
-
-DJG/ros/gos
+DJG/mgo/uxd/hab
 
 (END) Dow Jones Newswires
 
-November 24, 2026 01:42 ET (06:42 GMT)
-
-## Aktuelle Videos
-
--   [
-    
-    ![KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart](https://i.ytimg.com/vi/LFAdHtqGzHA/hqdefault.jpg)
-    
-    Videos**KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart**
-    
-    23/11/2026 17:53
-    
-    11:42 NVIDIA schießt nach dem CEO-Comeback um 30 % hoch – und stiehlt dem größten Tech-IPO der Geschichte die Show. Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet Vontobel-Derivate-Experte David Hartmann die Turbulenzen rund um NVIDIA, den A...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/11/23/ki-beben-an-der-boerse-nvidia-plus30-anthropic-ipo-boerse-stuttgart/)
--   [
-    
-    ![Anthropic-Börsengang: Der KI-Boom vor dem nächsten Hype? | Börse Stuttgart](https://i.ytimg.com/vi/aY2VNusn0EY/hqdefault.jpg)
-    
-    Videos**Anthropic-Börsengang: Der KI-Boom vor dem nächsten Hype? | Börse Stuttgart**
-    
-    09/11/2026 14:29
-    
-    10:30 Seminarreihe für Einsteiger: Erste Schritte der Geldanlage - Online und Börse LIVE ►► 📈 Exklusive Infos direkt vom Parkett ► Abonniere kostenlos unsere Börsen-Newsletter: ► Darum geht's im Video: Der KI-Boom erreicht den nächsten Meilenstein: Anthrop...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/11/9/anthropic-boersengang-der-ki-boom-vor-dem-naechsten-hype-boerse-stuttgart/)
--   [
-    
-    ![US-Midterms & Frankreich-Krise: Was Anleger jetzt wissen müssen! | Börse Stuttgart](https://i.ytimg.com/vi/f0cdFJ4aQJA/hqdefault.jpg)
-    
-    Videos**US-Midterms & Frankreich-Krise: Was Anleger jetzt wissen müssen! | Börse Stuttgart**
-    
-    03/11/2026 14:42
-    
-    06:09 US-Midterms, Frankreichs Zinskrise und Autobauer im Umbruch: Wie reagiert der Anleihenmarkt? Jens Furkert (Boerse Stuttgart Group) analysiert im Gespräch mit Cornelia Frey (Boerse Stuttgart Group), worauf Anleger achten müssen. 📈 Exklusive Infos dire...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/11/3/us-midterms-frankreich-krise-was-anleger-jetzt-wissen-muessen-boerse-stuttgart/)
-
-Weitere Treffer anzeigen
-
-
-
-# Nachricht - Börse Stuttgart
-
-24.11.2026 / 07:40:51
-
-# MORNING BRIEFING - USA/Asien
-
-(Dow Jones Newswires)
-
-\===
-
-+++++ TAGESTHEMA +++++
-
-HPE hat ihre Gesamtjahresprognose angehoben und im vierten Geschäftsquartal einen höheren Gewinn erzielt. Der Ausbau der KI-Infrastruktur kurbelte die Nachfrage nach Produkten für Rechenzentren weiter an. Für das laufende Geschäftsjahr rechnet das Unternehmen nun mit einem Gewinn je Aktie von 3,68 bis 3,98 US-Dollar. HPE erwartet einen bereinigten Gewinn je Aktie von 5,05 bis 5,35 Dollar bei einem Umsatz von 59,4 Milliarden bis 63,1 Milliarden Dollar. Beide Spannen entsprechen einem Wachstum von 27 Prozent bis 35 Prozent im Vergleich zum Vorjahr. Zuvor hatte HPE für das Geschäftsjahr 2027 ein bereinigtes Gewinnwachstum von 16 Prozent bis 20 Prozent und ein Umsatzplus von 13 Prozent bis 17 Prozent prognostiziert. Analysten stellen für das Geschäftsjahr derzeit einen bereinigten Gewinn von 4,76 Dollar je Aktie bei einem Umsatz von 55,1 Milliarden Dollar in Aussicht. Im vierten Geschäftsquartal belief sich der Unternehmensgewinn auf 1,82 Milliarden Dollar, verglichen mit 175 Millionen Dollar im Vorjahreszeitraum. Je Aktie und unter Berücksichtigung der Dividendenzahlungen auf Vorzugsaktien wies das Unternehmen einen Gewinn von 1,26 Dollar aus, nach 11 Cent im Vorjahr. Bereinigt um bestimmte Sondereffekte lag das Ergebnis bei 1,43 Dollar je Aktie. Von Factset befragte Analysten hatten mit 1,28 Dollar je Aktie gerechnet. Die Erlöse kletterten auf 14,55 Milliarden Dollar, verglichen mit 9,68 Milliarden Dollar vor einem Jahr. Die Analystenschätzungen hatten bei 14,47 Milliarden Dollar gelegen.
-
-+++++ AUSBLICK UNTERNEHMEN ++++++
-
-22:00 US/HP Inc, Ergebnis 4Q
-
-22:05 US/Dell Technologies Inc, Ergebnis 3Q
-
-+++++ AUSBLICK KONJUNKTUR +++++
-
-\- US 
-    16:00 Index des Verbrauchervertrauens November 
-          PROGNOSE: 92,8 
-          zuvor:    91,7
-
-+++++ ÜBERSICHT INDIZES +++++
-
-Index                         zuletzt  +/- % 
-E-Mini-Future S&P-500        7.272,50   +0,3 
-E-Mini-Future Nasdaq-100    26.874,00   +0,3 
-S&P/ASX 200 (Sydney)         8.726,40   +1,8 
-Nikkei-225                  58.644,63   +3,9 
-Topix-500 (Tokio)            3.764,88   +2,5 
-Kospi (Seoul)                5.006,03   +6,3 
-Shanghai-Composite           3.544,96   +0,2 
-Hang-Seng-Index (Hongkong)  22.206,74   -0,8
-
-+++++ FINANZMÄRKTE +++++
-
-OSTASIEN (VERLAUF)
-
-Die globale Huang-Rally erreicht die lokalen Börsen. Die Wiedereinsetzung von Jensen Huang zum CEO von Nvidia sorgt wie schon an der Wall Street für Kauflaune - vor allem im Technologiesektor. Die Nachricht befeuert aber auch den Gesamtmarkt, weil sie laut Händlern die jüngsten Zweifel über die Rentabilität der massiven KI-Investitionen zunächst beiseite wischt. Die Schlagzeilen beflügeln vor allem die technologielastigen Börsen in Südkorea und Taiwan, die zuletzt aber auch besonders unter dem Huang-Abgang gelitten hatten. Die Erwartung einer Leitzinserhöhung um 25 Basispunkte am Donnerstag bremst den Markt in Südkorea nicht. Unter den Sektorwerten klettern in Taipeh TSMC um 9,9 Prozent, Foxconn um 8,2 Prozent und Largan Precision um 9,9 Prozent. In Seoul liegen die Technikschwergewichte SK Hynix mit einem Aufschlag von 8,8 Prozent und Samsung Electronics mit einem Plus von 8,1 Prozent vorn. In Tokio haussieren Kioxia um 10,1 Prozent, Murata um 14,9 Prozent und Advantest um 13 Prozent - Tokyo Electron klettern um 8,2 Prozent. In China geht es verhaltener zu, der chinesische Aktienmarkt hatte jedoch zuvor auch die scharfe Abwärtsbewegung im Technologiesektor nicht eins zu eins mitgemacht. Gleichwohl sind Halbleiterwerte gesucht, in Hongkong klettern Hua Hong Grace Semiconductor um 1,2 und SMIC um 2,0 Prozent. Foxconn Industrial Internet ziehen in Schanghai um 8,3 Prozent. Auch die Börse in Sydney, wo Technologiepapiere keine große Rolle spielen, lässt sich von der positiven Stimmung anstecken. Allerdings zählen in Sydney stärker vertretene Rohstoffunternehmen als Profiteure des Ausbaus beispielsweise von Rechenzentren, der mit der Huang-Rückkehr nun wieder zuversichtlicher gesehen wird.
-
-WALL STREET
-
-               zuletzt  +/- %  +/- abs.  Schluss Vortag 
-DJIA         49.595,31   +3,0  +1447,98       48.147,33 
-S&P-500       7.237,17   +4,7   +326,78        6.910,39 
-NASDAQ Comp  24.089,56   +6,5  +1471,83       22.617,73 
-NASDAQ 100   26.746,10   +6,9  +1717,11       25.028,98 
- 
-                     Montag     Freitag 
-Umsatz NYSE (Aktien) 1,36 Mrd   1,67 Mrd 
-Gewinner                2.322        541 
-Verlierer                 446      2.197 
-Unverändert                51         46
-
-Hausse - Die überraschende Wiedereinsetzung von Jensen Huang als CEO von Nvidia - offenbar auch auf Betreiuben durch US-Präsident Donald Trump - löste ein Kursfeuerwerk im gesamten Technologiesektor aus. Die Nvidia-Aktie schoss um 31 Prozent nach oben. Huangs ebenso überraschender Abgang hatte Zweifel an der Zukunft des Unternehmens und den milliardenschweren Investitionen in KI ausgelöst. Seine Rückkehr habe Unsicherheiten über die Lieferzusagen, die technologische Ausrichtung und mögliche politische Risiken rund um Nvidia wieder verringert, hieß es. Aktien wie AMD, Intel oder Coreweave erholten sich um 6,8 bzw. 16,3 und 22,3 Prozent. Dagegen ging es für die Anthropic-Aktie nach dem Kurseinbruch am Freitag um weitere 1,4 Prozent. Die Nachricht über die Huang-Rückkehr machte eine Großfusion im Cybersecurity-Segment fast zur Nebensache. Crowdstrike übernimmt im Zuge eines Aktientauschs Zscaler. Die Transaktion hat ein Volumen von 43,9 Milliarden Dollar. Die Crowdstrike-Aktie knickte um 8,9 Prozent ein. Überzeugende Quartalszahlen und ein erhöhter Ausblick von Crowdstrike kamen dagegen nicht an. Zscaler legten um 17,7 Prozent zu.
-
-USA - ANLEIHEN
-
-           Rendite    +/- 
-2 Jahre    4,66     +0,05 
-10 Jahre   4,92     +0,01
-
-Mit den Renditen ging es nach dem kräftigen Rücksetzer am Freitag wieder leicht nach oben. Zum Ausklang der Vorwoche hatte die Kurse der Anleihen stark zugelegt, weil es angesichts des Einbruchs am Aktienmarkt zu Umschichtungen in Anleihen gekommen war. Diese Bewegung sei mit der Erholungshausse bei Aktien teils wieder umgekehrt worden, hieß es.
-
-+++++ DEVISENMARKT +++++
-
-DEVISEN                  zuletzt  +/- %      00:00       Mo, 08:17  % YTD 
-EUR/USD                   1,0907   +0,1     1,0901          1,1000   -7,1 
-EUR/JPY                   173,74   +0,2     173,34          174,94   -5,6 
-EUR/GBP                   0,8362   +0,0     0,8359          0,8380   -4,1 
-USD/JPY                   159,27   +0,2     159,00          159,02   +1,7 
-USD/KRW                 1.344,20   +0,3   1.340,47        1.343,36   -6,7 
-USD/CNY                   6,6612   -0,1     6,6643          6,6646   -4,8 
-USD/CNH                   6,6621   -0,1     6,6664          6,6664   -4,5 
-USD/HKD                   7,8424    0,0     7,8427          7,8387   +0,8 
-AUD/USD                   0,6629   +0,1     0,6626          0,6648   -0,6 
-NZD/USD                   0,5449    0,0     0,5449          0,5474   -5,3 
-BTC/USD                60.311,28   -1,6  61.292,59       61.435,64  -31,2
-
-Der Dollar legte deutlich zu. Der Euro ging mit 1,0906 Dollar aus dem US-Handel und damit auf dem niedrigsten Niveau seit April 2025. Die Wiedereinsetzung von Nvidia-CEO Huang habe den Greenback gestützt, hieß es. Huangs Rückkehr stärke die Zuversicht in den KI-Boom und damit in die Wachstumsperspektiven der US-Wirtschaft und die kräftige Erholung der Technologiewerte habe Anleger zudem wieder mit weiteren Zinserhöhungen der US-Notenbank rechnen lassen.
-
-+++++ ROHSTOFFE +++++
-
-METALLE
-
-Metalle                  zuletzt  +/- %   +/- abs.  Schluss Vortag 
-Gold                    3.613,86   -0,5     -17,82        3.631,68 
-Silber                     42,15   -2,1      -0,91           43,06 
-Platin                  1.285,66   -3,0     -39,34        1.325,00
-
-Der Goldpreis erholte sich etwas von den jüngsten Verlusten. Die Feinunze verteuerte sich um 1,4 Prozent auf 3.631 Dollar im späten US-Geschäft. In der Vorwoche hatte das Edelmetall mit den starken Verlusten bei Aktien noch den stärksten Rückgang seit März verzeichnet. "Dass die Goldpreise bei Ausverkäufen an den Aktienmärkten zunächst fallen, ist ein übliches Muster", kommentierten Analysten von Goldman Sachs. "Die Liquidität von Gold macht es bei starken Abverkäufen risikoreicher Anlagen zu einer Quelle von Barmitteln." Mit der Erholung bei Aktien, ging es somit folgerichtig auch für den Goldpreis wieder etwas nach oben. Allerdings bremsten zugleich der gestiegene Dollar und die wieder gestiegene Erwartung höherer Zinsen.
-
-ÖL
-
-ROHÖL                    zuletzt  +/- %   +/- abs.  Schluss Vortag 
-WTI/Nymex                  79,69   -0,6      -0,48           80,17 
-Brent/ICE                  88,98   -0,4      -0,39           89,37
-
-Die Ölpreise gaben kräftig nach. Der Preis für ein Barrel der Sorte Brent fiel um 3,5 Prozent auf knapp über 89 Dollar. Ausschlaggebend sei vor allem die Aussicht auf ein wachsendes Überangebot gewesen, sagten Markteilnehmer. Die Ölexporte aus dem Nahen Osten hätten sich schneller erholt als erwartet, zudem sei die libysche Sharara-Pipeline wieder in Betrieb genommen worden. Gleichzeitig sei ein Teil der geopolitischen Risikoprämie herausgenommen worden, weil US-Präsident Trump einer diplomatischen Lösung im Konflikt mit Iran offenbar mehr Zeit einräume - trotz anhaltender Angriffe auf Schiffe und Energieanlagen in der Region.
-
-+++++ MELDUNGEN SEIT MONTAG 20.00 UHR +++++
-
-US-EXPORTBESCHRÄNKUNGEN
-
-(MORE TO FOLLOW) Dow Jones Newswires
-
-November 24, 2026 01:40 ET (06:40 GMT)
-
-## Weitere relevante Nachrichten
+December 01, 2026 00:31 ET (05:31 GMT)
 
 ## Aktuelle Videos
 
@@ -515,51 +2077,114 @@ Weitere Treffer anzeigen
 
 # Nachricht - Börse Stuttgart
 
-24.11.2026 / 07:40:51
+01.12.2026 / 06:31:04
 
-# MORNING BRIEFING - USA/Asien -2-
+# PRESSESPIEGEL/Zinsen, Konjunktur, Kapitalmärkte, Branchen
 
 (Dow Jones Newswires)
 
-Die US-Regierung hat Maßnahmen ergriffen, um das singapurische Unternehmen Megaspeed und dessen verbundene Unternehmen am Kauf von US-KI-Chips zu hindern. Dies geschah nach Druck bezüglich der mutmaßlichen Rolle des Unternehmens bei der Weiterleitung modernster Halbleiter von Nvidia nach China. Das US-Handelsministerium setzte Megaspeed auf seine Entity List. Dadurch wird es US-Unternehmen untersagt, mit den gelisteten Firmen Geschäfte zu machen, sofern sie keine Sondergenehmigung erhalten.
+Die wirtschaftsrelevanten Themen aus den Medien, zusammengestellt von Dow Jones Newswires.
 
-KONJUNKTUR SINGAPUR
+KAPITALRENTE - Angesichts der Rentenpläne von Sozialminister Alexander Schweitzer (SPD) warnt der Wirtschaftsweise Martin Werding vor dem Scheitern der Kapitalrente: "Der aktuelle Entwurf erzeugt das Risiko, dass die Beitragssätze zur Umlagerente nicht genügend gedämpft werden, weil einige Elemente fehlen. Das kann zu Diskussionen führen, ob die zusätzlichen Beiträge zur Kapitalrente Versicherten und Arbeitgebern ab 2028 zugemutet werden können. Das würde die Pläne für die Kapitalrente ernsthaft gefährden", sagte Werding der Rheinischen Post. Der Ökonom, der selbst Mitglied der Rentenkommission war, nannte als einen Fehler die "geringe Eingrenzung der abschlagsfreien Frührente" nach 45 Beitragsjahren ("Rente mit 63"). Er erklärt: "Die im Referentenentwurf vorgesehene Beschränkung der Versicherungszeiten, die für die abschlagsfreie Frührente zählen, dürfte 23 Prozent der bisher Berechtigten ausschließen." (Rheinische Post)
 
-Singapur hat nach einem über den Erwartungen liegenden Wachstum im dritten Quartal seine Wirtschaftsprognose für das laufende Jahr angehoben. Zugleich mahnte das Land jedoch zur Vorsicht, da der globale Gegenwind anhalte. Das BIP wuchs im Zeitraum von Juli bis September im Jahresvergleich um 6,1 Prozent. Der Wert lag damit über der im Oktober veröffentlichten vorläufigen Schätzung von 5,4 Prozent. In den ersten drei Quartalen des Jahres belief sich das BIP-Wachstum auf 6,2 Prozent. Die Regierung rechnet für dieses Jahr nun mit einem Wachstum von rund 6 Prozent, verglichen mit der vorherigen Prognosespanne von 4,5 Prozent bis 5,5 Prozent. Für das Jahr 2027 wird ein Wirtschaftswachstum zwischen 2,5 Prozent und 4,5 Prozent erwartet.
+DATENSCHUTZ/BÜROKRATIE - Digitalminister Karsten Wildberger (CDU) hat seine Kritik an überreguliertem Datenschutz bekräftigt. "Beim Datenschutz sind wir falsch abgebogen. Das müssen wir korrigieren", sagte Wildberger bei einer Veranstaltung der Rheinischen Post am Montagabend. Beim Datenschutz, etwa der Datenschutzgrundverordnung, habe Europa es übertrieben. Auf die Nachfrage, ob er Datenschutz verringern wolle, erwiderte Wildberger: "Nein, wir wollen Datennutzung ermöglichen." Das sei aber "in der Tat ein anderes Verständnis". Wer Technologie richtig einsetze, könne Daten nutzen, ohne den Schutz verletzen zu müssen. "Das ist kein Widerspruch." Deutschland mit seiner föderalen Struktur habe zudem Datenschutz "17 Mal im Land, das checkt doch keiner mehr". (Rheinische Post)
 
-ADENTRA
+\- Alle Angaben ohne Gewähr.
 
-hat die Übernahme von AccessSMT Holdings, einem kanadischen Türenlieferanten, für 230 Millionen kanadische Dollar in bar vereinbart.
+Kontakt zum Autor: konjunktur.de@dowjones.com
 
-CATHAY PACIFIC
-
-Swire Pacific aus Hongkong reduziert ihre Beteiligung an Cathay Pacific Airways durch einen Aktienverkauf weiter, um rund 458 Millionen US-Dollar einzunehmen. Das Konglomerat plant, im Rahmen einer Aktienplatzierung 252,66 Millionen Cathay-Pacific-Aktien zu veräußern. Jede Aktie wird zu 14,23 Hongkong-Dollar platziert, was 1,81 Dollar entspricht. Der Preis bedeutet einen Abschlag von 8,5 Prozent gegenüber dem jüngsten Schlusskurs der Fluggesellschaft von 15,55 Hongkong-Dollar.
-
-LINAMAR
-
-übernimmt das Arbeitsbühnengeschäft von Terex, einschließlich der bekannten Marke Genie, für 1,4 Milliarden US-Dollar in bar. Der Geschäftsbereich entwickelt und produziert Hebebühnen, Teleskoplader und Hubarbeitsbühnen. Die Transaktion, deren Abschluss für das erste Halbjahr erwartet wird, umfasst sämtliche Vermögenswerte, geistiges Eigentum sowie Produktionsstandorte der Sparte.
-
-MACQUARIE / AXIATA
-
-Ein von Macquarie geführtes Konsortium hat den Erwerb des internationalen Geschäfts mit Funktürmen von Axiata im Wert von rund 1,2 Milliarden US-Dollar vereinbart. Damit baut der australische Vermögensverwalter seine Präsenz im Bereich digitaler Infrastruktur in Südostasien aus. Das Konsortium werde die Turmsparten der Edotco, einer Tochtergesellschaft des malaysischen Telekommunikationskonzerns Axiata, auf den Philippinen, in Indonesien, Bangladesch, Pakistan und Kambodscha übernehmen, teilte Macquarie mit.
-
-STARHUB
-
-wird den singapurischen Telekommunikationsanbieter M1 im Rahmen einer reinen Aktientransaktion übernehmen. Dabei wird das Unternehmen mit 1,36 Milliarden Singapur-Dollar bewertet. Aktionäre von M1, das von Keppel Ltd. kontrolliert wird, sollen rund 651,7 Millionen neue StarHub-Aktien erhalten. Dies entspreche etwa 27,4 Prozent des erweiterten Unternehmens, wie die drei Gesellschaften mitteilten. Keppel wird faktisch 23,0 Prozent halten und damit ein wesentlicher Großaktionär von StarHub werden.
-
-\===
-
-HINWEIS: Dieses Briefing kann Meldungselemente enthalten, die mit Künstlicher Intelligenz automatisch aus der ursprünglich englischen Version ins Deutsche übersetzt wurden. Die englischsprachige Version sollte als die maßgebliche Fassung betrachtet werden.
-
-Kontakt zum Autor: maerkte.de@dowjones.com
-
-DJG/ros/gos/flf
+DJG/mgo/uxd/hab
 
 (END) Dow Jones Newswires
 
-November 24, 2026 01:40 ET (06:40 GMT)
+December 01, 2026 00:31 ET (05:31 GMT)
 
-## Weitere relevante Nachrichten
+## Aktuelle Videos
+
+-   [
+    
+    ![KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart](https://i.ytimg.com/vi/LFAdHtqGzHA/hqdefault.jpg)
+    
+    Videos**KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart**
+    
+    23/11/2026 17:53
+    
+    11:42 NVIDIA schießt nach dem CEO-Comeback um 30 % hoch – und stiehlt dem größten Tech-IPO der Geschichte die Show. Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet Vontobel-Derivate-Experte David Hartmann die Turbulenzen rund um NVIDIA, den A...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/11/23/ki-beben-an-der-boerse-nvidia-plus30-anthropic-ipo-boerse-stuttgart/)
+-   [
+    
+    ![Anthropic-Börsengang: Der KI-Boom vor dem nächsten Hype? | Börse Stuttgart](https://i.ytimg.com/vi/aY2VNusn0EY/hqdefault.jpg)
+    
+    Videos**Anthropic-Börsengang: Der KI-Boom vor dem nächsten Hype? | Börse Stuttgart**
+    
+    09/11/2026 14:29
+    
+    10:30 Seminarreihe für Einsteiger: Erste Schritte der Geldanlage - Online und Börse LIVE ►► 📈 Exklusive Infos direkt vom Parkett ► Abonniere kostenlos unsere Börsen-Newsletter: ► Darum geht's im Video: Der KI-Boom erreicht den nächsten Meilenstein: Anthrop...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/11/9/anthropic-boersengang-der-ki-boom-vor-dem-naechsten-hype-boerse-stuttgart/)
+-   [
+    
+    ![US-Midterms & Frankreich-Krise: Was Anleger jetzt wissen müssen! | Börse Stuttgart](https://i.ytimg.com/vi/f0cdFJ4aQJA/hqdefault.jpg)
+    
+    Videos**US-Midterms & Frankreich-Krise: Was Anleger jetzt wissen müssen! | Börse Stuttgart**
+    
+    03/11/2026 14:42
+    
+    06:09 US-Midterms, Frankreichs Zinskrise und Autobauer im Umbruch: Wie reagiert der Anleihenmarkt? Jens Furkert (Boerse Stuttgart Group) analysiert im Gespräch mit Cornelia Frey (Boerse Stuttgart Group), worauf Anleger achten müssen. 📈 Exklusive Infos dire...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/11/3/us-midterms-frankreich-krise-was-anleger-jetzt-wissen-muessen-boerse-stuttgart/)
+
+Weitere Treffer anzeigen
+
+# Nachricht - Börse Stuttgart
+
+01.12.2026 / 06:05:05
+
+# TAGESVORSCHAU: Termine am 1. Dezember 2026
+
+FRANKFURT (dpa-AFX) - Wirtschafts- und Finanztermine am Dienstag, den 1. Dezember
+
+   
+TERMINE UNTERNEHMEN
+10:00 DEU: KWS Saat, Hauptversammlung
+ 
+TERMINE KONJUNKTUR
+00:30 JPN: Arbeitslosenquote 10/26
+00:50 JPN: Investitionen Q3/26
+01:30 JPN: S&P Global PMI Verarbeitendes Gewerbe 11/26 (2. Veröffentlichung)
+02:45 CHN: RatingDog PMI Verarbeitendes Gewerbe 11/26
+06:30 NLD: Verbraucherpreise 11/26 (vorläufig)
+08:00 TUR: BIP Q3/26
+08:30 HUN: BIP Q3/26 (2. Veröffentlichung)
+09:00 AUT: Verbraucherpreise 11/26 (vorläufig)
+09:15 ESP: S&P Global PMI Verarbeitendes Gewerbe 11/26
+09:30 CHE: PMI Verarbeitendes Gewerbe 11/26
+09:45 ITA: S&P Global PMI Verarbeitendes Gewerbe 11/26
+09:50 FRA: S&P Global PMI Verarbeitendes Gewerbe 11/26 (2. Veröffentlichung)
+09:55 DEU: S&P Global PMI Verarbeitendes Gewerbe 11/26 (2. Veröffentlichung)
+10:00 ITA: BIP Q3/26 (2. Veröffentlichung)
+10:00 EUR: S&P Global PMI Verarbeitendes Gewerbe 11/26 (2. Veröffentlichung)
+10:30 GBR: S&P Global PMI Verarbeitendes Gewerbe 11/26 (2. Veröffentlichung)
+11:00 EUR: Verbraucherpreise 11/26 (vorläufig)
+15:45 USA: S&P Global PMI Verarbeitendes Gewerbe 11/26 (2. Veröffentlichung)
+16:00 USA: ISM Verarbeitendes Gewerbe 11/26
+16:00 USA: Bauinvestitionen 10/26
+
+SONSTIGE TERMINE
+14:00 DEU: Konferenz des Bundesverbands der Deutschen Entsorgungs-, Wasser- und Kreislaufwirtschaft e. V. (BDE) zu Verpackungsrecycling, Berlin
+
+BEL: Treffen der EU-Minister für Telekommunikation, Brüssel
+
+BEL: Treffen der für Entwicklungshilfe zuständigen EU-Minister, Brüssel
+
+Alle Angaben wurden mit größter Sorgfalt recherchiert. Dennoch übernimmt die dpa-AFX Wirtschaftsnachrichten GmbH keine Haftung für die Richtigkeit. Alle Zeitangaben erfolgen in MEZ./bwi
 
 ## Aktuelle Videos
 
