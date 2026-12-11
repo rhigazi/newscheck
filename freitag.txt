@@ -1,220 +1,152 @@
-Am Freitag, den 4. Dezember 2026, erlitten die asiatischen Leitindizes einen scharfen Ausverkauf bei Technologie-, Chip- und KI-Werten, nachdem Berichte über verfehlte Umsatzziele bei OpenAI Zweifel an der kurzfristigen Rentabilität von KI-Investitionen geweckt hatten.
- Der südkoreanische Leitindex KOSPI stürzte nach anfänglichen Gewinnen um 5,02 % auf 5.241,52 Punkte ab, während der japanische Nikkei 225 (INDEXNIKKEI:NI225) um 2,70 % nachgab.
-Wichtigste Auslöser und Marktbewegungen
-Zweifel an KI-Umsätzen: Ein Bericht des Wall Street Journal, wonach das Umsatzwachstum von OpenAI hinter den internen Zielen zurückbleibt, löste Sorgen über die Kommerzialisierungsgeschwindigkeit im KI-Sektor aus und drückte auch die US-Tech-Futures ins Minus.
-Druck auf Speicherchip-Hersteller: In Südkorea verloren die Index-Schwergewichte Samsung Electronics und SK Hynix rund 6 %, belastet durch die OpenAI-Nachrichten sowie Kurszielsenkungen von Nomura wegen Abwärtsrisiken bei NAND-Speicherpreisen.
- Der Kurseinbruch war so heftig, dass die koreanische Börse zwischenzeitlich einen fünfminütigen Handelsstopp („Sidecar“) für Programmverkäufe aktivieren musste.
-Regulatorische Unsicherheit: Zusätzliche Belastung kam durch anhaltende US-Senatsanhörungen und regulatorische Prüfungen gegen Nvidia (NASDAQ:NVDA) bezüglich Chip-Exporten und China auf, was die Stimmung entlang der gesamten asiatischen Halbleiter-Lieferkette eintrübte.
-Möchten Sie die Auswirkungen dieses Ausverkaufs auf bestimmte asiatische oder US-amerikanische Chip-Aktien näher betrachten?
-prompt_suggestion
+FRANKFURT (dpa-AFX) - Wirtschafts- und Finanztermine am Donnerstag, den 10. Dezember
 
-Der US-Dollar notiert aktuell bei rund 160,72 Yen (Stand: 6. Dezember 2026) und bewegt sich damit in der kritischen Zone oberhalb von 160 Yen, nachdem er in der vergangenen Woche mit 161,47 Yen ein Viermonatshoch erreicht hatte.
- Die Kombination aus einem starken US-Dollar und dem jüngsten Kursverfall des Yen schürt an den Devisenmärkten akute Spekulationen über ein erneutes Eingreifen der japanischen Behörden.
-Hintergründe und Treiber der aktuellen Situation
-Zinsdifferenz und US-Dollar-Stärke: Robuste US-Wirtschafts- und Arbeitsmarktdaten stützen die Erwartungen an eine straffe Geldpolitik der US-Notenbank (Fed), was die US-Renditen und den Dollar-Index nach oben treibt.
- Trotz der Erwartung einer Zinserhöhung durch die Bank of Japan (BoJ) am 18. Dezember bleibt das Zinsgefälle zwischen den USA und Japan groß.
-Regierungswarnungen und US-Japan-Gespräche: Japans Finanzministerin Satsuki Katayama hat angesichts der Abwertung erneut vor „entschlossenen Maßnahmen“ gegen übermäßige und ungeordnete Wechselkursschwankungen gewarnt.
- Zusätzlich sorgten Gespräche zwischen Katayama und US-Finanzminister Scott Bessent für Spekulationen über eine mögliche koordinierte Stützungsaktion.
-Bisherige Interventionen 2026: Die Marke von 160 Yen gilt am Markt als wichtige psychologische Schwelle.
- Im laufenden Jahr 2026 hat Tokio bereits insgesamt rund 27,1 Billionen Yen für Devisenmarktinterventionen aufgewendet
- – darunter Ende Juli eine historische, gemeinsam mit den USA durchgeführte Stützungsaktion, nachdem der Dollar auf fast 164 Yen gestiegen war.
-Ausblick für die Märkte
-Wichtige Marken: Marktbeobachter sehen bei einem raschen Vorstoß über das jüngste Hoch von rund 161,50 Yen in Richtung 162 bis 163 Yen ein stark erhöhtes Risiko direkter Yen-Käufe durch Tokio.
-Zentralbank-Termine im Fokus: Kurzfristig richten sich die Blicke auf die Zinsentscheidungen der US-Notenbank Fed (9. Dezember) und der Bank of Japan (18. Dezember), die über die weitere Richtung des Währungspaares entscheiden dürften.
-US
+   
+TERMINE UNTERNEHMEN
+07:00 CHE: Watches of Switzerland Group, Halbjahreszahlen
+07:00 DEU: Schott Pharma, Jahreszahlen (detailliert)
+07:00 DEU: Carl Zeiss Meditec, Jahreszahlen (8.00 Pk)
+07:30 DEU: Munich Re, Ergebnisausblick 2027 (9.00 Analystencall)
+07:30 DEU: Douglas, Jahreszahlen
+10:00 DEU: MVV Energie, Bilanz-Pk
+13:00 USA: Ciena, Q4-Zahlen
+14:00 DEU: Birkenstock, Q4-Zahlen
+16:00 DEU: Daimler Truck feiert 5 Jahre Börse
+22:15 USA: Costco Wholesale, Q1-Zahlen
 
-Die chinesischen Aktienmärkte haben Anfang Dezember 2026 nachgegeben, da neue Einkaufsmanagerindizes auf eine anhaltend gedämpfte Wirtschaftsdynamik hindeuten.
- So verlor der Festland-Leitindex CSI 300 am Freitag, den 4. Dezember 2026, rund 1,3 % auf 4.005,79 Punkte,
- während der Hongkonger Leitindex Hang Seng (INDEXHANGSENG:HSI) um etwa 1,2 % auf 22.272,52 Punkte nachgab.
-Zentrale Konjunktursignale und Markttreiber:
-Schwächelnde Industrie: Der offizielle Einkaufsmanagerindex (PMI) für das verarbeitende Gewerbe verharrte im November bei 49,4 Punkten (nach 49,3 im Oktober).
- Damit liegt er den zweiten Monat in Folge unter der Wachstumsschwelle von 50 Punkten, was vor allem auf schwache Neu- und Exportaufträge sowie anhaltenden Preisdruck zurückzuführen ist.
-Verhaltener Dienstleistungssektor: Der offizielle Index für das nicht-verarbeitende Gewerbe (Dienstleistungen und Bau) stagnierte im November unverändert bei 49,7 Punkten.
- Lediglich der private RatingDog-Dienstleistungs-PMI zeigte mit einem Anstieg auf 51,4 Punkte eine leichte Belebung.
-Belastungsfaktoren für Anleger: Neben der schwachen Binnennachfrage drücken weiterhin die Krise am chinesischen Immobilienmarkt sowie deflationäre Tendenzen auf die Stimmung.
- Zudem sorgten Sorgen über hohe Investitionskosten im globalen KI-Sektor zuletzt für zusätzliche Gewinnmitnahmen bei Technologiewerten.
-Staatliche Gegenmaßnahmen: Um größere Kursverluste abzufedern, greift Peking verstärkt stabilisierend ein.
- Ende November kündigte der Staatsrat an, die Rolle staatlicher Investoren („National Team“) auszubauen und langfristiges Kapital von Versicherern in den Aktienmarkt zu lenken,
- während die Börsenaufsicht Fondsmanager Berichten zufolge vor umfangreichen Aktienverkäufen warnte.
-Hang
+DEU: Siemens Energy, Geschäftsbericht
+NLD: Stellantis, FaSTLAne 2030 Maserati Day
+USA: IBM, Investor Day
 
-
-
-
-Zum Wochenschluss am Freitag, den 4. Dezember 2026, hat ein deutlicher Ausverkauf bei KI- und Halbleiteraktien die wichtigsten US-Indizes spürbar ins Minus gedrückt:
- Der Nasdaq Composite (INDEXNASDAQ:.IXIC) fiel um 2,37 % auf 24.186,78 Punkte, der S&P 500 (INDEXSP:.INX) verlor 1,47 % auf 7.297,07 Punkte und der Dow Jones Industrial Average (INDEXDJX:.DJI) gab um 0,77 % (396,08 Punkte) auf 50.760,79 Punkte nach.
-Hauptauslöser des Ausverkaufs
-Enttäuschende Umsatzentwicklung bei OpenAI: Ein Bericht des Wall Street Journal sorgte für neue Zweifel an der kurzfristigen Rentabilität hoher KI-Investitionen.
- Demnach bleibt OpenAI nach einer verhaltenen Einführung seines Modells GPT-6.2 um knapp 20 % hinter seinen internen Umsatzzielen für das vierte Quartal zurück.
-Turbulenzen rund um Nvidia: Die Aktie von Nvidia (NASDAQ:NVDA) brach um 7,81 % auf 138,81 USD ein, was einem Börsenwertverlust von über 280 Milliarden USD an einem Tag entsprach.
- Belastend wirkten Berichte (die das Unternehmen nach Börsenschluss bestätigte), dass Nvidia seinen Quartalsbericht (10-Q) bei der US-Börsenaufsicht SEC wegen festgestellter Schwachstellen in der internen Finanzkontrolle verspätet einreicht.
- Hinzu kam politischer Gegenwind nach einer Anhörung von CEO Jensen Huang vor einem US-Senatsausschuss.
-Breiter Druck auf Chip- und Cloud-Werte: Die Sorge vor nachlassender Dynamik bei Rechenzentrumsausgaben zog den gesamten Sektor nach unten.
- Der Halbleiterindex Philadelphia Semiconductor Index (SOX) verlor 6,4 %, wobei Werte wie ARM (NASDAQ:ARM) über 10 % und AMD (NASDAQ:AMD) über 8 % abgaben.
- Auch KI-Infrastruktur- und Cloud-Anbieter wie Oracle (NYSE:ORCL) gerieten unter Druck
-.
-Schwache US-Arbeitsmarktdaten: Zusätzlich belastete ein unerwarteter Rückgang der US-Beschäftigtenzahlen außerhalb der Landwirtschaft im November (-6.000 Stellen), während Marktteilnehmer aufgrund hartnäckiger Inflation weiterhin mit einer Zinserhöhung durch die US-Notenbank Federal Reserve in der kommenden Woche rechnen.
-Markteinordnung
-Während Technologiewerte den S&P 500 deutlich nach unten zogen, hielten sich defensive Sektoren wie Gesundheitswesen und Basiskonsumgüter vergleichsweise stabil und begrenzten die Verluste im Dow Jones.
- Trotz der scharfen Korrektur am Freitag konnten die großen US-Indizes auf Wochensicht dennoch ein leichtes Plus behaupten.
-.
-
-Am Freitag, dem 4. Dezember 2026, fielen die Renditen von US-Staatsanleihen deutlich, nachdem der offizielle US-Arbeitsmarktbericht für November überraschend einen Verlust von 6.000 Stellen außerhalb der Landwirtschaft auswies.
- Ökonomen hatten im Vorfeld im Schnitt mit einem Zuwachs von rund 86.000 bis 90.000 neuen Arbeitsplätzen gerechnet.
-Wichtige Kennzahlen und Marktreaktionen (Stand: 4. Dezember 2026)
-US-Arbeitsmarkt: Neben dem ersten monatlichen Stellenrückgang um 6.000 Jobs seit Juli wurden auch die Zahlen der Vormonate um insgesamt 78.000 Stellen nach unten korrigiert.
- Die Arbeitslosenquote sank dennoch leicht von 4,1 % auf 4,0 %, was jedoch vor allem auf eine geringere Erwerbsbeteiligung zurückzuführen ist.
-US-Staatsanleihen: Da Anleihekurse und Renditen sich gegenläufig bewegen, führten die Käufe sicherheitsorientierter Anleger zu spürbaren Renditerückgängen:
-10-jährige US-Treasuries: Die Rendite fiel um rund 4,8 Basispunkte auf etwa 5,00 % bis 5,025 %.
-2-jährige US-Treasuries: Die besonders zinssensitive Rendite gab um 5,4 Basispunkte auf rund 4,802 % nach.
-Europäische Anleihen: Der Trend schwappte auch auf Europa über, wo die Rendite zehnjähriger deutscher Bundesanleihen um 5,3 Basispunkte auf 3,236 % sank.
-Ausblick auf die US-Notenbank (Fed)
-Für die anstehende Sitzung der US-Notenbank Federal Reserve am 8. und 9. Dezember 2026 sorgen die Daten für gemischte Signale.
- Zwar dämpft die Abkühlung am Arbeitsmarkt und das schwache Lohnwachstum die Sorge vor einer Überhitzung der Wirtschaft und reduziert die Wahrscheinlichkeit eines großen Zinsschritts.
- Aufgrund der weiterhin niedrigen Arbeitslosenquote von 4,0 % sowie robusten Stimmungs- und Konjunkturdaten aus der Woche zuvor rechnen Marktbeobachter jedoch weiterhin fest mit einer Zinserhöhung um 25 Basispunkte durch die Fed.
-Möchten Sie die Auswirkungen dieser Zinsentwicklung auf bestimmte Aktienindizes oder Sektoren näher beleuchten?
-prompt_suggestion
-
-Die globale Marktkapitalisierung des Kryptomarktes ist Anfang Dezember 2026 um rund 190 bis 200 Milliarden US-Dollar auf etwa 1,82 bis 1,87 Billionen US-Dollar gefallen und liegt damit erstmals seit Herbst 2024 wieder unter der Marke von zwei Billionen US-Dollar.
- Auslöser des starken Abverkaufs waren Warnungen von US-Sicherheitsbehörden und großen Technologiekonzernen vor den langfristigen Risiken von Künstlicher Intelligenz (KI) und Quantencomputing für bestehende Verschlüsselungsstandards.
-Hintergründe und Auslöser
-Warnung von US-Behörden: Am Mittwochabend (2. Dezember 2026) veröffentlichten die US-Geheimdienstbehörde NSA, die Cybersicherheitsbehörde CISA und das Office of the National Cyber Director eine gemeinsame Erklärung.
- Sie warnten davor, dass jüngste Erkenntnisse von KI-Unternehmen in Kombination mit Fortschritten im Quantencomputing eine erhebliche Bedrohung für heutige kryptografische Systeme darstellen, und drängten auf eine schnellere Umstellung auf quantenresistente Verschlüsselung.
-Appell der Tech-Konzerne: Unterstützt wurde dies durch einen ungewöhnlichen gemeinsamen Aufruf führender Technologieunternehmen – darunter Alphabet (NASDAQ:GOOGL), Apple (NASDAQ:AAPL), Microsoft (NASDAQ:MSFT), Amazon (NASDAQ:AMZN), Oracle (NYSE:ORCL), OpenAI und Anthropic (NASDAQ:ANT) –, kryptografische Standards zügig zu härten
-. Dem vorausgegangen war eine Forschungsmitteilung von Anthropic zu neuen KI-gestützten Erkenntnissen im Bereich der Kryptografie.
-Einordnung der tatsächlichen Gefahr: Obwohl weder ein praktischer Angriff auf Blockchains demonstriert wurde noch die erforderliche Quantencomputer-Hardware existiert,
- betonten US-Sicherheitsbeamte, dass es sich um keine unmittelbare, flächendeckende Gefahr handele.
- Dennoch warnte die NSA vor dem Risiko, dass Angreifer verschlüsselte Daten bereits heute abfangen, um sie in Zukunft zu entschlüsseln.
-Auswirkungen auf den Markt
-Bitcoin auf Zwei-Jahres-Tief: Da Kryptowährungen und digitale Wallets grundlegend auf kryptografischen Schlüsseln basieren, reagierten Anleger verunsichert.
- Bitcoin brach am 3. Dezember um fast 14 % ein, unterschritt die Marke von 50.000 US-Dollar und rutschte bis zum Wochenende (5. Dezember) zeitweise unter 42.000 US-Dollar auf den tiefsten Stand seit über zwei Jahren.
-Breiter Ausverkauf: Auch andere große Digitalwährungen wie Ethereum, Solana und XRP verzeichneten deutliche Verluste.
- Binnen 24 Stunden nach der Warnung wurden gehebelte Krypto-Positionen im Wert von knapp zwei Milliarden US-Dollar liquidiert.
-Reaktion der Branche: Als Reaktion auf die Verunsicherung kündigte die Kryptobörse Binance am 5. Dezember ein zehn Millionen US-Dollar schweres Schutzprogramm an, um die Sicherheit der Branche gegen potenzielle KI-Risiken zu stärken.
-Bitcoin
-
-Der Euro ist Anfang Dezember 2026 auf ein Mehrmonatstief gefallen und notiert aktuell bei rund 1,0828 US-Dollar, nachdem er am Freitag, den 4. Dezember 2026, im Tagestief unter die Marke von 1,0800 US-Dollar (EZB-Referenzkurs: 1,0801 US-Dollar) gerutscht war.
- Damit hat die Gemeinschaftswährung seit ihrem Jahreshoch von knapp 1,20 US-Dollar im Januar 2026 deutlich an Wert verloren.
-Haupttreiber des Kursrückgangs
-Zinserwartungen und US-Renditen: Steigende Renditen für US-Staatsanleihen (zeitweise über 5 %) und die Erwartung einer weiterhin straffen Geldpolitik der US-Notenbank (Fed) machen den US-Dollar für Anleger attraktiver.
-Konjunkturgefälle: Während sich die US-Wirtschaft lange Zeit widerstandsfähig zeigte, belasteten verhaltene Konjunkturdaten aus der Eurozone den Eurokurs.
- Erst am Freitag, den 4. Dezember 2026, bremsten überraschend schwächere US-Wirtschaftsdaten die Talfahrt vorübergehend.
-Nachfrage nach sicheren Häfen: Geopolitische und wirtschaftliche Unsicherheiten führten zuletzt zu einer verstärkten Flucht in den US-Dollar als Reservewährung.
-Auswirkungen im Überblick
-Verbraucher und Reisende: Auslandsreisen in den Dollar-Raum sowie Online-Einkäufe in US-Dollar werden für Euro-Zahler spürbar teurer.
-Importe und Inflation: Rohstoffe (wie Öl) und Vorprodukte, die weltweit meist in US-Dollar gehandelt werden, verteuern sich für europäische Unternehmen, was den Preisdruck im Euroraum wieder erhöhen kann.
-Exporteure: Europäische Exportunternehmen profitieren hingegen tendenziell, da ihre Waren auf dem Weltmarkt preislich wettbewerbsfähiger werden und in Dollar erzielte Gewinne beim Umtausch in Euro höher ausfallen.
-Euro
-
-
-Bei der turnusmäßigen vierteljährlichen Indexüberprüfung im Dezember 2026 bleibt der deutsche Leitindex DAX unverändert, während im MDAX, SDAX sowie im paneuropäischen STOXX Europe 600 insgesamt elf Unternehmen ihre Indexzugehörigkeit wechseln.
- Alle Anpassungen treten zum Handelsstart am Montag, den 21. Dezember 2026, in Kraft.
-1. DAX-Indexfamilie (Bekanntgabe: 3. Dezember 2026)
-Im DAX und im TecDAX gibt es keine Veränderungen
-. Die Deutsche Lufthansa (ETR:LHA) verpasste damit erneut knapp den Wiederaufstieg in die erste Börsenliga
-. Im MDAX und SDAX ergeben sich hingegen folgende Wechsel:
-Index	Neuaufnahmen	Herausnahmen
-DAX	Keine
-Keine
-TecDAX	Keine
-Keine
-MDAX	Befesa (ETR:BFSA) (Aufstieg aus dem SDAX)
-SUSS MicroTec (ETR:SMHN) (Abstieg in den SDAX)
-SDAX	SUSS MicroTec (ETR:SMHN), Gerresheimer (ETR:GXI), adesso (ETR:ADN1)
-Befesa (ETR:BFSA), Energiekontor (ETR:EKT), Medios (ETR:ILM1)
-2. STOXX Europe 600 (Bekanntgabe: 1. Dezember 2026)
-Im STOXX Europe 600 werden fünf Titel ausgetauscht:
-Neuaufnahmen: Polska Grupa Energetyczna / PGE (WSE:PGE), Camurus (STO:CAMX), Optima Bank, Helios Towers (LON:HTWS) und Strabag (VIE:STR)
-.
-Herausnahmen: Zealand Pharma (CPH:ZEAL), Tomra Systems, Hochschild Mining (LON:HOC), Delivery Hero (ETR:DHER) und CSG
-.
-Bedeutung für Anleger
-Indexanpassungen sorgen rund um den Stichtag oft für erhöhte Handelsvolumina und Kursschwankungen bei den betroffenen Aktien. Indexfonds (ETFs) und institutionelle Investoren, die diese Indizes physisch nachbilden, müssen ihre Portfolios zum 21. Dezember entsprechend umschichten – sie kaufen die Aufsteiger und verkaufen die Absteiger. Die nächste reguläre Überprüfung durch STOXX findet Anfang März 2027 statt.
-Soll ich die jüngste Kursentwicklung eines bestimmten Auf- oder Absteigers genauer beleuchten?
+Hier ist die Übersicht der Ergebnisse und Ereignisse vom gestrigen Donnerstag (10. Dezember 2026):
+Quartals- und Jahreszahlen
+Watches of Switzerland Group (LON:WOSG) – Halbjahreszahlen (H1 GJ 2027): Der Umsatz stieg um 15 % auf 974 Mio. GBP und das bereinigte EBIT kletterte um 32 % auf 90,6 Mio. GBP (Marge: 9,3 %), angetrieben durch eine starke US-Nachfrage.
+ Die Gesamtjahresprognose wurde bestätigt.
+SCHOTT Pharma (ETR:1SXP) – Jahreszahlen (GJ 2025/26): Erstmals wurde die Umsatzmarke von 1 Mrd. Euro geknackt (+6,9 % berichtet auf 1.054,4 Mio. Euro) und die EBITDA-Marge erreichte 27,4 %.
+ Die Dividende soll von 0,18 auf 0,20 Euro je Aktie steigen, während für 2027 ein verlangsamtes organisches Umsatzwachstum von 2 bis 5 % erwartet wird.
+Carl Zeiss Meditec (ETR:AFX) – Jahreszahlen (GJ 2025/26): Der Umsatz ging leicht auf 2.174,8 Mio. Euro zurück und die bereinigte EBITA-Marge sank auf 8,1 %.
+ Eine Goodwill-Abschreibung von 183 Mio. Euro in der Augenheilkunde-Sparte führte zu einem operativen Verlust; der Ausblick für 2026/27 bleibt vorsichtig.
+Douglas (ETR:DOU) – Jahreszahlen (GJ 2025/26): Der Konzern schloss das Geschäftsjahr im Rahmen der aktualisierten Prognose mit einem leichten Umsatzplus von 0,6 % auf 4.604,6 Mio. Euro und einer bereinigten EBIT-Marge von 6,6 % ab.
+ Für 2026/27 wird ein Umsatzwachstum von 0 bis 3 % bei einer bereinigten EBIT-Marge von 3,5 bis 6 % prognostiziert.
+MVV Energie (ETR:MVV1) – Bilanz-PK (GJ 2025/26): Der bereinigte Umsatz sank auf 5,5 Mrd. Euro (Vorjahr: 6,1 Mrd. Euro) und das Adjusted EBIT fiel auf 207 Mio. Euro (Vorjahr: 360 Mio. Euro).
+ Gleichzeitig investierte der Konzern auf Rekordniveau (750 Mio. Euro), verschob aber sein Klimapositiv-Ziel um fünf Jahre.
+Ciena (NYSE:CIEN) – Q4-Zahlen (GJ 2026): Dank hoher KI-Rechenzentrumsnachfrage stieg der Quartalsumsatz um 33 % auf 1,80 Mrd. USD (Gesamtjahr: 6,47 Mrd. USD, +36 %).
+ Zudem hob Ciena die Umsatzprognose für 2027 auf 8,60 Mrd. USD an und kündigte ein Aktienrückkaufprogramm über bis zu 5 Mrd. USD an.
+Birkenstock (NYSE:BIRK) – Q4-Zahlen (GJ 2026): Im Schlussquartal legte der Umsatz um rund 14 % auf 702,1 Mio. USD zu, während das Ergebnis je Aktie 0,56 USD betrug.
+ Im Gesamtjahr wuchs der Umsatz währungsbereinigt um 15 % und das bereinigte EBITDA übertraf mit 728 Mio. Euro die eigene Prognose.
+Costco Wholesale (NASDAQ:COST) – Q1-Zahlen (GJ 2027): Der Gesamtumsatz stieg auf 75,77 Mrd. USD (Nettoverkäufe +12,7 % auf 74,36 Mrd. USD) und übertraf damit die Erwartungen.
+ Der Gewinn je Aktie lag bei 5,66 USD (Konsens: ca. 4,95 USD), wobei einmalige Steuervorteile und Zollrückerstattungen das Ergebnis stützten.
+Ausblicke, Geschäftsberichte & Kapitalmarkttage
+Münchener Rück / Munich Re (ETR:MUV2) – Ergebnisausblick 2027: Der Rückversicherer peilt für 2027 einen Nettogewinn von 6,4 Mrd. Euro bei einem Versicherungsumsatz von 65 Mrd. Euro an.
+ Wegen sinkender Preise in der Schaden- und Unfall-Rückversicherung liegt das Ziel leicht unter der für 2026 angehobenen Prognose (6,6 Mrd. Euro), aber über dem ursprünglichen 2026er-Ziel (6,3 Mrd. Euro) und dem Analystenkonsens.
+Siemens Energy (ETR:ENR) – Geschäftsbericht 2026: Der Konzern bestätigte das Rekordjahr mit 44,2 Mrd. Euro Umsatz (+15,5 % auf vergleichbarer Basis), einer Ergebnismarge vor Sondereffekten von 12,4 %, einem Nettogewinn von 4,13 Mrd. Euro sowie einem Rekordauftragsbestand von 164 Mrd. Euro.
+Stellantis (NYSE:STLA) – Maserati Day: Maserati stellte einen neuen Strategieplan vor, der die Luxusmarktabdeckung durch Produkterneuerungen (u. a. Rückkehr ins E-Segment) sowie Technologiepartnerschaften (HIMA, JAC, Yinwang) von 35 % auf 75 % verdoppeln soll.
+ Gegenüber dem ursprünglichen „FaSTLAne 2030“-Plan sollen der Investitionsbedarf um 50 % und die Produktionskosten um 20 % sinken.
+IBM (NYSE:IBM) – Investor / Quantum Day 2026: IBM präsentierte seine Quantencomputing-Roadmap und stellte bis 2030 ein jährliches Auftragsvolumen (Book of Business) von knapp 5 Mrd. USD sowie innerhalb eines Jahrzehnts ein jährliches Umsatzpotenzial von 30 Mrd. USD im Quantengeschäft in Aussicht.
+Daimler Truck (ETR:DTG) – 5 Jahre Börse: Zum fünfjährigen Börsenjubiläum gab es keine neuen Finanzzahlen; operativ meldete der Konzern unter anderem den Abschluss der Praxistests für den Wasserstoff-Lkw GenH2 sowie den Produktionsstart einer neuen Lkw-Getriebegeneration in Gaggenau.
+Soll ich zu einem bestimmten Unternehmen dieser Liste die Kursreaktion oder Details zur Prognose genauer aufschlüsseln?
 prompt_suggestion
 
 
-*** 08:45 FR/Industrieproduktion Oktober 
-          PROGNOSE: +0,2% gg Vm 
-          zuvor:    -0,5% gg Vm 
-*** 09:20 FR/EZB-Vizepräsident Vujcic, Begrüßungsworte bei KI-Gipfel 
-    10:00 DE/Verbio SE, HV 
-*** 11:00 EU/Einzelhandelsumsatz Oktober 
-          Eurozone 
-          PROGNOSE: +0,4% gg Vm 
-          zuvor:    -0,7% gg Vm 
-*** 11:00 FR/OECD, Wirtschaftsausblick 
-*** 14:00 BE/EZB-Chefvolkswirt Lane, Teilnahme an Panel bei 
-          Konferenz zu Fiskalpolitik 
-*** 14:30 US/Arbeitsmarktdaten November 
-          Beschäftigung ex Agrar 
-          PROGNOSE: +86.000 gg Vm 
-          zuvor:   +165.000 gg Vm 
-          Arbeitslosenquote 
-          PROGNOSE: 4,1% 
-          zuvor:    4,1% 
-          durchschnittliche Stundenlöhne 
-          PROGNOSE: +0,3% gg Vm/+3,0% gg Vj 
-          zuvor:    +0,4% gg Vm/+3,1% gg Vj 
-*** 16:00 US/Index Verbraucherstimmung Uni Michigan (1. Umfrage) Dezember 
-          PROGNOSE: 52,5 
-          zuvor:    51,5 
-*** 16:30 FR/EZB-Ratsmitglied Nagel, Fireside Chat mit EZB-Ratsmitglied Moulin 
-          zu "Perspectives on Europe's economic outlook, monetary policy and 
-          the lessons of past crises" 
+TERMINE KONJUNKTUR
+00:50 Erzeugerpreise 11/26
+07:00 FIN: Industrieproduktion 10/26
 
-Am Freitag, den 4. Dezember 2026, fielen die Konjunkturdaten aus Frankreich deutlich besser als erwartet aus, während die Einzelhandelsumsätze der Eurozone exakt die Prognosen trafen.
-Ergebnisse & Ereignisse vom Freitag (04.12.2026)
-08:45 Uhr – Frankreich: Industrieproduktion (Oktober)
-Tatsächlich: +1,7 % gg. Vm. (Prognose: +0,2 % | Vormonat revidiert auf -0,6 %)
-Treiber: Das verarbeitende Gewerbe legte um 2,2 % zu, maßgeblich getragen von einem kräftigen Sprung im Transportmittelbau (+12,7 %, insbesondere Luft- und Raumfahrt).
-09:20 Uhr – Frankreich: EZB-Vizepräsident Boris Vujčić (KI-Gipfel in Paris)
-Auf dem Adopt AI International Summit betonte Vujčić, dass eine rasche und breite KI-Nutzung das Produktivitätswachstum der Eurozone im kommenden Jahrzehnt um 0,3 bis 0,4 Prozentpunkte pro Jahr steigern könnte.
- Gleichzeitig mahnte er den Ausbau eigener europäischer Infrastruktur an, da Europa derzeit weniger als 5 % der globalen Hochleistungs-KI-Rechenkapazitäten beherbergt.
-10:00 Uhr – Deutschland: Verbio SE (ETR:VBK), Hauptversammlung
-Die virtuelle ordentliche Hauptversammlung beschloss für das Geschäftsjahr 2025/2026 nach einem Jahr Pause wieder eine Dividende von 0,20 Euro je Aktie (Auszahlung am 9. Dezember 2026) sowie die Schaffung eines neuen genehmigten Kapitals.
-11:00 Uhr – Eurozone: Einzelhandelsumsatz (Oktober)
-Tatsächlich: +0,4 % gg. Vm. (Prognose: +0,4 % | Vormonat: -0,7 %)
-Details: Im Jahresvergleich ergab sich nur ein leichtes Plus von +0,1 %.
- Während Nicht-Lebensmittel (+0,7 %) und Lebensmittel (+0,1 %) gegenüber dem Vormonat zulegten, gingen die Kraftstoffumsätze um 1,2 % zurück
+Hier sind die Ergebnisse der Konjunkturdaten von gestern (Donnerstag, 10. Dezember 2026):
+00:50 Uhr – Japan: Erzeugerpreise (CGPI) November 2026
+Jahresvergleich: +7,7 % (Prognose: +7,1 % bis +7,2 %; Vormonat revidiert: +7,4 %) – der stärkste Anstieg seit August.
+Monatsvergleich: +0,6 % (Prognose: +0,4 %; Vormonat revidiert: +1,0 %).
+Treiber: Vor allem deutlich gestiegene Strom-, Gas- und Brennstoffkosten sowie der schwache Yen, der Importgüter (+2,1 % zum Vormonat) verteuerte.
+07:00 Uhr – Finnland: Industrieproduktion Oktober 2026
+Jahresvergleich (arbeitstäglich bereinigt): +1,7 % (nach revidiert +4,0 % im September).
+Monatsvergleich (saisonbereinigt): -0,3 % (nach +0,8 % im September).
+Treiber: Während das verarbeitende Gewerbe im Jahresvergleich um 3,6 % zulegte (gestützt durch den Maschinen- und Metallbau), belasteten starke Rückgänge im Bergbau (-21,4 %) und bei der Energieversorgung (-7,4 %) die Gesamtbilanz.
+Möchtest
 
-Am Freitag, den 4. Dezember 2026, sorgten insbesondere die US-Arbeitsmarktdaten für eine negative Überraschung (unerwarteter Stellenabbau), während der Eurozone-Einzelhandel die Prognosen traf.
-Ergebnisse & Ereignisse vom Freitag (04.12.2026)
-11:00 Uhr – Eurozone: Einzelhandelsumsatz (Oktober)
-Tatsächlich: +0,4 % gg. Vm. (Prognose: +0,4 % | Vormonat: -0,7 %)
-Im Jahresvergleich lag das Plus bei +0,1 %.
-11:00 Uhr – Frankreich: OECD-Wirtschaftsausblick (Paris)
-Die OECD hob ihre globale Wachstumsprognose für das Gesamtjahr 2026 trotz der Energiepreisschocks infolge des Konflikts im Nahen Osten auf 3,2 % an, gestützt durch starke KI-Investitionen und den Welthandel.
- Gleichzeitig warnte die Organisation vor abnehmenden finanziellen Puffern sowie Abwärtsrisiken durch anhaltende geopolitische Spannungen, steigende langfristige Zinsen und mögliche Korrekturen an den Finanzmärkten.
-14:00 Uhr – Belgien: EZB-Chefvolkswirt Philip R. Lane (Brüssel)
-Auf der Jahreskonferenz des Europäischen Fiskalausschusses (EFB) forderte Lane eine deutlich stärkere Rolle für unabhängige Fiskalinstitutionen (IFIs) bei der Überwachung nationaler Haushalte.
- Er verwies darauf, dass die mittelfristigen Schuldenpläne vieler EU-Mitgliedstaaten optimistischer seien als die Prognosen der EU-Kommission und die zahlreichen Wahlen im Jahr 2027 die Haushaltsdisziplin auf die Probe stellen könnten.
-14:30 Uhr – USA: Arbeitsmarktdaten (November)
-Beschäftigung ex Agrar: -6.000 gg. Vm. (Prognose: +86.000 | Vormonat revidiert von +165.000 auf +144.000)
- – Zudem wurden September und Oktober zusammen um 78.000 Stellen nach unten revidiert.
-Arbeitslosenquote: 4,0 % (Prognose: 4,1 % | Vormonat: 4,1 %)
- – Der Rückgang resultierte vor allem aus einem Schrumpfen der Erwerbsbevölkerung (-178.000 Personen).
-Durchschnittliche Stundenlöhne: +0,2 % gg. Vm. / +3,0 % gg. Vj. (Prognose: +0,3 % / +3,0 % | Vormonat: +0,4 % / +3,1 %)
-prompt_suggestion
-Wie
+08:00 FIN: Handelsbilanz 10/26 (vorläufig)
+08:00 NOR: Verbraucherpreise 11/26
 
-Am Freitag, den 4. Dezember 2026, stieg die US-Verbraucherstimmung überraschend deutlich auf ein 10-Monats-Hoch,
- während die EZB-Ratsmitglieder Joachim Nagel und Emmanuel Moulin auf dem Athens Economy Forum die Tür für eine weitere Zinserhöhung im Dezember offenließen.
-Ergebnisse & Ereignisse vom Freitag (04.12.2026)
-16:00 Uhr – USA: Index der Verbraucherstimmung (Uni Michigan, 1. Umfrage Dezember)
-Tatsächlich: 55,7 Punkte (Prognose: 52,5 | Vormonat: 51,5)
-Details: Der Index erreichte den höchsten Stand seit Februar 2026.
- Getrieben wurde der Anstieg vor allem durch den Teilindex der Erwartungen (+11,2 % auf 58,8 Punkte), während die Einschätzung der aktuellen Lage leicht auf 50,8 Punkte stieg.
- Gleichzeitig sanken die Inflationserwartungen der Verbraucher auf Sicht von einem Jahr von 3,7 % auf 3,5 % (5-Jahres-Erwartung: 3,2 % nach 3,3 %).
-16:30 Uhr – EZB-Ratsmitglieder Joachim Nagel & Emmanuel Moulin (Fireside Chat beim Athens Economy Forum)
-(Hinweis: Die Veranstaltung fand im Rahmen des Athens Economy Forum in Athen statt, 16:30 Uhr Ortszeit / 15:30 Uhr MEZ).
-Kernaussagen: Bundesbankpräsident Joachim Nagel und der Gouverneur der Banque de France, Emmanuel Moulin, ließen die Möglichkeit einer weiteren Zinserhöhung der EZB im Dezember ausdrücklich offen.
- Beide verwiesen auf den anhaltenden Inflationsdruck infolge der gestiegenen Energiepreise.
- Nagel betonte zudem, dass wirtschaftliche Unsicherheit zur „neuen Konstante“ geworden sei und Europas Wettbewerbsfähigkeit gestärkt werden müsse
+Hier sind die Ergebnisse der beiden Konjunkturdaten von gestern (Donnerstag, 10. Dezember 2026) um 08:00 Uhr:
+08:00 Uhr – Finnland: Handelsbilanz Oktober 2026 (vorläufig)
+Saldo: -1,2 Mrd. Euro (Defizit) – nach einem leichten Überschuss von 52 Mio. Euro im Vorjahresmonat.
+Exporte & Importe: Während die Warenexporte im Jahresvergleich leicht um 0,3 % auf 6,89 Mrd. Euro nachgaben (u. a. durch deutliche Exportrückgänge in die USA und nach Deutschland), sprangen die Importe um 18,3 % auf 8,11 Mrd. Euro an.
+ Im Zeitraum Januar bis Oktober 2026 summierte sich das Handelsdefizit damit auf 5,1 Mrd. Euro.
+08:00 Uhr – Norwegen: Verbraucherpreise (CPI) November 2026
+Gesamtinflation (Jahresvergleich): +3,3 % (Vormonat: +3,6 %; Konsens: +3,3 %) – damit fiel die Teuerungsrate auf ein Dreimonatstief, vor allem bedingt durch nachlassende Energie- und Wohnkosten.
+ Im Monatsvergleich sanken die Verbraucherpreise um 0,1 %.
+Kerninflation (CPI-ATE, ohne Energie und Steueränderungen): +3,0 % (Vormonat: +2,7 %; Konsens: +2,8 % bis +2,9 %).
+ Während die Gesamtinflation wie erwartet nachgab, überraschte der Anstieg der Kernrate vor der anstehenden Zinsentscheidung der Norges Bank leicht nach oben.
+Soll
+
+08:00 DEU: Verbraucherpreise 11/26 (endgültig)
+09:00 CZS: Verbraucherpreise 11/26 (vorläufig)
+
+Hier sind die Ergebnisse der beiden Inflationsdaten von gestern (Donnerstag, 10. Dezember 2026):
+08:00 Uhr – Deutschland: Verbraucherpreise November 2026 (endgültig)
+Gesamtinflation (VPI, Jahresvergleich): +2,6 % (bestätigt nach +2,8 % im Oktober und +3,3 % im September).
+ Im Monatsvergleich sanken die Verbraucherpreise wie vorab gemeldet um 0,5 %.
+Kerninflation (ohne Nahrungsmittel und Energie): +2,2 %.
+HVPI (für europäische Vergleiche): +2,7 % zum Vorjahr bzw. -0,6 % zum Vormonat.
+Treiber: Der Preisauftrieb schwächte sich den zweiten Monat in Folge ab, vor allem weil sich die Energiepreisteuerung von +12,7 % auf +9,6 % verlangsamte.
+ Dennoch blieb Energie der wichtigste Preistreiber.
+09:00 Uhr – Tschechien: Verbraucherpreise November 2026 (endgültig) (Hinweis: Die vorläufige Schnellschätzung erschien bereits am 4. Dezember; gestern um 09:00 Uhr veröffentlichte das tschechische Statistikamt CZSO die endgültigen Zahlen.)
+Gesamtinflation (Jahresvergleich): +2,4 % (unverändert gegenüber Oktober und im Einklang mit der vorläufigen Schätzung).
+ Im Monatsvergleich gingen die Preise um 0,3 % zurück.
+Treiber: Während Waren im Jahresvergleich nur um 0,8 % teurer wurden, legten die Preise für Dienstleistungen spürbar um 4,7 % zu (u. a. bei Bildung, Gesundheit sowie Gastronomie und Hotellerie).
+Möchtest
+
+09:00 AUT: Industrieproduktion 10/26
+09:30 CHE: SNB Zinsentscheid
+
+Hier sind die Ergebnisse der beiden Termine von gestern (Donnerstag, 10. Dezember 2026) um 09:00 und 09:30 Uhr:
+09:00 Uhr – Österreich: Industrieproduktion Oktober 2026
+Gesamter Produzierender Bereich (Industrie & Bau): Stieg arbeitstäglich bereinigt um +2,4 % zum Vorjahr (nach revidiert +2,7 % im September) und saisonbereinigt um +0,2 % gegenüber dem Vormonat.
+Industrie (ohne Bau): Legte im Jahresvergleich um +1,6 % zu (Vormonat: +2,3 %), während das Bauwesen um +4,7 % wuchs.
+Treiber: Kräftige Zuwächse bei Vorleistungsgütern (+5,3 %) und Investitionsgütern (+4,2 %) glichen die Rückgänge in der Energieversorgung (-4,9 %), bei Gebrauchsgütern (-4,0 %) und bei Verbrauchsgütern (-2,1 %) mehr als aus.
+09:30 Uhr – Schweiz: SNB-Zinsentscheid
+Leitzins: Die Schweizerische Nationalbank (SNB) beließ den Leitzins wie erwartet unverändert bei 0,00 % (Zinsabschlag für Sichtguthaben oberhalb der Limite weiterhin bei 0,25 Prozentpunkten, also -0,25 %).
+Ausblick & Inflationsprognose: Obwohl die Teuerung zuletzt wegen höherer Energiepreise auf 1,4 % anzog, sieht die SNB den mittelfristigen Inflationsdruck nur leicht erhöht.
+ Die bedingte Inflationsprognose wurde für 2027 und 2028 leicht von je 0,8 % auf 0,9 % angehoben (2026: unverändert 0,7 %) und bleibt damit komfortabel im Zielbereich der Preisstabilität (0 % bis 2 %).
+Signale: SNB-Präsident Martin Schlegel betonte die Beobachtung möglicher Zweitrundeneffekte sowie die Bereitschaft, bei Bedarf am Devisenmarkt einzugreifen.
+Möchtest
+
+11:00 GRC: Industrieproduktion 10/26
+12:00 IRL: Verbraucherpreise 11/26 (endgültig)
+
+Hier sind die Ergebnisse der beiden Konjunkturdaten von gestern (Donnerstag, 10. Dezember 2026) um 11:00 und 12:00 Uhr:
+11:00 Uhr – Griechenland: Industrieproduktion Oktober 2026
+Jahresvergleich (arbeitstäglich bereinigt): -1,6 % (nach +0,6 % im September) – der stärkste Rückgang seit August 2025.
+ Im Zeitraum Januar bis Oktober 2026 lag die Industrieproduktion insgesamt noch um 2,3 % im Plus.
+Treiber: Hauptbelastungsfaktor war das verarbeitende Gewerbe mit einem Minus von 3,9 % (insbesondere durch Rückgänge in der Pharmaproduktion), während Bergbau (+30,9 %) und Stromerzeugung (+7,6 %) deutlich zulegten.
+12:00 Uhr – Irland: Verbraucherpreise November 2026 (endgültig)
+Gesamtinflation (CPI, Jahresvergleich): +4,2 % (leicht unter dem Dreijahreshoch von +4,3 % im Oktober).
+ Im Monatsvergleich sanken die Verbraucherpreise um 0,3 % (nach +0,7 % im Oktober), vor allem durch Preisnachlässe in den Bereichen Freizeit/Kultur (-1,6 %) und Haushaltswaren (-0,7 %).
+Kerninflation (ohne Energie und unverarbeitete Lebensmittel): +3,3 % zum Vorjahr.
+HVPI (für EU-Vergleiche): +4,1 % zum Vorjahr bzw. -0,3 % zum Vormonat (vorläufig gemeldet waren +4,0 % bzw. -0,5 %).
+Treiber: Stärkste Preistreiber im Jahresvergleich blieben Wohnen und Energie (+10,2 %, darunter Haushaltsenergie +14,7 %) sowie Verkehr (+8,5 %).
+Möchtest
+
+14:30 USA: Realeinkommen 11/26
+14:30 USA: Verbraucherpreise 11/26
+14:30 USA: Erstanträge Arbeitslosenhilfe (Woche)
+
+Hier sind die Ergebnisse der drei US-Konjunkturdaten von gestern (Donnerstag, 10. Dezember 2026) um 14:30 Uhr:
+14:30 Uhr – USA: Verbraucherpreise (CPI) November 2026
+Gesamtinflation (Monatsvergleich): -0,1 % (Prognose: -0,1 %; Vormonat: +0,4 %) – der erste monatliche Rückgang seit Juni, getrieben durch einen Preissturz bei Benzin (-8,6 %).
+Gesamtinflation (Jahresvergleich): +3,7 % (unverändert gegenüber Oktober und im Rahmen der Erwartungen, aber weiterhin deutlich über dem 2-%-Ziel der Fed).
+Kerninflation (ohne Lebensmittel und Energie): +0,2 % zum Vormonat und +2,9 % zum Vorjahr (ebenfalls exakt im Rahmen des Konsenses).
+14:30 Uhr – USA: Realeinkommen November 2026
+Monatsvergleich (saisonbereinigt): +0,3 % bei den realen durchschnittlichen Stunden- und Wochenlöhnen – resultierend aus einem nominalen Stundenlohnanstieg von 0,2 % bei gleichzeitigem Rückgang der Verbraucherpreise um 0,1 %.
+Jahresvergleich: -0,7 % – auf Jahressicht sanken die realen durchschnittlichen Stundenlöhne spürbar, da die hohe Jahresinflation (+3,7 %) das nominale Lohnwachstum (+3,0 %) bereits den siebten Monat in Folge übertraf.
+14:30 Uhr – USA: Erstanträge auf Arbeitslosenhilfe (Woche bis 5. Dezember)
+Erstanträge: 193.000 (Anstieg um 12.000 gegenüber der Vorwoche mit 181.000; Prognose: 192.000) – das Niveau bleibt damit historisch sehr niedrig.
+4-Wochen-Durchschnitt: Sank um 2.250 auf 191.750.
+Folgeanträge (Woche bis 28. November): Fielen um 51.000 auf 1,66 Mio. (nach revidiert 1,71 Mio. in der Vorwoche).
+
+
 
 # Nachricht - Börse Stuttgart
 
-04.12.2026 / 07:40:25
+11.12.2026 / 07:30:55
 
 # MORNING BRIEFING - Deutschland/Europa
 
@@ -224,113 +156,115 @@ Kernaussagen: Bundesbankpräsident Joachim Nagel und der Gouverneur der Banque d
 
 +++++ TAGESTHEMA +++++
 
-OpenAI bleibt hinter den selbst gesteckten Zielen für den Umsatz im vierten Quartal zurück. Dadurch steigt der Druck, die Finanzen im Vorfeld eines potenziellen Börsengangs zu verbessern. Der Entwickler von ChatGPT tat sich seit dem Ende des dritten Quartals schwer, seine Erlöse zu steigern. Dies liege zu einem großen Teil am verhaltenen Start seines neuesten Modells GPT-6.2, wie mit der Angelegenheit vertraute Personen berichten. Das Unternehmen schloss den Monat November mit einem annualisierten Umsatz von 50 Milliarden US-Dollar ab. Dies entspreche in etwa dem Stand von vor zwei Monaten, hieß es weiter. Die Zahl für November liege fast 20 Prozent unter den internen Erwartungen für das Quartal, sagte eine der Personen.
-
-+++++ TAGESTHEMA II +++++
-
-Die Fragen zur nationalen Sicherheit rund um Nvidia-CEO Jensen Huang und die Trump-Regierung haben sich nach der Kongressanhörung des Nvidia-Chefs weiter verschärft. Huang erklärte, er habe seine Affäre mit Alice Huang trotz einer bestehenden Sicherheitsfreigabe nicht gemeldet und schien offen dafür gewesen zu sein, ihr eine Stelle bei Nvidia zu verschaffen. Zudem sagte Huang, er habe die Affäre fortgesetzt, obwohl ihm bekannt gewesen sei, dass Megaspeed, das von Alice Huang geleitete Unternehmen, beschuldigt wurde, Chips nach China geschmuggelt zu haben. Er räumte ein, dass Nvidia-Chips unter Verletzung von Exportkontrollen nach China umgeleitet worden seien. Aufgrund der enormen und komplexen Lieferkette für Nvidias KI-Chips wisse er jedoch nur wenig über die genauen Einzelheiten. Seine Aussage folgt auf das Bestreben der Trump-Regierung, Huang wieder an die Spitze von Nvidia zu setzen. Vizepräsident JD Vance und andere hatten dem Board dabei versichert, dass seine Führung keine Bedrohung für die nationale Sicherheit der USA darstelle. Doch Huangs Auftritt trug kaum dazu bei, republikanische und demokratische Abgeordnete zu beruhigen.
+Die Einigung zwischen Mercedes-Benz und den Arbeitnehmervertretern ist in trockenen Tüchern. Die zuständigen Gremien haben dem am vergangenen Wochenende erzielten Verhandlungsergebnis zugestimmt. Mercedes bestätigte den Erhalt aller deutschen Produktionsstandorte der Mercedes-Benz AG und Investitionen von über 7 Milliarden Euro. Die Beschäftigten arbeiten zweieinhalb Stunden zusätzlich zu ihrer 35-Stunden-Woche ohne Entgeltausgleich. Außerdem werden die tariflichen Zusatzzahlungen reduziert. Die Regelungen gelten maximal bis Jahresende 2031. Die Grundgehälter der Führungskräfte werden 2027 im Gleichklang mit dem Tarifabschluss um 2 Prozent erhöht. Allerdings müssen sie beim Bonus 2027 einen Abzug von 8 Prozent von der Zielerreichung hinnehmen. Der Aufsichtsrat hat zudem dem Vorschlag des Vorstands zugestimmt, dass alle Vorstandsmitglieder auf 20 Prozent ihrer Bonuszahlung 2026 verzichten. Nach bereits drei aufeinanderfolgenden Jahren sei erneut keine Anpassung der Vorstandsvergütung vorgesehen.
 
 +++++ AUSBLICK UNTERNEHMEN +++++
 
-10:00 DE/Verbio SE, HV
+07:00 DE/Fraport AG, Verkehrszahlen November
 
 +++++ AUSBLICK KONJUNKTUR +++++
 
-\- FR 
-    08:45 Industrieproduktion Oktober 
-          PROGNOSE: +0,2% gg Vm 
-          zuvor:    -0,5% gg Vm 
-- EU 
-    11:00 Einzelhandelsumsatz Oktober 
-          Eurozone 
-          PROGNOSE: +0,4% gg Vm 
-          zuvor:    -0,7% gg Vm 
-- US 
-    14:30 Arbeitsmarktdaten November 
-          Beschäftigung ex Agrar 
-          PROGNOSE: +86.000 gg Vm 
-          zuvor:   +165.000 gg Vm 
-          Arbeitslosenquote 
-          PROGNOSE: 4,1% 
-          zuvor:    4,1% 
-          durchschnittliche Stundenlöhne 
-          PROGNOSE: +0,3% gg Vm/+3,0% gg Vj 
-          zuvor:    +0,4% gg Vm/+3,1% gg Vj 
+\-GB 
+    08:00 BIP Monat Oktober 
+          PROGNOSE: +0,1% gg Vm/+2,3% gg Vj 
+          zuvor:    +0,2% gg Vm/+2,1% gg Vj 
+          Drei-Monats-Rate 
+          PROGNOSE: +0,6% gg Vq/k.A. 
+          zuvor:    +0,7% gg Vq/+1,9% gg Vj 
  
-    16:00 Index Verbraucherstimmung Uni Michigan (1. Umfrage) Dezember 
-          PROGNOSE: 52,5 
-          zuvor:    51,5
+    08:00 Handelsbilanz Oktober 
+          PROGNOSE: k.A. 
+          zuvor:    -22,3 Mrd GBP 
+ 
+    08:00 Industrieproduktion Oktober 
+          PROGNOSE: +0,1% gg Vm/+1,6% gg Vj 
+          zuvor:    +0,3% gg Vm/+3,1% gg Vj
 
 +++++ ÜBERSICHT FUTURES / INDIZES +++++
 
 Aktuell: 
-Index                       zuletzt  +/- % 
-DAX Futures               25.788,00   -0,3 
-E-Mini-Future S&P-500      7.318,75   -1,3 
-E-Mini-Future Nasdaq-100  26.941,25   -2,6 
-Topix (Tokio)              3.911,59   -1,9 
-Kospi                      5.235,44   -5,1 
-Hang-Seng (Hongk.)        22.282,79   -1,1 
-Shanghai-Comp.             3.610,39   -1,5 
+                            zuletzt  +/- % 
+DAX Futures               25.253,00   -1,4 
+E-Mini-Future S&P-500      7.019,25   -0,5 
+E-Mini-Future Nasdaq-100  25.769,00   -1,0 
+Topix (Tokio)              3.776,36   -3,0 
+Kospi                      5.067,69   -5,3 
+Hang-Seng (Hongk.)        22.248,68   -0,8 
+Shanghai-Comp.             3.622,85   -0,8 
  
-Vortag: 
+Donnerstag: 
 INDEX               Schluss  +/- % 
-DAX               25.812,68   +0,0 
-DAX-Future        25.892,00   +0,2 
-MDAX              30.435,73   +0,4 
-TecDAX             3.972,97   +0,6 
-SDAX              17.799,78   +0,9 
-Euro-Stoxx-50      6.221,01   +0,2 
-Stoxx-50           5.445,72   +0,2 
-XDAX              25.883,61   +0,3 
-Dow-Jones         51.156,87   -0,2 
-S&P-500            7.405,98   +0,1 
-Nasdaq Composite  24.773,02   +0,3
+DAX               25.605,05   -1,4 
+DAX-Future        25.371,00   -2,5 
+MDAX              30.319,86   -1,0 
+TecDAX             3.921,48   -1,5 
+SDAX              17.492,69   -0,8 
+Euro-Stoxx-50      6.120,96   -1,4 
+Stoxx-50           5.354,90   -1,3 
+XDAX              25.356,06   +0,0 
+Dow-Jones         49.148,59   -3,1 
+S&P-500            7.046,57   -2,9 
+Nasdaq Composite  23.334,34   -3,0
 
 +++++ FINANZMÄRKTE +++++
 
 EUROPA
 
-Ausblick: Die Börsen dürften wenig verändert starten. Vor Bekanntgabe der US-Arbeitsmarktdaten am Nachmittag dürften sich Anleger zurückhalten. Es ist der letzte wichtige Datensatz vor der geldpolitischen Entscheidung der US-Notenbank in der kommenden Woche. Eine Zinserhöhung gilt als ausgemacht und ist bereits an den Märkten fest eingepreist. Relevanter dürften daher Hinweise auf den weiteren geldpolitischen Kurs werden, und hier spielt der Arbeitsmarkt eine wichtige Rolle. "Einerseits braucht die Weihnachtsrally die Aussicht auf eine Fortsetzung des Wirtschaftswachstums im kommenden Jahr, andererseits darf die Konjunktur nicht so viel Fahrt aufnehmen, dass die Notenbanken erneut auf die Bremse treten müssen", beschreibt CMC das Dilemma für die Börsen. Die Weihnachtsrally sei zwar weiterhin intakt, doch der Grat zwischen Konjunkturoptimismus und Zinspessimismus werde schmaler. Weiter genau verfolgt wird die Entwicklung im Technologiesektor nach der Anhörung von Nvidia-CEO Jensen Huang.
+Ausblick: Die Börsen in Europa werden nach dem Kursrutsch an den US-Börsen mit weiteren Verlusten erwartet. An der Wall Street ging es marktbreit abwärts. Anders als in den Vorwochen habe es diesmal keine Rotation zwischen einzelnen Marktsegmenten, sondern regelrechte Liquidationen gegeben, hieß es aus dem US-Handel. In Asien geht der Kursturz weiter: Die technologielastigen Börsen in Korea und Taiwan fallen um je rund 5 Prozent. Die Gründe für die kräftigen Abschläge sieht ein Marktteilnehmer im nahen Jahresende und Problemen des KI-Infrastrukturunternehmens Nscale. Das Jahresende drohe zusammen mit den Sorgen um die KI-Branche Kursabsicherungen auszulösen. "Die Jahresgewinne im S&P-500 sind auf unter 3 Prozent zusammengeschmolzen", kommentiert ein Händler und weiter: "Da will man nicht noch vor Bilanzstichtag ins Minus rutschen". Hinzu komme mit Nscale eine weitere Belastung für den sogenannten KI-Trade. Der Fall zeige, wie fragil und voneinander abhängig die Finanzierungen in der Branche seien. Nscale hatte am Mittwoch einen Baustopp für ein Rechenzentrum mitgeteilt.
 
-Rückblick: Wenig verändert - Die Aktienmärkte haben sich nach einem Rücksetzer bis zur Mittagszeit im späten Geschäft wieder erholt. Positive US-Daten am Nachmittag hievten die Indizes über die Tagestiefs. Gleichwohl wollte keine echte Kauflaune aufkommen. Denn als Belastung wirkten Warnungen zur Cyber-Sicherheit, aber auch die Verunsicherung über die Befragung von Nvidia-CEO Jensen Huang. Die NSA hatte in den USA gewarnt, dass Regierungsbehörden und Unternehmen unverzüglich auf stärkere Verschlüsselungsstandards umsteigen sollten. Die Nachricht drückte Bankenwerte, der Subindex im Stoxx-50 ermäßigte sich als Schlusslicht um 1,3 Prozent. Die Ankündigung eines 1,25 Milliarden Euro schweren Aktienrückkaufprogramms stützte die Aktie der Societe Generale. Das Papier gewann in einem schwachen Bankenumfeld 0,6 Prozent.
+Rückblick: Sehr schwach - Sorgen um anhaltend hohe Zinsen drückten auf die Stimmung, nachdem die US-Notenbank neben der wie erwartet ausgefallenen Zinserhöhung am Mittwoch zwei weitere Zinserhöhungen im Jahr 2027 signalisiert hatte, die am Markt gleichwohl schon länger eingepreist sind. Die Verluste fielen daher zunächst auch eher moderat aus, weiteten sich aber deutlich aus, als es an den US-Börsen deutlicher abwärts ging. Dazu trugen neue US-Inflationsdaten bei. Sie fielen zwar wie erwartet aus, lagen zugleich aber weiter deutlich über dem Zielbereich der US-Notenbank. Besonders schwach lagen Chemie-, Technologie- und Autoaktien im Markt, deren Stoxx-Subindizes um bis 2,4 Prozent nachgaben. Die einzigen Sektoren, die knapp im Plus schlossen, waren Versorgung und Rüstung. Unter den Einzelaktien ragten Ubisoft mit einem Plus von 16,6 Prozent heraus. Treibend wirkte, dass der chinesische Großaktionär Tencent dem französischen Spieleentwickler mit einer Liquiditätsspritze von 448 Millionen Euro unter die Arme greift. RTL stiegen um 1,7 Prozent, Bouygues gaben um 0,7 Prozent nach und TF1 stiegen um 1,7 Prozent. Bouygues und die Medien-Holding TF1 haben Verhandlungen mit RTL aufgenommen mit dem Ziel einer Übernahme des französischen Fernsehunternehmens M6 zur Schaffung einer gemeinsamen Streaming-Plattform. Die angedachte Transaktion bewertet M6 mit 1,9 Milliarden Euro.
 
 DAX/MDAX/SDAX/TECDAX
 
-Wenig verändert - Deutsche Bank und Commerzbank gaben in einem schwachen europäischen Bankenumfeld 2,5 bzw. 1,5 Prozent ab. Unicredit bereitet den Vertrauensentzug für den gesamten Vorstand der Commerzbank vor. Europaweit gesucht waren Technologietitel, Infineon kletterten um 4,7 Prozent. Mit Aufschlägen von 3,6 Prozent lagen Daimler Truck mit an der DAX-Spitze. Im Handel wurde auf zuletzt positive Analystenkommentare verwiesen. In einer aktuellen Studie sprach Citi von einer stark unterbewerteten Aktie und nannte auch Kion (+1,6%). Nach neuen Mittelfristzielen zogen Jenoptik um 3,9 Prozent an. Positive Analystenstimmen stützten Immobilientitel: So gewannen Vonovia 1,2 Prozent und LEG Immobilien 1,3 Prozent. OHB zogen um 4,3 Prozent an. Im Handel wurde auf Medienberichte über mögliche Investitionen von 6,7 Milliarden Euro verwiesen, um die Offensivkapazitäten der Bundeswehr im Weltraum zu stärken. OHB dürfte hiervon profitieren, hieß es.
+Sehr schwach - Der DAX rutschte wieder deutlich unter die Marke von 26.000 Punkten. Munich Re reagierten mit einem Plus von 0,4 Prozent auf den Ausblick des Rückversicherers auf 2027. Der Konzern erwartet für 2027 einen Nachsteuergewinn von 6,4 Milliarden Euro, was über dem Konsens von 6,2 Milliarden liegt. Carl Zeiss Meditec verloren nach der Geschäftszahlenvorlage 1,7 Prozent. Das Medizintechnikunternehmen setzte wegen Belastungen in China weniger um und verzeichnete unter dem Strich einen Verlust.
+
+XETRA-NACHBÖRSE
+
+Die DHL-Aktie zeigte sich auf Tradegate 0,6 Prozent leichter nach der Nachricht, dass das Unternehmen einen Cyberangriff von vor einigen Wochen untersucht. Mercedes-Benz bewegten sich nachbörslich kaum auf die Nachricht, dass sich das Unternehmen mit der Arbeitnehmerseite auf das jüngst vorgestellte Maßnahmenpaket geeinigt hat. Bertrandt wurden mit der Nachricht über den Abschluss eine Konsortialkredits ebenso kaum verändert gesehen.
 
 USA - AKTIEN
 
-Gut behauptet - Positive US-Daten haben die Wall Street am Donnerstag im Verlauf auf Erholungskurs geschickt. Nach anfänglich deutlicheren Verlusten bewegten sich die Indizes zuletzt klar oberhalb der Tagestiefs - S&P-500 und Nasdaq-Composite drehten sogar ins Plus. Insbesondere der viel beachtete ISM-Index für die Aktivität im US-Dienstleistungssektor fiel im November besser als erwartet aus. Anfängliche Warnungen zur Cyber-Sicherheit und die Verunsicherung über die Befragung von Nvidia-CEO Jensen Huang traten in den Hintergrund, beide Ereignisse hatten zuvor noch deutlich belastet. Die NSA hatte gewarnt, dass Regierungsbehörden und Unternehmen unverzüglich auf stärkere Verschlüsselungsstandards umsteigen sollten. Denn sensible Daten könnten gestohlen und entschlüsselt werden. Unternehmen wie Anthropic, Google und OpenAI schließen sich der Warnung an. Die Nachricht drückte auch auf die Bankenwerte - ihr Sektorindex im S&P-500 gab 1,1 Prozent nach. Salesforce stürzten nach einem schwachen Ausblick auf das vierte Quartal um 4,9 Prozent ab und belasteten auch den Dow. Palo Alto Networks und Fortinet schossen dagegen um 14,2 bzw. 11,3 Prozent nach oben. Beide Cybersicherheitswerte profitierren von der NSA-Warnung. Nvidia lagen 0,8 Prozent hinten. CEO Huang räumte bei seiner Anhörung ein, dass Chips seines Unternehmens nach China geschmuggelt worden seien. Mit dem Einbruch bei Kryptowährungen bedingt durch die NSA-Warnung gerieten die Sektorwerte wie Strategy (-15,5%) oder Coinbase (-9,9%) gehörig unter die Räder.
+Sehr schwach - Eine hartnäckig hohe Inflation und das Signal weiterer US-Zinserhöhungen im kommenden Jahr sorgten für Verkaufslaune auf breiter Front. Die November-Inflation fiel mit 3,7 Prozent zwar genau wie erwartet aus, damit aber auch erneut weit über dem Ziel der US-Notenbank. Damit zeichneten sich anhaltend hohe Kosten unter anderem für Investitionen in Künstlische Intelligenz ab, hieß es, und das zu einer Zeit, in der ohnehin schon Bedenken über die Rentabilität von KI-Investitionen belasteten. Stark auf die Stimmung drückten Berichte, wonach Nscale, ein von Nvidia unterstützter Betreiber von KI-Rechenzentren, die Arbeiten an einem Großprojekt in West Virginia vorübergehend gestoppt habe, weil sich die Beschaffung von Finanzmitteln verzögere. Die Kurse von KI-Rechenzentrumsbetreibern wie Nebius und CoreWeave verloren darauf 9,9 bzw. 6,4 Prozent. Im Dow verloren Caterpillar 7,8 Prozent. Das Unternehmen gilt als Profiteur des Baus von Rechenzentren. Nvidia verbilligten sich um 5,5 Prozent. Die KI-Ikone plant laut CEO Jensen Huang eine Änderung seiner Strategie beim Verkauf von Chips an "regionale Cloud-Anbieter", um eine Umleitung von Chips zu unterbinden. Intel verloren 7,4 und AMD 6,9 Prozent. Ein positives Signal für die KI-Branche kam vom Nvidia-Konkurrenten Broadcom, stützte aber nur die Broadcom-Aktie, die um 2,0 Prozent stieg. Das Unternehmen übertraf mit seinen Viertquartalszahlen und auch dem Ausblick die Erwartungen. Adobe fielen um 2,0 Prozent, nachdem das Softwareunternehmen mit seinem Umsatzausblick enttäuscht hatte.
 
 USA - ANLEIHEN
 
-US-Treasuries             Rendite +/- 
-2 Jahre                     4,87  unverändert 
-10 Jahre                    5,08  unverändert 
-30 Jahre                    5,42  -0,01
+           Rendite    +/-  Tageshoch  Tagestief 
+2 Jahre       4,77  -0,01       4,85       4,76 
+5 Jahre       4,77  -0,01       4,85       4,75 
+10 Jahre      4,92  -0,02       4,99       4,91
 
-Am Anleihemarkt drehten die Renditen mit den positiven Daten ins Plus, hielten die Aufschläge dann aber nicht. Die Daten lieferten eher Argumente für Zinserhöhungen. Händler sprachen zudem von Umschichtungen aus dem vermeintlich sicheren Rentenhafen an den Aktienmarkt. Dieser Prozess lief am Abend aus, als Aktien unter ihre Tageshoch rutschten.
+Die Renditen gaben nach zwischenzeitlichen Gewinnen leicht nach. Angesichts der schlechten Stimmung für Aktien dürfte Liquidität aus Aktien in vermeintlich sicherere Anleihen geflossen sein, hieß es.
 
 +++++ DEVISENMARKT +++++
 
-DEVISEN        zuletzt  +/- %   +/- abs.  Schluss Vortag  Do, 17:31 
-EUR/USD         1,0809   -0,1    -0,0008          1,0817     1,0815 
-EUR/JPY         173,70   -0,2    -0,2800        173,9800   174,0500 
-EUR/CHF         0,9198   -0,2    -0,0019          0,9217     0,9213 
-EUR/GBP         0,8346   +0,1     0,0009          0,8337     0,8341 
-USD/JPY          160,7   -0,1    -0,1700        160,8700   160,9200 
-GBP/USD         1,2946   -0,2    -0,0022          1,2968     1,2964 
-USD/CNY         6,6684   +0,1     0,0084          6,6600     6,6600 
-USD/CNH         6,6688   +0,1     0,0093          6,6595     6,6611 
-AUS/USD         0,6585   -0,6    -0,0038          0,6623     0,6622 
-Bitcoin/USD  51.465,55   -4,2  -2.234,62       53.700,17  54.376,93
+               zuletzt  +/- %  +/- abs.  Schluss Vortag  Do, 18:51 
+EUR/USD         1,0778   +0,2    0,0017          1,0761     1,0790 
+EUR/JPY         174,05   +0,1    0,1400        173,9100   174,3300 
+EUR/CHF         0,9308   -0,0   -0,0001          0,9309     0,9324 
+EUR/GBP         0,8347   +0,1    0,0009          0,8338     0,8343 
+USD/JPY         161,47   -0,1   -0,1400        161,6100   161,5700 
+GBP/USD          1,291   +0,0    0,0004          1,2906     1,2926 
+USD/CNY           6,68   +0,0    0,0019          6,6781     6,6781 
+USD/CNH         6,6814   -0,0   -0,0010          6,6824     6,6797 
+AUS/USD         0,6492   -0,2   -0,0011          0,6503     0,6516 
+Bitcoin/USD  46.555,49   -1,7   -790,47       47.345,96  47.558,85
 
-Der Dollar-Index klettert um 0,2 Prozent - begünstigt durch gestiegene Marktzinsen. Die Renditedifferenz zwischen US-amerikanischen und japanischen Anleihen sprach laut Analyst Joel Kruger von LMAX weiterhin für den Greenback. Bitcoin stürzten mit der NSA-Warnung um 12 Prozent ab. Der Euro verlor 0,2 Prozent auf 1,0821 Dollar.
+Der Dollar kletterte auf ein 21-Monatshoch. Der Euro kostet zuletzt 1,0756 Dollar. Die Aussicht auf weitere Zinserhöhungen durch die US-Notenbank stützte die US-Währung.
+
++++++ ROHSTOFFE +++++
+
+METALLE
+
+         zuletzt  +/- %  +/- abs.  Schluss Vortag 
+Gold    3.651,19   -0,8    -30,20        3.681,39 
+Silber     42,67   -1,0     -0,43           43,10 
+Platin  1.286,79   -1,4    -17,71        1.304,50
+
+Für den Goldpreis ging es mit der Aussicht auf anhaltend hohe Zinsen kräftig nach unten, weil das Edelmetall dadurch als Anlage an Attraktiviät gegenüber Anleihen verliert. Dazu drückte der feste Dollar, der Gold für Käufer aus dem Nicht-Dollarraum verteuert. Der Preis für die Feinunze reduzierte sich um3,7 Prozent auf 3.692 Dollar. "Anhaltend höhere Zinsen und ein stärkerer Dollar könnten den Goldpreis um 10 bis 15 Prozent sinken lassen", so die Analysten von SP Angel.
 
 (MORE TO FOLLOW) Dow Jones Newswires
 
-December 04, 2026 01:40 ET (06:40 GMT)
+December 11, 2026 01:30 ET (06:30 GMT)
 
 ## Aktuelle Videos
 
@@ -378,84 +312,41 @@ Weitere Treffer anzeigen
 
 # Nachricht - Börse Stuttgart
 
-04.12.2026 / 07:40:25
+11.12.2026 / 07:30:55
 
 # MORNING BRIEFING - Deutschland/Europa -2-
 
 (Dow Jones Newswires)
 
-Bitcoin bleibt am Morgen unter Druck, wenn auch nicht mehr mit der Wucht des Vortages. Die Sorge vor unsicherer Verschlüsselung und drohenden Diebstälen bei Kryptobörsen belasten Kryptowährungen unvermindert.
-
-+++++ ROHSTOFFE +++++
-
-METALLE
-
-Metalle        zuletzt  +/- %   +/- abs.  Schluss Vortag 
-Gold          3.645,92   -2,3     -85,44        3.731,36 
-Silber           43,38   -5,5      -2,51           45,88 
-Platin        1.312,01   -3,8     -52,32        1.364,33
-
-Die Sorge über die Sicherheit bei Banken und dort geparkte Geldmittel wegen der NSA-Warnung trieb Anleger ins Gold - die Feinunze verteuert sich zum Settlement um 2,5 Prozent auf 3.744 Dollar und profitierte zudem vom Absturz bei Bitcoin.
-
 ÖL
 
-ROHÖL          zuletzt  +/- %   +/- abs.  Schluss Vortag 
-WTI/Nymex        83,89   -0,6      -0,47           84,36 
-Brent/ICE        92,08   -0,9      -0,86           92,94
+            zuletzt  +/- %  +/- abs.  Schluss Vortag 
+WTI/Nymex     79,16   -3,4     -2,75           81,91 
+Brent/ICE     87,26   -3,2     -2,92           90,18
 
-Die Ölpreise gaben nach, Erdöl der Sorte Brent war 2,5 Prozent (92,94 USD) unter Vortagespreis pro Fass zu haben. Ausschlaggebend waren vor allem gestiegene Lagerbestände und die Aussicht auf ein Überangebot - trotz anhaltender Spannungen am Persischen Golf.
+Die Ölpreise bewegten sich kaum. Das Barrel der Sorte Brent kostete mit 89,65 Dollar minimal weniger als am Vortag. Der Preis verharre in einer engen Handelsspanne, hieß es. Anzeichen für ein wachsendes Angebot im nächsten Jahr stünden derzeit Sorgen um Angebotsausfällen aus dem Nahen Osten gegenüber.
 
-+++++ MELDUNGEN SEIT VORTAG 17.30 UHR +++++
-
-UKRAINE-KRIEG
-
-US-Außenminister Marco Rubio hat hochrangige Nato-Vertreter darüber informiert, dass Russland es mit den Verhandlungen über ein Friedensabkommen für die Ukraine nicht ernst meint. Das verlautete aus Kreisen von Vertretern, die über das Gespräch unterrichtet wurden.
-
-GELDPOLITIK USA - JAPAN
-
-Die Finanzminister der USA und Japans haben bei einem virtuellen Treffen über die Aussichten des Yen beraten. Dies gilt als mögliches Anzeichen der Unterstützung für die geschwächte japanische Währung. US-Finanzminister Scott Bessent habe sein Vertrauen in die US-japanische Allianz bekräftigt und betont, wie wichtig es sei, gemeinsame wirtschafts- und sicherheitspolitische Interessen in der Region voranzutreiben, heißt es in einem Bericht des US-Finanzministeriums über das Gespräch. Vor dem Hintergrund der Bedeutung solider wirtschaftlicher Fundamentaldaten hätten Minister Bessent und Ministerin Satsuki Katayama zudem die Aussichten für den japanischen Yen sowie die Entwicklungen an den Devisenmärkten erörtert, heißt es in dem Dokument weiter.
-
-GELDPOLITIK INDIEN
-
-Indiens Zentralbank hat die Zinsen überraschend deutlich angehoben. Sie unterstreicht damit ihre Entschlossenheit, die Inflation unter Kontrolle zu halten. Der geldpolitische Ausschuss der Reserve Bank of India stimmte dafür, den Reposatz um 50 Basispunkte auf 6,0 Prozent zu erhöhen. Dies ist der erste Zinsschritt dieser Größenordnung seit dem Jahr 2022.
-
-INDEXÄNDERUNG DAX-FAMILIE
-
-Stoxx hat folgende Änderungen in den Indizes der DAX-Familie mitgeteilt. Die Aktie des Recycling-Spezialisten Befesa steigt aus dem SDAX in den MDAX auf. Platz machen muss dafür das Papier des Halbleiterausrüsters Suss Microtec, das in den SDAX absteigt. Neu in den SDAX kommen daneben Gerresheimer und Adesso. Sie übernehmen die Plätze der Aktien von Energiekontor und Medios. Die Änderungen werden zum Handelsstart am 21. Dezember wirksam.
++++++ MELDUNGEN SEIT DONNERSTAG 17.30 UHR +++++
 
 DHL
 
-Die Gewerkschaft Verdi hat ihre Forderung für die Beschäftigten der Deutschen Post auf den Tisch gelegt. Demnach fordert Verdi für die knapp 170.000 Tarifbeschäftigten und Auszubildenden sowie Studierenden bei der Deutschen Post AG eine Erhöhung der Entgelte um 6 Prozent, mindestens jedoch um 220 Euro monatlich, bei einer Laufzeit des Tarifvertrags von zwölf Monaten.
+untersucht einen Cyberangriff, der bereits in den vergangenen Wochen stattfand. Weder der operative Betrieb noch Dienstleistungen sollen von dem Vorfall beeinträchtigt gewesen sein. Von dem Angriff betroffene Daten seien von "geringer Kritikalität" gewesen und für fast alle Beschäftigten des Unternehmens allgemein zugänglich.
 
-EVONIK
+FRAPORT
 
-Der Chemiekonzern zieht sich vollständig aus der Wohnungswirtschaft zurück. Wie das Handelsblatt aus Konzernkreisen erfuhr, verkauft das Essener Unternehmen seine verbliebenen 15 Prozent am Wohnungskonzern Vivawest für 460 Millionen Euro. Zehn Prozent der Anteile übernimmt Vivawest selbst, weitere 5 Prozent kauft die Chemiegewerkschaft IG BCE. Evonik wollte sich auf Anfrage zu dem Vorgang nicht äußern. (Handelsblatt)
+Das Passagieraufkommen ist im November um 5,4 Prozent auf rund 4,56 Millionen gesunken. Kumuliert ergab sich für die elf Monate bis Ende November ein Wert von 58,1 Millionen, ein Rückgang um 0,6 Prozent zum Vorjahreszeitraum. Das Frachtaufkommen in Frankfurt sank um 4,0 Prozent, in den elf Monaten stieg es um 1,1 Prozent. Das gesamte Passagieraufkommen der von Fraport aktiv gemanagten Flughäfen sank im November um 3,5 Prozent.
 
-MUTARES
+BERTRANDT
 
-hat Anteile ihrer norwegischen Beteiligung Nord Gas Solutions ASA (NGS) erfolgreich bei Investoren untergebracht. Wie die Beteiligungsgesellschaft mitteilte, hat sie über eine Tochtergesellschaft 25 Millionen bestehende NGS-Aktien zum Preis von 21,50 norwegischen Kronen bei institutionellen Investoren platziert. Das Transaktionsvolumen beträgt 537,5 Millionen Kronen bzw rund 50 Millionen Euro. NGS soll am oder um den 9. Dezember an der Euronext Growth Oslo notiert werden.
+hat einen Konsortialkreditvertrag im Volumen von 200 Millionen Euro mit einer Laufzeit abgeschlossen. Er ersetzt die bisherigen bilateralen Kreditlinien mit einem Volumen von insgesamt 240 Millionen Euro und einer Laufzeit bis Ende September 2027. Daneben legte das Unternehmen eine ABS-Finanzierung im Volumen von bis zu 50 Millionen Euro.
 
-SAP
+ALSTOM
 
-Stillschweigen verordnen, Systeme absichern, Ursachenforschung betreiben - bei SAP herrscht Alarmstimmung. Der Grund für die Aufgeregtheit bei Europas größtem Softwarehersteller: Es hat "verdächtige Aktivitäten" in SAP-Systemen gegeben, wie der Konzern in der vergangenen Woche bestätigte. Betroffen war nach Handelsblatt-Informationen die Entwicklungsumgebung, in der die Programmierer arbeiten. Nun versucht der DAX-Konzern in "Project Granite", das Ausmaß des Sicherheitsvorfalls zu ermitteln und Gegenmaßnahmen zu ergreifen.
+hat einen Auftrag im Wert von fast 1,2 Milliarden Euro zur Modernisierung des automatisierten U-Bahn-Systems am Flughafen Paris-Charles de Gaulle erhalten.
 
-Chef Christian Klein will angesichts des rasanten Fortschritts der Künstlichen Intelligenz seinen Beschäftigten keine Garantie für den Erhalt ihrer heutigen Tätigkeiten geben. "Ich kann den Mitarbeiterinnen und Mitarbeitern nicht versprechen, dass in zwölf Monaten alle Jobs noch genauso existieren wie heute", sagt Klein der Wochenzeitung Die Zeit. Berichte über einen möglichen Abbau von mindestens 10.000 Stellen bei SAP wollte er weder bestätigen noch dementieren.
+NVIDIA
 
-VOLKSWAGEN
-
-Kurz vor Weihnachten geht es bei Audi noch mal um alles: In der kommenden Woche soll die finale Entscheidung über ein neues Audi-Werk in den USA fallen. Das bestätigten mehrere Personen aus dem Konzern der SZ. Es läuft also einmal mehr auf einen Showdown zwischen Managern, Betriebsräten und Eigentümern zu. Am Ende könnte eine milliardenschwere Investition im Bundesstaat Georgia stehen - oder eine neue Eskalation. Wie die Sache ausgeht, ist offen.
-
-ERSTE GROUP
-
-hat ihre Beteiligung an der Erste Bank Polska nach Abschluss des freiwilligen Übernahmeangebots auf rund 52,5 Prozent von zuvor 49 Prozent aufgestockt. Insgesamt waren der Erste Group Bank vom 3. November bis zum 2. Dezember rund 3,624 Millionen Aktien der Erste Bank Polska angedient worden.
-
-SWISS RE
-
-peilt für das kommende Jahr einen niedrigeren Reingewinn an, da der Konzern mit Preisdruck und zunehmendem Wettbewerb konfrontiert ist. Gleichzeitig hat das Unternehmen jedoch einen Aktienrückkauf von bis zu 1 Milliarde US-Dollar auf den Weg gebracht. Der Rückversicherer teilte mit, dass er neue Ziele für 2027 einführe. Diese sehen einen Gewinn je Aktie von 15 Dollar vor, was einem Reingewinn von mehr als 4,2 Milliarden Dollar entspricht. Im Jahr 2026 strebt das Unternehmen einen Reingewinn von 4,5 Milliarden Dollar an.
-
-OPENAI
-
-Laut Wall Street Journal hat der ChatGPT-Entwickler seit Ende des dritten Quartals kaum noch Umsatzwachstum erzielt. Gründe seien unter anderem die enttäuschende Einführung des jüngsten Modells sowie geringere Ausgaben von Privat- und Unternehmenskunden.
+plant laut CEO Jensen Huang eine Änderung seiner Strategie beim Verkauf von Chips an "regionale Cloud-Anbieter", um eine Umleitung von Chips zu unterbinden. Anstatt dass Cloud-Anbieter Chips von Serverherstellern erwerben, werde Nvidia Eigentümer der zugrunde liegenden IT-Infrastruktur sein, "um eine Umleitung zu stoppen und unsere nationale Sicherheit besser zu schützen."
 
 \===
 
@@ -463,11 +354,11 @@ HINWEIS: Dieses Briefing kann Meldungselemente enthalten, die mit Künstlicher I
 
 Kontakt zum Autor: maerkte.de@dowjones.com
 
-DJG/flf
+DJG/ros/gos
 
 (END) Dow Jones Newswires
 
-December 04, 2026 01:40 ET (06:40 GMT)
+December 11, 2026 01:30 ET (06:30 GMT)
 
 ## Aktuelle Videos
 
@@ -511,11 +402,12 @@ December 04, 2026 01:40 ET (06:40 GMT)
     
     ](/de-de/nachrichten/uebersicht/videos/2026/11/23/ki-beben-an-der-boerse-nvidia-plus30-anthropic-ipo-boerse-stuttgart/)
 
-Weitere Treffer anzeigen
+Weitere Treffer anzeigen#
+
 
 # Nachricht - Börse Stuttgart
 
-04.12.2026 / 07:53:16
+11.12.2026 / 07:45:00
 
 # MORNING BRIEFING - USA/Asien
 
@@ -525,129 +417,121 @@ Weitere Treffer anzeigen
 
 +++++ TAGESTHEMA +++++
 
-OpenAI bleibt hinter den selbst gesteckten Zielen für den Umsatz im vierten Quartal zurück. Der Entwickler von ChatGPT tat sich seit dem Ende des dritten Quartals schwer, seine Erlöse zu steigern. Dies liege zu einem großen Teil am verhaltenen Start seines neuesten Modells GPT-6.2, wie mit der Angelegenheit vertraute Personen berichten. Das Unternehmen schloss den Monat November mit einem annualisierten Umsatz von 50 Milliarden Dollar ab. Dies entspreche in etwa dem Stand von vor zwei Monaten, so die Informanten. Die Zahl für November liege fast 20 Prozent unter den internen Erwartungen für das Quartal. OpenAI verwendet eine annualisierte Kennzahl, die Erlöse aus aktiven Abonnements mit einer Jahreshochrechnung der jüngsten Produktnutzung kombiniert. So soll ermittelt werden, wie schnell das Geschäft wächst. Sowohl OpenAI als auch andere KI-Labore und junge Start-ups verweisen häufig auf ein rasantes Wachstum des annualisierten Umsatzes, um hohe Ausgaben und Bewertungen zu rechtfertigen.
+Laut Nvidia-Chef Jensen Huang plant sein Unternehmen eine Änderung seiner Strategie beim Verkauf von Chips an "regionale Cloud-Anbieter", um eine Umleitung von Chips zu unterbinden. Anstatt dass Cloud-Anbieter Chips von Serverherstellern erwerben, werde Nvidia Eigentümer der zugrunde liegenden IT-Infrastruktur sein, "um eine Umleitung zu stoppen und unsere nationale Sicherheit besser zu schützen." Nvidia verfolge das neue Rahmenkonzept "in Abstimmung mit der US-Regierung". Cloud-Anbieter müssten gegenüber Nvidia zudem ihre Endkunden offenlegen und gegebenenfalls Lizenzen des US-Handelsministeriums einholen, wie Nvidia mitteilte. Nvidia werde "regelmäßige physische Kontrollen" vornehmen und Technologien einführen, die bei der Nachverfolgung von Chip-Standorten helfen.
+
++++++ AUSBLICK UNTERNEHMEN ++++++
+
+Keine wichtigen Termine angekündigt.
 
 +++++ AUSBLICK KONJUNKTUR +++++
 
-\- US 
-    14:30 Arbeitsmarktdaten November 
-          Beschäftigung ex Agrar 
-          PROGNOSE: +86.000 gg Vm 
-          zuvor:   +165.000 gg Vm 
-          Arbeitslosenquote 
-          PROGNOSE: 4,1% 
-          zuvor:    4,1% 
-          durchschnittliche Stundenlöhne 
-          PROGNOSE: +0,3% gg Vm/+3,0% gg Vj 
-          zuvor:    +0,4% gg Vm/+3,1% gg Vj 
- 
-    16:00 Index Verbraucherstimmung Uni Michigan (1. Umfrage) Dezember 
-          PROGNOSE: 52,5 
-          zuvor:    51,5
+Keine wichtigen Termine angekündigt.
 
 +++++ ÜBERSICHT INDIZES +++++
 
                               zuletzt  +/- % 
-E-Mini-Future S&P-500        7.334,75   -1,1 
-E-Mini-Future Nasdaq-100    27.052,50   -2,2 
-S&P/ASX 200 (Sydney)         9.161,90   +0,4 
-Topix-500 (Tokio)            3.916,37   -1,7 
-Kospi (Seoul)                5.241,55   -5,0 
-Shanghai-Composite           3.622,47   -1,1 
-Hang-Seng-Index (Hongkong)  22.288,62   -1,1
+E-Mini-Future S&P-500        7.023,25   -0,4 
+E-Mini-Future Nasdaq-100    25.808,00   -0,8 
+S&P/ASX 200 (Sydney)         8.874,80   -2,4 
+Topix-500 (Tokio)            3.779,24   -3,0 
+Kospi (Seoul)                5.064,32   -5,4 
+Shanghai-Composite           3.630,02   -0,6 
+Hang-Seng-Index (Hongkong)  22.243,47   -0,8
 
 +++++ FINANZMÄRKTE +++++
 
 OSTASIEN (VERLAUF)
 
-Schwach - Nach anfänglichen Gewinnen haben die Indizes im Verlauf deutlich nach unten abgedreht. Auslöser ist ein Bericht des Wall Street Journal. Demnach hat der ChatGPT-Entwickler OpenAI seit Ende des dritten Quartals kaum noch Umsatzwachstum erzielt. Gründe seien unter anderem die enttäuschende Einführung des jüngsten Modells sowie geringere Ausgaben von Privat- und Unternehmenskunden. Das schürt erneut Zweifel an der Rentabilität der hohen Investitionen in Künstliche Intelligenz (KI) und belastet insbesondere Aktien mit KI-Fantasie. Zusätzlich sorgen laut Händlern die Aussagen von Nvidia-Chef Jensen Huang vor dem US-Senat zu möglichen Chipumleitungen nach China und Schmuggelvorwürfen für Unsicherheit. Den nächsten Impuls für die Börsen über den KI-Sektor könnten die US-Arbeitsmarktdaten für November bringen, die im späteren Tagesverlauf veröffentlicht werden. Am stärksten schlägt sich die eingetrübte KI-Stimmung in Seoul nieder. Dort sackt der volatile und technologielastige Kospi kräftig ab und gibt die Gewinne vom Vortag wieder ab. Unter den Einzelwerten bekommen Softbank Group die OpenAI-Meldung besonders deutlich zu spüren. Der Technologieinvestor hat fast 65 Milliarden Dollar in OpenAI gesteckt. Nach der jüngsten Kurserholung verliert die Aktie 6,1 Prozent. Für positive Schlagzeilen sorgt weiter der chinesische KI-Entwickler MiniMax. Die Aktie war bereits am Donnerstag in Hongkong um gut 19 Prozent gestiegen, nachdem Anleger positiv auf erste Testergebnisse des neuen Modells M4 reagiert hatten. Dieses soll unter den frei verfügbaren Modellen in 27 von 30 Vergleichstests die höchste Punktzahl erzielt haben. Am Berichtstag legt die Aktie um 11,3 Prozent zu.
+Sehr schwach - Die Börsen folgen der Verkaufswelle an der Wall Street, die vor allem Aktien mit KI-Fantasie erfasste. Auslöser waren nochmals wachsende Zweifel an der Finanzierung der oft massiven Investitionen in die Infrastruktur für Künstliche Intelligenz. Auslöser hierfür wiederum war die Erwartung weiter steigender US-Zinsen, nachdem die US-Notenbank mit ihrer jüngsten Zinserhöhung weitere Anhebungen für 2027 signalisiert hatte. Das wurde noch untermauert durch die auch im November mit 3,7 Prozent viel zu hohe Inflation. Die Finanzierungssorgen verschärften sich, nachdem zwei Rechenzentrumsprojekte wegen Schwierigkeiten bei der Projektfinanzierung vorerst gestoppt worden waren. Zudem warnte Nvidia in einer Mitteilung an die Aufsichtsbehörden, dass Finanzierungsprobleme seiner Kunden das Umsatzwachstum belasten könnten. Auch Fitch Ratings verwies auf zunehmende Risiken durch die rasche Ausweitung kreditfinanzierter KI-Infrastruktur und komplexe außerbilanzielle Finanzierungsstrukturen. Besonders stark fallen die Verluste an den technologielastigen Börsen in Taiwan und Südkorea aus. In Shanghai und in Hongkong kommt etwas Unterstützung von den Beschlüssen der jährlichen Zentralen Wirtschaftskonferenz der Kommunistischen Partei Chinas. Demnach will Peking 2027 mit einer moderat lockeren Geldpolitik, einer aktiveren Finanzpolitik und Maßnahmen zur Stabilisierung des Immobilienmarktes die wirtschaftliche Entwicklung unterstützen.
 
 WALL STREET
 
-INDEX               Schluss  +/- % 
-Dow-Jones         51.156,87   -0,2 
-S&P-500            7.405,98   +0,1 
-Nasdaq Composite  24.773,02   +0,3 
+               zuletzt  +/- %  +/- abs.  Schluss Vortag 
+DJIA         49.148,59   -3,1  -1586,58       50.735,17 
+S&P-500       7.046,57   -2,9   -211,50        7.258,07 
+NASDAQ Comp  23.334,34   -3,0   -729,04       24.063,38 
+NASDAQ 100   25.980,12   -3,2   -872,32       26.852,44 
  
-                     Donnerstag Mittoch 
-Umsatz NYSE (Aktien) 1,32 Mrd   1,19 Mrd 
-Gewinner             1.183      1.589 
-Verlierer            1.541      1.127 
-unverändert             70         70
+                     Donnerstag  Mittwoch 
+Umsatz NYSE (Aktien) 1,26 Mrd    1,27 Mrd 
+Gewinner               407       1.645 
+Verlierer            2.325       1.069 
+Unverändert             50          72
 
-Gut behauptet - Erneute positive Konjunkturdaten sorgten nach anfänglichen Verlusten im Verlauf für anziehende Kurse. Insbesondere fiel der ISM-Einkaufsmanagerindex für den US-Dienstleistungssektor im November besser als erwartet aus. Anfänglich noch belastende Warnungen zur Cybersicherheit und die Verunsicherung rund um die Befragung von Nvidia-CEO Jensen Huang traten in den Hintergrund. Der US-Auslandsgeheimdienst NSA hatte gewarnt, dass Regierungsbehörden und Unternehmen unverzüglich auf stärkere Verschlüsselungsstandards umsteigen sollten, weil sonst sensible Daten gestohlen und entschlüsselt werden könnten. Unternehmen wie Anthropic, Google und OpenAI schlossen sich der Warnung an. Die Nachricht lastete unter anderem auf Bankaktien, deren Sektorindex im S&P-500 um 1,1 Prozent nachgab. Die Cybersicherheitaktien Palo Alto Networks und Fortinet schossen um 14,2 bzw. 11,3 Prozent nach oben. Mit dem Einbruch bei Kryptowährungen bedingt durch die NSA-Warnung gerieten Aktien von der Kryptohandelsplattformen unter Druck. Strategy sackten um 15,5 und Coinbase um 9,9 Prozent ab. Salesforce verloren nach guten Quartalszahlen und einem nicht überzeugenden Ausblick auf das vierte Quartal 4,9 Prozent. Nvidia gaben um 0,8 Prozent nach. Nvidia-Chef Huang hatte bei seiner Anhörung vor dem Bankenusschuss eingeräumt, dass Chips seines Unternehmens nach China geschmuggelt worden seien.
+Sehr schwach - Eine hartnäckig hohe Inflation und das Signal weiterer US-Zinserhöhungen im kommenden Jahr sorgten für Verkaufslaune auf breiter Front. Die November-Inflation fiel mit 3,7 Prozent zwar genau wie erwartet aus, damit aber auch erneut weit über dem Ziel der US-Notenbank. Damit zeichneten sich anhaltend hohe Kosten unter anderem für Investitionen in Künstlische Intelligenz ab, hieß es, und das zu einer Zeit, in der ohnehin schon Bedenken über die Rentabilität von KI-Investitionen belasteten. Stark auf die Stimmung drückten Berichte, wonach Nscale, ein von Nvidia unterstützter Betreiber von KI-Rechenzentren, die Arbeiten an einem Großprojekt in West Virginia vorübergehend gestoppt habe, weil sich die Beschaffung von Finanzmitteln verzögere. Die Kurse von KI-Rechenzentrumsbetreibern wie Nebius und CoreWeave verloren darauf 9,9 bzw. 6,4 Prozent. Im Dow verloren Caterpillar 7,8 Prozent. Das Unternehmen gilt als Profiteur des Baus von Rechenzentren. Nvidia verbilligten sich um 5,5 Prozent. Die KI-Ikone plant laut CEO Jensen Huang eine Änderung seiner Strategie beim Verkauf von Chips an "regionale Cloud-Anbieter", um eine Umleitung von Chips zu unterbinden. Intel verloren 7,4 und AMD 6,9 Prozent. Ein positives Signal für die KI-Branche kam vom Nvidia-Konkurrenten Broadcom, stützte aber nur die Broadcom-Aktie, die um 2,0 Prozent stieg. Das Unternehmen übertraf mit seinen Viertquartalszahlen und auch dem Ausblick die Erwartungen. Adobe fielen um 2,0 Prozent, nachdem das Softwareunternehmen mit seinem Umsatzausblick enttäuscht hatte.
 
 USA - ANLEIHEN
 
-             Rendite  +/- 
-2 Jahre         4,87   0,0 
-10 Jahre        5,08   0,0
+           Rendite    +/-  Tageshoch  Tagestief 
+2 Jahre       4,77  -0,01       4,85       4,76 
+5 Jahre       4,77  -0,01       4,85       4,75 
+10 Jahre      4,92  -0,02       4,99       4,91
 
-Am Anleihemarkt tat sich unter dem Strich wenig. Nach guten Konjunkturdaten ging es für die Renditen zunächst etwas nach oben, weil sie eher Argumente für Zinserhöhungen lieferten. Händler sprachen zudem von Umschichtungen aus dem vermeintlich sicheren Rentenhafen an den Aktienmarkt. Später am Tag sanken die Renditen dann wieder.
+Die Renditen gaben nach zwischenzeitlichen Gewinnen leicht nach. Angesichts der schlechten Stimmung für Aktien dürfte Liquidität aus Aktien in vermeintlich sicherere Anleihen geflossen sein, hieß es.
 
 +++++ DEVISENMARKT +++++
 
-                zuletzt  +/- %      00:00       Do, 10:08  % YTD 
-EUR/USD          1,0806   -0,1     1,0817          1,0813   -8,0 
-EUR/JPY          173,78   -0,1     173,98          173,82   -5,6 
-EUR/GBP          0,8346   +0,1     0,8337          0,8346   -4,2 
-USD/JPY          160,80   -0,0     160,87          160,74   +2,7 
-USD/KRW        1.321,26   +0,3   1.317,60        1.322,59   -8,3 
-USD/CNY          6,6669   +0,1     6,6600          6,6589   -4,7 
-USD/CNH          6,6676   +0,1     6,6595          6,6609   -4,4 
-USD/HKD          7,8346   +0,0     7,8337          7,8347   +0,7 
-AUD/USD          0,6587   -0,5     0,6623          0,6621   -1,3 
-NZD/USD          0,5385   -0,2     0,5393          0,5394   -6,5 
-BTC/USD       51.608,01   -3,9  53.700,17       55.845,32  -41,2
+                zuletzt  +/- %          00:00        Do,08:15  % YTD 
+EUR/USD          1,0775   +0,1         1,0761          1,0874   -8,3 
+EUR/JPY          174,05   +0,1         173,91          175,06   -5,4 
+EUR/GBP          0,8344   +0,1         0,8338          0,8343   -4,3 
+USD/JPY          161,51   -0,1         161,61          160,96   +3,1 
+USD/KRW        1.327,86   -0,1       1.328,65        1.320,06   -7,8 
+USD/CNY          6,6800   +0,0         6,6781          6,6705   -4,5 
+USD/CNH          6,6826    0,0         6,6824          6,6717   -4,2 
+USD/HKD          7,8318   -0,0         7,8340          7,8303   +0,6 
+AUD/USD          0,6494   -0,1         0,6503          0,6586   -2,7 
+NZD/USD          0,5358   +0,1         0,5355          0,5416   -6,9 
+BTC/USD       46.752,91   -1,3      47.345,96       48.627,42  -46,7
 
-Der Dollar zog weiter an mit der Aussicht auf weiter steigende US-Leitzinsen. Der Euro kostete zuletzt 1,0817 Dollar und lotete neue Mehrmonatstiefs aus. Der Bitcoin stürzte mit Warnungen von US-Behörden vor nicht ausreichenden Verschlüsselungssystemen um 12 Prozent ab auf knapp unter 54.000 Dollar.
+Der Dollar kletterte auf ein 21-Monatshoch. Der Euro kostet zuletzt 1,0756 Dollar. Die Aussicht auf weitere Zinserhöhungen durch die US-Notenbank stützte die US-Währung.
 
 +++++ ROHSTOFFE +++++
 
 METALLE
 
-            zuletzt  +/- %   +/- abs.  Schluss Vortag 
-Gold       3.646,19   -2,3     -85,17        3.731,36 
-Silber        43,42   -5,4      -2,47           45,88 
-Platin     1.312,69   -3,8     -51,64        1.364,33
+          zuletzt  +/- %       +/- abs.  Schluss Vortag 
+Gold     3.656,89   -0,7         -24,50        3.681,39 
+Silber      42,77   -0,8          -0,33           43,10 
+Platin   1.289,07   -1,2         -15,43        1.304,50
 
-Die Sorge über die Sicherheit von bei Banken geparkten Vermögen, ausgelöst von Warnungen vor nicht ausreichenden Verschlüsselungstechniken, habe Anleger ins Gold getrieben, hieß es im Handel. Die Feinunze verteuerte sich um 2,5 Prozent auf 3.732 Dollar im späten US-Geschäft.
+Für den Goldpreis ging es mit der Aussicht auf anhaltend hohe Zinsen kräftig nach unten, weil das Edelmetall dadurch als Anlage an Attraktiviät gegenüber Anleihen verliert. Dazu drückte der feste Dollar, der Gold für Käufer aus dem Nicht-Dollarraum verteuert. Der Preis für die Feinunze reduzierte sich um3,7 Prozent auf 3.692 Dollar. "Anhaltend höhere Zinsen und ein stärkerer Dollar könnten den Goldpreis um 10 bis 15 Prozent sinken lassen", so die Analysten von SP Angel.
 
 ÖL
 
-            zuletzt  +/- %   +/- abs.  Schluss Vortag 
-WTI/Nymex     83,98   -0,5      -0,38           84,36 
-Brent/ICE     92,56   -0,4      -0,38           92,94
+            zuletzt  +/- %       +/- abs.  Schluss Vortag 
+WTI/Nymex     79,28   -3,2          -2,63           81,91 
+Brent/ICE     87,39   -3,1          -2,79           90,18
 
-Die Ölpreise gaben nach, Erdöl der Sorte Brent um 3,1 Prozent auf 92,88 Dollar im späten US-Geschäft. Auf den Preis hätten vor allem gestiegene Lagerbestände und die Aussicht auf ein Überangebot gedrückt, hieß es - trotz anhaltender Spannungen am Persischen Golf.
+Die Ölpreise bewegten sich kaum. Das Barrel der Sorte Brent kostete mit 89,65 Dollar minimal weniger als am Vortag. Der Preis verharre in einer engen Handelsspanne, hieß es. Anzeichen für ein wachsendes Angebot im nächsten Jahr stünden derzeit Sorgen um Angebotsausfällen aus dem Nahen Osten gegenüber.
 
 +++++ MELDUNGEN SEIT DONNERSTAG 20.00 UHR +++++
 
-INDIEN - Geldpolitik
+AUSTRALIEN - Politik
 
-Indiens Zentralbank hat die Zinsen überraschend deutlich angehoben. Sie unterstreicht damit ihre Entschlossenheit, die Inflation unter Kontrolle zu halten und erhöhte den Reposatz um 50 Basispunkte auf 6,0 Prozent zu erhöhen. Es ist der erste Zinsschritt dieser Größenordnung seit 2022.
+Australiens Premierminister will sich mit führenden US-Technologiechefs treffen, weil seine Regierung Unternehmen bei der Stärkung ihrer Abwehr gegen eine Serie von Cyberangriffen unterstützen will. Diverse Attacken hatten Websites lahmgelegt, Dienste beeinträchtigt und eine Fülle persönlicher Daten entwendet.
 
-PHILIPPINEN
+NEUSEELAND
 
-Die Inflation auf den Philippinen hat sich im November leicht abgeschwächt. Der Gesamtindex der Verbraucherpreise stieg im November im Jahresvergleich um 7,4 Prozent, nach 7,8 Prozent im Oktober. Der Median einer Umfrage des Wall Street Journal lag bei 7,5 Prozent. Die Kernverbraucherpreise stiegen im November um 5,4 Prozent, wie bereits im Oktober.
+Die Zentralbank hat ihre Website wegen eines potenziellen Cyberangriffs vorübergehend vom Netz genommen.
 
-THAILAND - Inflation
+COSTCO WHOLESALE
 
-Die Verbraucherpreisinflation hat sich im November abgeschwächt, liegt jedoch den zweiten Monat in Folge über dem Zielkorridor der Zentralbank. Der Preisindex stieg gegenüber dem Vorjahr um 3,13 Prozent, nach 3,90 Prozent im Oktober. Ökonomen hatten mit einer Teuerungsrate von 3,6 Prozent gerechnet.
+hat im ersten Geschäftsquartal den Gewinn auf 2,51 (Vorjahr: 2,00) Milliarden Dollar bzw. 5,66 (Vorjahr: 4,50; Analystenprognose: 4,95) Dollar je Aktie gesteigert. Der Umsatz legte auf 75,77 (Vorjahr: 67,31; Analystenprognose: 74,90) Milliarden Dollar zu, wozu neben höheren Mitgliedsgebühren ein flächenbereinigtes Umsatzplus von 11 Prozent (bereinigt um Benzinpreise und Wechselkurse: +7,7 Prozent) beitrug.
 
-AIRTRUNK
+JOHNSON & JOHNSON
 
-plant Investitionen von rund 20 Milliarden US-Dollar in neue Rechenzentrumsprojekte in Japan. Damit will das australische Unternehmen der wachsenden Nachfrage nach Cloud- und KI-Infrastruktur im Land begegnen.
+Die Tochter Janssen Biotech hat von der FDA die Zulassung für mehrere Therapien gegen Blutkrebs erhalten.
 
-DOCUSIGN
+RH
 
-hat im dritten Quartal einen Gewinn von 110,6 (Vorjahr: 83,7) Millionen Dollar erzielt bei einem Umsatz von 896,9 (Vorjahr: 818,4; Analysten: 889,0) Millionen Dollar. Getrieben durch eine starke Nachfrage nach der KI-Plattform Intelligent Agreement Management (IAM) hob das Unternehmen seine Jahresumsatzprognose zum dritten Mal an.
+ist im dritten Quartal mit einem Fehlbetrag von 7,8 Millionen Dollar in die Verlustzone gerutscht (Vorjahr: Gewinn von 36,3 Millionen Dollar) Bereinigt fiel ein Verlust von 16 Cent je Aktie an, während Analysten einen Gewinn von 65 Cent erwartet hatten; der Umsatz stieg um 2,9 Prozent auf 909,1 (Analysten: 932,5) Millionen Dollar. Wegen einer durch steigende Hypothekenzinsen ausgelösten Nachfrageschwäche senkte das Möbelunternehmen die Umsatzwachstumsprognose für das Gesamtjahr.
 
-SENTINELONE
+STITCH FIX
 
 (MORE TO FOLLOW) Dow Jones Newswires
 
-December 04, 2026 01:53 ET (06:53 GMT)
+December 11, 2026 01:45 ET (06:45 GMT)
 
 ## Weitere relevante Nachrichten
 
@@ -695,27 +579,16 @@ December 04, 2026 01:53 ET (06:53 GMT)
 
 Weitere Treffer anzeigen
 
+
 # Nachricht - Börse Stuttgart
 
-04.12.2026 / 07:53:16
+11.12.2026 / 07:45:00
 
 # MORNING BRIEFING - USA/Asien -2-
 
 (Dow Jones Newswires)
 
-hat im dritten Quartal den Nettoverlust auf 40,8 (Vorjahr: 60,3) Millionen Dollar verringert und bereinigt 11 (Analysten: 9) Cent je Aktie verdient; der Umsatz stieg um 22 Prozent auf 314,7 (Analysten: 310,2) Millionen Dollar. Das Unternehmen hob die Jahresprognose auf einen bereinigten Gewinn je Aktie von 34 (zuvor: 30 bis 32; Analysten: 32) Cent und Erlöse von 1,209 Milliarden Dollar an und kündigte einen Aktienrückkauf über 300 Millionen Dollar an.
-
-ULTA BEAUTY
-
-hat im dritten Quartal einen Gewinn von 251,7 (Vorjahr: 230,9) Millionen Dollar erzielt. Der Umsatz stieg um 7,8 Prozent auf 3,08 (Analysten: 3,00) Milliarden Dollar bei einem flächenbereinigten Zuwachs von 5,8 (Analysten: 3,5) Prozent. Ulta hob die Jahresprognose an und erwartet nun einen Gewinn je Aktie von 29,05 bis 29,25 (zuvor: 28,70 bis 29,00) Dollar sowie ein Umsatzwachstum von 7,9 bis 8,0 (zuvor: 6,7 bis 7,2) Prozent.
-
-ULTA BEAUTY
-
-ist eine mehrjährige Vereinbarung mit der National Football League eingegangen. Die Kooperation umfasst lizenzierte Produkte sowie weitere Marketingveranstaltungen im Umfeld des Super Bowl und anderer hochkarätiger Events. Mit der Vereinbarung avanciert Ulta zum offiziellen Kosmetik-Einzelhandelspartner der Liga.
-
-VEEVA SYSTEMS
-
-hat im dritten Quartal einen Gewinn von 304,5 (Vorjahr: 236,2) Millionen Dollar bzw. bereinigt 2,40 (Analysten: 2,34) Dollar je Aktie erzielt; der Umsatz kletterte um 18 Prozent auf 953,4 (Analysten: 935,3) Millionen Dollar. Die Gesamtjahresprognose hob das Unternehmen auf einen bereinigten Gewinn von rund 9,28 (zuvor: 9,21; Analysten: 9,24) Dollar je Aktie und Erlöse von 3,71 bis 3,72 Milliarden Dollar an.
+hat im ersten Quartal den Verlust auf 4,17 (Vorjahr: 6,36) Millionen Dollar verringert. Der Umsatz sank zwar um 3,7 Prozent auf 329,4 (Analysten: 325,8) Millionen Dollar, doch stieg der Nettoumsatz pro aktivem Kunden um 5,2 Prozent bei einem leichten Rückgang der aktiven Kunden auf 2,27 Millionen (-1,6 Prozent). Für das zweite Quartal stellt der Online-Styling-Dienst Umsätze von 340 bis 345 (Analysten: 331,7) Millionen Dollar in Aussicht und bekräftigte die Jahresumsatzprognose von 1,31 bis 1,36 (Analysten: 1,34) Milliarden Dollar.
 
 \===
 
@@ -723,11 +596,11 @@ HINWEIS: Dieses Briefing kann Meldungselemente enthalten, die mit Künstlicher I
 
 Kontakt zum Autor: maerkte.de@dowjones.com
 
-DJG/flf/gos
+DJG/ros/gos
 
 (END) Dow Jones Newswires
 
-December 04, 2026 01:53 ET (06:53 GMT)
+December 11, 2026 01:45 ET (06:45 GMT)
 
 ## Weitere relevante Nachrichten
 
@@ -775,182 +648,212 @@ December 04, 2026 01:53 ET (06:53 GMT)
 
 Weitere Treffer anzeigen
 
+
 # Nachricht - Börse Stuttgart
 
-04.12.2026 / 17:35:01
+11.12.2026 / 08:13:10
 
-# WOCHENVORSCHAU: Termine bis 18. Dezember 2026
+# Aktien Asien: Zins- und KI-Finanzierungssorgen ziehen die Kurse nach unten
 
-FRANKFURT (dpa-AFX) - Wirtschafts- und Finanztermine bis Freitag, den 18. Dezember
+SEOUL/TOKIO/HONGKONG/SHANGHAI (dpa-AFX) - Zinssorgen und damit verbundene KI-Finanzierungsängste haben die wichtigsten Börsen Asiens am Freitag teils schwer belastet. So untermauerten US-Inflationsdaten am Donnerstag die Einschätzung, dass wohl weitere Zinserhöhungen der Fed notwendig sind. Das würde die Kreditaufnahme etwa für Projektentwickler im kapitalintensiven KI-Infrastrukturbereich weiter verteuern - und das in einer Zeit, in der viele KI-Firmen einen enormen Kapitalbedarf für den Ausbau ihrer Geschäfte haben.
+
+Verstärkt wurden Sorgen um die Finanzierung von KI-Projekten durch den Baustopp für ein KI-Rechenzentrum des von Nvidia unterstützten "Neocloud"-Unternehmens Nscale im US-Bundesstaat West Virginia. Neoclouds vermieten Rechenkapazitäten. So ringt Nscale mit Kapitalengpässen, nachdem es bei der Vereinbarung einer entscheidenden Kreditabsicherung mit dem KI-Chipriesen Nvidia zu Verzögerungen gekommen und der geplante Börsengang verschoben worden war.
+
+Der Baustopp sowie die Zinssorgen hatten am Donnerstag schon den US-Aktienmarkt nach unten gerissen. Denn sollten weitere auf Kante finanzierte Neoclouds ebenfalls Projekte stoppen, könnte das Folgen für die breitere Wirtschaft haben. Am Bau von Rechenzentren hängen nicht nur Chipkonzerne, sondern auch viele Ingenieur- und Bauunternehmen, Elektro- und Klimatechnikanbieter und Energieversorger.
+
+Da die Nachfrage nach KI-Rechenleistung aber weiterhin wächst, könnten am Ende die großen, finanzstarken Cloudanbieter mit ihren zahlreichen, laufenden Rechenzentren profitieren. Zunächst einmal überwiegen aber die Sorgen mit Blick auf die Techbranche insgesamt, die bereits nach den US-Zwischenwahlen im November hochgekocht waren. So könnte sich mit einem stärkeren Einfluss der Demokraten das regulatorische Umfeld verändern.
+
+Der japanische Leitindex Nikkei 225 sackte in diesem Umfeld am Freitag letztlich um 3,8 Prozent ab auf 57.564,61 Punkte. Für den noch stärker KI-wertelastigen südkoreanischen Kospi-Index ging es um mehr als 5 Prozent abwärts, ebenso für den Taiex-Index in Taiwan, dem globalen Machtzentrum der Halbleiterindustrie und Chipfertigung.
+
+In China hielten sich die Verluste im Vergleich in Grenzen. Der CSI-300-Index mit den 300 wichtigsten Werten an den chinesischen Festlandbörsen und der Hang-Seng-Index in Hongkong fielen jeweils um weniger als ein Prozent.
+
+Der australische S&P ASX 200 rutschte indes um fast 2,5 Prozent ab./mis/stk
+
+## Weitere relevante Nachrichten
+
+## Aktuelle Videos
+
+-   [
+    
+    ![Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?](https://i.ytimg.com/vi/jHPV8WC8rfw/hqdefault.jpg)
+    
+    Videos**Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?**
+    
+    03/12/2026 20:54
+    
+    29:55 Über 80 % der Basiskonsum-Aktien wirken aktuell historisch günstig – doch Vorsicht vor vermeintlichen Schnäppchen! Im Jahresabschluss-Gespräch mit Richard „Richy“ Dittrich (Börse Stuttgart Group) erklärt Experte Alex Fischer (Reich mit Plan), warum Co...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/12/3/dividenden-check-sind-coca-cola-co-noch-sichere-haefen/)
+-   [
+    
+    ![KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart](https://i.ytimg.com/vi/QemVOYyNaJc/hqdefault.jpg)
+    
+    Videos**KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart**
+    
+    01/12/2026 11:00
+    
+    08:43 Tech-Aktien geraten ins Wanken – wird das Klumpenrisiko im MSCI World jetzt zum Problem für dein Depot? Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet ETF-Expertin Sophia Wurm (State Street) die jüngste Tech-Korrektur ein und erklärt,...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/12/1/ki-turbulenzen-reicht-der-msci-world-index-noch-boerse-stuttgart/)
+-   [
+    
+    ![KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart](https://i.ytimg.com/vi/LFAdHtqGzHA/hqdefault.jpg)
+    
+    Videos**KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart**
+    
+    23/11/2026 17:53
+    
+    11:42 NVIDIA schießt nach dem CEO-Comeback um 30 % hoch – und stiehlt dem größten Tech-IPO der Geschichte die Show. Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet Vontobel-Derivate-Experte David Hartmann die Turbulenzen rund um NVIDIA, den A...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/11/23/ki-beben-an-der-boerse-nvidia-plus30-anthropic-ipo-boerse-stuttgart/)
+
+Weitere Treffer anzeigen
+
+
+# Nachricht - Börse Stuttgart
+
+11.12.2026 / 08:14:48
+
+# Unternehmensinsolvenzen im September 13,4 Prozent über Vorjahr
+
+(Dow Jones Newswires)
+
+DOW JONES--Deutsche Amtsgerichte haben im September 2.200 beantragte Unternehmensinsolvenzen registriert. Wie das Statistische Bundesamt (Destatis) mitteilte, lag die Zahl damit 13,4 Prozent über dem Vorjahresmonat. Bei den Ergebnissen ist zu berücksichtigen, dass die Anträge erst nach der ersten Entscheidung des Insolvenzgerichts in die Statistik einfließen. Der tatsächliche Zeitpunkt des Insolvenzantrags liegt in vielen Fällen annähernd drei Monate davor. In den ersten drei Quartalen stieg die Zahl der beantragten Insolvenzen um 7,3 Prozent auf 19.452.
+
+Die Forderungen der Gläubiger der in den ersten neun Monaten 2026 gemeldeten Unternehmensinsolvenzen bezifferten die Amtsgerichte auf rund 29,8 Milliarden Euro. Im Vorjahreszeitraum hatten sie bei rund 40,1 Milliarden Euro gelegen. Damals hätten mehr wirtschaftlich bedeutende Unternehmen Insolvenz beantragt, so Destatis.
+
+Kontakt: redaktion.de@dowjones.com
+
+DJG/mgo/uxd
+
+(END) Dow Jones Newswires
+
+December 11, 2026 02:14 ET (07:14 GMT)
+
+## Aktuelle Videos
+
+-   [
+    
+    ![Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?](https://i.ytimg.com/vi/jHPV8WC8rfw/hqdefault.jpg)
+    
+    Videos**Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?**
+    
+    03/12/2026 20:54
+    
+    29:55 Über 80 % der Basiskonsum-Aktien wirken aktuell historisch günstig – doch Vorsicht vor vermeintlichen Schnäppchen! Im Jahresabschluss-Gespräch mit Richard „Richy“ Dittrich (Börse Stuttgart Group) erklärt Experte Alex Fischer (Reich mit Plan), warum Co...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/12/3/dividenden-check-sind-coca-cola-co-noch-sichere-haefen/)
+-   [
+    
+    ![KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart](https://i.ytimg.com/vi/QemVOYyNaJc/hqdefault.jpg)
+    
+    Videos**KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart**
+    
+    01/12/2026 11:00
+    
+    08:43 Tech-Aktien geraten ins Wanken – wird das Klumpenrisiko im MSCI World jetzt zum Problem für dein Depot? Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet ETF-Expertin Sophia Wurm (State Street) die jüngste Tech-Korrektur ein und erklärt,...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/12/1/ki-turbulenzen-reicht-der-msci-world-index-noch-boerse-stuttgart/)
+-   [
+    
+    ![KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart](https://i.ytimg.com/vi/LFAdHtqGzHA/hqdefault.jpg)
+    
+    Videos**KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart**
+    
+    23/11/2026 17:53
+    
+    11:42 NVIDIA schießt nach dem CEO-Comeback um 30 % hoch – und stiehlt dem größten Tech-IPO der Geschichte die Show. Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet Vontobel-Derivate-Experte David Hartmann die Turbulenzen rund um NVIDIA, den A...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/11/23/ki-beben-an-der-boerse-nvidia-plus30-anthropic-ipo-boerse-stuttgart/)
+
+Weitere Treffer anzeigen
+
+# Nachricht - Börse Stuttgart
+
+11.12.2026 / 08:14:48
+
+# Unternehmensinsolvenzen im September 13,4 Prozent über Vorjahr
+
+(Dow Jones Newswires)
+
+DOW JONES--Deutsche Amtsgerichte haben im September 2.200 beantragte Unternehmensinsolvenzen registriert. Wie das Statistische Bundesamt (Destatis) mitteilte, lag die Zahl damit 13,4 Prozent über dem Vorjahresmonat. Bei den Ergebnissen ist zu berücksichtigen, dass die Anträge erst nach der ersten Entscheidung des Insolvenzgerichts in die Statistik einfließen. Der tatsächliche Zeitpunkt des Insolvenzantrags liegt in vielen Fällen annähernd drei Monate davor. In den ersten drei Quartalen stieg die Zahl der beantragten Insolvenzen um 7,3 Prozent auf 19.452.
+
+Die Forderungen der Gläubiger der in den ersten neun Monaten 2026 gemeldeten Unternehmensinsolvenzen bezifferten die Amtsgerichte auf rund 29,8 Milliarden Euro. Im Vorjahreszeitraum hatten sie bei rund 40,1 Milliarden Euro gelegen. Damals hätten mehr wirtschaftlich bedeutende Unternehmen Insolvenz beantragt, so Destatis.
+
+Kontakt: redaktion.de@dowjones.com
+
+DJG/mgo/uxd
+
+(END) Dow Jones Newswires
+
+December 11, 2026 02:14 ET (07:14 GMT)
+
+## Aktuelle Videos
+
+-   [
+    
+    ![Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?](https://i.ytimg.com/vi/jHPV8WC8rfw/hqdefault.jpg)
+    
+    Videos**Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?**
+    
+    03/12/2026 20:54
+    
+    29:55 Über 80 % der Basiskonsum-Aktien wirken aktuell historisch günstig – doch Vorsicht vor vermeintlichen Schnäppchen! Im Jahresabschluss-Gespräch mit Richard „Richy“ Dittrich (Börse Stuttgart Group) erklärt Experte Alex Fischer (Reich mit Plan), warum Co...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/12/3/dividenden-check-sind-coca-cola-co-noch-sichere-haefen/)
+-   [
+    
+    ![KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart](https://i.ytimg.com/vi/QemVOYyNaJc/hqdefault.jpg)
+    
+    Videos**KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart**
+    
+    01/12/2026 11:00
+    
+    08:43 Tech-Aktien geraten ins Wanken – wird das Klumpenrisiko im MSCI World jetzt zum Problem für dein Depot? Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet ETF-Expertin Sophia Wurm (State Street) die jüngste Tech-Korrektur ein und erklärt,...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/12/1/ki-turbulenzen-reicht-der-msci-world-index-noch-boerse-stuttgart/)
+-   [
+    
+    ![KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart](https://i.ytimg.com/vi/LFAdHtqGzHA/hqdefault.jpg)
+    
+    Videos**KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart**
+    
+    23/11/2026 17:53
+    
+    11:42 NVIDIA schießt nach dem CEO-Comeback um 30 % hoch – und stiehlt dem größten Tech-IPO der Geschichte die Show. Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet Vontobel-Derivate-Experte David Hartmann die Turbulenzen rund um NVIDIA, den A...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/11/23/ki-beben-an-der-boerse-nvidia-plus30-anthropic-ipo-boerse-stuttgart/)
+
+Weitere Treffer anzeigen
+
+
+# Nachricht - Börse Stuttgart
+
+11.12.2026 / 06:05:05
+
+# WOCHENVORSCHAU: Termine bis 24. Dezember 2026
+
+FRANKFURT (dpa-AFX) - Wirtschafts- und Finanztermine bis Donnerstag, den 24. Dezember
 
    
----------------------------------------------------------------------------------------
-MONTAG, DEN 7. DEZEMBER
-
-TERMINE UNTERNEHMEN
-07:00 DEU: TKMS, Jahreszahlen (9.30 Bilanz-Pk)
-07:00 DEU: TK Accelis, Jahreszahlen (8.00 Bilanz-Pk)
-07:00 LUX: Stabilus, Jahreszahlen (endgültig)
-10:00 DEU: VDMA, Jahres-Pk, Frankfurt/M.
-11:00 CHE: Glencore, Investor Day
-15:00 USA: Eli Lilly, Investor Day
-17:45 FRA: Airbus, Auslieferungen/Aufträge 11/26
- 
-TERMINE KONJUNKTUR
-06:00 JPN: CI-Index Frühindikatoren 10/26 (vorläufig)
-08:00 DEU: Auftragseingang Industrie 10/26
-08:00 DEU: Umsatz verarbeitendes Gewerbe 10/26
-08:30 HUN: Industrieproduktion 10/26
-09:00 CHE: Fremdwährungsbestand 11/26
-09:00 CHE: Arbeitslosenquote 11/26
-10:30 DEU: Sentix Investorvertrauen 12/26
-11:00 EUR: BIP Q3/26 (3. Veröffentlichung)
-11:00 EUR: Staatsausgaben Q3/26
-11:00 EUR: Beschäftigung Q3/26 (endgültig)
-21:00 USA: Konsumentenkredite 10/26
-
-SONSTIGE TERMINE
-14:00 DEU: Konferenz Bundesministerium für Wirtschaft und Energie (BMWE) zu Industrie und Künstlicher Intelligenz
-+ 15.00 Pressestatement Bundeswirtschaftsministerin Katherina Reiche (CDU)
-
-DEU: Rund um die Bahn: Bahngipfel im Hessischen Wirtschaftsministerium sowie Blick auf Fahrplanwechsel am 13.12.
-+ 15.15 Hessens Wirtschaftsminister Kaweh Mansoori (SPD) empfängt die Vorstandsvorsitzende der Deutschen Bahn AG Evelyn Palla und den Vorstandsvorsitzenden der DB InfraGo Philipp Nagl zu einem Spitzengespräch über aktuelle Themen des Schienenverkehrs.
-
-BEL: Treffen der EU-Arbeits- und Sozialminister, Brüssel
-
----------------------------------------------------------------------------------------
-DIENSTAG, DEN 8. DEZEMBER
-
-TERMINE UNTERNEHMEN
-07:00 DEU: Thyssenkrupp, Jahreszahlen (10.00 Bilanz-Pk, 12.30 Analystencall)
-08:00 GBR: British American Tobacco, Q4-Umsatz
-10:30 DEU: Verband der Chemischen Industrie (VCI), Jahres-Pk, Frankfurt/M.
-14:30 USA: Johnson & Johnson, Investor Day
-17:30 USA: Microsoft, Hauptversammlung
-20:00 USA: Palo Alto Networks, Hauptversammlung
-
-USA: AutoZone, Q1-Zahlen
-
-TERMINE KONJUNKTUR
-CHN: Handelsbilanz 11/25
-00:30 JPN: Realeinkommen 10/26
-00:50 JPN: BIP Q3/26 (2. Veröffentlichung)
-00:50 JPN: BoJ Leistungsbilanz 10/26
-06:30 NLD: Verbraucherpreise 11/26 (endgültig)
-08:00 DEU: Industrieproduktion 10/26
-08:45 FRA: Handelsbilanz 10/26
-14:15 USA: ADP-Beschäftigung
-14:30 USA: Handelsbilanz 10/26
-14:30 USA: Produktivität Q3/26 (endgültig)
-14:30 USA: Lohnstückkosten Q3/26 (endgültig)
-
-SONSTIGE TERMINE
-10:00 DEU: Pressegespräch KfW zu Vorhaben für 2027 hinsichtlich der Mittelbeschaffung zur Refinanzierung ihres Geschäfts über die Kapitalmärkte
-
-10:30 DEU: Pk Creditreform zum Insolvenzgeschehen 2026/27
-
-10:30 DEU: VDMA und EIES präsentieren Rhodium-Studie zur europäischen Windindustrie
-
-14:30 DEU: Deutscher Baugewerbetag des Zentralverband Deutsches Baugewerbe unter dem Motto «Infrastruktur für das Land - Zukunft für die Menschen», Berlin
-U.a. mit Bundesverkehrsminister Steffen Bilger (CDU) und Bundesbauministerin Verena Hubertz (SPD)
-+ 13.00 Pk des Zentralverbands Deutsches Baugewerbe mit dem neu gewählten ZDB-Präsidenten, ZDB-Hauptgeschäftsführer Felix Pakleppa, sowie 
-Hauptabteilungsleiter Wirtschaft des ZDB Michel Durieux
-
-15:00 DEU: Ryanair-Medientag am Flughafen u.a. zu hohen Standortkosten, Luftverkehrsteuer, Ineffizienzen in der Flugsicherung und Wachstumsperspektiven, Nürnberg
-
----------------------------------------------------------------------------------------
-MITTWOCH, DEN 9. DEZEMBER
-
-TERMINE UNTERNEHMEN
-08:00 DEU: Tui Group Jahreszahlen, Hannover
-17:00 DEU: Dürr AG, Kapitalmarkttag (bis 10.12.26)
-22:05 USA: Adobe, Q4-Zahlen
-22:15 USA: Broadcom, Q4-Zahlen
- 
-TERMINE KONJUNKTUR
-02:30 CHN: Erzeugerpreise 11/26
-02:30 CHN: Verbraucherpreise 11/25
-08:00 DEU: Handelsbilanz 10/26
-08:00 DEU: Lkw-Maut-Fahrleistungsindex 11/26
-11:00 GRC: Verbraucherpreise 11/26
-15:45 CDN: Zentralbank, Zinsentscheid
-16:00 USA: Wiederverkäufe Häuser 11/26
-16:00 USA: Lagerbestände Großhandel 10/26 (endgültig)
-17:00 RUS: Verbraucherpreise 11/26
-20:00 USA: Fed Zinsentscheid (20.15 Pk)
-
-SONSTIGE TERMINE
-09:00 DEU: Online-Pk Deutsches Institut für Wirtschaftsforschung (DIW) zu Konjunkturprognose für die Jahre 2026, 2027 und 2028
-U.a. mit DIW-Präsident Marcel Fratzscher und DIW-Konjunkturchefin Geraldine Dany-Knedlik
-
-09:30 DEU: Pressegespräch Société Générale: Kapitalmarktausblick 2027
-
-09:30 LUX: Urteil des Gerichts der EU zur Datennutzung von Meta für verhaltensorientierte Werbung
-
-10:00 DEU: Energietag 2026 des Weltenergierates Deutschland zu «Engery Under Stress - Wie reagieren wir auf (geo)politische Umbrüche?»
-
-10:00 DEU: Hybrid-Vorstellung Positionspapier Bundesverband der Deutschen Industrie e.V. (BDI) zu orbitaler Ökonomie
-
-11:00 DEU: Bankenverband VÖB: Aktienmarktprognose mit Volkswirten von Dekabank, DZ Bank und Landesbanken
-
-12:00 DEU: Berenberg zu Wirtschaftsausblick 2027, Frankfurt/M.
-
-DEU: Bundestag mit Regierungsbefragung von Bundeskanzler Merz
-+ 13.00 Regierungsbefragung mit Bundeskanzler Friedrich Merz (CDU)
-
-14:00 DEU: Urteil erwartet zu Online-Apotheke der Drogeriemarktkette dm
-
-19:00 DEU: Veranstaltung Flughafenverband ADV zu Luftverkehr u.a. mit Bundesverkehrsminister Steffen Bilger (CDU), Berlin
-
-CHE: Schweizer Parlamentskammern wählen neuen Minister und Bundespräsidenten, Bern
-
----------------------------------------------------------------------------------------
-DONNERSTAG, DEN 10. DEZEMBER
-
-TERMINE UNTERNEHMEN
-07:00 CHE: Watches of Switzerland Group, Halbjahreszahlen
-07:00 DEU: Schott Pharma, Jahreszahlen
-07:00 DEU: Carl Zeiss Meditec, Jahreszahlen
-07:30 DEU: Munich Re, Ergebnisausblick 2027 (9.00 Analystencall)
-07:30 DEU: Douglas, Jahreszahlen
-09:00 DEU: Dürr, Kapitalmarkttag (letzter Tag)
-10:00 DEU: MVV Energie, Bilanz-Pk
-13:00 USA: Ciena, Q4-Zahlen
-14:00 DEU: Birkenstock, Q4-Zahlen
-22:15 USA: Costco Wholesale, Q1-Zahlen
-
-DEU: Siemens Energy, Geschäftsbericht
-NLD: Stellantis, FaSTLAne 2030 Maserati Day
-USA: IBM, Investor Day
- 
-TERMINE KONJUNKTUR
-00:50 Erzeugerpreise 11/26
-07:00 FIN: Industrieproduktion 10/26
-08:00 FIN: Handelsbilanz 10/26 (vorläufig)
-08:00 NOR: Verbraucherpreise 11/26
-08:00 DEU: Verbraucherpreise 11/26 (endgültig)
-09:00 CZS: Verbraucherpreise 11/26 (vorläufig)
-09:00 AUT: Industrieproduktion 10/26
-09:30 CHE: SNB Zinsentscheid
-11:00 GRC: Industrieproduktion 10/26
-12:00 IRL: Verbraucherpreise 11/26 (endgültig)
-14:30 USA: Realeinkommen 11/26
-14:30 USA: Verbraucherpreise 11/26
-14:30 USA: Erstanträge Arbeitslosenhilfe (Woche)
-
-SONSTIGE TERMINE
-09:30 LUX: EuGH urteilt zu Auskunftspflicht im Kartellverfahren gegen Facebook
-
-10:00 DEU: Bundesfinanzhof verkündet Entscheidungen über Grundsteuer-Landesgesetze Hamburgs und Hessens, München
-
-10:00 RUS: Kremlchef Putin hält Jahrespressekonferenz mit Bürgersprechstunde
-
-11:00 DEU: Bankenverband diskutiert online EUDI-Wallet-Einsatz in der Praxis, Berlin
-
-BEL: Treffen der Energieminister der EU, Brüssel
-
-BEL: Treffen der Euro-Gruppe, Brüssel
-
 ---------------------------------------------------------------------------------------
 FREITAG, DEN 11. DEZEMBER
 
@@ -970,9 +873,20 @@ TERMINE KONJUNKTUR
 17:00 RUS: BIP Q3/26 (1. Schätzung)
 
 SONSTIGE TERMINE
+DEU: Bundestag
++ 09.00 Debatte und Abstimmung über die geplante Pflegereform
++ 11.20 Debatte und Abstimmung über den Spritpreisdeckel
+weitere Themen: Abstimmung über Neuordnung des Wohngelds; Oppositionsanträge zu Klimapolitik, Lebensmittelpreise, Heizkosten
+
 09:00 DEU: 12. Deutsch-Französischer Wirtschaftstag «Europas Zukunft gemeinsam sichern», u.a. mit Bundeswirtschaftsministerin Katherina Reiche (CDU)
 
+12:00 EUR: Online-Pressegespräch zum EU-Automobilpaket im Europäischen Parlament und die anstehenden Abstimmungen mit Andreas Schwab (CDU, EVP), Tiemo Wölken (SPD, S&D), Michael Bloss (Grüne, Grüne/EFA) und Vivien Costanzo (SPD, S&D). 
+Zur Zukunftsausrichtung der europäischen Automobilindustrie.
+
+USA: Dauer des US-Übergangshaushalts endet - Shutdown droht danach
+
 BEL: Treffen der EU-Finanzminister
++ Pk 13.15h
 
 BEL: Treffen der EU-Umweltminister
  
@@ -1009,6 +923,7 @@ TERMINE UNTERNEHMEN
 17:00 USA: Cisco Systems, Hauptversammlung (außerordentlich)
 
 TERMINE UNTERNEHMEN OHNE ZEITANGABE
+DEU: Fortsetzung der Tarifverhandlungen bei Volkswagen (2. Runde)
 GBR: BP, Strategy and outlook update
 
 TERMINE KONJUNKTUR
@@ -1036,7 +951,7 @@ USA: Abschluss G20-Gipfel unter US-Präsidentschaft, Miami
 MITTWOCH, DEN 16. DEZEMBER
 
 TERMINE UNTERNEHMEN
---
+07:00 DEU: Thyssenkrupp Nucera, Jahreszahlen (endgültig) (10.00 Bilanz-Pk, 8.00 Analystencall)
 
 TERMINE KONJUNKTUR
 00:50 JPN: Handelsbilanz 11/26
@@ -1059,6 +974,7 @@ TERMINE KONJUNKTUR
 15:45 USA: S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
 16:00 USA: Lagerbestände 10/26
 16:00 USA: NAHB-Wohnungsmarkt-Index 12/26
+16:30 USA: EIA-Ölbericht (Woche)
 
 SONSTIGE TERMINE
 11:00 DEU: Pk Ifo Institut Dresden zu Wirtschaftsperspektiven und Konjunkturentwicklung in Ostdeutschland sowie Sachsen im Winter 2026
@@ -1100,21 +1016,22 @@ SONSTIGE TERMINE
 
 09:30 DEU: Urteil geplant im Prozess gegen Ex-Bundesverkehrsminister Andreas Scheuer im Zusammenhang mit der gescheiterten Pkw-Maut, Berlin
 
-BEL: EU-Gipfel - 1. Tag, Brüssel
+BEL: EU-Gipfel - 1. Tag, (bis 18.12.26) Brüssel
 
 ---------------------------------------------------------------------------------------
 FREITAG, DEN 18. DEZEMBER
 
 TERMINE UNTERNEHMEN
+DEU: TK Accelis, Geschäftsbericht
 DEU: Großer Verfallstag an der Börse, Frankfurt/M.
 
 TERMINE KONJUNKTUR
 JPN: BoJ, Zinsentscheid
 00:30 JPN: Verbraucherpreise 11/26
-01:01 GBR: GfK Verbrauchervertrauen 12/26
+01:01 GBR: GfK-Verbrauchervertrauen 12/26
 08:00 GBR: Einzelhandelsumsatz 11/26
 08:00 DEU: Erzeugerpreise 11/26
-08:00 DEU: GfK-Verbrauchervertrauen 1/27
+08:00 DEU: NIM-Konsumklima 1/27
 08:00 NOR: Arbeitslosenquote 12/26
 08:45 FRA: Erzeugerpreise 11/26
 10:00 EUR: EZB Leistungsbilanz 10/26
@@ -1131,6 +1048,93 @@ DEU: Erste Verhandlungsrunde zum Tarifvertrag der nordwestdeutschen Stahlindustr
 BEL: EU-Gipfel - 2. Tag, Brüssel
 
 USA: US-Senat tagt erstmals nach der Sommerpause, Washington
+
+---------------------------------------------------------------------------------------
+MONTAG, DEN 21. DEZEMBER
+
+TERMINE UNTERNEHMEN
+--
+
+TERMINE KONJUNKTUR
+DEU: DIW-Konjunkturbarometer
+09:30 POL: Industrieproduktion 11/26
+09:30 POL: Erzeugerpreise 11/26
+14:30 USA: CFNA-Index 11/26
+16:00 EUR: Verbrauchervertrauen 12/26 (vorläufig)
+
+SONSTIGE TERMINE
+--
+
+---------------------------------------------------------------------------------------
+DIENSTAG, DEN 22. DEZEMBER
+
+TERMINE UNTERNEHMEN
+07:00 DEU: Hornbach, Q3-Zahlen (detailliert)
+
+USA: Paychex, Q2-Zahlen
+
+TERMINE KONJUNKTUR
+07:00 FIN: Erzeugerpreise 11/26
+07:00 FIN: Arbeitslosenquote 11/26
+08:00 SWE: Verbrauchervertrauen 12/26
+08:00 SWE: Einzelhandelsumsatz 11/26
+08:00 DNK: BIP Q3726 (2. Veröffentlichung)
+08:00 GBR: BIP Q3/26 (2. Veröffentlichung)
+08:00 GBR: Privatkonsum Q3/26 (2. Veröffentlichung)
+08:00 GBR: Staatsausgaben Q3/26 (2. Veröffentlichung)
+08:00 GBR: Im- und Exporte Q3/26 (2. Veröffentlichung)
+08:00 GBR: Leistungsbilanz Q3/26
+09:30 POL: Einzelhandelsumsatz 11/26
+10:00 ESP: Handelsbilanz 10/26
+10:00 ITA: Erzeugerpreise 11/26
+14:15 USA: ADP Beschäftigung (Woche)
+16:00 USA: Richmond Fed-Index 12/26
+16:00 USA: Verbrauchervertrauen 12/26
+
+SONSTIGE TERMINE
+--
+---------------------------------------------------------------------------------------
+MITTWOCH, DEN 23. DEZEMBER
+
+TERMINE UNTERNEHMEN
+--
+ 
+TERMINE KONJUNKTUR
+07:00 JPN: Maschinenwerkzeugaufträge 11/26 (endgültig)
+08:00 SWE: Erzeugerpreise 11/26
+09:00 ESP: BIP Q3/26 (2. Veröffentlichung)
+09:30 POL: Arbeitslosenquote 11/26
+11:30 BEL: Verbraucherpreise 12/26
+14:30 USA: Private Einkommen und Ausgaben 11/26
+14:30 USA: Realeinkommen 11/26
+14:30 USA: PCE-Preisindex 11/26
+14:30 USA: BIP Q3/26 (3. Veröffentlichung)
+14:30 USA: Auftragseingang langlebige Güter 11/26 (vorläufig)
+16:00 USA: Verkauf neuer Häuser 11/26
+
+SONSTIGE TERMINE
+--
+
+---------------------------------------------------------------------------------------
+DONNERSTAG, DEN 24. DEZEMBER
+ 
+TERMINE KONJUNKTUR
+06:00 JPN: CI-Index: Frühindikatoren 10/26 (endgültig)
+06:30 NLD: BIP Q3/26 (2. Veröffentlichung)
+14:30 USA: Erstanträge Arbeitslosenhilfe (Woche)
+
+HINWEIS
+ 
+      "Heiligabend"
+ 
+      Börsen in Frankfurt, Wien, Zürich und Rom geschlossen
+ 
+      Verkürzter Handel in Hongkong (05.10 Uhr MEZ), London (13.30 Uhr MEZ),
+      Madrid (14.00 Uhr MEZ), Paris (14.05 Uhr MEZ), Sydney (4.10 Uhr MEZ) und 
+      New York (19.00 Uhr MEZ), US-Anleihenmarkt (20.00 Uhr MEZ)
+
+      Börsen in Japan, China und Russland geöffnet
+ 
 ---------------------------------------------------------------------------------------
 
 Alle Angaben wurden mit größter Sorgfalt recherchiert. Dennoch übernimmt die dpa-AFX Wirtschaftsnachrichten GmbH keine Haftung für die Richtigkeit. Alle Zeitangaben erfolgen in MEZ./bwi
@@ -1178,95 +1182,3 @@ Alle Angaben wurden mit größter Sorgfalt recherchiert. Dennoch übernimmt die 
     ](/de-de/nachrichten/uebersicht/videos/2026/11/23/ki-beben-an-der-boerse-nvidia-plus30-anthropic-ipo-boerse-stuttgart/)
 
 Weitere Treffer anzeigen
-
-
-Hier ist eine strukturierte Übersicht aller in deinen Quellen enthaltenen **Themen und Ergebnisse**, unterteilt nach Themenbereichen:
-
-### 1. US-Politik & Kongress-Anhörungen zu Nvidia
-* **Anhörung von Jensen Huang:** Der ehemalige Nvidia-CEO Jensen Huang wurde in mehrstündigen, parteiübergreifenden Anhörungen vor dem US-Senat und dem Repräsentantenhaus zum mutmaßlichen Chip-Schmuggel nach China sowie zu seiner Affäre mit Alice Huang (Megaspeed) befragt. Senatoren wie Elizabeth Warren und Tim Scott warfen ihm Täuschung, Vorrang von Profiten und eine Gefährdung der nationalen Sicherheit vor.
-* **Ergebnisse & Governance-Kritik:** Huang räumte erstmals öffentlich ein, dass Nvidia-Chips illegal nach China gelangt sein könnten, und bestätigte den Zeitraum der Affäre von Mitte 2024 bis 2026, berief sich jedoch häufig auf Erinnerungslücken. Scharfe Kritik gab es an Nvidias Führungsstruktur mit 60 direkten Untergebenen sowie fehlenden Nachfolgeplänen; der Senat erwägt Vorladungen für Nvidias Vorstandsmitglieder.
-
-### 2. Internationale Politik & Geopolitik
-* **Explosion in russischem Atomzentrum:** Im Forschungszentrum in Sarow kamen bei einer Explosion in einer Produktionsanlage für konventionelle Munition fünf Mitarbeiter ums Leben; laut russischen Behörden bestand keine radioaktive Gefahr.
-* **Politik in Deutschland:** In Sachsen-Anhalt kandidiert Petra Grimm-Benne (SPD) als Gegenkandidatin gegen den AfD-Politiker Ulrich Siegmund, besitzt aber wegen fehlender geschlossener Unterstützung durch Linke und CDU kaum Erfolgschancen. Den Grünen droht nach einer erfolgreichen Klage des Basismitglieds Karl Wilhelm Koch ein turbulenter Parteitag.
-* **Militärische Konflikte & Geopolitik:** Ein US-F-16-Pilot wurde nach einem Absturz in der Straße von Hormus gerettet. Kiew wurde von schweren russischen Raketen- und Drohnenangriffen getroffen, die unter anderem das Umfeld der Nationaloper beschädigten.
-* **Präsidentschaftswahlen in Gambia:** Adama Barrow strebt eine dritte Amtszeit an, steht jedoch wegen hoher Jugendarbeitslosigkeit und starker Migration in der Kritik.
-* **Umwelt & Gesellschaft:** Eine Reuters-Analyse ergab, dass Hitzewellen das Risiko extremer „Pyrocumulonimbus“-Waldbrände um das 2,5-fache erhöhen. Die US-Regierung legte erstmals Entwürfe für eine offizielle Definition von hochverarbeiteten Lebensmitteln vor. In New York eröffnete das Urban Civil Rights Museum.
-
-### 3. Finanzmärkte & Makroökonomie
-* **US-Arbeitsmarktbericht:** Im November wurden in den USA überraschend 6.000 Stellen abgebaut (statt erwarteter +90.000), worauf die Börsen in Erwartung vorsichtigerer Zinsschritte der Fed gelassen reagierten.
-* **Tod von Warren Buffett:** Der legendäre Investor Warren Buffett ist im Alter von 96 Jahren verstorben.
-* **23-Stunden-Aktienhandel:** Große US-Börsen wie Nasdaq und NYSE Arca weiten ab dem 6. Dezember den Handel für Aktien und ETFs auf 23 Stunden an fünf Tagen pro Woche aus.
-* **Fusionsgespräche von Tesla & SpaceX:** Die von Elon Musk geführten Unternehmen verhandeln über eine All-Stock-Fusion im Wert von rund 3,4 Billionen US-Dollar.
-* **Commerzbank vs. UniCredit:** Aufsichtsratschef Jens Weidmann will im Amt bleiben, während UniCredit-Chef Orcel einen Abbau von 7.000 Stellen bei der Commerzbank anstrebt.
-
-### 4. Technologie, Verschlüsselung & Cybersecurity
-* **Verschlüsselungswarnung der NSA:** US-Behörden und Tech-Konzerne (Amazon, Apple, Google, OpenAI etc.) rufen zu neuen Verschlüsselungsstandards auf, da KI-Fortschritte bestehende Schutzverfahren bedrohen.
-* **Reaktion der Märkte:** Aus Sorge vor geknackten Verschlüsselungen fiel der Bitcoin-Kurs um 18,5 % auf etwa 50.000 US-Dollar, während Cybersecurity-Aktien wie Cloudflare (+29 %), CrowdStrike (+23 %) und Intercede stark zulegten.
-* **Amazon KI-Ausgaben & Cyber Monday:** Amazon nimmt 13 Mrd. US-Dollar in Wandelanleihen zur Finanzierung von KI-Datenzentren auf. Am Cyber Monday stieg der KI-gestützte Traffic zu Einzelhandelsseiten um 91 %.
-
-### 5. Luftfahrt & Drohnensektor
-* **Kerosin-Hedging & Flugpreise:** Das Auslaufen günstiger Kerosin-Absicherungen (z. B. bei Ryanair bis 2027) führt voraussichtlich zu Ticketpreissteigerungen von 10 % bis 20 %.
-* **Airlines & Flugzeugbauer:** Air France-KLM plant jährliche Einsparungen von 1 Mrd. Euro und setzt bei KLM verstärkt auf Embraer-Regionaljets. Die Lufthansa profitierte stark von Fracht (Cargo) und ihrer Wartungssparte Lufthansa Technik.
-* **Drohnen-Boom & Polizeidrohnen:** Das Liefer-Startup Zipline wurde mit über 20 Mrd. US-Dollar bewertet. Drohnenlieferungen lohnen sich vor allem im ländlichen Raum. Zudem gewinnen automatisierte Polizeidrohnen zur Luftraumüberwachung an Bedeutung.
-
-### 6. Britischer Immobilienmarkt & Small Caps
-* **Krise im britischen Wohnungsbau:** Entwickler wie Vistry, Berkeley, Crest Nicholson und Henry Boot stehen wegen hoher Baukosten, sinkender Nachfrage und gestrichener Kreditversicherungen stark unter Druck.
-* **Einzelwerte:** TT Electronics verzeichnete ein deutliches Profit-Upgrade durch Nachfrage aus Verteidigung und Automation. Johnson Service Group und Hollywood Bowl spürten Auswirkungen von Gastronomie-Flaute bzw. Hitzewellen. MoneySupermarket kündigte eine Partnerschaft mit OpenAI an.
-
-In den vorliegenden Quellen werden verschiedene wirtschaftliche, geopolitische, technologische und gesellschaftliche **Sorgen und Befürchtungen** genannt:
-
-### 1. US-Politik, Nvidia & Nationale Sicherheit
-* **Nationale Sicherheit & illegaler Chip-Schmuggel:** Es besteht die Sorge, dass hochentwickelte KI-Chips von Nvidia trotz klarer US-Exportverbote über Umwege nach China gelangt sind und dort die nationale Sicherheit der USA gefährden könnten.
-* **Spionage & Entflammung durch Honeytraps:** Im US-Kongress wurde die Befürchtung geäußert, dass Ex-CEO Jensen Huang durch seine Affäre mit Alice Huang (Megaspeed) kompromittiert wurde und sensible Geschäfts- oder Sicherheitsdaten an chinesische Geheimdienstkreise durchgesickert sein könnten.
-* **Governance-Risiken bei Nvidia („Key Man Risk“):** US-Senatoren und Investoren sorgen sich über Nvidias Führungsstruktur mit über 60 direkten Berichterstattern an den CEO und dem Fehlen eines klaren Nachfolgeplans, da das Unternehmen als Schlüsselpfeiler der US-Wirtschaft gilt.
-
-### 2. KI-Boom, Unternehmensschulden & Rentabilität
-* **Zweifel an der Rentabilität des KI-Sektors:** Nachdem bekannt wurde, dass OpenAI seinen Umsatzzielen für das vierte Quartal deutlich hinterherhinkt, wächst die Verunsicherung an den Märkten bezüglich der tatsächlichen Rentabilität massiver KI-Investitionen.
-* **Gefahr der Überschuldung bei Big Tech:** Am Beispiel von Amazon, das 13 Milliarden US-Dollar über Wandelanleihen zur Finanzierung neuer KI-Datenzentren aufnimmt, wird die Sorge geäußert, ob die Umsatzentwicklung der Konzerne mit dem rasanten Tempo der Schuldenaufnahme Schritt halten kann.
-
-### 3. Verschlüsselung, Cybersecurity & Krypto-Märkte
-* **Gefährdung von Verschlüsselungsverfahren durch KI:** US-Sicherheitsbehörden (NSA) und führende Tech-Konzerne warnen davor, dass rasche KI-Fortschritte mathematische Verschlüsselungen knacken könnten, die weltweite Nachrichten, Bankdaten und digitale Infrastrukturen sichern.
-* **Panik am Krypto-Markt:** Die Furcht vor geknackten Kryptografie-Standards führte zu Sorgen um die Sicherheit digitaler Währungen und löste einen Kurseinbruch beim Bitcoin aus.
-* **Überforderung kleinerer Unternehmen:** Es besteht die Befürchtung, dass kleine und mittlere Unternehmen (KMU) nicht über die notwendigen Ressourcen verfügen, um ihre IT-Systeme schnell genug auf neue Sicherheitsstandards umzustellen.
-
-### 4. Luftfahrt, Bausektor & Lieferketten
-* **Steigende Flugpreise durch auslaufendes Kerosin-Hedging:** Das Auslaufen günstiger Treibstoff-Absicherungsverträge droht Airlines massive Mehrkosten zu bescheren, was voraussichtlich zu Preissteigerungen von 10 % bis 20 % bei Flugtickets führen wird.
-* **Lieferengpässe bei Flugzeugbauern:** Auslieferungsverzögerungen bei Boeing und Airbus zwingen Airlines dazu, länger mit älteren, wartungsintensiven Maschinen zu fliegen.
-* **Baukrise im britischen Wohnungsmarkt:** Britische Immobilienentwickler wie Vistry oder Crest Nicholson kämpfen mit hohen Baukosten, Ausfällen von Kreditversicherungen für Zulieferer sowie drohendem Wertverlust ihrer Landreserven.
-
-### 5. Internationale Konflikte & Gesellschaft
-* **Sicherheitsängste nach Explosion im russischen Atomzentrum:** Eine Explosion im allrussischen Forschungszentrum Sarow schürte unmittelbar Befürchtungen bezüglich radioaktiver Gefahren und Erinnerungen an Tschernobyl.
-* **Sicherheitsbedenken bei chinesischen Drohnen:** Beim Einsatz von Drohnen chinesischer Hersteller (wie DJI) in Behörden oder beim Militär bestehen erhebliche Sorgen vor Datenabfluss und verdeckten Hardware-Zugriffen („Killswitches“).
-* **Jugendarbeitslosigkeit & Migrationsdruck in Gambia:** Steigende Preise und ein Mangel an Arbeitsplätzen schüren Ängste vor politischer Instabilität und treiben viele junge Menschen in lebensgefährliche Fluchtrouten nach Europa.
-
-🔒 Falls du möchtest, kann ich dir die Gewinner und Verlierer der Verschlüsselungswarnung (wie Cybersecurity-Aktien vs. Bitcoin) in einer strukturierten Gegenüberstellung genauer aufschlüsseln.
-
-
-
-### 1. Positive Signale an den Märkten & in verschiedenen Branchen
-* **Zinshoffnungen trotz schwachen US-Arbeitsmarkts:** Obwohl im November in den USA überraschend 6.000 Stellen abgebaut wurden (statt der erwarteten +90.000), reagierten die US-Aktienmärkte erleichtert. Anleger hoffen nun, dass die US-Notenbank Fed im kommenden Jahr vorsichtigere Zinsschritte vornimmt.
-* **Boom im Cybersecurity- und Verschlüsselungssektor:** Nach der Dringlichkeitswarnung der NSA und führender Tech-Konzerne vor KI-gestützten Entschlüsselungsgefahren zeichnet sich eine massive Welle an System-Upgrades bei Behörden und Großkonzernen ab.
-* **Durchbruch bei KI-gestütztem E-Commerce:** Am Cyber Monday stieg der KI-gestützte Datenverkehr zu Retail-Websites um 91 % (bei Shopify-Referrals sogar um über 400 %), was neue Vertriebskanäle und Effizienzgewinne im Online-Handel aufzeigt.
-* **Rekordumsätze & Fracht-Boom in der Luftfahrt:** Fluggesellschaften wie die Lufthansa erzielten Rekordumsätze. Insbesondere die Frachtsparte (Lufthansa Cargo) und Lufthansa Technik profitierten stark von gestiegenen Frachtraten und höherem Wartungsbedarf älterer Maschinen.
-* **Starkes Wachstum im zivilen Drohnensektor:** Der kommerzielle Drohnen-Liefermarkt expandiert rasch; das Startup Zipline wurde von Investoren mit über 20 Milliarden US-Dollar bewertet. Zudem entwickelt sich der Markt für automatisierte Polizeidrohnen zur Luftraumüberwachung und Abwehr sehr dynamisch.
-* **Ergebnis-Upgrades bei Spezialwerten:** Britische Small Caps wie TT Electronics (Ergebnis-Beat von 13 % durch Nachfrage aus Rüstung und Automatisierung) und Mercia Asset Management (EPS-Plus von 54 %) zeigten starke operative Zuwächse.
-
----
-
-### 2. Die Gewinner der aktuellen Entwicklungen
-* **Cybersecurity-Unternehmen:** Aktien von Cybersicherheitsanbieter legten infolge der NSA-Warnung stark zu – darunter **Cloudflare (+29 %)**, **CrowdStrike (+23 %)**, **Palo Alto Networks (+27 %)** sowie **Intercede**, das als Nischenanbieter für Credential Management von US-Behörden-Upgrades profitiert.
-* **Nvidia-Rivalen (z. B. AMD):** Während Nvidia unter starkem politischen Druck steht, sahen Investoren Chancen bei der Konkurrenz; die **AMD-Aktie** stieg in der Woche um **6,3 %**.
-* **Embraer:** Der brasilianische Regionalflugzeugbauer punktet gegenüber Airbus und Boeing mit hoher Lieferpünktlichkeit und gewinnt neue Aufträge (wie etwa bei KLM).
-* **SpaceX & Starlink:** SpaceX profitiert von der raschen Ausrüstung von Passagierflugzeugen mit Satelliten-Internet (wie bei United Airlines), was als wichtiger Differenzierungsfaktor im Flugverkehr gilt.
-* **Drohnenlieferanten & Polizeidrohnen-Hersteller:** Unternehmen wie **Zipline** sowie Spezialisten für Luftraum-Detektion und Drohnenabwehr (z. B. Axon oder D-Drone) stehen vor großem Wachstum.
-
----
-
-### 3. Die Verlierer
-* **Bitcoin & Krypto-Märkte:** Aus Sorge, dass KI bestehende Kryptografie-Standards knacken könnte, brach der **Bitcoin-Kurs um 18,5 %** auf rund 50.000 US-Dollar ein.
-* **Nvidia & Jensen Huang:** Nach tagelangen, heftigen Anhörungen vor dem US-Kongress wegen mutmaßlichen Chipschmuggels nach China und Governance-Kritik verlor die Nvidia-Aktie in der Woche rund **7,8 %**.
-* **OpenAI:** Der ChatGPT-Entwickler liegt seinen Umsatzzielen für das vierte Quartal deutlich hinterher, was Verunsicherung hinsichtlich der Rentabilität von KI-Investitionen schürt.
-* **Britische Immobilienentwickler (Housebuilder):** Unternehmen wie **Vistry** (fünf Gewinnwarnungen, gestrichene Kreditversicherungen für Lieferanten), **Crest Nicholson**, **Henry Boot** und **Barclay** leiden unter Einbrüchen bei Fertigstellungen, hohen Baukosten und drohenden Kapitalerhöhungen.
-
-📊 Falls du bestimmte Sektoren (wie den Cybersecurity-Boom oder die Gewinner im Drohnenmarkt) genauer analysieren möchtest, kann ich dir dazu eine detaillierte Gegenüberstellung oder Tabelle erstellen.
