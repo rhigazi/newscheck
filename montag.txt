@@ -1,1049 +1,62 @@
-# Nachricht - Börse Stuttgart
-
-07.12.2026 / 07:39:37
-
-# MORNING BRIEFING - Deutschland/Europa
-
-(Dow Jones Newswires)
-
-\===
-
-+++++ TAGESTHEMA +++++
-
-In den Verhandlungen über Kostensenkungen bei Mercedes-Benz hat das Unternehmen eine Einigung mit den Arbeitnehmervertretern erreicht. Alle Produktionsstandorte in Deutschland sollen erhalten bleiben und mehr als 7 Milliarden Euro in die deutschen Aufbau- und Komponentenwerke der Mercedes-Benz AG investiert werden, wie der Konzern am Wochenende mitteilte. Im Gegenzug sollen die Beschäftigten zweieinhalb Stunden wöchentlich zusätzlich ohne Entgeltausgleich arbeiten, zudem ist eine Kürzung tariflicher Sonderzahlungen vorgesehen. Alle Verhandlungsparteien empfehlen nach Angaben von Mercedes Benz die Annahme. Das Ergebnis steht noch unter dem Vorbehalt der Zustimmung der dafür zuständigen Gremien beider Seiten. Der Gesamtbetriebsratsvorsitzende Ergun Lümali erklärte, mit der Vereinbarung würden Werksschließungen vermieden und Investitionen gesichert. Entscheidend ist in ihren Augen die Befristung der Maßnahmen.
-
-+++++ AUSBLICK UNTERNEHMEN +++++
-
-07:00 DE/TKMS AG & Co. KGaA, Jahresergebnis (09:30 BI-PK)
-
-07:00 DE/TK Accelis Group AG & Co. KGaA , Jahresergebnis (08:00 BI-PK)
-
-07:00 LU/Stabilus SE, ausführliches Jahresergebnis
-
-11.00 CH/Glencore plc, Kapitalmarkttag
-
-DIVIDENDENABSCHLAG
-
-(bei deutschen Aktien und Aktien aus dem Stoxx- bzw. Euro-Stoxx-50-Index)
-
-Verbio:      0,20 EUR
-
-+++++ AUSBLICK KONJUNKTUR +++++
-
-\- DE 
-    08:00 Auftragseingang Oktober 
-          saisonbereinigt 
-          PROGNOSE: +1,0% gg Vm 
-          zuvor:    +4,4% gg Vm 
-- EU 
-    11:00 BIP (3. Veröffentlichung) 3Q 
-          Eurozone 
-          PROGNOSE:   +0,4% gg Vq/+1,3% gg Vj 
-          2. Veröff.: +0,4% gg Vq/+1,3% gg Vj 
-          2. Quartal: +0,6% gg Vq/+1,2% gg Vj
-
-+++++ ÜBERSICHT FUTURES / INDIZES +++++
-
-Aktuell: 
-Index                       zuletzt  +/- % 
-DAX Futures               25.725,00   -0,8 
-E-Mini-Future S&P-500      7.272,25   -0,5 
-E-Mini-Future Nasdaq-100  26.705,50   -0,9 
-Topix (Tokio)              3.892,86   -0,6 
-Kospi                      5.206,76   -0,7 
-Hang-Seng (Hongk.)        22.288,51   +0,1 
-Shanghai-Comp.             3.585,87   -0,9 
- 
-Freitag: 
-INDEX               Schluss  +/- % 
-DAX               25.917,05   +0,4 
-DAX-Future        25.921,00   +0,3 
-MDAX              30.545,04   +0,4 
-TecDAX             3.996,56   +0,6 
-SDAX              17.899,41   +0,6 
-Euro-Stoxx-50      6.201,54   -0,3 
-Stoxx-50           5.438,69   -0,1 
-XDAX              25.847,84   -0,3 
-Dow-Jones         50.760,79   -0,8 
-S&P-500            7.297,07   -1,5 
-Nasdaq Composite  24.186,78   -2,4
-
-+++++ FINANZMÄRKTE +++++
-
-EUROPA
-
-Ausblick: Mit einem etwas leichteren Start in die neue Handelswoche rechnen Händler. Der Kursrutsch der Chip-Aktien in den USA dürfte sich auch hierzulande fortsetzen und den Technologiesektor nach unten ziehen. Am Freitag waren an Wall Street Titel wie Nvidia und Broadcom bis zu 8 Prozent tiefer aus dem Handel gegangen. Auch Alphabet und Microsoft gaben zwischen 2 und fast 4 Prozent nach. Am Morgen rutschen nun TSMC in Taiwan um 4,5 Prozent abwärts. Der Ausverkauf sei aber begrenzt auf die Branche, heißt es. So waren in den USA Titel aus den defensiven Bereichen Gesundheit, Pharma und Konsum gesucht. Auch in Asien geben weniger technologielastige Börsen wie Schanghai und Malaysia nur um die 0,8 Prozent nach. Über den Börsen hängt die bevorstehende Fed-Entscheidung am Mittwoch: Eine Zinserhöhung gilt angesichts der hohen Inflation als unvermeidbar. Auch der US-Arbeitsmarktbericht vom Freitag sei nicht schwach genug gewesen, um als Ausrede gegen eine Erhöhung zu dienen, heißt es im Handel - zumal die Arbeitslosenquote gesunken war.
-
-Rückblick: Uneinheitlich - Ein überraschend schwacher US-Arbeitsmarktbericht setzte keinen größeren Impuls - zumal Stellenaufbau und die getrennt erfasste Arbeitslosenquote in verschiedene Richtungen wiesen. Thomas Gitzel, Chefvolkswirt der VP Bank, warnte davor, den leichten Jobabbau überzubewerten. "Fakt ist, dass der US-Arbeitsmarkt schon seit geraumer Zeit von erhöhter Volatilität gekennzeichnet ist. Ein deutlicher Jobaufbau im Dezember sollte deshalb nicht verwundern." Mit Abgaben zeigten sich Technologiewerte, deren Subindex um 0,6 Prozent nachgab. Auslöser war ein Bericht, laut dem OpenAI hinter den internen Umsatzzielen für das vierte Quartal zurückliege. Im KI-Bereich verloren ASML 2,3 Prozent, Schneider Electric 2,8 Prozent und ABB 1,5 Prozent. Für BE Semiconductor ging es 2,9 Prozent abwärts. Die Deutsche Bank hat zudem eine Reihe von Kurszielen im Halbleitersektor gesenkt. Neue Finanzziele schickten die Aktie von Swiss Re um 5,8 Prozent gen Süden. Diese sehen für das Jahr 2027 laut Barclays einen Nettogewinn von mehr als 4,2 Milliarden Dollar vor, während der Konsens aber bereits bei 4,46 Milliarden liege. Dazu fiel das neue Aktienrückkaufprogramm niedriger als von Barclays erwartet aus.
-
-DAX/MDAX/SDAX/TECDAX
-
-Etwas fester - Anfänglich moderate Verluste holte der deutsche Leitindex im Verlauf wieder auf. Leichter Rückenwind kam von positiven Einzelhandelsumsätzen in der Eurozone. Diese hatten sich im Oktober erholt. Teilnehmer sprachen von einem "Lebenszeichen" des Konsums trotz eines Anstiegs der Arbeitslosigkeit und des stärksten Anstiegs der Verbraucherpreise seit mehr als drei Jahren. Im KI-Bereich verloren Infineon 1,7 Prozent und Siemens Energy 2,5 Prozent mit der schwachen Entwicklung des Technologiesektors in Europa. Unterdessen hat der Indexbetreiber Stoxx Änderungen für den MDAX und den SDAX beschlossen. Suss Microtec (-3,4%) müssen den MDAX-Platz für Befesa (-2,0%) freimachen. Zugleich fallen am 21. Dezember Medios (+2,1%) und Energiekontor (+0,7%) aus dem SDAX, in den dafür Adesso (+4,5%) und Gerresheimer (+2,8%) nachrücken.
-
-USA - AKTIEN
-
-Schwach - Abgaben bei Technologiewerten belasteten. Dagegen setzten überraschend schwache US-Arbeitsmarktdaten für November keine Impulse. Dies lag auch daran, dass zwar ein unerwarteter Stellenrückgang vermeldet wurde, die separat erfasste Arbeitslosenquote aber ebenfalls unerwartet zurückging. Marktakteure erwarten weiter, dass die US-Notenbank die Zinsen in dieser Woche um 25 Basispunkte anheben wird. Im kommenden Jahr dürften mindestens zwei weitere Zinserhöhungen im gleichen Umfang folgen. Belastend für den Technologiesektor wirkte ein Bericht, laut dem OpenAI hinter den internen Umsatzzielen für das vierte Quartal zurückbleibe. Der Bericht verstärkte die Skepsis über die Nachhaltigkeit der hohen KI-Investitionen. Unter Abgabedruck standen Aktien mit KI-Bezug und Chip-Hersteller. So stürzten Coreweave um 12,2 Prozent ab. Intel, AMD und Micron Technology büßten bis zu Prozent ein. Nvidia verloren 7,8 Prozent. Der Ausverkauf folgte auf einen Bericht der Online-Publikation Semafor, wonach der Chiphersteller seine Quartalsmitteilung bei der US-Börsenaufsicht SEC verschieben werde. Leicht belastet von einem Cyberangriff zeigten sich Doordash (-1,8%).
-
-USA - ANLEIHEN
-
-US-Treasuries   Rendite   +/- Bp 
-2 Jahre           4,77    -0,06 
-10 Jahre          5,02    -0,06 
-30 Jahre          5,38    -0,04
-
-Die Renditen am US-Anleihemarkt gaben nach. Eine anhaltende Schwäche des US-Arbeitsmarktes könnte weitere Zinserhöhungen der US-Notenbank unwahrscheinlicher machen, hieß es.
-
-+++++ DEVISENMARKT +++++
-
-DEVISEN        zuletzt  +/- %  +/- abs.  Schluss Vortag  Fr, 18:50 
-EUR/USD         1,0821   -0,1   -0,0005          1,0826     1,0828 
-EUR/JPY         174,02   +0,0    0,0600        173,9600   173,9900 
-EUR/CHF         0,9236   +0,1    0,0006          0,9230     0,9223 
-EUR/GBP         0,8333    0,0    0,0000          0,8333     0,8332 
-USD/JPY         160,82   +0,1    0,1200        160,7000   160,6700 
-GBP/USD         1,2985   -0,0   -0,0001          1,2986     1,2993 
-USD/CNY         6,6671   -0,0   -0,0030          6,6701     6,6701 
-USD/CNH         6,6677   +0,0    0,0027          6,6650     6,6653 
-AUS/USD          0,658   -0,1   -0,0003          0,6583     0,6588 
-Bitcoin/USD  47.788,09   +2,7  1.252,38       46.535,71  50.300,40
-
-Der Dollar rutschte mit dem überraschend schwachen US-Arbeitsmarktbericht leicht ins Minus, erholte sich aber später. Der Dollar-Index schloss wenig verändert. Die Märkte preisen für nächste Woche weiterhin eine Zinserhöhung durch die Fed ein, hieß es. Die Veröffentlichung "deutet darauf hin, dass die Stärke des Arbeitsmarktes der letzten Monate erste Risse bekommt", so Clark Bellin, Präsident und Chief Investment Officer von Bellwether Wealth. "Es wird aber mehrere weitere Arbeitsmarktberichte brauchen, um zu bestätigen, ob diese jüngste Schwäche ein Trend oder ein Einzelfall ist." Der Euro legte um 0,1 Prozent auf 1,0830 Dollar zu.
-
-Der Dollar legt am Morgen leicht zu. Während das Risiko von Interventionen die Gewinne des Dollar gegenüber dem Yen zunehmend begrenze, dürfte ein schwächerer Euro gegenüber dem Yen der sauberere Weg sein, um auf eine allmähliche Erholung des Yen im Jahr 2027 zu setzen, meint OCBC-Strategin Sim Moh Siong. Eine anhaltende Schwäche des Yen und höhere Importkosten könnten die Märkte dazu veranlassen, ein schnelleres Tempo bei den Zinserhöhungen der Bank of Japan einzupreisen, so Sim.
-
-+++++ ROHSTOFFE +++++
-
-METALLE
-
-Metalle        zuletzt  +/- %  +/- abs.  Schluss Vortag 
-Gold          3.755,28   -0,9    -34,77        3.790,05 
-Silber           45,64   -1,3     -0,59           46,23 
-Platin        1.384,26   +0,5      7,13        1.377,08
-
-(MORE TO FOLLOW) Dow Jones Newswires
-
-December 07, 2026 01:39 ET (06:39 GMT)
-
-## Aktuelle Videos
-
--   [
-    
-    ![Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?](https://i.ytimg.com/vi/jHPV8WC8rfw/hqdefault.jpg)
-    
-    Videos**Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?**
-    
-    03/12/2026 20:54
-    
-    29:55 Über 80 % der Basiskonsum-Aktien wirken aktuell historisch günstig – doch Vorsicht vor vermeintlichen Schnäppchen! Im Jahresabschluss-Gespräch mit Richard „Richy“ Dittrich (Börse Stuttgart Group) erklärt Experte Alex Fischer (Reich mit Plan), warum Co...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/12/3/dividenden-check-sind-coca-cola-co-noch-sichere-haefen/)
--   [
-    
-    ![KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart](https://i.ytimg.com/vi/QemVOYyNaJc/hqdefault.jpg)
-    
-    Videos**KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart**
-    
-    01/12/2026 11:00
-    
-    08:43 Tech-Aktien geraten ins Wanken – wird das Klumpenrisiko im MSCI World jetzt zum Problem für dein Depot? Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet ETF-Expertin Sophia Wurm (State Street) die jüngste Tech-Korrektur ein und erklärt,...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/12/1/ki-turbulenzen-reicht-der-msci-world-index-noch-boerse-stuttgart/)
--   [
-    
-    ![KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart](https://i.ytimg.com/vi/LFAdHtqGzHA/hqdefault.jpg)
-    
-    Videos**KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart**
-    
-    23/11/2026 17:53
-    
-    11:42 NVIDIA schießt nach dem CEO-Comeback um 30 % hoch – und stiehlt dem größten Tech-IPO der Geschichte die Show. Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet Vontobel-Derivate-Experte David Hartmann die Turbulenzen rund um NVIDIA, den A...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/11/23/ki-beben-an-der-boerse-nvidia-plus30-anthropic-ipo-boerse-stuttgart/)
-
-Weitere Treffer anzeigen
-
-# Nachricht - Börse Stuttgart
-
-07.12.2026 / 07:39:37
-
-# MORNING BRIEFING - Deutschland/Europa -2-
-
-(Dow Jones Newswires)
-
-Der Goldpreis holte zwischenzeitliche Verluste wieder auf und drehte ins Plus. Die Feinunze gewann 0,3 Prozent auf 3.756 Dollar zum Settlement. "Amerikas Jobmaschine hat gerade den Rückwärtsgang eingelegt, und Gold hat keine Zeit verloren, daraus Kapital zu schlagen", meinte Terri-Leigh Bennett, Chief Operating Officer bei CMS Prime.
-
-ÖL
-
-ROHÖL          zuletzt  +/- %  +/- abs.  Schluss Vortag 
-WTI/Nymex        84,33   +1,4      1,18           83,15 
-Brent/ICE        92,93   +1,4      1,30           91,63
-
-Für die Ölpreise ging es kräftig abwärts. Der Preis für ein Barrel der Sorte Brent reduzierte sich um 1,3 Prozent auf 91,63 Dollar. Der Aufbau der US-Rohöllagerbestände und die Erwartung eines weltweiten Angebotsüberschusses rückten derzeit gegenüber der Sorge vor den anhaltenden Angriffen auf die Schifffahrt im Persischen Golf in den Vordergrund, hieß es.
-
-+++++ MELDUNGEN SEIT FREITAG 17.30 UHR +++++
-
-INNENPOLITIK ISRAEL
-
-Oppositionsführer Gadi Eisenkot hat eine Vereinbarung zur Bildung einer Minderheitsregierung erzielt. Damit wäre der Weg frei, Ministerpräsident Benjamin Netanjahu abzulösen und einige der Maßnahmen seiner rechtsgerichteten Regierung rückgängig zu machen.
-
-AUMOVIO
-
-Der Automobilzulieferer Aumovio baut ein neues Werk in Indien. Dafür investiert die Continental-Abspaltung in den kommenden drei Jahren etwa 180 Millionen Euro unweit von Neu-Delhi. Aumovio bestätigte auf Anfrage entsprechende Handelsblatt-Informationen aus Konzernkreisen. Der MDAX-Konzern will bis spätestens 2030 mit der Produktion in seinem neuen Werk starten, der Bau soll im kommenden Jahr starten. Die Fabrik soll lokale und internationale Automobilkonzerne für deren Asiengeschäft beliefern. Am Standort sollen vor allem Bremssysteme und Sensoren entstehen. (Handelsblatt)
-
-COMMERZBANK
-
-Aufsichtsratschef Jens Weidmann meldet sich in der hitzigen Auseinandersetzung um die Übernahme der Commerzbank durch Unicredit zu Wort. Die Forderung des italienischen Geldhauses, die Aktionärsvertreter im Aufsichtsrat sollten ihr Amt vorzeitig niederlegen, weist der ehemalige Bundesbankpräsident deutlich zurück, sendet aber auch versöhnliche Signale nach Italien. "In einer Situation wie der unseren, in der es potenziell gegenläufige Interessen der Aktionäre gibt, wäre es ungewöhnlich, wenn ein ganzer Aufsichtsrat niederlegen würde", sagte Weidmann dem Handelsblatt. "Außerdem würde eine Niederlegung bedeuten, dass die Nachfolger vom Gericht bestellt und nicht von den Aktionären gewählt würden - wodurch diesen die Möglichkeit genommen wäre, mitzubestimmen." (Handelsblatt)
-
-Die Pläne von Unicredit-Chef Andrea Orcel, Aufsichtsrat und Vorstand der Commerzbank auszutauschen, könnten zu einem teuren rechtlichen Nachspiel führen. "Die Commerzbank ist aktienrechtlich gehalten, einen Ausgleich für die von Unicredit verfolgten nachteiligen Maßnahmen zu verlangen", sagte Corporate-Governance-Expert Christian Strenger der Börsen-Zeitung mit Blick auf die Interessen der Minderheitsaktionäre. Sollten alle sieben amtierenden Vorstandsmitglieder ausgetauscht werden, könnte sich der von Unicredit auszugleichende Nachteil für fällige Abfindungen auf rund 30 Millionen Euro belaufen. Würde Unicredit die Commerzbank weiter gezielt schwächen, um die restlichen Commerzbank Aktien günstiger zu erwerben, wären noch viel höhere Summen im Spiel. (Börsen-Zeitung)
-
-TKMS
-
-hat ihre Finanzziele für das abgelaufene Geschäftsjahr 2025/26 erreicht und will den Aktionären erstmalig eine Dividende ausschütten. 70 Cent pro Aktie sollen sie bekommen, wie es in einer Mitteilung des MDAX-Konzerns aus Kiel heißt. CEO Oliver Burkhard sprach von einem "außerordentlich erfolgreichen" ersten Geschäftsjahr als eigenständige Gesellschaft. Das Vertrauen der Investoren werde mit einer Ausschüttungsquote von 42 Prozent honoriert. TKMS hatte zum Börsengang im Oktober vergangenen Jahres eine Ausschüttungsquote von 30 bis 50 Prozent des Nettogewinns in Aussicht gestellt.
-
-ROCHE
-
-Genentech, eine Tochtergesellschaft der Roche-Gruppe, hat die Zulassung ihres Lupus-Medikaments durch die US-Arzneimittelbehörde FDA bekannt gegeben. Die Gazyva-Behandlung des Schweizer Gesundheitskonzerns richtet sich an erwachsene Patienten mit mittelschwerem bis schwerem systemischem Lupus erythematodes â " der häufigsten Form von Lupus â ", die bereits eine Standardtherapie erhalten.
-
-\===
-
-HINWEIS: Dieses Briefing kann Meldungselemente enthalten, die mit Künstlicher Intelligenz automatisch aus der ursprünglich englischen Version ins Deutsche übersetzt wurden. Die englischsprachige Version sollte als die maßgebliche Fassung betrachtet werden.
-
-Kontakt zum Autor: maerkte.de@dowjones.com
-
-DJG/ros/flf
-
-(END) Dow Jones Newswires
-
-December 07, 2026 01:39 ET (06:39 GMT)
-
-## Aktuelle Videos
-
--   [
-    
-    ![Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?](https://i.ytimg.com/vi/jHPV8WC8rfw/hqdefault.jpg)
-    
-    Videos**Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?**
-    
-    03/12/2026 20:54
-    
-    29:55 Über 80 % der Basiskonsum-Aktien wirken aktuell historisch günstig – doch Vorsicht vor vermeintlichen Schnäppchen! Im Jahresabschluss-Gespräch mit Richard „Richy“ Dittrich (Börse Stuttgart Group) erklärt Experte Alex Fischer (Reich mit Plan), warum Co...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/12/3/dividenden-check-sind-coca-cola-co-noch-sichere-haefen/)
--   [
-    
-    ![KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart](https://i.ytimg.com/vi/QemVOYyNaJc/hqdefault.jpg)
-    
-    Videos**KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart**
-    
-    01/12/2026 11:00
-    
-    08:43 Tech-Aktien geraten ins Wanken – wird das Klumpenrisiko im MSCI World jetzt zum Problem für dein Depot? Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet ETF-Expertin Sophia Wurm (State Street) die jüngste Tech-Korrektur ein und erklärt,...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/12/1/ki-turbulenzen-reicht-der-msci-world-index-noch-boerse-stuttgart/)
--   [
-    
-    ![KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart](https://i.ytimg.com/vi/LFAdHtqGzHA/hqdefault.jpg)
-    
-    Videos**KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart**
-    
-    23/11/2026 17:53
-    
-    11:42 NVIDIA schießt nach dem CEO-Comeback um 30 % hoch – und stiehlt dem größten Tech-IPO der Geschichte die Show. Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet Vontobel-Derivate-Experte David Hartmann die Turbulenzen rund um NVIDIA, den A...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/11/23/ki-beben-an-der-boerse-nvidia-plus30-anthropic-ipo-boerse-stuttgart/)
-
-Weitere Treffer anzeigen
-
-# Nachricht - Börse Stuttgart
-
-07.12.2026 / 07:43:42
-
-# MORNING BRIEFING - USA/Asien
-
-(Dow Jones Newswires)
-
-\===
-
-+++++ TAGESTHEMA +++++
-
-Die US-Börsen Nasdaq und NYSE Arca haben am Sonntag den nahezu durchgehenden Aktienhandel an Wochentagen eingeführt. Künftig können Aktien und börsengehandelte Fonds 23 Stunden täglich gehandelt werden. Die neue Nachtsitzung läuft von 21.00 bis 4.00 Uhr New Yorker Zeit. Damit wollen die Börsen insbesondere Anlegern in Asien den Zugang zu US-Aktien erleichtern. Große Banken und institutionelle Investoren halten sich zunächst jedoch zurück. Das nächtliche Handelsvolumen dürfte daher vorerst gering bleiben. Die zu erwartende geringere Liquidität könnte größere Geld-Brief-Spannen und stärkere Kursschwankungen begünstigen.
-
-+++++ AUSBLICK UNTERNEHMEN ++++++
-
-Keine wichtigen Termine angekündigt
-
-+++++ AUSBLICK KONJUNKTUR +++++
-
-Keine wichtigen Termine angekündigt
-
-+++++ ÜBERSICHT INDIZES +++++
-
-                              zuletzt  +/- % 
-E-Mini-Future S&P-500        7.277,75   -0,4 
-E-Mini-Future Nasdaq-100    26.751,00   -0,7 
-S&P/ASX 200 (Sydney)         9.142,10   -0,2 
-Topix-500 (Tokio)            3.892,88   -0,6 
-Kospi (Seoul)                5.223,94   -0,3 
-Shanghai-Composite           3.596,19   -0,6 
-Hang-Seng-Index (Hongkong)  22.414,29   +0,6
-
-+++++ FINANZMÄRKTE +++++
-
-OSTASIEN (VERLAUF)
-
-Leichter - Nach dem technologiegetriebenen Ausverkauf an der Wall Street zum Schluss der Vorwoche halten sich die Akteure zurück. Weiter lasten Zweifel an der Nachhaltigkeit der hohen Investitionen in künstliche Intelligenz (KI) und an deren Finanzierung auf der Stimmung. Dazu tragen die Erwartungen weiterer geldpolitischer Straffungen durch die US-Notenbank bei und sorgen zusätzlich für Unsicherheit. Die am Freitag berichteten US-Arbeitsmarktdaten für November, die einen unerwarteten Rückgang der Beschäftigung zeigten, hätten an diesen Erwartungen wenig geändert, heißt es im Handel. Im Blick stünden daneben weitere Zinsentscheidungen der Notenbanken Australiens, Kanadas und Neuseelands in dieser Woche. Hinzu kommen als Belastungsfaktor verschärfte US-Exportkontrollen für Chips, die für Unsicherheit bei asiatischen Unternehmen sorgen, die auf entsprechende Lizenzen angewiesen sind. Aktien von Cybersicherheitsunternehmen sind gesucht, nachdem sie mit Befürchtungen, dass künstliche Intelligenz Schwachstellen bestehender Verschlüsselungssysteme offenlegen könnte, in den Fokus geraten sind. In Seoul machen Genians einen Satz um 30 Prozent nach oben, Raonsecure um knapp 20 Prozent und Ahnlab um gut 13 Prozent. Fasoo AI gewinnen 7,7 und AXGate 6,8 Prozent. In Tokio geht es bei den Branchenwerten für Hennge um 5,0 Prozent nordwärts und für Trend Micro um 4,7 Prozent. In Sydney werden Senetas um weitere rund 8 Prozent nach oben genommen, nachdem sich das Papier in der Vorwoche bereits um über 40 Prozent verteuert hatte.
-
-WALL STREET
-
-                    Schluss  +/- % 
-Dow-Jones         50.760,79   -0,8 
-S&P-500            7.297,07   -1,5 
-Nasdaq Composite  24.186,78   -2,4 
- 
-                     Freitag    Donnerstag 
-Umsatz NYSE (Aktien) 1,13 Mrd   1,32 Mrd 
-Gewinner             1.293      1.183 
-Verlierer            1.406      1.541 
-Unverändert             82         70
-
-Schwach - Verkauft wurden einmal mehr insbesondere Technologiewerte. Überraschend schwach ausgefallene US-Arbeitsmarktdaten für November setzten kaum Impulse. Das lag laut Marktteilnehmern auch daran, dass zwar ein unerwarteter Stellenrückgang vermeldet wurde, die separat erfasste Arbeitslosenquote aber ebenfalls unerwartet zurückging. Weiter wird fest mit einer Leitzinserhöhung um 25 Basispunkte am 9. Dezember durch die US-Notenbank gerechnet und weiteren im kommenden Jahr. Belastend für den KI-Sektor wirkte ein Bericht, laut dem OpenAI hinter den internen Umsatzzielen für das vierte Quartal zurückblieb. Der Bericht verstärkte die Skepsis über die Nachhaltigkeit der hohen KI-Investitionen. Unter den Einzelwerten verloren Coreweave 12,2 Prozent. Intel, AMD und Micron Technology büßten bis zu 8 Prozent ein. Nvidia verloren 7,8 Prozent. Der Ausverkauf folgte auf einen Bericht der Online-Publikation Semafor, wonach der Chiphersteller seine Quartalsmitteilung bei der US-Börsenaufsicht SEC verschieben werde. Leicht belastet von einem Cyberangriff zeigten sich Doordash (-1,8%).
-
-USA - ANLEIHEN
-
-           Rendite   +/- Bp 
-2 Jahre       4,77    -0,06 
-10 Jahre      5,02    -0,06
-
-Die Renditen am US-Anleihemarkt gaben nach. Der schwächer als erwartet ausgefallene US-Arbeitsmarktbericht für November und eine möglicherweise anhaltende Schwäche könnten weiteren Zinserhöhungen der US-Notenbank im Weg stehen, hieß es. Dazu war von einer Gegenbewegung auf den starkem Anstieg der Renditen an den Vortagen die Rede.
-
-+++++ DEVISENMARKT +++++
-
-                zuletzt  +/- %      00:00       Fr, 08:18  % YTD 
-EUR/USD          1,0827   +0,0     1,0826          1,0802   -7,8 
-EUR/JPY          174,07   +0,1     173,96          173,73   -5,4 
-EUR/GBP          0,8335   +0,0     0,8333          0,8347   -4,4 
-USD/JPY          160,76   +0,0     160,70          160,82   +2,6 
-USD/KRW        1.313,70   -0,3   1.318,10        1.324,49   -8,8 
-USD/CNY          6,6665   -0,1     6,6701          6,6711   -4,7 
-USD/CNH          6,6671   +0,0     6,6650          6,6717   -4,4 
-USD/HKD          7,8350   +0,0     7,8346          7,8350   +0,7 
-AUD/USD          0,6583   NULL     0,6583          0,6574   -1,3 
-NZD/USD          0,5379   NULL     0,5379          0,5373   -6,6 
-BTC/USD       48.300,75   +3,8  46.535,71       51.138,72  -44,9
-
-Der Dollar geriet mit dem überraschend schwach ausgefallenen US-Arbeitsmarktbericht leicht unter Druck, erholte sich aber später teilweise wieder. Der Euro kostete zuletzt 1,0830 Dollar. Der Markt preise für den 9. Dezember weiterhin eine Zinserhöhung durch die Fed ein, hieß es.
-
-+++++ ROHSTOFFE +++++
-
-METALLE
-
-           zuletzt  +/- %   +/- abs.  Schluss Vortag 
-Gold      3.766,09   -0,6     -23,96        3.790,05 
-Silber       45,88   -0,8      -0,35           46,23 
-Platin    1.388,80   +0,8      11,67        1.377,08
-
-Der Goldpreis holte zwischenzeitliche Verluste wieder auf und drehte ins Plus. Die Feinunze verteuerte sich um 1,6 Prozent auf 3.790 Dollar im späten US-Geschäft. "Amerikas Jobmaschine hat gerade den Rückwärtsgang eingelegt, und Gold hat keine Zeit verloren, daraus Kapital zu schlagen", meinte Terri-Leigh Bennett, Chief Operating Officer bei CMS Prime.
-
-ÖL
-
-             zuletzt  +/- %   +/- abs.  Schluss Vortag 
-WTI/Nymex      84,21   +1,3       1,06           83,15 
-Brent/ICE      92,92   +1,4       1,29           91,63
-
-Für die Ölpreise ging es um knapp 2 Prozent nach unten auf 91,19 Dollar. Der Aufbau der US-Rohöllagerbestände und die Erwartung eines weltweiten Angebotsüberschusses rückten derzeit gegenüber der Sorge vor den anhaltenden Angriffen auf die Schifffahrt im Persischen Golf in den Vordergrund, hieß es.
-
-+++++ MELDUNGEN SEIT FREITAG, 20.00 UHR +++++
-
-ABBVIE / GENMAB
-
-rechnen mit einer Verzögerung bei der Einreichung eines Zulassungsantrags für ein Lymphom-Medikament bei der US-Arzneimittelbehörde FDA. Wie die Pharmaunternehmen mitteilten, erhielten sie von der FDA im Rahmen eines Vorberatungstreffens Rückmeldungen zur Phase-3-Studie. AbbVie und Genmab wollen nun vor der Einreichung bei den US-Regulierungsbehörden eine zusätzliche unabhängige Auswertung der vorliegenden Daten in Auftrag geben.
-
-INGENIA COMMUNITIES
-
-Warburg Pincus hat sein Angebot über 1,50 Milliarden US-Dollar für den Betreiber von Seniorendörfern zurückgezogen. Damit verbleibt AVID Properties als einziger Interessent. Das Angebot von Warburg Pincus hatte einen Wert von 5,60 australischen Dollar bzw. 3,69 Dollar je Aktie, einschließlich einer erwarteten Dividende von 0,05 australischen Dollar. AVID führt nach einem indikativen Gebot in gleicher Höhe derzeit eine Due-Diligence-Prüfung durch.
-
-KIOXIA
-
-hat einen Antrag auf Notierung von American Depositary Shares eingereicht und ein Rückkaufprogramm zur Abfederung etwaiger Verwässerungseffekte angekündigt.
-
-LG ENERGY SOLUTION
-
-hat die Produktion in seinen weltweiten Werken vorübergehend eingestellt, nachdem am frühen Sonntag ein mutmaßlicher Cyberangriff entdeckt worden war. Der südkoreanische Batteriehersteller fuhr seine Anlagen in Südkorea und im Ausland vorsorglich herunter, um weiteren potenziellen Schaden abzuwenden. Die Produktion soll schrittweise wieder anlaufen, sobald die Sicherheitsprüfungen abgeschlossen sind.
-
-\===
-
-HINWEIS: Dieses Briefing kann Meldungselemente enthalten, die mit Künstlicher Intelligenz automatisch aus der ursprünglich englischen Version ins Deutsche übersetzt wurden. Die englischsprachige Version sollte als die maßgebliche Fassung betrachtet werden.
-
-Kontakt zum Autor: maerkte.de@dowjones.com
-
-DJG/ros/flf/gos
-
-(END) Dow Jones Newswires
-
-December 07, 2026 01:43 ET (06:43 GMT)
-
-## Weitere relevante Nachrichten
-
-## Aktuelle Videos
-
--   [
-    
-    ![Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?](https://i.ytimg.com/vi/jHPV8WC8rfw/hqdefault.jpg)
-    
-    Videos**Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?**
-    
-    03/12/2026 20:54
-    
-    29:55 Über 80 % der Basiskonsum-Aktien wirken aktuell historisch günstig – doch Vorsicht vor vermeintlichen Schnäppchen! Im Jahresabschluss-Gespräch mit Richard „Richy“ Dittrich (Börse Stuttgart Group) erklärt Experte Alex Fischer (Reich mit Plan), warum Co...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/12/3/dividenden-check-sind-coca-cola-co-noch-sichere-haefen/)
--   [
-    
-    ![KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart](https://i.ytimg.com/vi/QemVOYyNaJc/hqdefault.jpg)
-    
-    Videos**KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart**
-    
-    01/12/2026 11:00
-    
-    08:43 Tech-Aktien geraten ins Wanken – wird das Klumpenrisiko im MSCI World jetzt zum Problem für dein Depot? Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet ETF-Expertin Sophia Wurm (State Street) die jüngste Tech-Korrektur ein und erklärt,...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/12/1/ki-turbulenzen-reicht-der-msci-world-index-noch-boerse-stuttgart/)
--   [
-    
-    ![KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart](https://i.ytimg.com/vi/LFAdHtqGzHA/hqdefault.jpg)
-    
-    Videos**KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart**
-    
-    23/11/2026 17:53
-    
-    11:42 NVIDIA schießt nach dem CEO-Comeback um 30 % hoch – und stiehlt dem größten Tech-IPO der Geschichte die Show. Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet Vontobel-Derivate-Experte David Hartmann die Turbulenzen rund um NVIDIA, den A...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/11/23/ki-beben-an-der-boerse-nvidia-plus30-anthropic-ipo-boerse-stuttgart/)
-
-Weitere Treffer anzeigen
-
-# Nachricht - Börse Stuttgart
-
-07.12.2026 / 08:16:19
-
-# MÄRKTE ASIEN/Leichter - Taiwan sehr schwach - Cybersicherheitaktien im Hausse-Modus
-
-(Dow Jones Newswires)
-
-Von Steffen Gosenheimer
-
-DOW JONES--Die asiatischen Aktienmärkte haben am Montag überwiegend leichter geschlossen. Nach dem technologiegetriebenen Ausverkauf an der Wall Street zum Schluss der Vorwoche hielten sich Akteure zurück. Weiter lasteten Zweifel an der Nachhaltigkeit der hohen Investitionen in Künstliche Intelligenz (KI) und an deren Finanzierung auf der Stimmung.
-
-Dazu trug die Erwartung weiterer geldpolitischer Straffungen durch die US-Notenbank bei. Die am Freitag veröffentlichten US-Arbeitsmarktdaten für November, die einen unerwarteten Rückgang der Beschäftigung gezeigt hatten, änderten daran wenig, hieß es aus dem Handel. Der Bericht habe allenfalls die ohnehin geringe Wahrscheinlichkeit einer Anhebung um 50 Basispunkte verringert. Der Markt rechne weiter mit einer Zinserhöhung um 25 Basispunkte bei der Sitzung am 8. und 9. Dezember. Im Blick hätten die Marktteilnehmer daneben aber auch weitere Zinsentscheidungen in dieser Woche gehabt, konkret von den Notenbanken Australiens, Kanadas und Neuseelands.
-
-Als Belastungsfaktor wurden auch die jüngst verschärften US-Exportkontrollen für Chips genannt, die bei asiatischen Unternehmen, die auf entsprechende Lizenzen angewiesen sind, für Unsicherheit sorgten. Das traf den taiwanischen Aktienmarkt besonders hart. Der Taiex verlor 5,1 Prozent und war klarer Tagesausreißer nach unten. Die Aktie des Schwergewichts TSMC, dem weltgrößten Auftragsfertiger von Chips, gab um 5,3 Prozent nach. Auch andere Unternehmen aus der Nvidia-Lieferkette verzeichneten deutliche Verluste. Nvidia hatte mitgeteilt, bestimmte Lieferungen kontrollierter Produkte auf die Einhaltung der US-Vorschriften hin zu überprüfen. Dies schürte Sorgen über einen erschwerten Zugang zu den leistungsstarken KI-Chips des Konzerns.
-
-Der breite Topix-Index in Tokio verlor 0,6 Prozent, der Kospi im südkoreanischen Seoul 0,3 Prozent. In Hongkong trotzte der HSI mit einem Plus von 0,5 Prozent im Späthandel der Abwärtstendenz, während es in Schanghai um 0,5 Prozent nach unten ging. In Sydney schloss der S&P/ASX-200 knapp behauptet.
-
-Gesucht waren Aktien von Cybersicherheitsunternehmen. Sie waren in den Fokus gerückt, nachdem Befürchtungen aufgekommen waren, dass Künstliche Intelligenz Schwachstellen bestehender Verschlüsselungssysteme offenlegen könnte. In Seoul machten Genians einen Satz um 30 Prozent nach oben, Raonsecure gewannen knapp 20 Prozent und Ahnlab fast 16 Prozent. Fasoo AI legten um 7,7 Prozent und AXGate um 7,3 Prozent zu. In Tokio stiegen Hennge um 5,6 Prozent und Trend Micro um 6,1 Prozent. In Sydney verteuerten sich Senetas um weitere 7,5 Prozent, nachdem die Aktie bereits in der Vorwoche um mehr als 40 Prozent zugelegt hatte.
-
-Unter Druck standen LG Energy Solution. Der südkoreanische Batteriehersteller hatte die Produktion in seinen weltweiten Werken vorübergehend eingestellt, nachdem ein mutmaßlicher Cyberangriff entdeckt worden war. Die Aktie verlor zeitweise bis zu 5,5 Prozent und schloss 2,7 Prozent im Minus.
-
-Die Aktie des chinesischen Halbleiterherstellers Omnivision sackte in Hongkong um 13 Prozent ab, nachdem die Börsenaufsicht weitere Informationen zu einer geplanten Übernahme eines Photonikunternehmens angefordert hatte.
-
-In Tokio verteuerten sich Kioxia um 4,1 Prozent. Das Unternehmen hatte einen Antrag auf eine Zweitnotierung seiner Aktie in den USA eingereicht und zugleich ein Rückkaufprogramm angekündigt, mit dem mögliche Verwässerungseffekte abgefedert werden sollen.
-
-\=== 
-INDEX                        zuletzt  +/- %          % YTD  Handelsschluss 
-S&P/ASX 200 (Sydney)        9.142,10   -0,2           +4,9           06:00 
-Topix 500 (Tokio)           3.045,00   -0,6          +14,5           07:30 
-Kospi (Seoul)               5.223,94   -0,3          +24,0           07:30 
-Hang-Seng (Hongkong)       22.386,84   +0,5          -12,7           09:00 
-Shanghai-Composite          3.600,62   -0,5           -9,4           08:00 
-Straits-Times (Singapur)    4.951,05   -1,2           +6,6           10:00 
-IDX Comp. (Indonesien)      5.377,41   -0,6          -37,8           10:00 
-KLCI (Malaysia)             1.563,83   -1,2           -6,9           10:00 
- 
-DEVISEN                      zuletzt  +/- %          00:00       Fr, 08:18  % YTD 
-EUR/USD                       1,0830   +0,0         1,0826          1,0802   -7,8 
-EUR/JPY                       174,11   +0,1         173,96          173,73   -5,4 
-EUR/GBP                       0,8334   +0,0         0,8333          0,8347   -4,4 
-USD/JPY                       160,75   +0,0         160,70          160,82   +2,6 
-USD/KRW                     1.314,02   -0,3       1.318,10        1.324,49   -8,8 
-USD/CNY                       6,6664   -0,1         6,6701          6,6711   -4,7 
-USD/CNH                       6,6675   +0,0         6,6650          6,6717   -4,4 
-USD/HKD                       7,8351   +0,0         7,8346          7,8350   +0,7 
-AUD/USD                       0,6587   +0,1         0,6583          0,6574   -1,3 
-NZD/USD                       0,5384   +0,1         0,5379          0,5373   -6,5 
-BTC/USD                    48.317,69   +3,8      46.535,71       51.138,72  -44,9 
- 
-ROHÖL                        zuletzt  +/- %       +/- abs.  Schluss Vortag 
-WTI/Nymex                      84,51   +1,6           1,36           83,15 
-Brent/ICE                      93,03   +1,5           1,40           91,63 
- 
-Metalle                      zuletzt  +/- %       +/- abs.  Schluss Vortag 
-Gold                        3.768,10   -0,6         -21,95        3.790,05 
-Silber                         45,87   -0,8          -0,37           46,23 
-Platin                      1.383,89   +0,5           6,76        1.377,08 
-(Angaben ohne Gewähr) 
-===
-
-Kontakt zum Autor: maerkte.de@dowjones.com
-
-DJG/DJN/gos/flf
-
-(END) Dow Jones Newswires
-
-December 07, 2026 02:16 ET (07:16 GMT)
-
-## Wertpapiere im Kontext
-
--   [
-    
-    ### Kioxia Holdings Corporation
-    
-    #### +0,00 %
-    
-    G \-B \-
-    
-    WKN A2QB8W
-    
-    0 Trades
-    
-    ](/de-de/produkte/aktien/stuttgart/a2qb8w-kioxia-holdings-corporation/)
-    
--   [
-    
-    ### Trend Micro Incorporated
-    
-    #### +0,00 %
-    
-    G \-B \-
-    
-    WKN 915793
-    
-    0 Trades
-    
-    ](/de-de/produkte/aktien/stuttgart/915793-trend-micro-inc/)
-    
--   [
-    
-    ### NVIDIA Corporation
-    
-    #### +0,00 %
-    
-    G \-B \-
-    
-    WKN 918422
-    
-    0 Trades
-    
-    ](/de-de/produkte/aktien/stuttgart/918422-nvidia-corp/)
-    
--   [
-    
-    ### Taiwan Semiconductor Manufacturing Co., Ltd. Sponsored ADR
-    
-    #### +0,00 %
-    
-    G \-B \-
-    
-    WKN 909800
-    
-    0 Trades
-    
-    ](/de-de/produkte/aktien/stuttgart/909800-taiwan-semiconductor-manufacturing-co-ltd-adrs/)
-    
-
-## Weitere relevante Nachrichten
-
-## Aktuelle Videos
-
--   [
-    
-    ![Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?](https://i.ytimg.com/vi/jHPV8WC8rfw/hqdefault.jpg)
-    
-    Videos**Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?**
-    
-    03/12/2026 20:54
-    
-    29:55 Über 80 % der Basiskonsum-Aktien wirken aktuell historisch günstig – doch Vorsicht vor vermeintlichen Schnäppchen! Im Jahresabschluss-Gespräch mit Richard „Richy“ Dittrich (Börse Stuttgart Group) erklärt Experte Alex Fischer (Reich mit Plan), warum Co...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/12/3/dividenden-check-sind-coca-cola-co-noch-sichere-haefen/)
--   [
-    
-    ![KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart](https://i.ytimg.com/vi/QemVOYyNaJc/hqdefault.jpg)
-    
-    Videos**KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart**
-    
-    01/12/2026 11:00
-    
-    08:43 Tech-Aktien geraten ins Wanken – wird das Klumpenrisiko im MSCI World jetzt zum Problem für dein Depot? Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet ETF-Expertin Sophia Wurm (State Street) die jüngste Tech-Korrektur ein und erklärt,...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/12/1/ki-turbulenzen-reicht-der-msci-world-index-noch-boerse-stuttgart/)
--   [
-    
-    ![KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart](https://i.ytimg.com/vi/LFAdHtqGzHA/hqdefault.jpg)
-    
-    Videos**KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart**
-    
-    23/11/2026 17:53
-    
-    11:42 NVIDIA schießt nach dem CEO-Comeback um 30 % hoch – und stiehlt dem größten Tech-IPO der Geschichte die Show. Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet Vontobel-Derivate-Experte David Hartmann die Turbulenzen rund um NVIDIA, den A...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/11/23/ki-beben-an-der-boerse-nvidia-plus30-anthropic-ipo-boerse-stuttgart/)
-
-Weitere Treffer anzeigen
-
-
-# Nachricht - Börse Stuttgart
-
-07.12.2026 / 08:20:43
-
-# Aktien Frankfurt Ausblick: Schwaches Umfeld bremst weitere Dax-Erholung aus
-
-FRANKFURT (dpa-AFX) - Nach der jüngsten Erholung droht das schwache internationale Börsenumfeld den zuletzt erholten Dax am Montag zu belasten Eine Stunde vor Handelsbeginn signalisierte der X-Dax als für den deutschen Leitindex ein Minus von 0,6 Prozent auf 25.772 Punkte. Sein Eurozonen-Pendant EuroStoxx 50 wurde 0,5 Prozent tiefer erwartet.
-
-Die US-Börsen hatten am Freitag nach dem hiesigen Handelsschluss ihre Verluste ausgeweitet und steuern nun auf einen schwachen Wochenstart zu. In Asien gaben die Kurse zuletzt ebenfalls nach. Vor allem in Taiwan litten sie unter der Ankündigung von Nvidia , dass die Belieferung dortiger Konzerne im Hinblick auf die Einhaltung von US-Recht neu bewertet werden soll.
-
-Angesichts des sich verschärfenden Nvidia-Skandals tun sich Investoren derzeit schwer damit, das Vertrauen in den KI-Sektor wiederzuerlangen. Laut Anlagenstratege Ulrich Stephan von der Deutschen Bank zeigen die derzeit historisch hohen Kursschwankungen dieser Branche, dass technologische Wachstumschancen derzeit keine stabilen Aktienrenditen garantieren.
-
-Am deutschen Aktienmarkt stehen zu Wochenbeginn einige Geschäftszahlen im Fokus. Der Marineschiffbauer TKMS schnitt im vergangenen Geschäftsjahr dank des Rüstungsbooms besser ab als erwartet. Für das neue Jahr kündigte die Tochter des Industriekonzerns Thyssenkrupp weiteres Wachstum an und wird ihre Mittelfristziele damit früher als geplant erreichen. Die Zahlen für das letzte Geschäftsjahr sähen stark aus, wogegen der Ausblick hinter den Erwartungen zurückbleibe, kommentierte ein Börsenhändler. Er wertete die Aussagen insgesamt als durchwachsen.
-
-Derweil könnten erwartungsgemäße Ziele für 2026/27 Stabilus ein Kursplus bescheren, hieß es aus dem Markt. Zudem legte der Auto- und Industriezulieferer seine vollständigen Zahlen für das abgelaufene Geschäftsjahr vor. Vorbörslich ging es für die jüngst etwas von ihrem Rekordtief erholten Aktien weiter bergauf.
-
-Die gesenkten Jahresziele der Shelly Group werteten Marktbeobachter zwar negativ. Doch die Kaufofferte von Schneider Electric begrenze das Verlustpotenzial. Das Unternehmen verwies in einer Mitteilung vom Freitagabend auf spätere Markteinführungen von Kameras, Mini-Leitungsschutzschaltern und smarten Türschlössern im Einstiegspreisbereich. Hinzu kämen Lieferverzögerungen bei einigen gut laufenden Produkten aufgrund fehlender Bauteile sowie die träge Konjunktur im deutschsprachigen Raum./gl/mis
-
-## Wertpapiere im Kontext
-
--   [
-    
-    ### NVIDIA Corporation
-    
-    #### +0,00 %
-    
-    G \-B \-
-    
-    WKN 918422
-    
-    0 Trades
-    
-    ](/de-de/produkte/aktien/stuttgart/918422-nvidia-corp/)
-    
--   [
-    
-    ### TKMS AG & Co. KGaA
-    
-    #### +0,00 %
-    
-    G \-B \-
-    
-    WKN TKMS00
-    
-    0 Trades
-    
-    ](/de-de/produkte/aktien/stuttgart/tkms00-tkms-ag-co-kgaa/)
-    
--   [
-    
-    ### thyssenkrupp AG
-    
-    #### +0,00 %
-    
-    G \-B \-
-    
-    WKN 750000
-    
-    0 Trades
-    
-    ](/de-de/produkte/aktien/stuttgart/750000-thyssenkrupp-ag/)
-    
--   [
-    
-    ### Stabilus SE
-    
-    #### +0,00 %
-    
-    G \-B \-
-    
-    WKN STAB1L
-    
-    0 Trades
-    
-    ](/de-de/produkte/aktien/stuttgart/stab1l-stabilus-se/)
-    
--   [
-    
-    ### Shelly Group PLC
-    
-    #### +0,00 %
-    
-    G \-B \-
-    
-    WKN A2DGX9
-    
-    0 Trades
-    
-    ](/de-de/produkte/aktien/stuttgart/a2dgx9-shelly-group-plc/)
-    
--   [
-    
-    ### Schneider Electric SE
-    
-    #### +0,00 %
-    
-    G \-B \-
-    
-    WKN 860180
-    
-    0 Trades
-    
-    ](/de-de/produkte/aktien/stuttgart/860180-schneider-electric-se/)
-    
-
-## Weitere relevante Nachrichten
-
-## Aktuelle Videos
-
--   [
-    
-    ![Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?](https://i.ytimg.com/vi/jHPV8WC8rfw/hqdefault.jpg)
-    
-    Videos**Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?**
-    
-    03/12/2026 20:54
-    
-    29:55 Über 80 % der Basiskonsum-Aktien wirken aktuell historisch günstig – doch Vorsicht vor vermeintlichen Schnäppchen! Im Jahresabschluss-Gespräch mit Richard „Richy“ Dittrich (Börse Stuttgart Group) erklärt Experte Alex Fischer (Reich mit Plan), warum Co...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/12/3/dividenden-check-sind-coca-cola-co-noch-sichere-haefen/)
--   [
-    
-    ![KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart](https://i.ytimg.com/vi/QemVOYyNaJc/hqdefault.jpg)
-    
-    Videos**KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart**
-    
-    01/12/2026 11:00
-    
-    08:43 Tech-Aktien geraten ins Wanken – wird das Klumpenrisiko im MSCI World jetzt zum Problem für dein Depot? Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet ETF-Expertin Sophia Wurm (State Street) die jüngste Tech-Korrektur ein und erklärt,...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/12/1/ki-turbulenzen-reicht-der-msci-world-index-noch-boerse-stuttgart/)
--   [
-    
-    ![KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart](https://i.ytimg.com/vi/LFAdHtqGzHA/hqdefault.jpg)
-    
-    Videos**KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart**
-    
-    23/11/2026 17:53
-    
-    11:42 NVIDIA schießt nach dem CEO-Comeback um 30 % hoch – und stiehlt dem größten Tech-IPO der Geschichte die Show. Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet Vontobel-Derivate-Experte David Hartmann die Turbulenzen rund um NVIDIA, den A...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/11/23/ki-beben-an-der-boerse-nvidia-plus30-anthropic-ipo-boerse-stuttgart/)
-
-Weitere Treffer anzeigen
-
-
-# Nachricht - Börse Stuttgart
-
-07.12.2026 / 07:56:20
-
-# KORREKTUR: TAGESVORSCHAU/Montag, 7. Dezember 2026
-
-(Dow Jones Newswires)
-
-(In der um 6.05 Uhr gesendeten Tagesvorschau muss es richtig heißen:
-
-10:00 (NICHT: 08:00) DE/VDMA, Jahrespressekonferenz.
-
-Es folgt eine korrigierte Fassung)
-
-TAGESVORSCHAU/Montag, 7. Dezember 2026 
-=== 
-\*\*\* 07:00 DE/TKMS AG & Co. KGaA, Jahresergebnis (09:30 BI-PK) 
-    07:00 DE/TK Accelis Group AG & Co. KGaA , Jahresergebnis (08:00 BI-PK) 
-    07:00 LU/Stabilus SE, ausführliches Jahresergebnis 
-\*\*\* 08:00 DE/Auftragseingang Oktober 
-          saisonbereinigt 
-          PROGNOSE: +1,0% gg Vm 
-          zuvor:    +4,4% gg Vm 
-\*\*\* 08:00 DE/Umsatz verarbeitendes Gewerbe Oktober 
-    10:00 DE/VDMA, Jahrespressekonferenz 
-    10:30 DE/Sentix-Konjunkturindex Deutschland Dezember 
-\*\*\* 11:00 EU/BIP (3. Veröffentlichung) 3Q 
-          Eurozone 
-          PROGNOSE:   +0,4% gg Vq/+1,3% gg Vj 
-          2. Veröff.: +0,4% gg Vq/+1,3% gg Vj 
-          2. Quartal: +0,6% gg Vq/+1,2% gg Vj 
-\*\*\* 16:45 FR/EZB-Bankenaufsichtschefin Buch, Eröffnung von und 
-          Teilnahme an Panel bei "5th CEPR Paris Symposium" 
-\*\*\* 11.00 CH/Glencore plc, Kapitalmarkttag 
- 
-\*\*\*     - AT/EZB-Ratsmitglied Kocher, Rede bei Brigitte Bierlein Award Ceremony 
-===
-
-\- \*\*\* kennzeichnen Termine, zu denen voraussichtlich einzeilige Flash-Headlines gesendet werden
-
-\- Termin ohne Uhrzeit steht im Laufe des Tages an
-
-\- Uhrzeiten in aktueller Ortszeit Deutschland
-
-\- Keine Gewähr für Richtigkeit und Vollständigkeit
-
-Kontakt zum Autor: calendar.de@dowjones.com
-
-DJG/mgo/hab/kla
-
-(END) Dow Jones Newswires
-
-December 07, 2026 01:56 ET (06:56 GMT)
-
-## Aktuelle Videos
-
--   [
-    
-    ![Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?](https://i.ytimg.com/vi/jHPV8WC8rfw/hqdefault.jpg)
-    
-    Videos**Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?**
-    
-    03/12/2026 20:54
-    
-    29:55 Über 80 % der Basiskonsum-Aktien wirken aktuell historisch günstig – doch Vorsicht vor vermeintlichen Schnäppchen! Im Jahresabschluss-Gespräch mit Richard „Richy“ Dittrich (Börse Stuttgart Group) erklärt Experte Alex Fischer (Reich mit Plan), warum Co...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/12/3/dividenden-check-sind-coca-cola-co-noch-sichere-haefen/)
--   [
-    
-    ![KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart](https://i.ytimg.com/vi/QemVOYyNaJc/hqdefault.jpg)
-    
-    Videos**KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart**
-    
-    01/12/2026 11:00
-    
-    08:43 Tech-Aktien geraten ins Wanken – wird das Klumpenrisiko im MSCI World jetzt zum Problem für dein Depot? Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet ETF-Expertin Sophia Wurm (State Street) die jüngste Tech-Korrektur ein und erklärt,...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/12/1/ki-turbulenzen-reicht-der-msci-world-index-noch-boerse-stuttgart/)
--   [
-    
-    ![KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart](https://i.ytimg.com/vi/LFAdHtqGzHA/hqdefault.jpg)
-    
-    Videos**KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart**
-    
-    23/11/2026 17:53
-    
-    11:42 NVIDIA schießt nach dem CEO-Comeback um 30 % hoch – und stiehlt dem größten Tech-IPO der Geschichte die Show. Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet Vontobel-Derivate-Experte David Hartmann die Turbulenzen rund um NVIDIA, den A...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/11/23/ki-beben-an-der-boerse-nvidia-plus30-anthropic-ipo-boerse-stuttgart/)
-
-Weitere Treffer anzeigen
-
-
-# Nachricht - Börse Stuttgart
-
-07.12.2026 / 06:05:07
-
-# WOCHENVORSCHAU: Termine bis 18. Dezember 2026
-
-FRANKFURT (dpa-AFX) - Wirtschafts- und Finanztermine bis Freitag, den 18. Dezember
-
-   
----------------------------------------------------------------------------------------
-MONTAG, DEN 7. DEZEMBER
-
-TERMINE UNTERNEHMEN
-07:00 DEU: TKMS, Jahreszahlen (9.30 Bilanz-Pk)
-07:00 DEU: TK Accelis, Jahreszahlen (8.00 Bilanz-Pk)
-07:00 LUX: Stabilus, Jahreszahlen (endgültig)
-10:00 DEU: VDMA, Jahres-Pk, Frankfurt/M.
-11:00 CHE: Glencore, Investor Day
-15:00 USA: Eli Lilly, Investor Day
- 
-TERMINE KONJUNKTUR
-06:00 JPN: CI-Index Frühindikatoren 10/26 (vorläufig)
-08:00 DEU: Auftragseingang Industrie 10/26
-08:00 DEU: Umsatz verarbeitendes Gewerbe 10/26
-08:30 HUN: Industrieproduktion 10/26
-09:00 CHE: Fremdwährungsbestand 11/26
-09:00 CHE: Arbeitslosenquote 11/26
-10:30 DEU: Sentix Investorvertrauen 12/26
-11:00 EUR: BIP Q3/26 (3. Veröffentlichung)
-11:00 EUR: Staatsausgaben Q3/26
-11:00 EUR: Beschäftigung Q3/26 (endgültig)
-21:00 USA: Konsumentenkredite 10/26
-
-SONSTIGE TERMINE
-14:00 DEU: Konferenz Bundesministerium für Wirtschaft und Energie (BMWE) zu Industrie und Künstlicher Intelligenz
-+ 15.00 Pressestatement Bundeswirtschaftsministerin Katherina Reiche (CDU)
-
-DEU: Rund um die Bahn: Bahngipfel im Hessischen Wirtschaftsministerium sowie Blick auf Fahrplanwechsel am 13.12.
-+ 15.15 Hessens Wirtschaftsminister Kaweh Mansoori (SPD) empfängt die Vorstandsvorsitzende der Deutschen Bahn AG Evelyn Palla und den Vorstandsvorsitzenden der DB InfraGo Philipp Nagl zu einem Spitzengespräch über aktuelle Themen des Schienenverkehrs.
-
-BEL: Treffen der EU-Arbeits- und Sozialminister, Brüssel
-
----------------------------------------------------------------------------------------
-DIENSTAG, DEN 8. DEZEMBER
-
-TERMINE UNTERNEHMEN
-07:00 DEU: Thyssenkrupp, Jahreszahlen (10.00 Bilanz-Pk, 12.30 Analystencall)
-08:00 GBR: British American Tobacco, Q4-Umsatz
-10:30 DEU: Verband der Chemischen Industrie (VCI), Jahres-Pk, Frankfurt/M.
-14:30 USA: Johnson & Johnson, Investor Day
-17:30 USA: Microsoft, Hauptversammlung
-20:00 USA: Palo Alto Networks, Hauptversammlung
-
-USA: AutoZone, Q1-Zahlen
-
-TERMINE KONJUNKTUR
-CHN: Handelsbilanz 11/25
-00:30 JPN: Realeinkommen 10/26
-00:50 JPN: BIP Q3/26 (2. Veröffentlichung)
-00:50 JPN: BoJ Leistungsbilanz 10/26
-06:30 NLD: Verbraucherpreise 11/26 (endgültig)
-08:00 DEU: Industrieproduktion 10/26
-08:45 FRA: Handelsbilanz 10/26
-14:15 USA: ADP-Beschäftigung
-14:30 USA: Handelsbilanz 10/26
-14:30 USA: Produktivität Q3/26 (endgültig)
-14:30 USA: Lohnstückkosten Q3/26 (endgültig)
-
-SONSTIGE TERMINE
-10:00 DEU: Pressegespräch KfW zu Vorhaben für 2027 hinsichtlich der Mittelbeschaffung zur Refinanzierung ihres Geschäfts über die Kapitalmärkte
-
-10:30 DEU: Pk Creditreform zum Insolvenzgeschehen 2026/27
-
-10:30 DEU: VDMA und EIES präsentieren Rhodium-Studie zur europäischen Windindustrie
-
-14:30 DEU: Deutscher Baugewerbetag des Zentralverband Deutsches Baugewerbe unter dem Motto «Infrastruktur für das Land - Zukunft für die Menschen», Berlin
-U.a. mit Bundesverkehrsminister Steffen Bilger (CDU) und Bundesbauministerin Verena Hubertz (SPD)
-+ 13.00 Pk des Zentralverbands Deutsches Baugewerbe mit dem neu gewählten ZDB-Präsidenten, ZDB-Hauptgeschäftsführer Felix Pakleppa, sowie 
-Hauptabteilungsleiter Wirtschaft des ZDB Michel Durieux
-
-15:00 DEU: Ryanair-Medientag am Flughafen u.a. zu hohen Standortkosten, Luftverkehrsteuer, Ineffizienzen in der Flugsicherung und Wachstumsperspektiven, Nürnberg
-
----------------------------------------------------------------------------------------
-MITTWOCH, DEN 9. DEZEMBER
-
-TERMINE UNTERNEHMEN
-08:00 DEU: Tui Group Jahreszahlen, Hannover
-17:00 DEU: Dürr AG, Kapitalmarkttag (bis 10.12.26)
-22:05 USA: Adobe, Q4-Zahlen
-22:15 USA: Broadcom, Q4-Zahlen
- 
-TERMINE KONJUNKTUR
-02:30 CHN: Erzeugerpreise 11/26
-02:30 CHN: Verbraucherpreise 11/25
-08:00 DEU: Handelsbilanz 10/26
-08:00 DEU: Lkw-Maut-Fahrleistungsindex 11/26
-11:00 GRC: Verbraucherpreise 11/26
-15:45 CDN: Zentralbank, Zinsentscheid
-16:00 USA: Wiederverkäufe Häuser 11/26
-16:00 USA: Lagerbestände Großhandel 10/26 (endgültig)
-16:30 USA: EIA-Ölbericht (Woche)
-17:00 RUS: Verbraucherpreise 11/26
-20:00 USA: Fed Zinsentscheid (20.15 Pk)
-
-SONSTIGE TERMINE
-09:00 DEU: Online-Pk Deutsches Institut für Wirtschaftsforschung (DIW) zu Konjunkturprognose für die Jahre 2026, 2027 und 2028
-U.a. mit DIW-Präsident Marcel Fratzscher und DIW-Konjunkturchefin Geraldine Dany-Knedlik
-
-09:30 DEU: Pressegespräch Société Générale: Kapitalmarktausblick 2027
-
-09:30 LUX: Urteil des Gerichts der EU zur Datennutzung von Meta für verhaltensorientierte Werbung
-
-10:00 DEU: Energietag 2026 des Weltenergierates Deutschland zu «Engery Under Stress - Wie reagieren wir auf (geo)politische Umbrüche?»
-
-10:00 DEU: Hybrid-Vorstellung Positionspapier Bundesverband der Deutschen Industrie e.V. (BDI) zu orbitaler Ökonomie
-
-11:00 DEU: Bankenverband VÖB: Aktienmarktprognose mit Volkswirten von Dekabank, DZ Bank und Landesbanken
-
-12:00 DEU: Berenberg zu Wirtschaftsausblick 2027, Frankfurt/M.
-
-DEU: Bundestag mit Regierungsbefragung von Bundeskanzler Merz
-+ 13.00 Regierungsbefragung mit Bundeskanzler Friedrich Merz (CDU)
-
-14:00 DEU: Urteil erwartet zu Online-Apotheke der Drogeriemarktkette dm
-
-19:00 DEU: Veranstaltung Flughafenverband ADV zu Luftverkehr u.a. mit Bundesverkehrsminister Steffen Bilger (CDU), Berlin
-
-CHE: Schweizer Parlamentskammern wählen neuen Minister und Bundespräsidenten, Bern
-
----------------------------------------------------------------------------------------
-DONNERSTAG, DEN 10. DEZEMBER
-
-TERMINE UNTERNEHMEN
-07:00 CHE: Watches of Switzerland Group, Halbjahreszahlen
-07:00 DEU: Schott Pharma, Jahreszahlen
-07:00 DEU: Carl Zeiss Meditec, Jahreszahlen
-07:30 DEU: Munich Re, Ergebnisausblick 2027 (9.00 Analystencall)
-07:30 DEU: Douglas, Jahreszahlen
-09:00 DEU: Dürr, Kapitalmarkttag (letzter Tag)
-10:00 DEU: MVV Energie, Bilanz-Pk
-13:00 USA: Ciena, Q4-Zahlen
-14:00 DEU: Birkenstock, Q4-Zahlen
-22:15 USA: Costco Wholesale, Q1-Zahlen
-
-DEU: Siemens Energy, Geschäftsbericht
-NLD: Stellantis, FaSTLAne 2030 Maserati Day
-USA: IBM, Investor Day
- 
-TERMINE KONJUNKTUR
-00:50 Erzeugerpreise 11/26
-07:00 FIN: Industrieproduktion 10/26
-08:00 FIN: Handelsbilanz 10/26 (vorläufig)
-08:00 NOR: Verbraucherpreise 11/26
-08:00 DEU: Verbraucherpreise 11/26 (endgültig)
-09:00 CZS: Verbraucherpreise 11/26 (vorläufig)
-09:00 AUT: Industrieproduktion 10/26
-09:30 CHE: SNB Zinsentscheid
-11:00 GRC: Industrieproduktion 10/26
-12:00 IRL: Verbraucherpreise 11/26 (endgültig)
-14:30 USA: Realeinkommen 11/26
-14:30 USA: Verbraucherpreise 11/26
-14:30 USA: Erstanträge Arbeitslosenhilfe (Woche)
-
-SONSTIGE TERMINE
-09:30 LUX: EuGH urteilt zu Auskunftspflicht im Kartellverfahren gegen Facebook
-
-10:00 DEU: Bundesfinanzhof verkündet Entscheidungen über Grundsteuer-Landesgesetze Hamburgs und Hessens, München
-
-10:00 RUS: Kremlchef Putin hält Jahrespressekonferenz mit Bürgersprechstunde
-
-11:00 DEU: Bankenverband diskutiert online EUDI-Wallet-Einsatz in der Praxis, Berlin
-
-BEL: Treffen der Energieminister der EU, Brüssel
-
-BEL: Treffen der Euro-Gruppe, Brüssel
-
----------------------------------------------------------------------------------------
-FREITAG, DEN 11. DEZEMBER
+Die Europäische Zentralbank (EZB) entscheidet am Donnerstag, den 17. Dezember 2026, über ihren Leitzins, wobei alle 73 von Reuters befragten Ökonomen eine Anhebung des Einlagenzinses um 0,25 Prozentpunkte von derzeit 2,50 % auf 2,75 % erwarten.
+Hintergründe und aktuelle Lage
+Zinszyklus 2026: Nachdem die EZB am 11. Juni 2026 mit einer ersten Erhöhung die erneute Zinswende eingeleitet und am 10. September auf 2,50 % nachgelegt hatte, legte sie auf ihrer Sitzung am 29. Oktober eine Zinspause ein.
+ Der Hauptrefinanzierungssatz liegt aktuell bei 2,65 % und der Spitzenrefinanzierungssatz bei 2,90 %.
+Preistreiber Inflation: Hauptgrund für die erwartete dritte Zinserhöhung in diesem Jahr ist die hartnäckige Teuerung.
+ Im November lag die Inflation im Euroraum bei 3,7 % und damit deutlich über dem EZB-Zielwert von 2 %.
+Ausblick für 2027: Unter Volkswirten herrscht Uneinigkeit, ob mit dem Schritt auf 2,75 % der Zinsgipfel erreicht ist.
+ Während 34 der befragten Ökonomen den Dezember-Termin als Ende des Erhöhungszyklus ansehen, rechnet eine knappe Mehrheit von 38 Experten im ersten Quartal 2027 (voraussichtlich im März) mit einem weiteren Schritt auf 3,00 %.
+Auswirkungen für Sparer und Kreditnehmer
+Sparzinsen: Steigende Leitzinsen führen erfahrungsgemäß zu höheren Zinsen für Tages- und Festgeld, da Banken mehr Zinsen erhalten, wenn sie Gelder bei der EZB parken.
+ Einige Banken haben ihre Konditionen vor dem Entscheid bereits angepasst.
+Kredite & Baufinanzierung: Kredite für Unternehmen und Verbraucher sowie Baufinanzierungen dürften sich im Zuge steigender Marktzinsen tendenziell weiter verteuern.
+Möchten Sie näher beleuchten, wie sich dieser Zinsschritt auf bestimmte Anlageklassen (wie Bankaktien oder Anleihen) oder auf die Sparzinsen auswirkt?
+prompt_suggestion
+
+Die europäischen Aktienmärkte zeigten sich zum Start in die wichtige Notenbankwoche am Montagmorgen, dem 14. Dezember 2026, nach den deutlichen Verlusten der Vorwoche zunächst verhalten stabilisiert, bleiben aber von Vorsicht geprägt.
+ Während der deutsche Leitindex DAX (INDEXDB:DAX) im frühen Handel um 0,42 % zulegte
+ und der marktbreite STOXX Europe 600 (INDEXSTOXX:SXXP) um 0,1 % bis 0,2 % auf rund 644 Punkte stieg,
+ gab der Euro Stoxx 50 (INDEXSTOXX:SX5E) leicht um 0,30 % auf 6.057 Punkte nach.
+Wichtigste Treiber der Marktbewegung
+Anstehende Zinsentscheide („Notenbank-Superwoche“): Anleger halten sich im Vorfeld einer dichten Serie wichtiger geldpolitischer Entscheidungen mit größeren Positionierungen zurück.
+ Für Donnerstag, den 17. Dezember, wird allgemein erwartet, dass die Europäische Zentralbank (EZB) den Einlagensatz um 25 Basispunkte auf 2,75 % anhebt.
+ Auch bei der Bank of England (Donnerstag) sowie der Bank of Japan (Freitag) stehen wegweisende Zinsentscheidungen an.
+Sorgen im Technologie- und KI-Sektor: Bereits am vergangenen Freitag hatten Bedenken hinsichtlich der Finanzierung von KI-Rechenzentren sowie ein restriktiver Kurs der US-Notenbank Fed die europäischen Indizes auf Zweiwochentiefs gedrückt.
+ Der DAX war am Freitag um 1,1 % auf 25.315,60 Punkte gefallen,
+ während der STOXX 600 auf Wochensicht rund 2 % verlor.
+Geringe Handelsumsätze: Da viele Marktteilnehmer zunächst die Signale der Notenbanken zur weiteren Inflations- und Zinsentwicklung abwarten, fallen die Handelsvolumina am heutigen Montag dünn aus.
+DAX
+
+Das Wirtschaftswachstum im Euroraum setzt seinen moderaten, aber robusten Kurs fort: Im dritten Quartal 2026 legte das Bruttoinlandsprodukt (BIP) laut Eurostat-Schätzung um 0,4 % gegenüber dem Vorquartal zu (nach 0,7 % im zweiten Quartal).
+ Für das Gesamtjahr 2026 erwartet die Europäische Kommission in ihrer Herbstprognose ein reales BIP-Wachstum von 1,2 %,
+ während EZB-Präsidentin Christine Lagarde zuletzt signalisierte, dass das Ergebnis über der bisherigen EZB-Stabsprojektion von 0,9 % liegen dürfte.
+Konjunkturelle Treiber und Belastungsfaktoren
+Stützende Faktoren: Der robuste Arbeitsmarkt, staatliche Ausgabenprogramme, die Erholung im Dienstleistungssektor sowie Exporte und Investitionen im Zusammenhang mit dem globalen KI-Ausbau stützen die Konjunktur.
+Belastungsfaktoren: Erhöhte Energiepreise infolge geopolitischer Spannungen (insbesondere im Nahen Osten) dämpfen die Kaufkraft der privaten Haushalte und bremsen die Industrie.
+ Zudem sorgen steigende Zinsausgaben und Haushaltsdefizite in mehreren Mitgliedstaaten für fiskalischen Konsolidierungsdruck.
+Unterschiede zwischen den Ländern: Die Dynamik innerhalb der Eurozone bleibt ungleich verteilt.
+ Während Länder wie Spanien deutlich überdurchschnittlich wachsen, bleibt das Tempo in den großen Volkswirtschaften verhalten – Deutschland verzeichnete im dritten Quartal 2026 ein minimales Plus von 0,1 %, Italien stagnierte und Frankreichs Wirtschaft schrumpfte leicht.
+Ausblick auf Wachstum und Geldpolitik
+Die Europäische Kommission rechnet für 2027 mit einem unveränderten BIP-Wachstum von 1,2 % und für 2028 mit einem leichten Anstieg auf 1,3 %.
+ Die EZB-Projektionen vom September 2026 sehen mittelfristig ebenfalls eine Belebung auf 1,4 % (2027) bzw. 1,5 % (2028) vor, getragen von einer allmählichen Erholung des privaten Konsums.
+Eurozone
+
+Die EU-Staats- und Regierungschefs treiben die Vertiefung der Kapitalmarkt- und Bankenunion – mittlerweile unter dem Leitbild einer „Spar- und Investitionsunion“ (Savings and Investments Union, SIU) – voran, um europäisches Privatkapital für Investitionen zu mobilisieren und die Wettbewerbsfähigkeit der EU zu stärken.
+ Nach dem jüngsten Euro-Gipfel am 26. November 2026 stehen dabei der Abbau nationaler Markthürden, eine stärkere Zentralisierung der Aufsicht sowie die Vereinfachung von Bankenregeln im Fokus.
+Zentrale Reformprojekte im Überblick
+Kapitalmarktunion & Spar- und Investitionsunion (SIU): Ziel ist es, den bislang in 27 nationale Teilmärkte zersplitterten europäischen Finanzmarkt zu vereinheitlichen.
+ Dadurch sollen Unternehmen – insbesondere Start-ups und Mittelständler – leichter Zugang zu Eigen- und Wagniskapital erhalten, statt fast ausschließlich auf klassische Bankkredite angewiesen zu sein.
+ Gleichzeitig soll die Beteiligung von Privatanlegern am Kapitalmarkt durch attraktivere Spar- und Anlageprodukte gestärkt werden.
+Marktintegrations- und Aufsichtspaket (MISP): Im Oktober 2026 einigte sich der Rat der EU auf zentrale Eckpunkte zur Reform der Marktinfrastruktur und Finanzaufsicht.
+ Geplant ist, der Europäischen Wertpapier- und Marktaufsichtsbehörde (ESMA) mehr direkte Befugnisse über bedeutende grenzüberschreitende Handelsplätze und Finanzakteure zu übertragen sowie moderne Technologien (wie Distributed-Ledger-Technologie) für eine schnellere Wertpapierabwicklung zu fördern.
+Vollendung der Bankenunion: Während die einheitliche Bankenaufsicht (SSM) und der Abwicklungsmechanismus (SRM) bereits bestehen, wird auf EU-Ebene über die grenzüberschreitende Kapital- und Liquiditätsmobilität von Banken sowie über das Krisenmanagement beraten.
+ Zudem diskutiert die EU ein Paket zur Stärkung der Wettbewerbsfähigkeit und zum Bürokratieabbau im Bankensektor (Bank Competitiveness and Simplification Package).
+ Die gemeinsame europäische Einlagensicherung (EDIS) bleibt aufgrund unterschiedlicher Risikoniveaus in den nationalen Bankensystemen hingegen weiterhin ein politisch umstrittenes Thema.
+Bedeutung für Anleger und Märkte
+Geringere Kosten & breiterer Zugang: Eine tiefere Marktintegration senkt langfristig Transaktions- und Abwicklungskosten im grenzüberschreitenden Wertpapierhandel und erleichtert den Zugang zu europäischen Anlageprodukten.
+Auswirkungen auf den Finanzsektor: Für europäische Börsenbetreiber (z. B. Deutsche Börse, Euronext) und Großbanken (z. B. Deutsche Bank, BNP Paribas) bedeutet eine einheitlichere Aufsicht und grenzüberschreitende Integration sowohl geringere Compliance-Reibungsverluste als auch intensiveren europaweiten Wettbewerb.
+Möchten Sie genauer beleuchten, welche konkreten Auswirkungen diese Reformen auf europäische Bankaktien oder auf Privatanleger in Deutschland haben könnten?
+prompt_suggestion
 
 TERMINE UNTERNEHMEN
 07:00 DEU: Fraport, Verkehrszahlen 11/26
@@ -1051,27 +64,89 @@ TERMINE UNTERNEHMEN
 TERMINE KONJUNKTUR
 08:00 DEU: Erzeugerpreise landwirtschaftlicher Produkte 10/26
 08:00 DEU: Insolvenzen 9/26
+
+Am Freitag, den 11. Dezember 2026, veröffentlichte das Statistische Bundesamt (Destatis) um 08:00 Uhr folgende Ergebnisse:
+1. Erzeugerpreise landwirtschaftlicher Produkte (Oktober 2026)
+Gesamtindex: -0,5 % gegenüber dem Vorjahresmonat Oktober 2025 (nach -4,6 % im September 2026).
+ Im Vergleich zum Vormonat September 2026 stiegen die Preise um +1,0 % (Indexstand: 134,9).
+Pflanzliche Erzeugnisse: Stiegen um +21,4 % im Vorjahresvergleich (unter anderem getrieben durch deutliche Preisanstiege bei Speisekartoffeln und Gemüse).
+Tiere und tierische Erzeugnisse: Sanken um -11,6 % gegenüber Oktober 2025 (unter anderem bedingt durch günstigere Preise bei Milch und Schweinefleisch).
+2. Insolvenzen (September 2026)
+Unternehmensinsolvenzen: Die deutschen Amtsgerichte registrierten 2.200 beantragte Unternehmensinsolvenzen, was einem Anstieg von +13,4 % gegenüber dem Vorjahresmonat September 2025 entspricht.
+Verbraucherinsolvenzen: Stiegen im selben Zeitraum um +7,5 % gegenüber dem Vorjahresmonat auf 6.585 Fälle.
+Voraussichtliche Gläubigerforderungen: Lagen im September 2026 bei rund 29,8 Milliarden Euro (nach 40,1 Milliarden Euro im Vorjahresmonat).
+prompt_suggestion
+
 08:00 GBR: Industrieproduktion 10/26
 08:00 GBR: Handelsbilanz 10/26
+Am Freitag, den 11. Dezember 2026, veröffentlichte das britische Statistikamt (Office for National Statistics, ONS) um 08:00 Uhr MEZ folgende Ergebnisse für Oktober 2026:
+1. Industrieproduktion (Oktober 2026)
+Monatsvergleich: Die gesamte Industrieproduktion stieg im Oktober um +0,3 % gegenüber September 2026.
+3-Monats-Trend: In den drei Monaten bis Oktober 2026 legte die Produktion um +0,9 % zu (gegenüber den drei Monaten bis Juli 2026), getragen vom verarbeitenden Gewerbe (+1,4 %) sowie Bergbau und Gewinnung von Steinen und Erden (+1,8 %), während Energie- (-0,6 %) und Wasserversorgung (-0,7 %) leicht sanken.
+Jahresvergleich: Im Dreimonatszeitraum bis Oktober lag die Produktion um +2,0 % über dem Vorjahresniveau.
+2. Handelsbilanz (Oktober 2026)
+Warenhandelsbilanz: Das Defizit im Warenhandel weitete sich im Oktober leicht auf -22,37 Milliarden GBP aus (nach -22,29 Milliarden GBP im September und schwächer als die Markterwartung von -20,90 Milliarden GBP).
+Exporte & Importe (Oktober): Der Wert der Warenexporte sank im Monatsvergleich um -1,5 % (-0,6 Mrd. GBP), während die Warenimporte um -0,7 % (-0,4 Mrd. GBP) zurückgingen.
+Gesamthandelsbilanz (Waren & Dienstleistungen, 3 Monate): In den drei Monaten bis Oktober 2026 weitete sich das gesamte Handelsdefizit um 5,6 Mrd. GBP auf -11,7 Milliarden GBP aus (Warendefizit: -62,8 Mrd. GBP; Dienstleistungsüberschuss: +51,1 Mrd. GBP).
+prompt_suggestion
+
 08:00 GBR: BIP 10/26
 08:00 SWE: Verbraucherpreise 11/26 (endgültig)
 08:45 FRA: Verbraucherpreise 11/26 (endgültig)
 10:00 ITA: Industrieproduktion 10/26
+
+Am Freitag, den 11. Dezember 2026, wurden zu den angegebenen Uhrzeiten (MEZ) folgende amtliche Wirtschaftsdaten veröffentlicht:
+1. 08:00 GBR: Bruttoinlandsprodukt (BIP, Oktober 2026 – ONS)
+Monatsvergleich: Das britische BIP stagnierte im Oktober bei 0,0 % gegenüber September 2026 (nach +0,2 % im September; Markterwartung: +0,1 %).
+ Rückgänge im konsumnahen Dienstleistungssektor (u. a. Kfz-Handel und Immobilien) glichen Zuwächse im verarbeitenden Gewerbe und im Bausektor aus.
+3-Monats-Trend: In den drei Monaten bis Oktober 2026 wuchs die Wirtschaft um +0,6 % im Vergleich zum Zeitraum Mai bis Juli 2026.
+2. 08:00 SWE: Verbraucherpreise (November 2026, endgültig – SCB)
+Verbraucherpreisindex (CPI): Die jährliche Inflationsrate stieg im November auf +1,9 % (nach +0,9 % im Oktober).
+ Im Monatsvergleich stiegen die Preise um +0,6 % (Indexstand: 126,70 Punkte), maßgeblich getrieben durch einen kräftigen Anstieg der Strompreise um +32,9 %.
+CPIF (ohne Hypothekenzins-Effekte, Zielgröße der Riksbank): Stieg im Jahresvergleich ebenfalls auf +1,9 % (nach +1,1 % im Oktober) und im Monatsvergleich um +0,5 %.
+3. 08:45 FRA: Verbraucherpreise (November 2026, endgültig – INSEE)
+Verbraucherpreisindex (CPI): Die jährliche Teuerungsrate schwächte sich im November auf +2,8 % ab (nach +3,4 % im Oktober) und wurde damit gegenüber der Erstschätzung (+2,9 %) leicht nach unten revidiert.
+ Im Monatsvergleich sanken die Verbraucherpreise um -0,7 %.
+Harmonisierter Verbraucherpreisindex (HVPI / HICP): Lag im Jahresvergleich bei +3,1 % (revidiert von +3,2 %; Oktober: +3,7 %) und fiel im Monatsvergleich um -0,8 %.
+ Die Kerninflation ging von +1,7 % auf +1,5 % zurück.
+4. 10:00 ITA: Industrieproduktion (Oktober 2026 – Istat)
+Monatsvergleich (saisonbereinigt): Die italienische Industrieproduktion legte im Oktober um +0,2 % gegenüber September zu (nach +1,2 % im Vormonat; Erwartung: -0,2 %).
+ Zuwächse bei Konsum- und Vorleistungsgütern (je +0,5 %) übertrafen leichte Rückgänge bei Investitionsgütern (-0,1 %) und Energie (-0,4 %).
+Jahresvergleich: Kalenderbereinigt stieg die Produktion um +1,2 % gegenüber Oktober 2025 (unbereinigt: -1,9 %).
+prompt_suggestion
+
+
 14:00 RUS: Handelsbilanz 10/26
 17:00 RUS: BIP Q3/26 (1. Schätzung)
 
-SONSTIGE TERMINE
-09:00 DEU: 12. Deutsch-Französischer Wirtschaftstag «Europas Zukunft gemeinsam sichern», u.a. mit Bundeswirtschaftsministerin Katherina Reiche (CDU)
+Am Freitag, den 11. Dezember 2026, wurden zu den angegebenen Uhrzeiten (MEZ) folgende amtliche Wirtschaftsdaten für Russland veröffentlicht:
+1. 14:00 RUS: Handelsbilanz (Oktober 2026 – Bank von Russland / Föderaler Zolldienst)
+Monatsüberschuss (Oktober): Der russische Handelsbilanzüberschuss verringerte sich im Oktober auf +10,40 Milliarden US-Dollar (nach +12,08 Milliarden US-Dollar im September 2026 und +11,2 Milliarden US-Dollar im Vorjahresmonat Oktober 2025).
+Exporte & Importe (Oktober): Die Exporte stiegen im Jahresvergleich um +12,6 % auf 42,6 Milliarden US-Dollar, doch stärker zulegende Importe drückten den monatlichen Überschuss nach unten.
+10-Monats-Bilanz (Januar–Oktober 2026): Laut Zollstatistik stieg der kumulierte Außenhandelsüberschuss im Zeitraum Januar bis Oktober 2026 im Jahresvergleich um +12,8 % auf 131,6 Milliarden US-Dollar (Exporte: 390,9 Mrd. USD / +14,4 %; Importe: 259,3 Mrd. USD / +15,2 %).
+2. 17:00 RUS: Bruttoinlandsprodukt (BIP Q3 2026, 1. ausführliche Schätzung – Rosstat)
+Jahresvergleich: Die russische Statistikbehörde Rosstat bestätigte das reale BIP-Wachstum für das 3. Quartal 2026 bei +1,0 % gegenüber dem Vorjahresquartal Q3 2025 (nach +1,3 % in Q2 2026 und -0,2 % in Q1 2026).
+Quartalsvergleich: Gegenüber dem 2. Quartal 2026 stieg das physische BIP-Volumen um +5,7 % (Indexstand: 105,7 %).
+Nominalwert & 9-Monats-Zeitraum: Zu laufenden Preisen belief sich das BIP in Q3 2026 auf 60,814 Billionen Rubel (BIP-Deflator: +10,1 % im Jahresvergleich).
+ Für die ersten neun Monate (Januar–September 2026) ergab sich ein reales Wachstum von +0,8 %.
+prompt_suggestion
 
-BEL: Treffen der EU-Finanzminister
+# Nachricht - Börse Stuttgart
 
-BEL: Treffen der EU-Umweltminister
- 
+14.12.2026 / 06:05:03
+
+# WOCHENVORSCHAU: Termine bis 25. Dezember 2026
+
+FRANKFURT (dpa-AFX) - Wirtschafts- und Finanztermine bis Freitag, den 25. Dezember
+
+   
 ---------------------------------------------------------------------------------------
 MONTAG, DEN 14. DEZEMBER
 
 TERMINE UNTERNEHMEN
 08:00 GBR: Rio Tinto, Capital Markets Day
+10:00 DEU: Ceconomy, Bilanz-Pk, Düsseldorf
+13:00 DEU: Tui, Pk zur Vorstellung des Sommerprogramms 2027
 15:00 ESP: Banco Santander, außerordentliche Hauptversammlung
 22:00 USA: Oracle, Q2-Zahlen
 
@@ -1083,10 +158,17 @@ TERMINE KONJUNKTUR
 05:30 JPN: Industrieproduktion 10/26 (endgültig)
 08:00 ROU: Verbraucherpreise 11/26
 09:00 CHE: Seco Verbrauchervertrauen 11/26
+10:30 DEU: Ifo-Institut veröffentlicht Konjunkturprognose
 12:00 PRT: Verbraucherpreise 11/26 (endgültig)
 14:00 POL: Handelsbilanz 10/26
 
 SONSTIGE TERMINE
+11:00 DEU: Inbetriebnahme der Power-to-Heat-Anlage von BASF und 50Hertz mit Ministerpräsident Dietmar Woidke (SPD), Potsdam
+
+14:00 DEU: EY Pressegespräch zu Börsengängen 2026 und Ausblick auf 2027
+
+17:30 DEU: EZB stellt Design neuer Euro-Banknoten vor - mit Präsidentin Christine Lagarde
+
 USA: G20-Gipfel unter US-Präsidentschaft
 
 BEL: Treffen der EU-Außenminister
@@ -1097,15 +179,18 @@ BEL: Treffen der EU-Agrar- und Fischereiminister
 DIENSTAG, DEN 15. DEZEMBER
 
 TERMINE UNTERNEHMEN
+12:45 USA: Pfizer, Ausblick 2027 (14.30 Analysten- und Investorencall)
+13:30 DEU: Fortsetzung der Tarifverhandlungen bei Volkswagen (2. Runde), Zwickau
 17:00 USA: Cisco Systems, Hauptversammlung (außerordentlich)
 
 TERMINE UNTERNEHMEN OHNE ZEITANGABE
-DEU: Fortsetzung der Tarifverhandlungen bei Volkswagen (2. Runde)
 GBR: BP, Strategy and outlook update
 
 TERMINE KONJUNKTUR
 03:00 CHN: Einzelhandelsumsatz 11/26
 03:00 CHN: Industrieproduktion 11/26
+08:00 DEU: Großhandelspreise 11/26
+08:00 DEU: Umsatz im Dienstleistungsbereich 9/26
 08:00 GBR: ILO-Arbeitslosenquote 10/26
 08:00 GBR: Arbeitslosenzahlen 11/26
 08:30 CHE: Erzeugerpreise 11/26
@@ -1118,9 +203,13 @@ TERMINE KONJUNKTUR
 14:30 USA: Erzeugerpreise 11/26
 
 SONSTIGE TERMINE
+08:45 DEU: «Capital Markets Conference on Infrastructure» der Förderbank KfW und der Deutschen Bank, Frankfurt
+
 12:00 DEU: Bundesgerichtshof entscheidet zu Streit um Corona-Masken-Lieferungen, Karlsruhe
 
 BEL: Treffen des EU-Ministerrates für Allgemeine Angelegenheiten, Brüssel
+
+BEL: Technischer Ausschuss der EU-Kommission stimmt über Tesla Assisted Driving ab
 
 USA: Abschluss G20-Gipfel unter US-Präsidentschaft, Miami
 
@@ -1128,7 +217,7 @@ USA: Abschluss G20-Gipfel unter US-Präsidentschaft, Miami
 MITTWOCH, DEN 16. DEZEMBER
 
 TERMINE UNTERNEHMEN
-07:00 DEU: Thyssenkrupp Nucera, Jahrszahlen (endgültig) (10.00 Bilanz-Pk, 8.00 Analystencall)
+07:00 DEU: Thyssenkrupp Nucera, Jahreszahlen (endgültig) (10.00 Bilanz-Pk, 8.00 Analystencall)
 
 TERMINE KONJUNKTUR
 00:50 JPN: Handelsbilanz 11/26
@@ -1136,7 +225,7 @@ TERMINE KONJUNKTUR
 01:30 JPN: S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
 05:30 JPN: Dienstleistungsindex 10/26
 08:00 GBR: Verbraucherpreise 11/26
-08:00 GBR: Einzelhandelspreise 11/26
+08:00 GBR: Erzeugerpreise 11/26
 09:15 FRA: S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
 09:30 SWE: Zentralbank, Zinsentscheid
 09:30 DEU: S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
@@ -1154,7 +243,12 @@ TERMINE KONJUNKTUR
 16:30 USA: EIA-Ölbericht (Woche)
 
 SONSTIGE TERMINE
+10:00 DEU: Hybrid-Pressegespräch Bundesverband der Energie- und Wasserwirtschaft e.V. (BDEW) zu aktuellen energiepolitischen Entwicklungen
+und zu einem energiepolitischen Ausblick auf das Jahr 2027
+
 11:00 DEU: Pk Ifo Institut Dresden zu Wirtschaftsperspektiven und Konjunkturentwicklung in Ostdeutschland sowie Sachsen im Winter 2026
+
+EUR: Mit Vertagung der Haushaltsberatungen wurde der für zwei Tage geplante Gipfel (17.+18.12.26) auf ein Treffen am Abend des 16. Dezember verkürzt.
 
 ---------------------------------------------------------------------------------------
 DONNERSTAG, DEN 17. DEZEMBER
@@ -1163,6 +257,7 @@ TERMINE UNTERNEHMEN
 08:00 GBR: Accenture, Q1-Zahlen
 10:00 DEU: Metro, Jahres-Pk, Düsseldorf
 10:00 DEU: Zeiss Gruppe, Jahreszahlen, Oberkochen
+10:00 DEU: Bertrandt, Bilanz-Pk
 11:00 ITA: Telecom Italia, Hauptversammlung
 13:00 USA: General Mills, Q2-Zahlen
 22:00 USA: Micron Technology, Q1-Zahlen
@@ -1170,6 +265,7 @@ TERMINE UNTERNEHMEN
 
 TERMINE KONJUNKTUR
 06:30 NLD: Arbeitslosenquote 11/26
+08:00 DEU: Verarbeitendes Gewerbe (Auftragsbestand) 10/26
 08:30 CHE: Im- und Exportpreise 11/26
 08:45 FRA: Geschäftsklima 12/26
 08:45 FRA: Produzentenvertrauen 12/26
@@ -1179,6 +275,7 @@ TERMINE KONJUNKTUR
 10:00 NOR: Zentralbank, Zinsentscheid
 11:00 EUR: Arbeitskosten Q3/26 (endgültig)
 11:00 EUR: Verbraucherpreise 11/26 (endgültig)
+13:00 GBR: BoE, Zinsentscheid
 14:15 EUR: EZB Zinsentscheid (14.45 Pk)
 14:30 USA: Philadelphia Fed Business Outlook 12/26
 14:30 USA: Importpreise 11/26
@@ -1193,8 +290,6 @@ SONSTIGE TERMINE
 
 09:30 DEU: Urteil geplant im Prozess gegen Ex-Bundesverkehrsminister Andreas Scheuer im Zusammenhang mit der gescheiterten Pkw-Maut, Berlin
 
-BEL: EU-Gipfel - 1. Tag, (bis 18.12.26) Brüssel
-
 ---------------------------------------------------------------------------------------
 FREITAG, DEN 18. DEZEMBER
 
@@ -1204,10 +299,14 @@ DEU: Großer Verfallstag an der Börse, Frankfurt/M.
 
 TERMINE KONJUNKTUR
 JPN: BoJ, Zinsentscheid
-00:30 JPN: Verbraucherpreise 11/26
+00:30 JPN: Verbraucherpreise landesweit 11/26
 01:01 GBR: GfK-Verbrauchervertrauen 12/26
 08:00 GBR: Einzelhandelsumsatz 11/26
-08:00 DEU: Erzeugerpreise 11/26
+08:00 DEU: Außenhandel (Detailergebnisse) 10/26
+08:00 DEU: Erzeugerpreise gewerblicher Produkte 11/26
+08:00 DEU: Erzeugerpreise für Dienstleistungen Q3/26
+08:00 DEU: Umsatz im Gastgewerbe 10/26
+08:00 DEU: Baugenehmigungen 10/26
 08:00 DEU: NIM-Konsumklima 1/27
 08:00 NOR: Arbeitslosenquote 12/26
 08:45 FRA: Erzeugerpreise 11/26
@@ -1222,9 +321,1110 @@ JPN: BoJ, Zinsentscheid
 SONSTIGE TERMINE
 DEU: Erste Verhandlungsrunde zum Tarifvertrag der nordwestdeutschen Stahlindustrie, Düsseldorf
 
-BEL: EU-Gipfel - 2. Tag, Brüssel
+USA: US-Senat tagt erstmals nach der Sommerpause, Washington
+
+---------------------------------------------------------------------------------------
+MONTAG, DEN 21. DEZEMBER
+
+TERMINE UNTERNEHMEN
+--
+
+TERMINE KONJUNKTUR
+DEU: DIW-Konjunkturbarometer
+09:30 POL: Industrieproduktion 11/26
+09:30 POL: Erzeugerpreise 11/26
+12:00 DEU: Bundesbank, Monatsbericht
+14:30 USA: CFNA-Index 11/26
+16:00 EUR: Verbrauchervertrauen 12/26 (vorläufig)
+
+SONSTIGE TERMINE
+--
+
+---------------------------------------------------------------------------------------
+DIENSTAG, DEN 22. DEZEMBER
+
+TERMINE UNTERNEHMEN
+06:00 EUR: Acea, Pkw-Neuzulassungen 11/26
+07:00 DEU: Hornbach, Q3-Zahlen (detailliert)
+14:00 DEU: Baywa, Jahreszahlen
+
+USA: Paychex, Q2-Zahlen
+
+TERMINE KONJUNKTUR
+07:00 FIN: Erzeugerpreise 11/26
+07:00 FIN: Arbeitslosenquote 11/26
+08:00 SWE: Verbrauchervertrauen 12/26
+08:00 SWE: Einzelhandelsumsatz 11/26
+08:00 DNK: BIP Q3726 (2. Veröffentlichung)
+08:00 GBR: BIP Q3/26 (2. Veröffentlichung)
+08:00 GBR: Privatkonsum Q3/26 (2. Veröffentlichung)
+08:00 GBR: Staatsausgaben Q3/26 (2. Veröffentlichung)
+08:00 GBR: Im- und Exporte Q3/26 (2. Veröffentlichung)
+08:00 GBR: Leistungsbilanz Q3/26
+09:30 POL: Einzelhandelsumsatz 11/26
+10:00 ESP: Handelsbilanz 10/26
+10:00 ITA: Erzeugerpreise 11/26
+14:15 USA: ADP Beschäftigung (Woche)
+16:00 USA: Richmond Fed-Index 12/26
+16:00 USA: Verbrauchervertrauen 12/26
+
+SONSTIGE TERMINE
+--
+---------------------------------------------------------------------------------------
+MITTWOCH, DEN 23. DEZEMBER
+
+TERMINE UNTERNEHMEN
+--
+ 
+TERMINE KONJUNKTUR
+07:00 JPN: Maschinenwerkzeugaufträge 11/26 (endgültig)
+08:00 SWE: Erzeugerpreise 11/26
+09:00 ESP: BIP Q3/26 (2. Veröffentlichung)
+09:30 POL: Arbeitslosenquote 11/26
+11:30 BEL: Verbraucherpreise 12/26
+14:30 USA: Private Einkommen und Ausgaben 11/26
+14:30 USA: Realeinkommen 11/26
+14:30 USA: PCE-Preisindex 11/26
+14:30 USA: BIP Q3/26 (3. Veröffentlichung)
+14:30 USA: Auftragseingang langlebige Güter 11/26 (vorläufig)
+16:00 USA: Verkauf neuer Häuser 11/26
+16:30 USA: EIA-Ölbericht (Woche)
+
+SONSTIGE TERMINE
+--
+
+---------------------------------------------------------------------------------------
+DONNERSTAG, DEN 24. DEZEMBER
+
+TERMINE UNTERNEHMEN
+--
+ 
+TERMINE KONJUNKTUR
+06:00 JPN: CI-Index: Frühindikatoren 10/26 (endgültig)
+06:30 NLD: BIP Q3/26 (2. Veröffentlichung)
+14:30 USA: Erstanträge Arbeitslosenhilfe (Woche)
+
+SONSTIGE TERMINE
+--
+
+HINWEIS
+ 
+      "Heiligabend"
+ 
+      Börsen in Frankfurt, Wien, Zürich, Rom, Oslo, Kopenhagen, Stockholm 
+      geschlossen
+ 
+      Verkürzter Handel in Hongkong (05.10 Uhr MEZ), London (13.30 Uhr MEZ),
+      Madrid (14.00 Uhr MEZ), Paris (14.05 Uhr MEZ), Sydney (4.10 Uhr MEZ) und 
+      New York (19.00 Uhr MEZ), US-Anleihenmarkt (20.00 Uhr MEZ)
+
+      Börsen in Japan, China und Russland geöffnet
+
+---------------------------------------------------------------------------------------
+FREITAG, DEN 25. DEZEMBER
+
+TERMINE UNTERNEHMEN
+--
+ 
+TERMINE KONJUNKTUR
+00:30 JPN: Verbraucherpreise Tokio 12/26
+
+SONSTIGE TERMINE
+--
+
+HINWEIS
+ 
+      1. Feiertag "Weihnachten"
+ 
+      Alle Börsen weltweit kein Handel bis auf Russland, Japan, China, VAE und 
+      Thailand.
+ 
+---------------------------------------------------------------------------------------
+
+Alle Angaben wurden mit größter Sorgfalt recherchiert. Dennoch übernimmt die dpa-AFX Wirtschaftsnachrichten GmbH keine Haftung für die Richtigkeit. Alle Zeitangaben erfolgen in MEZ./bwi
+
+## Aktuelle Videos
+
+-   [
+    
+    ![Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?](https://i.ytimg.com/vi/jHPV8WC8rfw/hqdefault.jpg)
+    
+    Videos**Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?**
+    
+    03/12/2026 20:54
+    
+    29:55 Über 80 % der Basiskonsum-Aktien wirken aktuell historisch günstig – doch Vorsicht vor vermeintlichen Schnäppchen! Im Jahresabschluss-Gespräch mit Richard „Richy“ Dittrich (Börse Stuttgart Group) erklärt Experte Alex Fischer (Reich mit Plan), warum Co...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/12/3/dividenden-check-sind-coca-cola-co-noch-sichere-haefen/)
+-   [
+    
+    ![KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart](https://i.ytimg.com/vi/QemVOYyNaJc/hqdefault.jpg)
+    
+    Videos**KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart**
+    
+    01/12/2026 11:00
+    
+    08:43 Tech-Aktien geraten ins Wanken – wird das Klumpenrisiko im MSCI World jetzt zum Problem für dein Depot? Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet ETF-Expertin Sophia Wurm (State Street) die jüngste Tech-Korrektur ein und erklärt,...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/12/1/ki-turbulenzen-reicht-der-msci-world-index-noch-boerse-stuttgart/)
+-   [
+    
+    ![KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart](https://i.ytimg.com/vi/LFAdHtqGzHA/hqdefault.jpg)
+    
+    Videos**KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart**
+    
+    23/11/2026 17:53
+    
+    11:42 NVIDIA schießt nach dem CEO-Comeback um 30 % hoch – und stiehlt dem größten Tech-IPO der Geschichte die Show. Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet Vontobel-Derivate-Experte David Hartmann die Turbulenzen rund um NVIDIA, den A...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/11/23/ki-beben-an-der-boerse-nvidia-plus30-anthropic-ipo-boerse-stuttgart/)
+
+Weitere Treffer anzeigen
+
+# Nachricht - Börse Stuttgart
+
+14.12.2026 / 07:32:53
+
+# MORNING BRIEFING - Deutschland/Europa -2-
+
+(Dow Jones Newswires)
+
++++++ DEVISENMARKT +++++
+
+DEVISEN        zuletzt  +/- %  +/- abs.  Schluss Vortag  Fr, 17:14 
+EUR/USD          1,078   -0,0   -0,0002          1,0782     1,0785 
+EUR/JPY         174,19   +0,1    0,2100        173,9800   173,9000 
+EUR/CHF         0,9306   +0,1    0,0006          0,9300     0,9285 
+EUR/GBP         0,8349   +0,0    0,0002          0,8347     0,8344 
+USD/JPY         161,57   +0,1    0,1900        161,3800   161,2300 
+GBP/USD         1,2909   -0,1   -0,0012          1,2921     1,2922 
+USD/CNY          6,682   +0,0    0,0012          6,6808     6,6808 
+USD/CNH         6,6845   +0,0    0,0005          6,6840     6,6834 
+AUS/USD         0,6513   -0,1   -0,0009          0,6522     0,6525 
+Bitcoin/USD  47.483,40   -0,8   -396,63       47.880,03  46.574,92
+
+Der Dollar kam nach den Vortagesgewinnen wieder zurück, bewegte sich aber weiterhin in der Nähe seiner 52-Wochen-Hochs. Der Dollar wirkt laut Chris Turner von ING überkauft, dürfte aber wahrscheinlich stark bleiben, nachdem die US-Notenbank diese Woche die Zinsen angehoben und eine weitere Straffung signalisiert hat, schrieb er in einer Research Note.
+
++++++ ROHSTOFFE +++++
+
+METALLE
+
+Metalle        zuletzt  +/- %  +/- abs.  Schluss Vortag 
+Gold          3.706,82   -0,6    -22,72        3.729,54 
+Silber           43,18   -1,4     -0,60           43,78 
+Platin        1.291,88   -1,1    -14,52        1.306,39
+
+Der Goldpreis holte im Verlauf einen Teil seiner Vortagesverluste wieder auf, zeigte sich schließlich aber kaum verändert. Die Feinunze notierte bei 3.721 Dollar. "Die Märkte haben sich auf eine zusätzliche Straffung der Fed um etwa 50 Basispunkte im Jahr 2027 eingestellt, was die Goldpreise bis ins nächste Jahr hinein belasten wird", so die Analysten von MUFG.
+
+ÖL
+
+ROHÖL          zuletzt  +/- %  +/- abs.  Schluss Vortag 
+WTI/Nymex        78,08   +1,1      0,88            77,2 
+Brent/ICE        85,63   +1,0      0,86           84,77
+
+Die Ölpreise rutschten auf den tiefsten Stand seit August. Der Preis für ein Barrel der Sorte Brent fiel um 7,5 Prozent auf 84,77 Dollar. Dies dämpfte etwas die Inflationssorgen, heißt es. In den USA passierte erneut eine Resolution zur Begrenzung der Vollmachten von US-Präsident Trump im Hinblick auf den Iran-Krieg das Repräsentantenhaus. In Israel wiederum löste Gadi Eisenkot den langjährigen Premierminister Benjamin Netanjahu mit dem Versprechen ab, den Kurs der israelischen Politik zu ändern. "Diese Entwicklungen überwogen die anhaltenden Angriffe auf Tanker in der Region um Hormus und Fudschaira", so Scott Shelton von TP ICAP. Derweil rechnet die Internationale Energieagentur für das kommende Jahr mit einem geringeren Öl-Überschuss als bislang angenommen. Sie warnte davor, dass anhaltende Versorgungsrisiken im Nahen Osten sowie Bemühungen zur Wiederauffüllung geleerter Bestände zu einer Verknappung auf den weltweiten Märkten führen könnten.
+
++++++ MELDUNGEN SEIT FREITAG 17.30 UHR +++++
+
+GELDPOLITIK USA
+
+Die Marktturbulenzen in dieser Woche haben Fed-Gouverneur Christopher Waller nicht davon abgehalten, höhere Zinssätze zu fordern - und zwar bald. In Äußerungen auf einer Konferenz in Miami erklärte Waller, es sei wahrscheinlich angemessen, die Zinssätze in den ersten Monaten des kommenden Jahres um einen weiteren halben Prozentpunkt anzuheben.
+
+Lisa Cook, Gouverneurin der US-Notenbank, hat ihre Ansicht bekräftigt, wie wichtig es sei, die Inflation auf das 2-Prozent-Ziel der Fed zu senken. Sie wies darauf hin, dass sich der Preisdruck von der Gesamtinflation auf die Kerndienstleistungen verlagert habe. In einer Fragerunde im Anschluss an eine Rede sagte Cook, die bisherige Straffung reiche nicht aus.
+
+KONJUNKTUR JAPAN
+
+Getragen vom Investitionsboom im Bereich der Künstlichen Intelligenz blicken große japanische Industrieunternehmen im vierten Quartal deutlich zuversichtlicher auf ihre Geschäftslage. Der am Montag veröffentlichte Quartalsbericht der Bank of Japan ergab für die Stimmung der großen Industrieunternehmen einen Indexwert von +27, nach +24 im September. Dies stellt den höchsten Wert seit Mai 1991 dar. Zudem übertraf das Ergebnis die Prognose von +26, die Ökonomen in einer Umfrage des Datenanbieters Quick abgegeben hatten. An den Märkten wird spekuliert, wie weit die Zentralbank ihren Leitzins im kommenden Jahr anheben wird, nachdem für die Sitzung in dieser Woche ein Zinsschritt weithin erwartet wird.
+
+RATING FINNLAND
+
+Moody's Ratings hat den Ausblick für Finnland von "stabil" auf "negativ" gesenkt. Der herabgesetzte Ausblick spiegele das Risiko einer wesentlichen Schwächung der fiskalischen Stärke Finnlands sowie die Gefahr wider, dass die Finanzpolitik an Wirksamkeit verliere, teilte die Ratingagentur mit.
+
+CECONOMY
+
+hat im abgelaufenen Geschäftsjahr 2025/26 unter dem Strich den Verlust ausgeweitet und plant entsprechend keine Dividendenausschüttung, wie die detaillierten Ergebnisse im nun veröffentlichten Geschäftsbericht zeigen. Für das laufende Geschäftsjahr 2026/27 hat sich die Elektronikmarktkette moderate Ziele gesetzt - das bereinigte EBIT soll "leicht", der währungs- und portfoliobereinigte Umsatz "moderat" zum Vorjahr zulegen sowie "erste gemeinsame Initiativen" mit dem chinesischen Mehrheitsaktionär JD.com starten. Die Mittelfristziele wurden bestätigt, die der Konzern dann mit Hilfe der Unterstützung des chinesischen Online-Handelsgiganten bei "Technologie, Logistik und Lieferketten" erreichen will.
+
+THYSSENKRUPP NUCERA
+
+erhält den Auftrag für ein 150-MW-Wasserstoffprojekt in Spanien. Das Anlagenbau-Unternehmen wurde nach eigenen Angaben vom spanischen Multi-Energieunternehmen Repsol in Zusammenarbeit mit Enagas Renovable ausgewählt, Elektrolyseure für eine Wasserstoffanlage im spanischen Tarragona zu liefern.
+
+BP
+
+hat den Verkauf seines britischen Nordsee-Geschäfts für bis zu 3,6 Milliarden US-Dollar vereinbart. Wie BP mitteilte, umfasst die Veräußerung der Sparte an Serica Energy eine Zahlung von rund 2,45 Milliarden Dollar bei Abschluss der Transaktion. Die Unternehmensführung rechne noch vor Ende des kommenden Jahres mit diesem Vollzug. BP könne darüber hinaus weitere bis zu 1,15 Milliarden Dollar erhalten, sofern das Nordsee-Geschäft im Laufe der Zeit bestimmte Förder- und Projektmeilensteine erreiche.
+
+\===
+
+HINWEIS: Dieses Briefing kann Meldungselemente enthalten, die mit Künstlicher Intelligenz automatisch aus der ursprünglich englischen Version ins Deutsche übersetzt wurden. Die englischsprachige Version sollte als die maßgebliche Fassung betrachtet werden.
+
+Kontakt zum Autor: maerkte.de@dowjones.com
+
+DJG/ros
+
+(END) Dow Jones Newswires
+
+December 14, 2026 01:32 ET (06:32 GMT)
+
+## Aktuelle Videos
+
+-   [
+    
+    ![Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?](https://i.ytimg.com/vi/jHPV8WC8rfw/hqdefault.jpg)
+    
+    Videos**Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?**
+    
+    03/12/2026 20:54
+    
+    29:55 Über 80 % der Basiskonsum-Aktien wirken aktuell historisch günstig – doch Vorsicht vor vermeintlichen Schnäppchen! Im Jahresabschluss-Gespräch mit Richard „Richy“ Dittrich (Börse Stuttgart Group) erklärt Experte Alex Fischer (Reich mit Plan), warum Co...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/12/3/dividenden-check-sind-coca-cola-co-noch-sichere-haefen/)
+-   [
+    
+    ![KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart](https://i.ytimg.com/vi/QemVOYyNaJc/hqdefault.jpg)
+    
+    Videos**KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart**
+    
+    01/12/2026 11:00
+    
+    08:43 Tech-Aktien geraten ins Wanken – wird das Klumpenrisiko im MSCI World jetzt zum Problem für dein Depot? Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet ETF-Expertin Sophia Wurm (State Street) die jüngste Tech-Korrektur ein und erklärt,...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/12/1/ki-turbulenzen-reicht-der-msci-world-index-noch-boerse-stuttgart/)
+-   [
+    
+    ![KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart](https://i.ytimg.com/vi/LFAdHtqGzHA/hqdefault.jpg)
+    
+    Videos**KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart**
+    
+    23/11/2026 17:53
+    
+    11:42 NVIDIA schießt nach dem CEO-Comeback um 30 % hoch – und stiehlt dem größten Tech-IPO der Geschichte die Show. Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet Vontobel-Derivate-Experte David Hartmann die Turbulenzen rund um NVIDIA, den A...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/11/23/ki-beben-an-der-boerse-nvidia-plus30-anthropic-ipo-boerse-stuttgart/)
+
+Weitere Treffer anzeigen
+
+# Nachricht - Börse Stuttgart
+
+14.12.2026 / 07:32:53
+
+# MORNING BRIEFING - Deutschland/Europa -2-
+
+(Dow Jones Newswires)
+
++++++ DEVISENMARKT +++++
+
+DEVISEN        zuletzt  +/- %  +/- abs.  Schluss Vortag  Fr, 17:14 
+EUR/USD          1,078   -0,0   -0,0002          1,0782     1,0785 
+EUR/JPY         174,19   +0,1    0,2100        173,9800   173,9000 
+EUR/CHF         0,9306   +0,1    0,0006          0,9300     0,9285 
+EUR/GBP         0,8349   +0,0    0,0002          0,8347     0,8344 
+USD/JPY         161,57   +0,1    0,1900        161,3800   161,2300 
+GBP/USD         1,2909   -0,1   -0,0012          1,2921     1,2922 
+USD/CNY          6,682   +0,0    0,0012          6,6808     6,6808 
+USD/CNH         6,6845   +0,0    0,0005          6,6840     6,6834 
+AUS/USD         0,6513   -0,1   -0,0009          0,6522     0,6525 
+Bitcoin/USD  47.483,40   -0,8   -396,63       47.880,03  46.574,92
+
+Der Dollar kam nach den Vortagesgewinnen wieder zurück, bewegte sich aber weiterhin in der Nähe seiner 52-Wochen-Hochs. Der Dollar wirkt laut Chris Turner von ING überkauft, dürfte aber wahrscheinlich stark bleiben, nachdem die US-Notenbank diese Woche die Zinsen angehoben und eine weitere Straffung signalisiert hat, schrieb er in einer Research Note.
+
++++++ ROHSTOFFE +++++
+
+METALLE
+
+Metalle        zuletzt  +/- %  +/- abs.  Schluss Vortag 
+Gold          3.706,82   -0,6    -22,72        3.729,54 
+Silber           43,18   -1,4     -0,60           43,78 
+Platin        1.291,88   -1,1    -14,52        1.306,39
+
+Der Goldpreis holte im Verlauf einen Teil seiner Vortagesverluste wieder auf, zeigte sich schließlich aber kaum verändert. Die Feinunze notierte bei 3.721 Dollar. "Die Märkte haben sich auf eine zusätzliche Straffung der Fed um etwa 50 Basispunkte im Jahr 2027 eingestellt, was die Goldpreise bis ins nächste Jahr hinein belasten wird", so die Analysten von MUFG.
+
+ÖL
+
+ROHÖL          zuletzt  +/- %  +/- abs.  Schluss Vortag 
+WTI/Nymex        78,08   +1,1      0,88            77,2 
+Brent/ICE        85,63   +1,0      0,86           84,77
+
+Die Ölpreise rutschten auf den tiefsten Stand seit August. Der Preis für ein Barrel der Sorte Brent fiel um 7,5 Prozent auf 84,77 Dollar. Dies dämpfte etwas die Inflationssorgen, heißt es. In den USA passierte erneut eine Resolution zur Begrenzung der Vollmachten von US-Präsident Trump im Hinblick auf den Iran-Krieg das Repräsentantenhaus. In Israel wiederum löste Gadi Eisenkot den langjährigen Premierminister Benjamin Netanjahu mit dem Versprechen ab, den Kurs der israelischen Politik zu ändern. "Diese Entwicklungen überwogen die anhaltenden Angriffe auf Tanker in der Region um Hormus und Fudschaira", so Scott Shelton von TP ICAP. Derweil rechnet die Internationale Energieagentur für das kommende Jahr mit einem geringeren Öl-Überschuss als bislang angenommen. Sie warnte davor, dass anhaltende Versorgungsrisiken im Nahen Osten sowie Bemühungen zur Wiederauffüllung geleerter Bestände zu einer Verknappung auf den weltweiten Märkten führen könnten.
+
++++++ MELDUNGEN SEIT FREITAG 17.30 UHR +++++
+
+GELDPOLITIK USA
+
+Die Marktturbulenzen in dieser Woche haben Fed-Gouverneur Christopher Waller nicht davon abgehalten, höhere Zinssätze zu fordern - und zwar bald. In Äußerungen auf einer Konferenz in Miami erklärte Waller, es sei wahrscheinlich angemessen, die Zinssätze in den ersten Monaten des kommenden Jahres um einen weiteren halben Prozentpunkt anzuheben.
+
+Lisa Cook, Gouverneurin der US-Notenbank, hat ihre Ansicht bekräftigt, wie wichtig es sei, die Inflation auf das 2-Prozent-Ziel der Fed zu senken. Sie wies darauf hin, dass sich der Preisdruck von der Gesamtinflation auf die Kerndienstleistungen verlagert habe. In einer Fragerunde im Anschluss an eine Rede sagte Cook, die bisherige Straffung reiche nicht aus.
+
+KONJUNKTUR JAPAN
+
+Getragen vom Investitionsboom im Bereich der Künstlichen Intelligenz blicken große japanische Industrieunternehmen im vierten Quartal deutlich zuversichtlicher auf ihre Geschäftslage. Der am Montag veröffentlichte Quartalsbericht der Bank of Japan ergab für die Stimmung der großen Industrieunternehmen einen Indexwert von +27, nach +24 im September. Dies stellt den höchsten Wert seit Mai 1991 dar. Zudem übertraf das Ergebnis die Prognose von +26, die Ökonomen in einer Umfrage des Datenanbieters Quick abgegeben hatten. An den Märkten wird spekuliert, wie weit die Zentralbank ihren Leitzins im kommenden Jahr anheben wird, nachdem für die Sitzung in dieser Woche ein Zinsschritt weithin erwartet wird.
+
+RATING FINNLAND
+
+Moody's Ratings hat den Ausblick für Finnland von "stabil" auf "negativ" gesenkt. Der herabgesetzte Ausblick spiegele das Risiko einer wesentlichen Schwächung der fiskalischen Stärke Finnlands sowie die Gefahr wider, dass die Finanzpolitik an Wirksamkeit verliere, teilte die Ratingagentur mit.
+
+CECONOMY
+
+hat im abgelaufenen Geschäftsjahr 2025/26 unter dem Strich den Verlust ausgeweitet und plant entsprechend keine Dividendenausschüttung, wie die detaillierten Ergebnisse im nun veröffentlichten Geschäftsbericht zeigen. Für das laufende Geschäftsjahr 2026/27 hat sich die Elektronikmarktkette moderate Ziele gesetzt - das bereinigte EBIT soll "leicht", der währungs- und portfoliobereinigte Umsatz "moderat" zum Vorjahr zulegen sowie "erste gemeinsame Initiativen" mit dem chinesischen Mehrheitsaktionär JD.com starten. Die Mittelfristziele wurden bestätigt, die der Konzern dann mit Hilfe der Unterstützung des chinesischen Online-Handelsgiganten bei "Technologie, Logistik und Lieferketten" erreichen will.
+
+THYSSENKRUPP NUCERA
+
+erhält den Auftrag für ein 150-MW-Wasserstoffprojekt in Spanien. Das Anlagenbau-Unternehmen wurde nach eigenen Angaben vom spanischen Multi-Energieunternehmen Repsol in Zusammenarbeit mit Enagas Renovable ausgewählt, Elektrolyseure für eine Wasserstoffanlage im spanischen Tarragona zu liefern.
+
+BP
+
+hat den Verkauf seines britischen Nordsee-Geschäfts für bis zu 3,6 Milliarden US-Dollar vereinbart. Wie BP mitteilte, umfasst die Veräußerung der Sparte an Serica Energy eine Zahlung von rund 2,45 Milliarden Dollar bei Abschluss der Transaktion. Die Unternehmensführung rechne noch vor Ende des kommenden Jahres mit diesem Vollzug. BP könne darüber hinaus weitere bis zu 1,15 Milliarden Dollar erhalten, sofern das Nordsee-Geschäft im Laufe der Zeit bestimmte Förder- und Projektmeilensteine erreiche.
+
+\===
+
+HINWEIS: Dieses Briefing kann Meldungselemente enthalten, die mit Künstlicher Intelligenz automatisch aus der ursprünglich englischen Version ins Deutsche übersetzt wurden. Die englischsprachige Version sollte als die maßgebliche Fassung betrachtet werden.
+
+Kontakt zum Autor: maerkte.de@dowjones.com
+
+DJG/ros
+
+(END) Dow Jones Newswires
+
+December 14, 2026 01:32 ET (06:32 GMT)
+
+## Aktuelle Videos
+
+-   [
+    
+    ![Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?](https://i.ytimg.com/vi/jHPV8WC8rfw/hqdefault.jpg)
+    
+    Videos**Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?**
+    
+    03/12/2026 20:54
+    
+    29:55 Über 80 % der Basiskonsum-Aktien wirken aktuell historisch günstig – doch Vorsicht vor vermeintlichen Schnäppchen! Im Jahresabschluss-Gespräch mit Richard „Richy“ Dittrich (Börse Stuttgart Group) erklärt Experte Alex Fischer (Reich mit Plan), warum Co...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/12/3/dividenden-check-sind-coca-cola-co-noch-sichere-haefen/)
+-   [
+    
+    ![KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart](https://i.ytimg.com/vi/QemVOYyNaJc/hqdefault.jpg)
+    
+    Videos**KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart**
+    
+    01/12/2026 11:00
+    
+    08:43 Tech-Aktien geraten ins Wanken – wird das Klumpenrisiko im MSCI World jetzt zum Problem für dein Depot? Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet ETF-Expertin Sophia Wurm (State Street) die jüngste Tech-Korrektur ein und erklärt,...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/12/1/ki-turbulenzen-reicht-der-msci-world-index-noch-boerse-stuttgart/)
+-   [
+    
+    ![KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart](https://i.ytimg.com/vi/LFAdHtqGzHA/hqdefault.jpg)
+    
+    Videos**KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart**
+    
+    23/11/2026 17:53
+    
+    11:42 NVIDIA schießt nach dem CEO-Comeback um 30 % hoch – und stiehlt dem größten Tech-IPO der Geschichte die Show. Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet Vontobel-Derivate-Experte David Hartmann die Turbulenzen rund um NVIDIA, den A...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/11/23/ki-beben-an-der-boerse-nvidia-plus30-anthropic-ipo-boerse-stuttgart/)
+
+Weitere Treffer anzeigen
+
+# Nachricht - Börse Stuttgart
+
+14.12.2026 / 07:54:44
+
+# MORNING BRIEFING - USA/Asien -2-
+
+(Dow Jones Newswires)
+
+hat milliardenschwere Flugzeugverträge mit vietnamesischen Fluggesellschaften unterzeichnet. Dies signalisiert eine Annäherung in den Handelsbeziehungen zwischen den USA und Vietnam. Sun PhuQuoc Airways teilte mit, dass man dem Kauf von bis zu 20 Flugzeugen des Typs Boeing 777-9 zugestimmt habe. Durch das Geschäft werde das Unternehmen zur ersten Fluggesellschaft in Vietnam, die diese größte Variante der 777X-Baureihe des Flugzeugbauers betreibt. Der Auftrag habe einen Wert von 19,5 Milliarden US-Dollar, hieß es weiter.
+
+ELI LILLY
+
+hat für ihre GLP-1-Tablette Foundayo von der US-Gesundheitsbehörde FDA eine Zulassung für die Verbesserung des Blutzuckerspiegels bei Erwachsenen mit Typ-2-Diabetes erhalten.
+
+MICROSOFT
+
+Ein Ausfall hat die Cloud-Speicherdienste von Microsoft Azure in mehreren Regionen beeinträchtigt. Dies veranlasste Indiens größte Fluggesellschaft IndiGo dazu, mehrere Flüge zu streichen. Microsoft teilte mit, dass die Störung am Sonntag begonnen habe. Einige Kunden hätten infolgedessen keinen Zugriff mehr auf den Cloud-Speicher gehabt.
+
+HUAWEI
+
+erwartet, dass sich die Auslieferungen ihrer Chips für Künstliche Intelligenz in den nächsten fünf Jahren verzehnfachen werden. Dies geschieht vor dem Hintergrund des chinesischen Strebens nach Entwicklung eigener Technologien und verschärfter Exportbeschränkungen durch die USA.
+
+RIO TINTO
+
+rechnet für 2027 mit einer Steigerung der Fördermengen von Eisenerz und Kupfer. Unterstützt werde dies durch das Hochfahren eines großen Eisenerzprojekts in Guinea sowie einer untertägigen Kupfermine in der Mongolei.
+
+WOOLWORTHS
+
+Der australische Konzern weiß nach den Cyberangriffen weiterhin nicht, wann das Online-Geschäft wieder aufgenommen werden kann. Die Vorfälle haben den Supermarktbetreiber bereits fast 120 Millionen US-Dollar an Umsatz gekostet.
+
+\===
+
+HINWEIS: Dieses Briefing kann Meldungselemente enthalten, die mit Künstlicher Intelligenz automatisch aus der ursprünglich englischen Version ins Deutsche übersetzt wurden. Die englischsprachige Version sollte als die maßgebliche Fassung betrachtet werden.
+
+Kontakt zum Autor: maerkte.de@dowjones.com
+
+DJG/ros/flf
+
+(END) Dow Jones Newswires
+
+December 14, 2026 01:54 ET (06:54 GMT)
+
+## Weitere relevante Nachrichten
+
+## Aktuelle Videos
+
+-   [
+    
+    ![Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?](https://i.ytimg.com/vi/jHPV8WC8rfw/hqdefault.jpg)
+    
+    Videos**Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?**
+    
+    03/12/2026 20:54
+    
+    29:55 Über 80 % der Basiskonsum-Aktien wirken aktuell historisch günstig – doch Vorsicht vor vermeintlichen Schnäppchen! Im Jahresabschluss-Gespräch mit Richard „Richy“ Dittrich (Börse Stuttgart Group) erklärt Experte Alex Fischer (Reich mit Plan), warum Co...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/12/3/dividenden-check-sind-coca-cola-co-noch-sichere-haefen/)
+-   [
+    
+    ![KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart](https://i.ytimg.com/vi/QemVOYyNaJc/hqdefault.jpg)
+    
+    Videos**KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart**
+    
+    01/12/2026 11:00
+    
+    08:43 Tech-Aktien geraten ins Wanken – wird das Klumpenrisiko im MSCI World jetzt zum Problem für dein Depot? Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet ETF-Expertin Sophia Wurm (State Street) die jüngste Tech-Korrektur ein und erklärt,...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/12/1/ki-turbulenzen-reicht-der-msci-world-index-noch-boerse-stuttgart/)
+-   [
+    
+    ![KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart](https://i.ytimg.com/vi/LFAdHtqGzHA/hqdefault.jpg)
+    
+    Videos**KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart**
+    
+    23/11/2026 17:53
+    
+    11:42 NVIDIA schießt nach dem CEO-Comeback um 30 % hoch – und stiehlt dem größten Tech-IPO der Geschichte die Show. Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet Vontobel-Derivate-Experte David Hartmann die Turbulenzen rund um NVIDIA, den A...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/11/23/ki-beben-an-der-boerse-nvidia-plus30-anthropic-ipo-boerse-stuttgart/)
+
+Weitere Treffer anzeigen
+
+# Nachricht - Börse Stuttgart
+
+14.12.2026 / 08:59:46
+
+# MÄRKTE ASIEN/Leichte Erholung - Vor allem im Technologie-Sektor
+
+(Dow Jones Newswires)
+
+DOW JONES--Nach dem Ausverkauf zum Wochenschluss hat sich der asiatische Aktienmarkt am Montag etwas erholt, wenn auch nur punktuell und nicht in dem Ausmaß, wie er zuvor nachgegeben hatte. Eine Erholung bei US-Technologiewerten am vergangenen Freitag hob auch in Asien die Stimmung für den Sektor. Doch von einer echten Trendwende wollten Händler nicht sprechen, eher von einer technisch bedingten Gegenbewegung. Die technologielastigen Indizes Nikkei-225 (+1,9%) in Tokio, Kospi (+1,3%) in Seoul und Taiex (+0,6%) in Taipeh führten das Tableau in Asien an. Nach den hohen Verlusten im Halbleitersektor hätten die niedrigen Bewertungen nun Schnäppchenjäger auf den Plan gerufen, hieß es.
+
+Im südkoreanischen Halbleitersektor stiegen SK Hynix um 2,2 Prozent, Samsung Electronics drehten im Verlauf 0,2 Prozent ins Minus - in Taiwan kletterten TSMC um 2 Prozent und in Japan Advantest um 4,3 Prozent. Die Stimmung im Sektor wird in dieser Woche durch die Quartalszahlen von Oracle und Micron Technology erneut auf die Probe gestellt. Zudem soll US-Handelsminister Howard Lutnick am Donnerstag vor dem Kongress in einer Anhörung zu Nvidia aussagen.
+
+In China tat sich nicht viel: der HSI in Hongkong legte im späten Geschäft um 0,5 Prozent zu, der Shanghai-Composite gewann 0,1 Prozent. Die nächsten Impulse könnte das Treffen von US-Präsident Donald Trump mit seinem chinesischen Amtskollegen Xi Jinping am Dienstag am Rande des G20-Gipfels in Miami liefern. Handelsbeschränkungen im Technologie-Sektor und der Zugang zu fortschrittlichen Chips dürften weiterhin zentrale Themen bleiben.
+
+In Japan sorgte der Tankan-Bericht der japanischen Notenbank für Konjunkturoptimismus. Er deutete darauf hin, dass Unternehmen ihre offensive Investitionshaltung beibehielten, urteilten Ökonomen von Goldman Sachs. Getragen vom Investitionsboom im Bereich der Künstlichen Intelligenz blickten große japanische Industrieunternehmen im vierten Quartal deutlich zuversichtlicher auf ihre Geschäftslage. Allerdings stützte die Tankan-Umfrage nach Einschätzung von Oxford-Economics-Ökonom Norihiro Yamaguchi die Argumente für eine Zinserhöhung am Freitag.
+
+In Australien lag der S&P/ASX-200 mit 0,1 Prozent im Minus und stabilisierte sich nach seinem jüngsten Absturz. Wenige Handelstage vor Jahresende steuert er auf sein schwächstes Kalenderjahr seit 2022 zu. Australien ist laut Paul Bloxham, Chefvolkswirt für Australien bei HSBC, im Jahr 2026 das "schwarze Schaf" unter den großen Volkswirtschaften. Es handele sich um eine Wirtschaft im Abschwung innerhalb einer widerstandsfähigen Welt. Der Goldförderer Perseus (-2,4%) will im Zuge eines Kapitalherabsetzung eine Sonderdividende ausschütten.
+
+Am breiten asiatischen Markt waren Titel von Fluggesellschaften gesucht. Händler verwiesen auf die jüngst deutlich gesunkenen Ölpreise. In Südkorea verteuerten sich die Papiere der Billigfluggesellschaften Jeju Air und Jin Air um 8,4 bzw. 10,8 Prozent. Japan Airlines notierten 3,1 Prozent höher, China Eastern Airlines 3 Prozent.
+
+Die Aktien von Great Wall Motor haussierten in Hongkong um 14,1 Prozent. Der chinesische Automobilhersteller erhält eine Steuersubvention, die die Gewinnprognose verbessert.
+
+\=== 
+INDEX                       zuletzt  +/- %      % YTD  Handelsschluss 
+S&P/ASX 200 (Sydney)       8.865,70   -0,1       +1,7           06:00 
+Nikkei-225                58.683,56   +1,9        -             07:30 
+Topix 500 (Tokio)          2.980,58   +0,9      +12,0           07:30 
+Kospi (Seoul)              5.131,24   +1,3      +21,8           07:30 
+Hang-Seng (Hongkong)      22.342,51   +0,5      -12,8           09:00 
+Shanghai-Composite         3.632,59   +0,1       -8,5           08:00 
+Straits-Times (Singapur)   4.820,54   +0,9       +3,7           10:00 
+IDX Comp. (Indonesien)     5.205,56   +0,2      -39,8           10:00 
+KLCI (Malaysia)            1.524,08   -0,5       -9,3           10:00 
+ 
+DEVISEN                     zuletzt  +/- %      00:00       Fr, 08:02  % YTD 
+EUR/USD                      1,0776   -0,1     1,0782          1,0778   -8,3 
+EUR/JPY                      174,15   +0,1     173,98          174,03   -5,4 
+EUR/GBP                      0,8350   +0,0     0,8347          0,8346   -4,2 
+USD/JPY                      161,61   +0,1     161,38          161,45   +3,2 
+USD/KRW                    1.321,31   -0,3   1.324,91        1.327,85   -8,3 
+USD/CNY                      6,6855   +0,1     6,6808          6,6776   -4,4 
+USD/CNH                      6,6888   +0,1     6,6840          6,6794   -4,1 
+USD/HKD                      7,8326   +0,0     7,8300          7,8315   +0,7 
+AUD/USD                      0,6507   -0,2     0,6522          0,6494   -2,5 
+NZD/USD                      0,5371   -0,2     0,5381          0,5361   -6,7 
+BTC/USD                   47.476,57   -0,8  47.880,03       46.837,88  -45,9 
+ 
+ROHÖL                       zuletzt  +/- %   +/- abs.  Schluss Vortag 
+WTI/Nymex                     77,78   +0,8       0,58           77,20 
+Brent/ICE                     85,42   +0,8       0,65           84,77 
+ 
+Metalle                     zuletzt  +/- %   +/- abs.  Schluss Vortag 
+Gold                       3.707,07   -0,6     -22,47        3.729,54 
+Silber                        43,22   -1,3      -0,56           43,78 
+Platin                     1.296,61   -0,7      -9,78        1.306,39 
+(Angaben ohne Gewähr) 
+===
+
+Kontakt zum Autor: maerkte.de@dowjones.com
+
+DJG/DJN/flf/ros
+
+(END) Dow Jones Newswires
+
+December 14, 2026 02:59 ET (07:59 GMT)
+
+## Wertpapiere im Kontext
+
+-   [
+    
+    ### Perseus Mining Limited
+    
+    #### +0,00 %
+    
+    G \-B \-
+    
+    WKN A0B7MN
+    
+    0 Trades
+    
+    ](/de-de/produkte/aktien/stuttgart/a0b7mn-perseus-mining-ltd/)
+    
+-   [
+    
+    ### Air China Limited Class H
+    
+    #### +0,00 %
+    
+    G \-B \-
+    
+    WKN A0M4WT
+    
+    0 Trades
+    
+    ](/de-de/produkte/aktien/stuttgart/a0m4wt-air-china-ltd/)
+    
+-   [
+    
+    ### China Eastern Airlines Corporation Limited Class H
+    
+    #### +0,00 %
+    
+    G \-B \-
+    
+    WKN A0M4XH
+    
+    0 Trades
+    
+    ](/de-de/produkte/aktien/stuttgart/a0m4xh-china-eastern-airlines-corp-ltd/)
+    
+-   [
+    
+    ### Great Wall Motor Co., Ltd. Class H
+    
+    #### +0,00 %
+    
+    G \-B \-
+    
+    WKN A0M4X0
+    
+    0 Trades
+    
+    ](/de-de/produkte/aktien/stuttgart/a0m4x0-great-wall-motor-co-ltd/)
+    
+-   [
+    
+    ### Cathay Pacific Airways Limited
+    
+    #### +0,00 %
+    
+    G \-B \-
+    
+    WKN 870986
+    
+    0 Trades
+    
+    ](/de-de/produkte/aktien/stuttgart/870986-cathay-pacific-airways-ltd/)
+    
+-   [
+    
+    ### Advantest Corp.
+    
+    #### +0,00 %
+    
+    G \-B \-
+    
+    WKN 868805
+    
+    0 Trades
+    
+    ](/de-de/produkte/aktien/stuttgart/868805-advantest-corp/)
+    
+
+## Weitere relevante Nachrichten
+
+## Aktuelle Videos
+
+-   [
+    
+    ![Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?](https://i.ytimg.com/vi/jHPV8WC8rfw/hqdefault.jpg)
+    
+    Videos**Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?**
+    
+    03/12/2026 20:54
+    
+    29:55 Über 80 % der Basiskonsum-Aktien wirken aktuell historisch günstig – doch Vorsicht vor vermeintlichen Schnäppchen! Im Jahresabschluss-Gespräch mit Richard „Richy“ Dittrich (Börse Stuttgart Group) erklärt Experte Alex Fischer (Reich mit Plan), warum Co...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/12/3/dividenden-check-sind-coca-cola-co-noch-sichere-haefen/)
+-   [
+    
+    ![KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart](https://i.ytimg.com/vi/QemVOYyNaJc/hqdefault.jpg)
+    
+    Videos**KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart**
+    
+    01/12/2026 11:00
+    
+    08:43 Tech-Aktien geraten ins Wanken – wird das Klumpenrisiko im MSCI World jetzt zum Problem für dein Depot? Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet ETF-Expertin Sophia Wurm (State Street) die jüngste Tech-Korrektur ein und erklärt,...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/12/1/ki-turbulenzen-reicht-der-msci-world-index-noch-boerse-stuttgart/)
+-   [
+    
+    ![KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart](https://i.ytimg.com/vi/LFAdHtqGzHA/hqdefault.jpg)
+    
+    Videos**KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart**
+    
+    23/11/2026 17:53
+    
+    11:42 NVIDIA schießt nach dem CEO-Comeback um 30 % hoch – und stiehlt dem größten Tech-IPO der Geschichte die Show. Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet Vontobel-Derivate-Experte David Hartmann die Turbulenzen rund um NVIDIA, den A...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/11/23/ki-beben-an-der-boerse-nvidia-plus30-anthropic-ipo-boerse-stuttgart/)
+
+Weitere Treffer anzeigen
+
+
+
+# Nachricht - Börse Stuttgart
+
+14.12.2026 / 06:20:44
+
+# TAGESVORSCHAU/Montag, 14. Dezember
+
+(Dow Jones Newswires)
+
+\=== 
+\*\*\* 00:50 JP/BoJ, Tankan-Bericht mit Diffusionsindex zur Wirtschaftsstimmung 
+    07:00 DE/Ceconomy AG, Jahresergebnis (10:00 PK) 
+\*\*\* 08:00 GB/Rio Tinto plc, Investor-Update 
+    15:00 EU/Prognoseübersicht von Dow Jones Newswires zu 
+          Wachstum, Inflation (jeweils für Eurozone), Renditen 10-jährige 
+          Bundesanleihen, Euribor November 
+    15:00 EU/Prognoseübersicht von Dow Jones Newswires zur 
+          Wechselkursentwicklung auf Sicht 3/6/12 Monate für 
+          EUR/USD, GBP/USD, USD/JPY, USD/CHF, EUR/CHF, EUR/GBP, 
+          EUR/JPY, EUR/CNY, USD/CNY 
+\*\*\* 22:05 US/Oracle Corp, Ergebnis 2Q 
+ 
+\*\*\*     - DE/Konjunkturprognose des Ifo-Instituts 
+        - US/G20-Gipfel der Staats- und Regierungschefs (bis 15.12.), 
+        - US/Treffen des Untersuchungsausschusses des 
+          Weißen Hauses zu Fed-Gouverneurin Cook 
+===
+
+\- \*\*\* kennzeichnen Termine, zu denen voraussichtlich einzeilige Flash-Headlines gesendet werden
+
+\- Termin ohne Uhrzeit steht im Laufe des Tages an
+
+\- Uhrzeiten in aktueller Ortszeit Deutschland
+
+\- Keine Gewähr für Richtigkeit und Vollständigkeit
+
+Kontakt zum Autor: calendar.de@dowjones.com
+
+DJG/mgo/hab
+
+(END) Dow Jones Newswires
+
+December 14, 2026 00:20 ET (05:20 GMT)
+
+## Aktuelle Videos
+
+-   [
+    
+    ![Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?](https://i.ytimg.com/vi/jHPV8WC8rfw/hqdefault.jpg)
+    
+    Videos**Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?**
+    
+    03/12/2026 20:54
+    
+    29:55 Über 80 % der Basiskonsum-Aktien wirken aktuell historisch günstig – doch Vorsicht vor vermeintlichen Schnäppchen! Im Jahresabschluss-Gespräch mit Richard „Richy“ Dittrich (Börse Stuttgart Group) erklärt Experte Alex Fischer (Reich mit Plan), warum Co...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/12/3/dividenden-check-sind-coca-cola-co-noch-sichere-haefen/)
+-   [
+    
+    ![KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart](https://i.ytimg.com/vi/QemVOYyNaJc/hqdefault.jpg)
+    
+    Videos**KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart**
+    
+    01/12/2026 11:00
+    
+    08:43 Tech-Aktien geraten ins Wanken – wird das Klumpenrisiko im MSCI World jetzt zum Problem für dein Depot? Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet ETF-Expertin Sophia Wurm (State Street) die jüngste Tech-Korrektur ein und erklärt,...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/12/1/ki-turbulenzen-reicht-der-msci-world-index-noch-boerse-stuttgart/)
+-   [
+    
+    ![KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart](https://i.ytimg.com/vi/LFAdHtqGzHA/hqdefault.jpg)
+    
+    Videos**KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart**
+    
+    23/11/2026 17:53
+    
+    11:42 NVIDIA schießt nach dem CEO-Comeback um 30 % hoch – und stiehlt dem größten Tech-IPO der Geschichte die Show. Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet Vontobel-Derivate-Experte David Hartmann die Turbulenzen rund um NVIDIA, den A...
+    
+    
+    
+    ](/de-de/nachrichten/uebersicht/videos/2026/11/23/ki-beben-an-der-boerse-nvidia-plus30-anthropic-ipo-boerse-stuttgart/)
+
+Weitere Treffer anzeigen
+
+# Nachricht - Börse Stuttgart
+
+14.12.2026 / 06:05:03
+
+# WOCHENVORSCHAU: Termine bis 25. Dezember 2026
+
+FRANKFURT (dpa-AFX) - Wirtschafts- und Finanztermine bis Freitag, den 25. Dezember
+
+   
+---------------------------------------------------------------------------------------
+MONTAG, DEN 14. DEZEMBER
+
+TERMINE UNTERNEHMEN
+08:00 GBR: Rio Tinto, Capital Markets Day
+10:00 DEU: Ceconomy, Bilanz-Pk, Düsseldorf
+13:00 DEU: Tui, Pk zur Vorstellung des Sommerprogramms 2027
+15:00 ESP: Banco Santander, außerordentliche Hauptversammlung
+22:00 USA: Oracle, Q2-Zahlen
+
+TERMINE KONJUNKTUR
+00:50 JPN: Tankan Large Index Q4/26
+00:50 JPN: Tankan Large Outlook Q4/26
+07:00 FIN: Verbraucherpreise 11/26
+05:30 JPN: Kapazitätsauslastung 10/26
+05:30 JPN: Industrieproduktion 10/26 (endgültig)
+08:00 ROU: Verbraucherpreise 11/26
+09:00 CHE: Seco Verbrauchervertrauen 11/26
+10:30 DEU: Ifo-Institut veröffentlicht Konjunkturprognose
+12:00 PRT: Verbraucherpreise 11/26 (endgültig)
+14:00 POL: Handelsbilanz 10/26
+
+SONSTIGE TERMINE
+11:00 DEU: Inbetriebnahme der Power-to-Heat-Anlage von BASF und 50Hertz mit Ministerpräsident Dietmar Woidke (SPD), Potsdam
+
+14:00 DEU: EY Pressegespräch zu Börsengängen 2026 und Ausblick auf 2027
+
+17:30 DEU: EZB stellt Design neuer Euro-Banknoten vor - mit Präsidentin Christine Lagarde
+
+USA: G20-Gipfel unter US-Präsidentschaft
+
+BEL: Treffen der EU-Außenminister
+
+BEL: Treffen der EU-Agrar- und Fischereiminister
+
+---------------------------------------------------------------------------------------
+DIENSTAG, DEN 15. DEZEMBER
+
+TERMINE UNTERNEHMEN
+12:45 USA: Pfizer, Ausblick 2027 (14.30 Analysten- und Investorencall)
+13:30 DEU: Fortsetzung der Tarifverhandlungen bei Volkswagen (2. Runde), Zwickau
+17:00 USA: Cisco Systems, Hauptversammlung (außerordentlich)
+
+TERMINE UNTERNEHMEN OHNE ZEITANGABE
+GBR: BP, Strategy and outlook update
+
+TERMINE KONJUNKTUR
+03:00 CHN: Einzelhandelsumsatz 11/26
+03:00 CHN: Industrieproduktion 11/26
+08:00 DEU: Großhandelspreise 11/26
+08:00 DEU: Umsatz im Dienstleistungsbereich 9/26
+08:00 GBR: ILO-Arbeitslosenquote 10/26
+08:00 GBR: Arbeitslosenzahlen 11/26
+08:30 CHE: Erzeugerpreise 11/26
+09:00 ESP: Verbraucherpreise 11/26 (endgültig)
+09:30 POL: Verbraucherpreise 11/26 (endgültig)
+11:00 DEU: ZEW-Konjunkturerwartungen 12/26
+11:00 EUR: Industrieproduktion 10/26
+14:15 USA: ADP-Beschäftigung (Woche)
+14:30 USA: Empire State MfG Bericht 12/26
+14:30 USA: Erzeugerpreise 11/26
+
+SONSTIGE TERMINE
+08:45 DEU: «Capital Markets Conference on Infrastructure» der Förderbank KfW und der Deutschen Bank, Frankfurt
+
+12:00 DEU: Bundesgerichtshof entscheidet zu Streit um Corona-Masken-Lieferungen, Karlsruhe
+
+BEL: Treffen des EU-Ministerrates für Allgemeine Angelegenheiten, Brüssel
+
+BEL: Technischer Ausschuss der EU-Kommission stimmt über Tesla Assisted Driving ab
+
+USA: Abschluss G20-Gipfel unter US-Präsidentschaft, Miami
+
+---------------------------------------------------------------------------------------
+MITTWOCH, DEN 16. DEZEMBER
+
+TERMINE UNTERNEHMEN
+07:00 DEU: Thyssenkrupp Nucera, Jahreszahlen (endgültig) (10.00 Bilanz-Pk, 8.00 Analystencall)
+
+TERMINE KONJUNKTUR
+00:50 JPN: Handelsbilanz 11/26
+00:50 JPN: Kernrate Maschinenaufträge 10/26
+01:30 JPN: S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+05:30 JPN: Dienstleistungsindex 10/26
+08:00 GBR: Verbraucherpreise 11/26
+08:00 GBR: Erzeugerpreise 11/26
+09:15 FRA: S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+09:30 SWE: Zentralbank, Zinsentscheid
+09:30 DEU: S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+10:00 EUR: S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+10:00 ITA: Verbraucherpreise 11/26 (endgültig)
+10:30 GBR: S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+11:00 ITA: Handelsbilanz 10/26
+11:00 EUR: Handelsbilanz 10/26
+14:30 USA: Einzelhandelsumsatz 11/26
+15:15 USA: Kapazitätsauslastung 11/26
+15:15 USA: Industrieproduktion 11/26
+15:45 USA: S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+16:00 USA: Lagerbestände 10/26
+16:00 USA: NAHB-Wohnungsmarkt-Index 12/26
+16:30 USA: EIA-Ölbericht (Woche)
+
+SONSTIGE TERMINE
+10:00 DEU: Hybrid-Pressegespräch Bundesverband der Energie- und Wasserwirtschaft e.V. (BDEW) zu aktuellen energiepolitischen Entwicklungen
+und zu einem energiepolitischen Ausblick auf das Jahr 2027
+
+11:00 DEU: Pk Ifo Institut Dresden zu Wirtschaftsperspektiven und Konjunkturentwicklung in Ostdeutschland sowie Sachsen im Winter 2026
+
+EUR: Mit Vertagung der Haushaltsberatungen wurde der für zwei Tage geplante Gipfel (17.+18.12.26) auf ein Treffen am Abend des 16. Dezember verkürzt.
+
+---------------------------------------------------------------------------------------
+DONNERSTAG, DEN 17. DEZEMBER
+
+TERMINE UNTERNEHMEN
+08:00 GBR: Accenture, Q1-Zahlen
+10:00 DEU: Metro, Jahres-Pk, Düsseldorf
+10:00 DEU: Zeiss Gruppe, Jahreszahlen, Oberkochen
+10:00 DEU: Bertrandt, Bilanz-Pk
+11:00 ITA: Telecom Italia, Hauptversammlung
+13:00 USA: General Mills, Q2-Zahlen
+22:00 USA: Micron Technology, Q1-Zahlen
+22:15 USA: Nike, Q2-Zahlen
+
+TERMINE KONJUNKTUR
+06:30 NLD: Arbeitslosenquote 11/26
+08:00 DEU: Verarbeitendes Gewerbe (Auftragsbestand) 10/26
+08:30 CHE: Im- und Exportpreise 11/26
+08:45 FRA: Geschäftsklima 12/26
+08:45 FRA: Produzentenvertrauen 12/26
+09:00 ESP: Arbeitskosten Q3/26
+09:00 AUT: Verbraucherpreise 11/26 (endgültig)
+10:00 DEU: Ifo-Geschäftsklima 12/26
+10:00 NOR: Zentralbank, Zinsentscheid
+11:00 EUR: Arbeitskosten Q3/26 (endgültig)
+11:00 EUR: Verbraucherpreise 11/26 (endgültig)
+13:00 GBR: BoE, Zinsentscheid
+14:15 EUR: EZB Zinsentscheid (14.45 Pk)
+14:30 USA: Philadelphia Fed Business Outlook 12/26
+14:30 USA: Importpreise 11/26
+14:30 USA: Baubeginne- und genehmigungen 11/26
+14:30 USA: Erstanträge Arbeitslosenhilfe (Woche)
+16:00 USA: Schwebende Hausverkäufe 11/26
+
+SONSTIGE TERMINE
+08:45 DEU: Bundesgerichtshof entscheidet zu Urheberrecht beim Erstellen eines Datensatzes für KI-Training, Karlsruhe
+
+08:45 DEU: Bundesgerichtshof entscheidet zu Haftung von Drittanbietern für Cookie-Speicherung, Karlsruhe
+
+09:30 DEU: Urteil geplant im Prozess gegen Ex-Bundesverkehrsminister Andreas Scheuer im Zusammenhang mit der gescheiterten Pkw-Maut, Berlin
+
+---------------------------------------------------------------------------------------
+FREITAG, DEN 18. DEZEMBER
+
+TERMINE UNTERNEHMEN
+DEU: TK Accelis, Geschäftsbericht
+DEU: Großer Verfallstag an der Börse, Frankfurt/M.
+
+TERMINE KONJUNKTUR
+JPN: BoJ, Zinsentscheid
+00:30 JPN: Verbraucherpreise landesweit 11/26
+01:01 GBR: GfK-Verbrauchervertrauen 12/26
+08:00 GBR: Einzelhandelsumsatz 11/26
+08:00 DEU: Außenhandel (Detailergebnisse) 10/26
+08:00 DEU: Erzeugerpreise gewerblicher Produkte 11/26
+08:00 DEU: Erzeugerpreise für Dienstleistungen Q3/26
+08:00 DEU: Umsatz im Gastgewerbe 10/26
+08:00 DEU: Baugenehmigungen 10/26
+08:00 DEU: NIM-Konsumklima 1/27
+08:00 NOR: Arbeitslosenquote 12/26
+08:45 FRA: Erzeugerpreise 11/26
+10:00 EUR: EZB Leistungsbilanz 10/26
+11:00 EUR: Bauproduktion 10/26
+11:30 RUS: Zentralbank, Zinsentscheid
+14:30 USA: Leistungsbilanz Q3/26
+15:00 BEL: Geschäftsklima 12/26
+16:00 USA: Frühindikator 11/26
+16:00 UsA: Uni Michigan Verbrauchervertrauen 12/26 (endgültig)
+
+SONSTIGE TERMINE
+DEU: Erste Verhandlungsrunde zum Tarifvertrag der nordwestdeutschen Stahlindustrie, Düsseldorf
 
 USA: US-Senat tagt erstmals nach der Sommerpause, Washington
+
+---------------------------------------------------------------------------------------
+MONTAG, DEN 21. DEZEMBER
+
+TERMINE UNTERNEHMEN
+--
+
+TERMINE KONJUNKTUR
+DEU: DIW-Konjunkturbarometer
+09:30 POL: Industrieproduktion 11/26
+09:30 POL: Erzeugerpreise 11/26
+12:00 DEU: Bundesbank, Monatsbericht
+14:30 USA: CFNA-Index 11/26
+16:00 EUR: Verbrauchervertrauen 12/26 (vorläufig)
+
+SONSTIGE TERMINE
+--
+
+---------------------------------------------------------------------------------------
+DIENSTAG, DEN 22. DEZEMBER
+
+TERMINE UNTERNEHMEN
+06:00 EUR: Acea, Pkw-Neuzulassungen 11/26
+07:00 DEU: Hornbach, Q3-Zahlen (detailliert)
+14:00 DEU: Baywa, Jahreszahlen
+
+USA: Paychex, Q2-Zahlen
+
+TERMINE KONJUNKTUR
+07:00 FIN: Erzeugerpreise 11/26
+07:00 FIN: Arbeitslosenquote 11/26
+08:00 SWE: Verbrauchervertrauen 12/26
+08:00 SWE: Einzelhandelsumsatz 11/26
+08:00 DNK: BIP Q3726 (2. Veröffentlichung)
+08:00 GBR: BIP Q3/26 (2. Veröffentlichung)
+08:00 GBR: Privatkonsum Q3/26 (2. Veröffentlichung)
+08:00 GBR: Staatsausgaben Q3/26 (2. Veröffentlichung)
+08:00 GBR: Im- und Exporte Q3/26 (2. Veröffentlichung)
+08:00 GBR: Leistungsbilanz Q3/26
+09:30 POL: Einzelhandelsumsatz 11/26
+10:00 ESP: Handelsbilanz 10/26
+10:00 ITA: Erzeugerpreise 11/26
+14:15 USA: ADP Beschäftigung (Woche)
+16:00 USA: Richmond Fed-Index 12/26
+16:00 USA: Verbrauchervertrauen 12/26
+
+SONSTIGE TERMINE
+--
+---------------------------------------------------------------------------------------
+MITTWOCH, DEN 23. DEZEMBER
+
+TERMINE UNTERNEHMEN
+--
+ 
+TERMINE KONJUNKTUR
+07:00 JPN: Maschinenwerkzeugaufträge 11/26 (endgültig)
+08:00 SWE: Erzeugerpreise 11/26
+09:00 ESP: BIP Q3/26 (2. Veröffentlichung)
+09:30 POL: Arbeitslosenquote 11/26
+11:30 BEL: Verbraucherpreise 12/26
+14:30 USA: Private Einkommen und Ausgaben 11/26
+14:30 USA: Realeinkommen 11/26
+14:30 USA: PCE-Preisindex 11/26
+14:30 USA: BIP Q3/26 (3. Veröffentlichung)
+14:30 USA: Auftragseingang langlebige Güter 11/26 (vorläufig)
+16:00 USA: Verkauf neuer Häuser 11/26
+16:30 USA: EIA-Ölbericht (Woche)
+
+SONSTIGE TERMINE
+--
+
+---------------------------------------------------------------------------------------
+DONNERSTAG, DEN 24. DEZEMBER
+
+TERMINE UNTERNEHMEN
+--
+ 
+TERMINE KONJUNKTUR
+06:00 JPN: CI-Index: Frühindikatoren 10/26 (endgültig)
+06:30 NLD: BIP Q3/26 (2. Veröffentlichung)
+14:30 USA: Erstanträge Arbeitslosenhilfe (Woche)
+
+SONSTIGE TERMINE
+--
+
+HINWEIS
+ 
+      "Heiligabend"
+ 
+      Börsen in Frankfurt, Wien, Zürich, Rom, Oslo, Kopenhagen, Stockholm 
+      geschlossen
+ 
+      Verkürzter Handel in Hongkong (05.10 Uhr MEZ), London (13.30 Uhr MEZ),
+      Madrid (14.00 Uhr MEZ), Paris (14.05 Uhr MEZ), Sydney (4.10 Uhr MEZ) und 
+      New York (19.00 Uhr MEZ), US-Anleihenmarkt (20.00 Uhr MEZ)
+
+      Börsen in Japan, China und Russland geöffnet
+
+---------------------------------------------------------------------------------------
+FREITAG, DEN 25. DEZEMBER
+
+TERMINE UNTERNEHMEN
+--
+ 
+TERMINE KONJUNKTUR
+00:30 JPN: Verbraucherpreise Tokio 12/26
+
+SONSTIGE TERMINE
+--
+
+HINWEIS
+ 
+      1. Feiertag "Weihnachten"
+ 
+      Alle Börsen weltweit kein Handel bis auf Russland, Japan, China, VAE und 
+      Thailand.
+ 
 ---------------------------------------------------------------------------------------
 
 Alle Angaben wurden mit größter Sorgfalt recherchiert. Dennoch übernimmt die dpa-AFX Wirtschaftsnachrichten GmbH keine Haftung für die Richtigkeit. Alle Zeitangaben erfolgen in MEZ./bwi
