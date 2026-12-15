@@ -1,3 +1,61 @@
+Die US-Aktienmärkte sind am Montag, dem 14. Dezember 2026, mit Verlusten von über einem Prozent in die letzte volle Handelswoche des Jahres gestartet, nachdem anfängliche Gewinne im Handelsverlauf wieder abgegeben wurden.
+Schlusskurse der wichtigsten US-Indizes (14. Dezember 2026)
+Dow Jones Industrial Average (INDEXDJX:.DJI): 48.499,55 Punkte (-1,01 % / -494,33 Punkte)
+S&P 500 (INDEXSP:.INX): 6.984,58 Punkte (-1,15 % / -81,59 Punkte)
+NASDAQ Composite (INDEXNASDAQ:.IXIC): 23.308,75 Punkte (-1,18 % / -279,21 Punkte)
+Haupttreiber für den Rückgang
+Schwäche im Tech- und KI-Sektor: Nach den deutlichen Verlusten der Vorwoche blieb die Stimmung rund um künstliche Intelligenz angespannt
+. Anleger zeigten sich im Vorfeld der Quartalszahlen von Oracle (NYSE:ORCL) zurückhaltend, da diese als wichtiger Indikator für die weitere Nachfrage nach KI-Infrastruktur gewertet wurden
+.
+Zins- und Finanzierungssorgen: Die jüngste Zinserhöhung der US-Notenbank Federal Reserve verteuert die Kreditaufnahme für den kostspieligen Ausbau neuer Rechenzentren, was besonders auf Unternehmen aus dem Cloud- und KI-Umfeld drückte.
+Verluste bei Bankaktien: Neben den Technologiewerten gehörten auch große US-Finanzinstitute wie JPMorgan Chase (NYSE:JPM) und Bank of America (NYSE:BAC) zu den größten Verlierern, belastet durch allgemeine Marktunsicherheit sowie Sorgen vor Cyberangriffen auf das globale Finanzsystem
+.
+Möchtest
+
+Nach der restriktiven Zinserhöhung der US-Notenbank Federal Reserve (Fed) am 9. Dezember 2026 richten sich die Blicke der Finanzmärkte heute (15. Dezember 2026, 14:30 Uhr MEZ) auf die Veröffentlichung der US-Erzeugerpreise (Producer Price Index, PPI) für November.
+Die Ausgangslage im Überblick
+Restriktive Fed-Entscheidung: Der Offenmarktausschuss (FOMC) hat den US-Leitzins einstimmig (12 zu 0 Stimmen) um 0,25 Prozentpunkte auf eine Spanne von 4,00 % bis 4,25 % angehoben.
+ Es war bereits die zweite Zinserhöhung nach der Wiederaufnahme des Straffungszyklus im September.
+ Zudem signalisieren die aktualisierten Zinsprojektionen (Dot Plot) für 2027 im Median zwei weitere Zinserhöhungen um jeweils 25 Basispunkte.
+Bedeutung der Erzeugerpreise (PPI): Der PPI misst die Preisentwicklung auf Großhandels- und Herstellerebene und gilt als wichtiger Frühindikator für die künftige Verbraucherpreisinflation.
+ Im Oktober lag die Jahresrate der Erzeugerpreise bei 6,5 % (+0,3 % im Monatsvergleich).
+Markterwartungen für heute: Volkswirte erwarten für November eine leichte Abschwächung der Jahresrate auf rund 5,8 % (sowie einen monatlichen Rückgang um 0,2 %),
+ während die Kernrate (ohne Energie und Nahrungsmittel) voraussichtlich bei etwa 5,0 % verharrt.
+Mögliche Auswirkungen auf die Märkte
+Fallen die Erzeugerpreise höher aus als erwartet: Dies würde die Sorge vor einer hartnäckigen Inflation verstärken und den Zinserhöhungskurs der Fed untermauern. In der Folge könnten US-Staatsanleiherenditen sowie der US-Dollar – dessen Index (DXY) zuletzt auf ein 21-Monats-Hoch von rund 105,97 gestiegen ist – weiter zulegen, während Aktienindizes wie der S&P 500 (INDEXSP:.INX) unter Druck geraten könnten.
+Fallen die Daten schwächer aus als erwartet: Eine spürbare Entspannung bei den Großhandelspreisen könnte die Zinssorgen kurzfristig dämpfen und Risikoanlagen wie Technologie- und Wachstumswerten eine Erholung ermöglichen.
+Möchten
+Oracle (NYSE: ORCL) übertraf im zweiten Quartal des Geschäftsjahres 2027 (beendet am 30. November 2026) die Umsatzerwartungen dank eines kräftigen Cloud-Wachstums, während vorgezogene Investitionen in KI-Rechenzentren zu einem hohen negativen Free Cashflow führten.
+Die Aktie von Oracle (NYSE: ORCL) schloss am 14. Dezember 2026 regulär bei 98,60 US-Dollar (+1,46 % gegenüber dem Schlusskurs von 97,18 US-Dollar am 11. Dezember) und legte nach Veröffentlichung der Zahlen im nachbörslichen Handel um bis zu 7 % zu.
+Wichtige Kennzahlen (Q2 GJ 2027)
+Gesamtumsatz: Stieg im Jahresvergleich um 38 % auf 22,1 Milliarden US-Dollar und übertraf damit die Konsensschätzung von 21,32 Milliarden US-Dollar.
+Cloud-Geschäft: Der gesamte Cloud-Umsatz sprang um 80 % auf 14,33 Milliarden US-Dollar.
+ Das Cloud-Infrastruktur-Segment (IaaS) wuchs dabei um 146 % auf 10 Milliarden US-Dollar.
+Gewinn pro Aktie (Non-GAAP): Erreichte 2,04 US-Dollar (+33 % im Jahresvergleich) gegenüber den von Analysten erwarteten 1,89 US-Dollar.
+Auftragsbestand (RPO): Die verbleibenden Leistungsverpflichtungen stiegen im Jahresvergleich um 115 Milliarden auf 638 Milliarden US-Dollar.
+Hohe Investitionen und Cashflow-Belastung
+Vorgezogene Investitionsausgaben (CapEx): Die Investitionen beliefen sich im Quartal auf 30,8 Milliarden US-Dollar und lagen damit deutlich über den geschätzten 20,2 Milliarden US-Dollar.
+ Grund hierfür war die vorzeitige Fertigstellung eines KI-Rechenzentrum-Campus im Gigawatt-Maßstab in Abilene (Texas) sowie die Auslieferung von GPUs mindestens sechs Wochen vor dem Zeitplan.
+Negativer Free Cashflow: Durch die vorgezogenen Ausgaben verzeichnete Oracle im zweiten Quartal einen negativen Free Cashflow von 24,4 Milliarden US-Dollar.
+ Zur Finanzierung des Ausbaus nahm das Unternehmen im Quartal 20 Milliarden US-Dollar über Fremd- und Eigenkapitalemissionen auf.
+Jahresprognose bestätigt: Das Management betonte, dass es sich lediglich um eine zeitliche Verschiebung handelt, und hielt an seiner CapEx-Prognose für das Gesamtjahr 2027 von 90 bis 95 Milliarden US-Dollar fest.
+ In der zweiten Jahreshälfte sollen die Ausgaben entsprechend geringer ausfallen.
+Ausblick auf Q3 GJ 2027
+Für das laufende dritte Quartal erwartet Oracle ein Umsatzwachstum von 36 % bis 40 % (davon 75 % bis 81 % im Cloud-Geschäft) sowie einen bereinigten Gewinn zwischen 2,03 und 2,11 US-Dollar je Aktie.
+Oracle
+
+Im Jahr 2026 hat eine deutliche Marktrotation stattgefunden: Bis Ende November 2026 erzielte der US-Value-Index (Russell 1000 Value) eine Gesamtrendite von rund +24,1 %, während der Wachstumsindex (Russell 1000 Growth) um -7,2 % nachgab – ein Renditevorsprung von über 31 Prozentpunkten für Substanzwerte.
+ Damit verzeichnen Value-Aktien nach drei Jahren der Technologie-Dominanz (2023–2025) ihre stärkste relative Outperformance seit Einführung der Russell-Stilindizes im Jahr 1979.
+Haupttreiber der Sektorrotation 2026
+Bewertungsdisziplin & KI-Skepsis: Nach Jahren hoher Bewertungsmultiplikatoren bei US-Tech-Giganten hinterfragen Investoren zunehmend die Rentabilität der massiven KI-Infrastrukturausgaben und schichten Kapital in günstiger bewertete Titel um.
+Zinsumfeld: Die straffere Geldpolitik – einschließlich der Zinserhöhung der US-Notenbank (Fed) auf 3,75 % bis 4,00 % im September 2026 – belastet hoch bewertete Wachstumsaktien, deren Gewinne weit in der Zukunft liegen.
+Starke Rohstoff- und Zykliker-Sektoren: Klassische Value-Branchen wie Energie (mit über +48 % bis +56 % im Jahresverlauf), Industrie und Basiskonsumgüter profitierten von steigenden Rohstoffpreisen, physischen Infrastrukturinvestitionen (etwa für Rechenzentren) sowie einer breiteren konjunkturellen Erholung.
+Marktbreite: Neben der Verschiebung von Growth zu Value flossen auch verstärkt Gelder aus US-Mega-Caps in Nebenwerte (Small Caps) und internationale Märkte.
+Bedeutung für Anleger
+Eine solche Marktbreite verringert das Klumpenrisiko, das in den Vorjahren durch wenige dominierende Technologiewerte entstanden war.
+ Da Führungsrollen zwischen Value- und Wachstumsaktien historisch immer wieder wechseln, hilft eine ausgewogene Diversifikation über verschiedene Sektoren und Anlagestile hinweg, Schwankungen abzufedern.
+Möchten
+
 *** 00:50 JP/BoJ, Tankan-Bericht mit Diffusionsindex zur Wirtschaftsstimmung 
     07:00 DE/Ceconomy AG, Jahresergebnis (10:00 PK) 
 
