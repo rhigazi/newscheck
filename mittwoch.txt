@@ -1,3 +1,115 @@
+
+US-Staatsanleihen (Treasuries) haben im Vorfeld der heute anstehenden US-Einzelhandelsdaten (Mittwoch, 16. Dezember 2026) Kursgewinne verzeichnet, was im Gegenzug die Renditen leicht drückte.
+ Im Handel vom 15. Dezember gab die Rendite der richtungsweisenden 10-jährigen US-Staatsanleihen um rund 3 Basispunkte von 4,86 % auf etwa 4,83 % bis 4,84 % nach, während die Rendite der 2-jährigen Papiere von 4,72 % auf rund 4,68 % bis 4,70 % sank.
+Hintergründe der Bewegung
+Erwartete Konjunkturabkühlung: Für die heute um 14:30 Uhr MEZ (8:30 Uhr EST) erwarteten US-Einzelhandelsumsätze für November rechnet der Marktkonsens mit einer Stagnation beim Gesamtwert (0,0 % gegenüber dem Vormonat) sowie einem leichten Plus von 0,3 % in der Kontrollgruppe.
+ Ein schwächerer Konsum würde Signale für eine wirtschaftliche Verlangsamung stützen und festverzinsliche Wertpapiere attraktiver machen.
+Aktienmarktschwäche und Umschichtungen: Die wichtigsten US-Aktienindizes wie der Dow Jones Industrial Average (INDEXDJX:.DJI, -1,62 % auf 47.713,51 Punkte) und der S&P 500 (INDEXSP:.INX, -1,30 % auf 6.893,46 Punkte) schlossen am Dienstag im Minus.
+ Sorgen um die Nachhaltigkeit des KI-Investitionsbooms sowie anhaltende Zinssorgen veranlassten Anleger zu Umschichtungen in sicherere Staatsanleihen.
+Geldpolitischer Ausblick: Nach der jüngsten Zinserhöhung der US-Notenbank Federal Reserve (Fed) auf eine Spanne bis 4,25 % beobachten Marktteilnehmer genau, wie widerstandsfähig sich der US-Konsum gegenüber der strafferen Geldpolitik zeigt.
+ Zwar preisen die Märkte für Januar weiterhin eine hohe Wahrscheinlichkeit für einen weiteren Zinsschritt ein, doch rückläufige Ölpreise (Brent-Rohöl fiel um 1,9 % auf 83,17 US-Dollar) dämpften zuletzt den unmittelbaren Inflationsdruck.
+Worauf Anleger heute achten
+Neben den Einzelhandelsdaten stehen am Mittwoch noch die US-Industrieproduktion sowie vorläufige Einkaufsmanagerindizes (PMIs) auf der Agenda.
+ Zudem richten sich die Blicke auf die morgigen Zinsentscheidungen der Europäischen Zentralbank (EZB) und der Bank of England, da globale Anleiherenditen oft stark miteinander korrelieren.
+Möchten Sie genauer ansehen, wie sich verschiedene Szenarien bei den Einzelhandelsdaten auf die Zinskurve oder bestimmte Anlageklassen auswirken könnten?
+prompt_suggestion
+
+Bitcoin (BTC-USD) ist am Dienstag, dem 15. Dezember 2026, unter die Marke von 45.000 US-Dollar gerutscht und erreichte ein Tagestief von rund 43.655 US-Dollar, bevor am frühen Mittwochmorgen (16. Dezember) eine leichte Erholung auf etwa 44.240 bis 45.800 US-Dollar einsetzte
+. Der Ausverkauf im Kryptosektor zog im regulären US-Handel am Dienstag auch große Krypto-Aktien wie Coinbase Global (NASDAQ:COIN) (-4,64 % auf 90,30 USD) und Strategy Inc (NASDAQ:MSTR) (-3,88 % auf 56,76 USD) deutlich ins Minus
+.
+Haupttreiber des Kursrückgangs
+Zinsängste und starker US-Dollar: Nach der jüngsten Zinserhöhung der US-Notenbank Fed am 9. Dezember und Signalen für weitere Zinsschritte im Jahr 2027 stieg der US-Dollar auf ein 21-Monats-Hoch, was risikoreiche Anlagen wie Kryptowährungen belastete.
+Verkaufsdruck bei Tech-Aktien: Ein globaler Abverkauf bei Technologie- und KI-Werten schwappte von den US-Märkten auf die asiatischen Handelsplätze über und löste eine breitere Risikoaversion aus.
+Zwangsliquidationen gehebelter Positionen: Das Unterschreiten wichtiger technischer Unterstützungsmarken führte innerhalb von 24 Stunden zu Zwangsliquidationen von über 600 Millionen US-Dollar am Derivatemarkt, wovon rund 90 % auf Long-Positionen (Wetten auf steigende Kurse) entfielen.
+ETF-Mittelabflüsse: US-Bitcoin-Spot-ETFs verzeichneten an drei Handelstagen in Folge Nettoabflüsse, was den Abwärtsdruck zusätzlich verstärkte.
+Auswirkungen auf Krypto-Aktien (Handelsschluss 15. Dezember 2026)
+Börsennotierte Unternehmen mit hoher Abhängigkeit vom Bitcoin-Kurs oder dem Krypto-Handelsvolumen reagierten besonders empfindlich auf den Einbruch:
+Coinbase Global (NASDAQ:COIN): Die Aktie der Krypto-Handelsbörse fiel um 4,64 % auf 90,30 US-Dollar und markierte im Tagesverlauf bei 88,85 US-Dollar ein neues 52-Wochen-Tief.
+Strategy Inc (NASDAQ:MSTR): Das Papier des größten börsennotierten Bitcoin-Halters gab um 3,88 % auf 56,76 US-Dollar nach und notierte damit ebenfalls auf einem neuen 52-Wochen-Tief (Tagestief 56,59 US-Dollar).
+MARA Holdings (NASDAQ:MARA): Der Bitcoin-Miner verlor 1,60 % und schloss bei 4,31 US-Dollar.
+Riot Platforms (NASDAQ:RIOT): Entgegen dem schwachen Branchentrend konnte sich der Miner nach vorangegangenen Verlusten leicht stabilisieren und schloss mit einem Plus von 0,68 % bei 16,28 US-Dollar.
+BTC
+
+Am 15. Dezember 2026 zeigte sich im US-Technologiesektor eine deutliche Zweiteilung: Während Infrastruktur-Anbieter wie Oracle (NYSE:ORCL) (+9,80 % auf 108,32 USD) und Cloudflare (NYSE:NET) (+10,27 % auf 343,54 USD) dank starker KI-Nachfrage kräftig zulegten, gerieten andere Tech-Schwergewichte sowie der Gesamtmarkt unter Druck.
+Die Gewinner: KI-Infrastruktur im Fokus
+Oracle (NYSE:ORCL): Die Aktie stieg um 9,80 % auf 108,32 USD, nachdem der Konzern für das zweite Geschäftsquartal einen Umsatzanstieg von 38 % auf 22,1 Mrd. USD meldete und damit die Analystenerwartungen übertraf.
+ Besonders das Cloud-Infrastrukturgeschäft wuchs um 146 % auf 10,0 Mrd. USD, gestützt durch neue Großverträge im Wert von 42 Mrd. USD – unter anderem mit Alphabet und Meta.
+ Gleichzeitig bleibt der hohe Kapitalbedarf im Fokus, da der freie Cashflow durch massive Investitionen bei -24,4 Mrd. USD lag.
+Cloudflare (NYSE:NET): Der Kurs kletterte um 10,27 % auf 343,54 USD.
+ Auslöser war die Bekanntgabe eines siebenjährigen Großauftrags über 8,6 Mrd. USD zur Bereitstellung von Rechen- und Sicherheitsinfrastruktur für ein führendes, nicht namentlich genanntes US-KI-Unternehmen.
+ In diesem Zuge hob Cloudflare seine Umsatz- und Gewinnprognose für das Gesamtjahr 2026 an, kündigte jedoch auch zusätzliche Investitionsausgaben von rund 2,3 Mrd. USD an.
+Die Verlierer: Belastungen bei Halbleitern und Big Tech
+Nvidia (NASDAQ:NVDA): Die Aktie fiel um 3,56 % auf 119,22 USD und markierte damit ein neues Jahrestief, belastet durch erneute Sorgen über Exportbeschränkungen für KI-Chips.
+ Auch der Chip-Auftragsfertiger Taiwan Semiconductor Manufacturing (NYSE:TSM) gab um 1,79 % nach.
+Weitere Tech-Schwergewichte: Hartnäckige Inflationsdaten drückten auf die Stimmung bei großen Technologiewerten.
+ So verloren Apple (NASDAQ:AAPL) (-1,50 %), Alphabet (NASDAQ:GOOGL) (-1,51 %) und Microsoft (NASDAQ:MSFT) (-1,38 %) spürbar an Wert.
+ORCL
+
+
+
+
+Die US-Aktienmärkte verzeichneten am Dienstag, dem 15. Dezember 2026, deutliche Verluste, wodurch sowohl der Dow Jones Industrial Average (INDEXDJX:.DJI) als auch der NASDAQ Composite (INDEXNASDAQ:.IXIC) ihre gesamten Jahresgewinne für 2026 einbüßten.
+ Hauptursachen für den anhaltenden Ausverkauf sind hartnäckige Inflationsdaten, die Erwartung weiterer Zinserhöhungen durch die US-Notenbank Federal Reserve (Fed) im Jahr 2027 sowie Zweifel an der Finanzierung und Rentabilität von KI-Infrastrukturen.
+Aktuelle Indexstände (Handelsschluss 15. Dezember 2026)
+Dow Jones Industrial Average (INDEXDJX:.DJI): 47.713,51 Punkte (−1,62 % / −786,04 Punkte) — der Index rutschte damit erstmals seit April wieder ins Jahresminus (ca. −0,7 % seit Jahresbeginn).
+S&P 500 (INDEXSP:.INX): 6.893,46 Punkte (−1,30 % / −91,12 Punkte) — liegt für 2026 nur noch knapp im Plus (rund +0,7 %).
+NASDAQ Composite (INDEXNASDAQ:.IXIC): 23.106,43 Punkte (−0,87 % / −202,32 Punkte) — notiert ebenfalls wieder im negativen Bereich für das laufende Jahr.
+.DJI
+.INX
+.IXIC
+-5 %
+0 %
+23. Nov.
+30. Nov.
+7. Dez.
+14. Dez.
+
+1 T
+5 T
+1 M
+6 M
+seit Jahresbeginn
+1 J
+5 J
+MAX
+Symbol	Kurs	Änderung	Änderung in %	Letzter Preis des Vortags
+.DJI
+Dow Jones Industrial Average
+47.713,51	
+-3.894,66
+arrow_downward
+-7,55%
+arrow_downward
+48.499,55
+.INX
+S&P 500
+6.893,46	
+-523,13
+arrow_downward
+-7,05%
+arrow_downward
+6.984,58
+.IXIC
+Nasdaq Composite
+23.106,43	
+-1.403,33
+arrow_downward
+-5,73%
+arrow_downward
+23.308,75
+Die wichtigsten Treiber im Überblick
+Zinspolitik der Fed: Die US-Notenbank hat den Leitzins am 9. Dezember 2026 um 0,25 Prozentpunkte auf eine Spanne von 4,00 % bis 4,25 % angehoben.
+ Fed-Chef Kevin Warsh bezeichnete die Inflation als weiterhin zu hoch, und die Projektionen der Notenbanker deuten auf mindestens zwei weitere Zinsschritte im Jahr 2027 hin.
+Hartnäckige Inflationsdaten: Während die Gesamt-Erzeugerpreise (PPI) im November auf Monatssicht leicht nachgaben, lag die Kernrate (ohne Lebensmittel und Energie) immer noch bei 4,9 % im Jahresvergleich.
+ Zuvor hatten bereits Verbraucherpreisdaten (CPI) mit einer Jahresrate von 3,7 % deutlich über dem Fed-Ziel von 2 % gelegen und die Sorgen vor einer strafferen Geldpolitik verstärkt.
+Druck auf Technologie- und KI-Werte: Steigende Finanzierungskosten belasten insbesondere kapitalintensive Investitionen in Rechenzentren für Künstliche Intelligenz.
+ Obwohl Oracle (NYSE:ORCL) nach starken Quartalszahlen um fast 10 % zulegen konnte, gaben Schwergewichte wie Nvidia (NASDAQ:NVDA), Apple (NASDAQ:AAPL) und Microsoft (NASDAQ:MSFT) nach und zogen die Indizes nach unten.
+Möchten Sie genauer betrachten, wie sich diese Zins- und Inflationsentwicklung auf einzelne Sektoren wie Technologiewerte oder Bankaktien auswirkt?
+prompt_suggestion
+
+
+
+
 TERMINE UNTERNEHMEN
 12:45 USA: Pfizer, Ausblick 2027 (14.30 Analysten- und Investorencall)
 13:30 DEU: Fortsetzung der Tarifverhandlungen bei Volkswagen (2. Runde), Zwickau
