@@ -12,3 +12,11 @@ __pycache__/
 
 # macOS
 .DS_Store
+config.json
+
+# Session-Laufzeitdateien (verwaltet von setup.sh)
+wissen/sessions/*.json
+wissen/sessions/**/*.lock
+wissen/sessions/postfach/
+wissen/aufgaben/.sperren/
+# Ende Session-Laufzeitdateien
