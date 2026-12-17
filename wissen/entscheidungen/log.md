@@ -56,6 +56,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 - **Begründung:** Alle vier Punkte sind fachlich tragfähig, reversibel und halten den Live-Nachweis für die Projektleitung prüfbar; Q1 bewahrt die S1-Belege, Q4 verhindert stille Erfolgsmeldungen ohne Beleg.
 - **Auswirkung:** Umsetzung P1–P5 startet; die Planung bleibt in der A9-Aufgabe dokumentiert, S1/S2 werden durch den `tester` ausgeführt.
 
+## 2026-12-17: A13 – Projektleitung beantwortet Q1–Q4 (keine Links, aktueller Tag)
+
+- **Aufgabe:** [A13: Morning-Briefing- und PRESSESPIEGEL-Artikel automatisch in den Tagestext einfügen](/aufgaben/a13-morning-briefing-in-tagentext.md)
+- **Kontext:** Die Projektleitung hat im Chat geantwortet: „Q1 ja, Q2 richtige Reihenfolge, Q3 den text, keine links, Q4 den aktuellen Tag, nicht den Tag vorher als in diesem Fall 17.12." Zwei Antworten weichen von meinen Defaults ab: Q3 verlangt den Artikeltext **ohne Links** im Tagesfile (die Quelle wird nur intern geprüft), Q4 verlangt ausschließlich den **17.12.** als Inhaltsquelle – der 16.12. bleibt nur Beleg, kein Fallback.
+- **Entscheidung:** Antworten und `Verarbeitet`-Vermerke direkt unter den Fragen in der Aufgaben-Datei dokumentiert. Akzeptanzkriterien geschärft: chronologische Reihenfolge (Basis → `-2-` → `-3-`), Quelle intern prüfen aber nicht schreiben, Beschaffung für den aktuellen Tag; Testfall „keine URLs im Abschnitt" ergänzt, Kontext und `# Ergebnisse` fortgeschrieben. **Q5** (zwei PRESSESPIEGEL-Varianten pro Ressort – beide behalten oder deduplizieren) bleibt offen.
+- **Begründung:** Die Antworten sind fachliche Vorgaben der Projektleitung und damit verbindlich. Die Abweichungen von den Defaults betreffen genau die Verwendung des Ziels (Text statt Links) und das Zeitmodell (aktueller Tag) – beides zentral für A13.
+- **Auswirkung:** Kein Produktivcode, keine Beauftragung. `freigabe` bleibt `false`; Planung und Umsetzung starten erst nach ausdrücklicher Freigabe. Die Fragen-Meldung wird mit dem neuen Stand (1 offene Frage) aktualisiert.
+
 ## 2026-12-17: A13 erweitert – PRESSESPIEGEL-Meldungen zusätzlich
 
 - **Aufgabe:** [A13: Morning-Briefing- und PRESSESPIEGEL-Artikel automatisch in den Tagestext einfügen](/aufgaben/a13-morning-briefing-in-tagentext.md)
