@@ -28,6 +28,7 @@ from aggregator.recherche import (
     RechercheAuftrag,
     recherchiere_termine,
 )
+from aggregator.recherche_runner import recherchiere_gebuendelt
 from aggregator.writer import SchreibFehler, schreibe_wochendateien
 
 STANDARD_QUELLE = "boerse-stuttgart"
@@ -208,6 +209,15 @@ def _erstelle_parser() -> argparse.ArgumentParser:
         action="store_true",
         help="Startet zuerst den OpenCode-Agenten news-browser",
     )
+    parser.add_argument(
+        "--mit-recherche",
+        dest="mit_recherche",
+        action="store_true",
+        help=(
+            "Recherchiert die Termine gebündelt mit dem Agenten rechercheur "
+            "(Default: KeinErgebnisRunner, also keine Ergebnisrecherche)"
+        ),
+    )
     return parser
 
 
@@ -292,6 +302,8 @@ def fuehre_e2e_aus(
     lauf_id: str | None = None,
     runner=None,
     agent_runner=None,
+    mit_recherche: bool = False,
+    recherche_agent_runner=None,
     uhr: Callable[[], datetime] = uhr_jetzt,
     opencode_bin: str = "opencode",
     modell: str = STANDARD_MODELL,
@@ -643,9 +655,19 @@ def fuehre_e2e_aus(
 
     runner_effektiv = runner if runner is not None else KeinErgebnisRunner()
     try:
-        recherche_lauf = recherchiere_termine(
-            termine, runner_effektiv, uhr=uhr
-        )
+        if mit_recherche:
+            recherche_lauf = recherchiere_gebuendelt(
+                termine,
+                bezug=datum_text,
+                projekt_root=root,
+                ziel_verzeichnis=lauf_dir,
+                uhr=uhr,
+                agent_runner=recherche_agent_runner,
+            )
+        else:
+            recherche_lauf = recherchiere_termine(
+                termine, runner_effektiv, uhr=uhr
+            )
     except Exception as exc:
         return abschluss(
             "fehler",
@@ -729,6 +751,7 @@ def haupt(
     projekt_root: Path | None = None,
     runner=None,
     agent_runner=None,
+    recherche_agent_runner=None,
     uhr: Callable[[], datetime] = uhr_jetzt,
     ausgabe: TextIO = sys.stdout,
     fehler_ausgabe: TextIO = sys.stderr,
@@ -761,6 +784,8 @@ def haupt(
             quelle=args.quelle,
             runner=runner,
             agent_runner=agent_effektiv,
+            mit_recherche=args.mit_recherche,
+            recherche_agent_runner=recherche_agent_runner,
             uhr=uhr,
             modell=args.model,
         )

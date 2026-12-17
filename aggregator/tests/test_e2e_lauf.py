@@ -168,6 +168,142 @@ class FakeAgentRunner:
         return self.ergebnis
 
 
+class FakeRechercheAgentRunner:
+    """Schreibt ein vorbereitetes Ergebnis-Array ohne Netz und Subprocess."""
+
+    def __init__(self, *, fehler: Exception | None = None) -> None:
+        self.fehler = fehler
+        self.aufrufe: list[dict] = []
+
+    def __call__(self, befehl, *, cwd, timeout_sekunden):
+        self.aufrufe.append(
+            {
+                "befehl": list(befehl),
+                "cwd": Path(cwd),
+                "timeout_sekunden": timeout_sekunden,
+            }
+        )
+        if self.fehler is not None:
+            raise self.fehler
+        auftrag_pfad = Path(befehl[befehl.index("--file") + 1])
+        auftrag = json.loads(auftrag_pfad.read_text(encoding="utf-8"))
+        antwort = []
+        for index, termin in enumerate(auftrag["termine"]):
+            if index == 0:
+                antwort.append(
+                    {
+                        "termin_id": termin["termin_id"],
+                        "status": "gefunden",
+                        "ergebnis": "Jahreszahlen übertroffen",
+                        "quellen": ["https://www.destatis.de/presse/2026"],
+                        "hinweis": "dpa-AFX",
+                    }
+                )
+            else:
+                antwort.append(
+                    {
+                        "termin_id": termin["termin_id"],
+                        "status": "nicht_gefunden",
+                        "ergebnis": "",
+                        "quellen": [],
+                        "hinweis": "Kein Treffer im Internet",
+                    }
+                )
+        ziel = auftrag_pfad.parent / "recherche_ergebnisse.json"
+        ziel.write_text(json.dumps(antwort, ensure_ascii=False), encoding="utf-8")
+        return None
+
+
+def _haupt_mit_recherche(root: Path, agent, *, schalter: bool = True):
+    argv = ["--datum", DATUM, "--termin-datum", "2026-12-18"]
+    if schalter:
+        argv.append("--mit-recherche")
+    return _haupt(root, argv, recherche_agent_runner=agent)
+
+
+def test_a11_ohne_schalter_bleibt_default_und_ruft_keinen_agenten(tmp_path):
+    _schreibe_beschaffung(tmp_path)
+    agent = FakeRechercheAgentRunner()
+
+    exit_code, ausgabe, fehler_ausgabe = _haupt_mit_recherche(
+        tmp_path, agent, schalter=False
+    )
+
+    assert exit_code == 0, fehler_ausgabe
+    assert fehler_ausgabe == ""
+    assert agent.aufrufe == []
+    assert not (
+        tmp_path / "daten" / "laeufe" / DATUM / "recherche_auftrag.json"
+    ).exists()
+    e2e = _e2e_daten(tmp_path)
+    assert e2e["recherchiert"] == 0
+    assert e2e["nicht_gefunden"] == 12
+    assert "recherchiert=0" in ausgabe
+    assert "nicht_gefunden=12" in ausgabe
+    inhalt = (tmp_path / "freitag.txt").read_text(encoding="utf-8")
+    assert inhalt.count("Status: nicht_gefunden") == 12
+    assert "https://" not in inhalt
+
+
+def test_a11_mit_schalter_schreibt_normalisierte_ergebnisse(tmp_path):
+    _schreibe_beschaffung(tmp_path)
+    agent = FakeRechercheAgentRunner()
+
+    exit_code, ausgabe, fehler_ausgabe = _haupt_mit_recherche(tmp_path, agent)
+
+    assert exit_code == 0, fehler_ausgabe
+    assert fehler_ausgabe == ""
+    assert len(agent.aufrufe) == 1
+    befehl = agent.aufrufe[0]["befehl"]
+    assert befehl[befehl.index("--agent") + 1] == "rechercheur"
+    assert befehl[befehl.index("--model") + 1] == "opencode-go/hy4-flash"
+    auftrag_pfad = tmp_path / "daten" / "laeufe" / DATUM / "recherche_auftrag.json"
+    assert Path(befehl[befehl.index("--file") + 1]) == auftrag_pfad
+    assert auftrag_pfad.is_file()
+    assert (auftrag_pfad.parent / "recherche_ergebnisse.json").is_file()
+
+    inhalt = (tmp_path / "freitag.txt").read_text(encoding="utf-8")
+    assert inhalt.count("Status: veroeffentlicht") == 1
+    assert inhalt.count("Status: nicht_gefunden") == 11
+    assert "Ergebnis: Jahreszahlen übertroffen" in inhalt
+    assert "Quellen: https://www.destatis.de/presse/2026" in inhalt
+
+
+def test_a11_mit_schalter_e2e_bericht_und_zusammenfassung_stimmen(tmp_path):
+    _schreibe_beschaffung(tmp_path)
+
+    exit_code, ausgabe, fehler_ausgabe = _haupt_mit_recherche(
+        tmp_path, FakeRechercheAgentRunner()
+    )
+
+    assert exit_code == 0, fehler_ausgabe
+    e2e = _e2e_daten(tmp_path)
+    assert e2e["status"] == "erfolg"
+    assert e2e["recherchiert"] == 1
+    assert e2e["nicht_gefunden"] == 11
+    assert e2e["terminanzahl"] == 12
+    assert e2e["schreibziele"] == ["freitag.txt"]
+    assert "recherchiert=1" in ausgabe
+    assert "nicht_gefunden=11" in ausgabe
+
+
+def test_a11_mit_schalter_agentenfehler_fail_closed(tmp_path):
+    _schreibe_beschaffung(tmp_path)
+    agent = FakeRechercheAgentRunner(fehler=RuntimeError("Agent kaputt"))
+
+    exit_code, ausgabe, fehler_ausgabe = _haupt_mit_recherche(tmp_path, agent)
+
+    assert exit_code == 0, fehler_ausgabe
+    assert fehler_ausgabe == ""
+    e2e = _e2e_daten(tmp_path)
+    assert e2e["status"] == "erfolg"
+    assert e2e["recherchiert"] == 0
+    assert e2e["nicht_gefunden"] == 12
+    inhalt = (tmp_path / "freitag.txt").read_text(encoding="utf-8")
+    assert inhalt.count("Status: nicht_gefunden") == 12
+    assert "https://" not in inhalt
+
+
 def test_t83_e2e_erfolg_von_live_beleg_bis_tagesgenaue_wochendatei(tmp_path):
     _schreibe_beschaffung(tmp_path)
     lauf_pfad = tmp_path / "daten" / "laeufe" / DATUM / "lauf.json"
