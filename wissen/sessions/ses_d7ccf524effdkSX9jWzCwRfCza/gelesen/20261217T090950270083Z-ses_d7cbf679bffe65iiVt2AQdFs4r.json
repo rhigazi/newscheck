@@ -1,0 +1,12 @@
+{
+  "an": "ses_d7ccf524effdkSX9jWzCwRfCza",
+  "art": "status",
+  "betreff": "",
+  "bezug": "",
+  "faellig": "",
+  "id": "20261217T090950270083Z-ses_d7cbf679bffe65iiVt2AQdFs4r",
+  "prioritaet": "",
+  "text": "Review A13 — Einstufung: NIEDRIG (keine Blocker). Verifikation: 424/424 Aggregator-Tests grün (20 fokussiert + Nachbarn); parser.py, recherche_runner.py, boerse_stuttgart.py, donnerstag.txt unverändert. Akzeptanz erfüllt: Erkennung trotz HH:MM-Präfix, Fortsetzungen, PRESSESPIEGEL ohne Dedup/beide Varianten, Sortierung (uhrzeit,teil,index), Bezug strikt 17.12. ohne Vortag-Fallback, vollständiger Text ohne A11-Zahlenfilter/Boilerplate, fail-closed, keine URL im Abschnitt, opt-in Default byte-identisch, Idempotenz pro lauf_id. Verbesserungen (niedrig): (1) aggregator/e2e_lauf.py:809 — sammle_nachrichtentexte ohne projekt_root=root; Moli-Profil kommt sonst aus cwd statt root. Fix: projekt_root=root mitgeben. (2) aggregator/writer.py:441 — Ueberschrift '## {uhrzeit} {titel}' duppliziert die Uhrzeit und weicht von Wochendatei-Konvention '# MORNING BRIEFING - <Region> -2-' ab. Fix: Zeitprefix im Titel entfernen bzw. kategoriebasierte Zwischenueberschrift. (3) aggregator/nachrichten_texte.py:64-66 — Erkennung setzt zwingend 'HH:MM ' voraus; bei abweichendem Datenformat 0 Treffer (T01b erwartet das so). Fix: Prefix optional zulassen. (4) aggregator/e2e_lauf.py:808 — Ziel immer bezug+1, ignoriert --termin-datum-Override; Fix: effektives Termindatum nutzen. Prozesshinweis: graphify-out/*, risikobewertung_lauf.py und Task-/Session-Dateien sind nicht A13 — nicht mitcommitten. T11 Live-Probe bleibt tester/master (Rohdaten 17.12. fehlen derzeit). Empfehlung: freigeben.",
+  "von": "ses_d7cbf679bffe65iiVt2AQdFs4r",
+  "zeit": "2026-12-17T09:09:50.270083+00:00"
+}

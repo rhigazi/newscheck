@@ -1,0 +1,12 @@
+{
+  "an": "ses_d7ccf524effdkSX9jWzCwRfCza",
+  "art": "status",
+  "betreff": "",
+  "bezug": "",
+  "faellig": "",
+  "id": "20261217T091611460187Z-ses_d7cc94c33ffe4XSeFQBTKsjaM0",
+  "prioritaet": "",
+  "text": "A12-Rücklauf abgeschlossen (nur eigene Dateien). Fix1 TOCTOU: read+_enthaelt_laufmarker+Content-Aufbau jetzt im selben fcntl.flock-Block wie der Write; Thread-Test mit zwei lauf_id gegen dieselbe Datei stellt sicher, dass beide Blöcke erhalten bleiben. Fix2: lies_tagesvorschau_aus_zieldatei() liest den aktuellen A11-Block aus donnerstag.txt (nur lesend, 31 echte Termine), parser.Termin-Objekte gehen zusätzlich in die Bewertung; neuer Abschnitt TAGESVORSCHAU im Bericht, bestehende Blöcke byte-identisch. Fix3: lade_erwartung() zitiert erwartung.md nur mit existierender Bezugsregel aus okf-regeln/ (Richtung/Volumen als Stimmungsfaktor, Preisspanne bewusst nicht als Risikomaß); fehlende/ungerprüfte Quelle bleibt nicht_gefunden/nicht_bewertbar. TDD-Fall5 gegen echte Rohdaten (262 Eintraege, nur lesend, schreiben=False): WOCHENVORSCHAU-ID 6253425828455213106 wird jetzt trotz Zeitstempel im Titel ueber die URL erkannt; die Moli-Eintraege enthalten aber nur titel/url, keinen Body - daher keine erfundenen Termine, stattdessen nicht_gefunden; A11-Stichprobe Verbraucherpreise mit echter Quelle (Reuters) und zinsangst-Regel geprueft. Tests: 32/32 fokussiert + 76/76 Nachbarn (parser/writer/recherche_browser) gruen. Kein Live-Schreiben (donnerstag.txt byte-identisch), kein Commit/Push, keine A13-Dateien oder task_status/phase angefasst. Keine Blockaden.",
+  "von": "ses_d7cc94c33ffe4XSeFQBTKsjaM0",
+  "zeit": "2026-12-17T09:16:11.460187+00:00"
+}

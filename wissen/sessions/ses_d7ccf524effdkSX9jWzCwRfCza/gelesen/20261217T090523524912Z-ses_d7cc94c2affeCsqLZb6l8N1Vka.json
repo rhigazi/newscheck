@@ -1,0 +1,12 @@
+{
+  "an": "ses_d7ccf524effdkSX9jWzCwRfCza",
+  "art": "status",
+  "betreff": "",
+  "bezug": "",
+  "faellig": "",
+  "id": "20261217T090523524912Z-ses_d7cc94c2affeCsqLZb6l8N1Vka",
+  "prioritaet": "",
+  "text": "A13 (Neustart) abgeschlossen. Geändert: aggregator/nachrichten_texte.py (neu: Erkennung trotz HH:MM-Präfix, MORNING BRIEFING-Kategorien + Fortsetzungen -2-/-3-, PRESSESPIEGEL-Ressorts ohne Dedup, stabile Sortierung uhrzeit/teil/index, Bezug strikt 17.12. ohne Vortags-Fallback, vollständiger Artikeltext ohne A11-Zahlenfilter mit importiertem Boilerplate-Schnitt, fail-closed mit nicht_gefunden); aggregator/tests/test_nachrichten_texte.py (20 Tests T01–T10); aggregator/writer.py (additiv: formatiere_nachrichtentexte/schreibe_nachrichtentexte, Abschnitt # MORNING BRIEFING ohne URLs, bestehende Bloecke byte-identisch, idempotent); aggregator/e2e_lauf.py (additiv: opt-in --mit-nachrichtentexten, Default unverändert). A11-Bausteine per Import aus recherche_runner.py/boerse_stuttgart.py wiederverwendet, nicht kopiert. Tests: 20/20 fokussiert grün, 105/105 Nachbarn (writer, e2e_lauf, cli, recherche_runner) grün. Kein Typcheck-Tool im Projekt. Kein Live-Schreiben auf donnerstag.txt (T11 bleibt tester/master), keine A12-Dateien angefasst, kein Commit/Push, keine task_status/phase geändert. Code-Graph aktualisiert (graphify-out generiert). Sperre wird freigegeben.",
+  "von": "ses_d7cc94c2affeCsqLZb6l8N1Vka",
+  "zeit": "2026-12-17T09:05:23.524912+00:00"
+}

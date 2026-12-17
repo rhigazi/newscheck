@@ -1,0 +1,12 @@
+{
+  "an": "ses_d7ccf524effdkSX9jWzCwRfCza",
+  "art": "status",
+  "betreff": "",
+  "bezug": "",
+  "faellig": "",
+  "id": "20261217T090337325324Z-ses_d7cc94c33ffe4XSeFQBTKsjaM0",
+  "prioritaet": "",
+  "text": "A12 umgesetzt: Neues Modul aggregator/risikobewertung_lauf.py (Wochenvorschau-Extraktor, Beschaffung/Quervergleich, regelbasierte Bewertung mit benannten OKF-Regeln/Belegen, additiver Writer, Runner mit schreiben=False als Default) plus aggregator/tests/test_risikobewertung_lauf.py (23 Tests) und Fixtures unter aggregator/tests/fixtures/risikobewertung/. Tests: 23/23 fokussiert gruen, Nachbarn test_parser/test_writer/test_recherche_browser 76/76 gruen (zusammen 99). Keine Aenderung an verbotenen Dateien, kein Live-Schreiben auf donnerstag.txt, nicht committet/gepusht. Hinweis: echtes daten/roh/2026-12-16/nachrichten_eintraege.json fehlt nach Crash (gitignored); Fixture bildet die dokumentierte Nachricht ID 6253425828455213106 nach, Runner nimmt realen Pfad per Parameter - Live-Probe durch tester/master noetig. Q1-Q5 nach Defaults. Keine Blockaden.",
+  "von": "ses_d7cc94c33ffe4XSeFQBTKsjaM0",
+  "zeit": "2026-12-17T09:03:37.325324+00:00"
+}

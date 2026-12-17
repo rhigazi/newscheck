@@ -1,0 +1,12 @@
+{
+  "an": "ses_d7ccf524effdkSX9jWzCwRfCza",
+  "art": "status",
+  "betreff": "",
+  "bezug": "",
+  "faellig": "",
+  "id": "20261217T091219251765Z-ses_d7cc94c2affeCsqLZb6l8N1Vka",
+  "prioritaet": "",
+  "text": "A13-Review-Fixes umgesetzt (TDD, je 1 Regressionstest): (1) e2e_lauf.py: sammle_nachrichtentexte(root, ziel_datum.isoformat(), projekt_root=root) — Moli-Profil jetzt aus übergebenem Root; (2) writer.py: Zeitprefix per Regex aus dem Titel entfernt, Überschrift '## 07:31 MORNING BRIEFING - Deutschland/Europa' ohne Dopplung, bestehende Bloecke byte-identisch, keine URLs; (3) e2e_lauf.py: bei gesetztem --termin-datum wird das effektive Ergebnis-Datum (_optional_datum(ergebnis.termin_datum)) als ziel_datum genutzt statt bezug+1. Tests: 23/23 fokussiert grün, 105/105 Nachbarn grün. Trocken-Test gegen echte Rohdaten 17.12. (70 Eintraege): 5 Treffer (3 MB + 2 PS), kein Schreiben. BEOBACHTUNG (nicht geaendert, nicht beauftragt): Die echten Titel tragen den Suffix 'Marktberichte/Unternehmensnachrichten / Dow Jones Newswires'. Dadurch wird die PRESSESPIEGEL-Kategorie als 'Unternehmen Marktberichte/... / Dow Jones Newswires' statt 'Unternehmen' gebildet und das Fortsetzungs-Suffix '-2-' nicht erkannt (beide DE-Eintraege teil=1, Sortierung Basis/-2- vertauscht). Die zwingende HH:MM-Erkennung (T01/T01b) bleibt unangetastet. Bitte entscheiden, ob ein Folge-Fix (Suffix abtrennen) gewuenscht ist. Kein Live-Schreiben, kein Commit/Push, keine A12-Dateien, keine task_status/phase.",
+  "von": "ses_d7cc94c2affeCsqLZb6l8N1Vka",
+  "zeit": "2026-12-17T09:12:19.251765+00:00"
+}

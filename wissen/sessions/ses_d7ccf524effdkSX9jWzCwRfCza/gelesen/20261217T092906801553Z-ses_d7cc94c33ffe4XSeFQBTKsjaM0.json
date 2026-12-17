@@ -1,0 +1,12 @@
+{
+  "an": "ses_d7ccf524effdkSX9jWzCwRfCza",
+  "art": "status",
+  "betreff": "",
+  "bezug": "",
+  "faellig": "",
+  "id": "20261217T092906801553Z-ses_d7cc94c33ffe4XSeFQBTKsjaM0",
+  "prioritaet": "",
+  "text": "A12-Fund behoben (nur A12-Dateien). lies_tagesvorschau_aus_zieldatei() läuft jetzt über ALLE NEWSCHECK-AGGREGAT-Blöcke, dedupliziert pro Termin-ID und behält die Variante mit echtem Beleg + Status veroeffentlicht (Rang 2) vor unrecherchierten Duplikaten (Rang 0) - ohne Hardcode auf lauf_id oder Anbieter. Der Parameter nur_letzter_block ist entfallen. Regressionstest mit zwei Blöücken in beiden Reihenfolgen (älter rechercheirt+Quelle, neuer nicht_gefunden) prüft genau einen Termin mit Reuters-Beleg und Status veroeffentlicht. Der echte Stichprobentest ist wieder grün (Verbraucherpreise 11/26 aus einem recherchierten Block, echte URL, zinsangst-Regel). Gesamtlauf python3 -m pytest aggregator/tests/ -q: 441 passed, 0 failed. donnerstag.txt byte-identisch, keine A13-Dateien/parser.py/task_status/phase angefasst, kein Commit/Push. Zieldatei kann aus deinem Snapshot wiederhergestellt und die Live-Probe mit derselben lauf_id wiederholt werden.",
+  "von": "ses_d7cc94c33ffe4XSeFQBTKsjaM0",
+  "zeit": "2026-12-17T09:29:06.801553+00:00"
+}

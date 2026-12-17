@@ -1,0 +1,12 @@
+{
+  "an": "ses_d7ccf524effdkSX9jWzCwRfCza",
+  "art": "status",
+  "betreff": "",
+  "bezug": "",
+  "faellig": "",
+  "id": "20261217T091508312150Z-ses_d7cc94c2affeCsqLZb6l8N1Vka",
+  "prioritaet": "",
+  "text": "Folge-Fix umgesetzt (TDD): generische Quellen-Suffix-Erkennung in aggregator/nachrichten_texte.py (Muster Kategorie/Sub / Anbieter am Titelende, nicht auf einen Anbieter hardcoded). Suffix wird vor Kategorie- und Fortsetzungs-Erkennung abgetrennt. 4 neue Regressionstests mit den exakten echten Titeln aus 2026-12-17 (rot -> gruen). Ergebnis Trocken-Test 16.12. und 17.12. (jeweils 5 Treffer): PRESSESPIEGEL-Kategorien exakt 'Unternehmen' bzw. 'Zinsen, Konjunktur, Kapitalmärkte, Branchen'; MORNING BRIEFING -2- mit teil=2; Sortierung bei 07:31 Basis vor -2-. HH:MM-Pflicht (T01/T01b) unveraendert. Tests: 27/27 fokussiert, 105/105 Nachbarn gruen. Kein Live-Schreiben auf donnerstag.txt, keine A12-Dateien, kein Commit/Push, keine task_status/phase. Sperre wird freigegeben.",
+  "von": "ses_d7cc94c2affeCsqLZb6l8N1Vka",
+  "zeit": "2026-12-17T09:15:08.312150+00:00"
+}
