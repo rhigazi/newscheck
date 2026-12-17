@@ -802,3 +802,188 @@ Ergebnis:
 Status: nicht_gefunden
 Quellen: -
 ===== ENDE NEWSCHECK-AGGREGAT | lauf=fb015b8f7f58 =====
+
+===== NEWSCHECK-AGGREGAT | 2026-12-17 | boerse-stuttgart | lauf=0be7dae1944c =====
+[TERMINE UNTERNEHMEN]
+Termin: 07:00 | DEU | Thyssenkrupp Nucera
+Beschreibung: Thyssenkrupp Nucera, Jahreszahlen (endgültig) (10.00 Bilanz-Pk, 8.00 Analystencall)
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 14:00 | - | Uhr USA: Unitedhealth Group
+Beschreibung: Uhr USA: Unitedhealth Group, 2026 Enterprise Summit mit Telefonkonferenz zu den Geschäftszielen für 2027
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+[TERMINE KONJUNKTUR]
+Termin: 00:50 | JPN | Handelsbilanz 11/26
+Beschreibung: Handelsbilanz 11/26
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 00:50 | JPN | Kernrate Maschinenaufträge 10/26
+Beschreibung: Kernrate Maschinenaufträge 10/26
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 01:30 | JPN | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Beschreibung: S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 05:30 | JPN | Dienstleistungsindex 10/26
+Beschreibung: Dienstleistungsindex 10/26
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 08:00 | GBR | Verbraucherpreise 11/26
+Beschreibung: Verbraucherpreise 11/26
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 08:00 | GBR | Erzeugerpreise 11/26
+Beschreibung: Erzeugerpreise 11/26
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 09:15 | FRA | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Beschreibung: S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 09:30 | SWE | Zentralbank
+Beschreibung: Zentralbank, Zinsentscheid
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 09:30 | DEU | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Beschreibung: S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 10:00 | EUR | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Beschreibung: S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 10:00 | ITA | Verbraucherpreise 11/26 (endgültig)
+Beschreibung: Verbraucherpreise 11/26 (endgültig)
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 10:30 | GBR | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Beschreibung: S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 11:00 | ITA | Handelsbilanz 10/26
+Beschreibung: Handelsbilanz 10/26
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 11:00 | EUR | Handelsbilanz 10/26
+Beschreibung: Handelsbilanz 10/26
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 14:30 | USA | Einzelhandelsumsatz 11/26
+Beschreibung: Einzelhandelsumsatz 11/26
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 15:15 | USA | Kapazitätsauslastung 11/26
+Beschreibung: Kapazitätsauslastung 11/26
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 15:15 | USA | Industrieproduktion 11/26
+Beschreibung: Industrieproduktion 11/26
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 15:45 | USA | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Beschreibung: S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 16:00 | USA | Lagerbestände 10/26
+Beschreibung: Lagerbestände 10/26
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 16:00 | USA | NAHB-Wohnungsmarkt-Index 12/26
+Beschreibung: NAHB-Wohnungsmarkt-Index 12/26
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 16:30 | USA | EIA-Ölbericht (Woche)
+Beschreibung: EIA-Ölbericht (Woche)
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+[SONSTIGE TERMINE]
+Termin: 10:00 | DEU | Aufsichtsrat der Deutschen Bahn
+Beschreibung: Aufsichtsrat der Deutschen Bahn
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 10:00 | DEU | Hybrid-Pressegespräch Bundesverband der Energie- und Wasserwirtschaft e.V. (BDEW) zu aktuellen energiepolitischen Entwicklungen
+Beschreibung: Hybrid-Pressegespräch Bundesverband der Energie- und Wasserwirtschaft e.V. (BDEW) zu aktuellen energiepolitischen Entwicklungen und zu einem energiepolitischen Ausblick auf das Jahr 2027
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 11:00 | DEU | Pk Ifo Institut Dresden zu Wirtschaftsperspektiven und Konjunkturentwicklung in Ostdeutschland sowie Sachsen im Winter 2026
+Beschreibung: Pk Ifo Institut Dresden zu Wirtschaftsperspektiven und Konjunkturentwicklung in Ostdeutschland sowie Sachsen im Winter 2026
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 12:00 | DEU | Bundesbank veröffentlicht Aufsatz aus Monatsbericht Dezember zur Kapitalrente
+Beschreibung: Bundesbank veröffentlicht Aufsatz aus Monatsbericht Dezember zur Kapitalrente Titel: «Eine Kapitalrente für Deutschland nach schwedischem Vorbild: Zusammenhänge und Modellszenarien»
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: - | EUR | EU-Gipfel: Mit Vertagung der Haushaltsberatungen wurde der für zwei Tage geplante Gipfel (17.+18.12.26) auf ein Treffen am Abend des 16. Dezember verkürzt.
+Beschreibung: EU-Gipfel: Mit Vertagung der Haushaltsberatungen wurde der für zwei Tage geplante Gipfel (17.+18.12.26) auf ein Treffen am Abend des 16. Dezember verkürzt. Alle Angaben wurden mit größter Sorgfalt recherchiert. Dennoch übernimmt die dpa-AFX Wirtschaftsnachrichten GmbH keine Haftung für die Richtigkeit. Alle Zeitangaben erfolgen in MEZ./bwi Aktuelle Videos Videos Verpackungsaktien statt KI-Hype: Tim Schäfer über Dividenden, US-Inflation und Netflix 15/12/2026 18:00
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 30:15 | - | In diesem Video spricht Richard „Richy“ Dittrich (Boerse Stuttgart Group) mit Tim Schäfer (Wall Street-Korrespondent) über Dividenden-Chancen abseits des KI-Hypes. ►► Verpasse keinen regelmäßigen Blogbeitrag von Tim Schäfer! Melde dich jetzt im Anlege...
+Beschreibung: In diesem Video spricht Richard „Richy“ Dittrich (Boerse Stuttgart Group) mit Tim Schäfer (Wall Street-Korrespondent) über Dividenden-Chancen abseits des KI-Hypes. ►► Verpasse keinen regelmäßigen Blogbeitrag von Tim Schäfer! Melde dich jetzt im Anlege... Videos Krypto-Kapitulation, Binance-Hack und Ausblick 2027: Jetzt kaufen? | Mit @Markus_Miller_Protect 11/12/2026 18:00
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 55:46 | - | Im letzten Krypto-Update des Jahres ordnen Richard „Richy“ Dittrich (Boerse Stuttgart Group) und Experte Markus Miller (Gründer von KRYPTO-X.BIZ) die jüngsten Turbulenzen am Markt nüchtern ein. 📈 Exklusive Infos direkt vom Parkett in Stuttgart ► Abon...
+Beschreibung: Im letzten Krypto-Update des Jahres ordnen Richard „Richy“ Dittrich (Boerse Stuttgart Group) und Experte Markus Miller (Gründer von KRYPTO-X.BIZ) die jüngsten Turbulenzen am Markt nüchtern ein. 📈 Exklusive Infos direkt vom Parkett in Stuttgart ► Abon... Videos Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen? 03/12/2026 20:54
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 29:55 | - | Über 80 % der Basiskonsum-Aktien wirken aktuell historisch günstig – doch Vorsicht vor vermeintlichen Schnäppchen! Im Jahresabschluss-Gespräch mit Richard „Richy“ Dittrich (Börse Stuttgart Group) erklärt Experte Alex Fischer (Reich mit Plan)
+Beschreibung: Über 80 % der Basiskonsum-Aktien wirken aktuell historisch günstig – doch Vorsicht vor vermeintlichen Schnäppchen! Im Jahresabschluss-Gespräch mit Richard „Richy“ Dittrich (Börse Stuttgart Group) erklärt Experte Alex Fischer (Reich mit Plan), warum Co... Weitere Treffer anzeigen
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+===== ENDE NEWSCHECK-AGGREGAT | lauf=0be7dae1944c =====
+
+# MORNING BRIEFING
+
+<!-- NEWSCHECK-NACHRICHTENTEXTE lauf=0be7dae1944c -->
+
+## 06:34 PRESSESPIEGEL/Unternehmen Marktberichte/Unternehmensnachrichten / Dow Jones Newswires
+
+17.12.2026 / PRESSESPIEGEL/Unternehmen (Dow Jones Newswires) Die wirtschaftsrelevanten Themen aus den Medien, zusammengestellt von Dow Jones Newswires. KNDS - Es hat monatelang gedauert - jetzt ist der 6,6 Milliarden Euro schwere KNDS-Deal besiegelt. Der Bund wird mit 50 Prozent der Anteile zum gleichberechtigten neuen Miteigentümer des Leopard-Panzerherstellers neben Frankreich - gerade noch rechtzeitig vor einem möglichen Regierungswechsel in Paris im kommenden Jahr. Der Vertrag zwischen der Bundesregierung und der Wegmann-Holding, dem Vehikel der bisherigen deutschen Eigentümerfamilien Bode und Braunbehrens, geht an diesem Donnerstag beim Notar in die Beurkundung. Dies hat die Börsen-Zeitung aus Finanzkreisen erfahren. Das Bundesfinanzministerium lehnte einen Kommentar dazu ab. Nach dem Einstieg des Bundes werden die drei Vertreter der Familien im zehnköpfigen KNDS-Board durch drei vom Bund vorgeschlagene Vertreter ersetzt. Als eine dieser drei ist nach Informationen der Börsen-Zeitung die Topmanagerin Jutta Dönges vorgesehen. Verwaltungsratschef von KNDS ist der Ex-Airbus-CEO Tom Enders. Dönges war seit November 2025 CFO des Continental-Spin-offs Aumovio. Anfang Oktober 2026 legte sie ihr Vorstandsmandat nieder und schied mit Ablauf des 31. Oktober "im besten gegenseitigen Einvernehmen" aus. (Börsen-Zeitung) BASF - Die Agrarsparte von BASF könnte bei einem Börsengang mehr als 20 Milliarden Euro erreichen, berichtet das Handelsblatt aus Finanzkreisen. Agrarvorstand Livio Tedeschi will im Gespräch mit der Zeitung nicht spekulieren. "Wir sind aktuell voll im Fahrplan, um bis Mitte 2027 börsenreif zu sein", sagt er. "Die Börse Frankfurt ist die ideale Wahl für unseren geplanten IPO, weil wir unsere Basis in Deutschland haben und der Markt aufnahmefähig für eine Firma unserer Größe ist." Die Einheit soll komplett eigenständig werden und könnte zum Börsenstart auch einen neuen Namen bekommen. Der Konzern wird nur einen Minderheitsanteil an die Börse bringen. "Wir betrachten den Börsengang in erster Linie als Weg, um den tatsächlichen Wert des Unternehmens aufzuzeigen", sagte BASF-Finanzvorstand Dirk Elvermann. Der Grund sei nicht, dass "man das Geld sofort für andere Zwecke benötigt". (Handelsblatt) VOLKSWAGEN - Europas größter Autobauer Volkswagen bereitet seine in China entwickelte Fahrzeugelektronik für einen Einsatz in Europa vor. Nach Informationen des Handelsblatts hat der Konzernvorstand beschlossen, die Technik anzupassen. Damit könnten künftig Autos mit der sogenannten China Electronic Architecture (CEA) aus China, Indien oder Südamerika nach Europa kommen. Ob VW solche Modelle tatsächlich importiert und, wenn ja, welche, ist offen. Ein Sprecher wollte die Information nicht kommentieren. (Handelsblatt) ANTHROPIC - In den vergangenen Monaten ist Anthropic verstärkt gegen die Nutzung seines Modells Claude in China vorgegangen. Das Unternehmen sperrt dort den Zugang, um eine sogenannte Destillation zu verhindern. Dabei handelt es sich um ein Verfahren, bei dem Modellausgaben kopiert werden, um neue KI-Modelle zu trainieren. Als Reaktion darauf haben chinesische Händler weltweit Mittelsmänner eingeschaltet, viele davon in Südostasien. Diese eröffnen Claude-Konten, die sie anschließend an chinesische Käufer weiterverkaufen. Dies berichten laut Financial Times mehrere mit den Vorgängen vertraute Personen. Die Entwicklung verdeutlicht die Rolle südostasiatischer Staaten, die der chinesischen Industrie den Zugang zu beschränkter US-Technologie ermöglichen. (FT) - Alle Angaben ohne Gewähr. Kontakt zum Autor: unternehmen.de@dowjones.com DJG/mgo/kla (END) Dow Jones Newswires December 17, 2026 ET ( GMT)
+
+## 06:37 PRESSESPIEGEL/Zinsen, Konjunktur, Kapitalmärkte, Branchen Marktberichte/Unternehmensnachrichten / Dow Jones Newswires
+
+17.12.2026 / PRESSESPIEGEL/Zinsen, Konjunktur, Kapitalmärkte, Branchen (Dow Jones Newswires) Die wirtschaftsrelevanten Themen aus den Medien, zusammengestellt von Dow Jones Newswires. RECHENZENTREN - Bundesdigitalminister Karsten Wildberger (CDU) will den Bau von Rechenzentren in Deutschland deutlich schneller voranbringen. Der Bund und Europa müssten "jetzt Tempo machen", sagte er der Augsburger Allgemeinen. "Rechenleistung ist die entscheidende Währung im KI-Zeitalter; wer sie nicht selbst vorhält, bleibt von den Entscheidungen anderer abhängig", betonte der CDU-Politiker. Man habe zwar bereits "die Effizienzanforderungen an Rechenzentren auf ein praktikables und auch für kleinere Rechenzentren leistbares Maß zurückgeführt." Er stellte aber weitere Schritte in Aussicht. "Wir arbeiten mit den zuständigen Ländern und Kommunen daran, Planungs- und Genehmigungsverfahren zu beschleunigen, wir sichern Netzanschlüsse und Energieversorgung", sagte Wildberger. (Augsburger Allgemeine) - Alle Angaben ohne Gewähr. Kontakt zum Autor: konjunktur.de@dowjones.com DJG/kla (END) Dow Jones Newswires December 17, 2026 ET ( GMT)
+
+## 07:31 MORNING BRIEFING - Deutschland/Europa Marktberichte/Unternehmensnachrichten / Dow Jones Newswires
+
+17.12.2026 / MORNING BRIEFING - Deutschland/Europa (Dow Jones Newswires) === +++++ TAGESTHEMA +++++ Der Rat der Europäischen Zentralbank (EZB) dürfte am Donnerstag beschließen, seine Geldpolitik zu straffen. Volkswirte rechnen damit, dass die EZB den Einlagensatz um 25 Basispunkte auf 2,75 Prozent anheben wird. Es wäre der dritte Zinsschritt seit dem Beginn des Iran-Kriegs und dem damit verbundenen Anstieg der Energiepreise. Die Zinsentscheidung wird um 14.15 Uhr bekannt gemacht, die vorletzte Pressekonferenz mit EZB-Präsidentin Christine Lagarde beginnt gegen 14.45 Uhr. Die EZB dürfte die Zinsentscheidung - wie seit einiger Zeit üblich - mit ihrer aktuellen Einschätzung der Inflationsaussichten, der zugrundeliegenden Inflation und der Stärke der geldpolitischen Transmission begründen. Zum weiteren Zinskurs dürfte sie keine Aussagen machen, sondern lediglich mitteilen: "Der EZB-Rat ist entschlossen, dafür zu sorgen, dass sich die Inflation nachhaltig bei seinem mittelfristigen Ziel von 2 Prozent stabilisiert. Er wird bei der Festlegung des angemessenen geldpolitischen Kurses einen von den Daten abhängigen Ansatz verfolgen und von Sitzung zu Sitzung entscheiden." Insbesondere würden die Zinsentscheidungen auf seiner Einschätzung der Inflationsaussichten unter Berücksichtigung der eingehenden Wirtschafts- und Finanzdaten, der Dynamik der zugrunde liegenden Inflation und der Stärke der geldpolitischen Transmission beruhen. Und: "Der EZB-Rat legt sich nicht im Voraus auf einen bestimmten Zinspfad fest." Gleichwohl werden Analysten genau darauf achten, wie Lagarde den Zinsschritt einordnet, ob sie Aussagen zur "Richtung" der Zinsen macht, sich zum Grad der Restriktion äußert, die von einem Leitzins von 2,75 Prozent ausgeht oder die an den Märkten eingepreiste Zinsentwicklung kommentiert. Die von Dow Jones Newswires befragten Analysten mit entsprechendem Prognosehorizont rechnen damit, dass die EZB den Leitzins ein letztes Mal in diesem Zyklus im März auf dann 3,00 Prozent erhöhen wird. Eine starke Minderheit aber betrachtet die für Donnerstag prognostizierten 2,75 Prozent bereits als den Endpunkt der Straffung, und einige Ökonomen gehen sogar davon aus, dass die EZB ihren Leitzins noch in diesem Jahr wieder senken muss.Auch ESTR-Forwards preisen 2,75 Prozent als Endpunkt ein. Einer Zinserhöhung auf 3,00 Prozent im März wird hier eine Wahrscheinlichkeit von unter 45 Prozent beigemessen. +++++ AUSBLICK UNTERNEHMEN +++++ US/Micron Technology Inc, Ergebnis 1Q US/Nike Inc, Ergebnis 2Q +++++ AUSBLICK KONJUNKTUR +++++ - FR Geschäftsklimaindex Dezember PROGNOSE: 103 zuvor: 104 - DE Ifo-Geschäftsklimaindex Dezember PROGNOSE: 90,5 zuvor: 90,6 Lagebeurteilung PROGNOSE: 89,2 zuvor: 89,4 Geschäftserwartungen PROGNOSE: 91,9 zuvor: 91,9 - EU Verbraucherpreise November Eurozone PROGNOSE: -0,6% gg Vm/+3,7% gg Vj Vorabschätzung: -0,6% gg Vm/+3,7% gg Vj zuvor: +0,5% gg Vm/+4,0% gg Vj Kernrate (ohne Energie, Nahrung, Alkohol, Tabak) PROGNOSE: -0,7% gg Vm/+2,4% gg Vj Vorabschätzung: -0,7% gg Vm/+2,4% gg Vj zuvor: +0,3% gg Vm/+2,6% gg Vj EZB, Ergebnis der Ratssitzung und Stabsprojektion für Wachstum und Inflation in der Eurozone Einlagensatz PROGNOSE: 2,75% zuvor: 2,50% - GB BoE, Ergebnis und Protokoll der Sitzung des geldpolitischen Rats Bank Rate PROGNOSE: 4,25% zuvor: 4,00% - US Baubeginne/-genehmigungen November Baubeginne PROGNOSE: -4,5% gg Vm zuvor: +9,9% gg Vm Baugenehmigungen PROGNOSE: +0,4% gg Vm zuvor: -7,4% gg Vm Erstanträge Arbeitslosenhilfe (Woche) PROGNOSE: 195.000 zuvor: 193.000 Import- und Exportpreise November Importpreise PROGNOSE: -0,2% gg Vm zuvor: +1,1% gg Vm Philadelphia-Fed-Index Dezember PROGNOSE: 10,0 zuvor: 6,3 +++++ ÜBERSICHT FUTURES / INDIZES +++++ Aktuell: Index zuletzt +/- % DAX Futures 25.091,00 +1,2 E-Mini-Future S&P-500 7.023,00 +0,7 E-Mini-Future Nasdaq-100 26.604,00 +1,4 Topix (Tokio) 3.812,00 +1,7 Kospi 5.150,17 +2,2 Hang-Seng (Hongk.) 21.916,20 -0,2 Shanghai-Comp. 3.620,91 -0,0 Mittwoch: INDEX Schluss +/- % DAX 24.823,37 -1,3 DAX-Future 24.952,00 -0,9 MDAX 29.778,89 -1,0 TecDAX 3.897,85 -0,4 SDAX 17.382,54 -0,8 Euro-Stoxx-50 5.948,72 -1,0 Stoxx-50 5.184,19 -0,9 XDAX 25.018,50 +0,8 Dow-Jones 47.916,42 +0,4 S&P-500 6.974,08 +1,2 Nasdaq Composite 23.448,50 +1,5 +++++ FINANZMÄRKTE +++++ EUROPA Ausblick: Europas Börsen dürften kräftig erholt in den Handel am Donnerstag starten. Positive Vorgaben kommen von der Wall Street und aus Asien, vor allem aus dem Technologiesektor. Der DAX wird wieder mit Kursen über 25.000 Punkten indiziert. Ob er dieses Niveau hält, könnte von der geldpolitischen Entscheidung der Europäischen Zentralbank (EZB) am Nachmittag abhängen. Eine Erhöhung der Leitzinsen um 25 Basispunkte ist fest eingepreist, was die Anleger interessiert ist, wie es in der Folge weiter geht. "Über allem steht hier die Frage, ob die EZB ihren Straffungskurs schon heute beendet oder ob es im kommenden Jahr weitere Zinsschritte geben wird", heißt es bei QC Partners. Und hier habe sich die Markterwartung zuletzt deutlich verschoben. Vor einem Monat hätten die Börsen bis Mitte nächsten Jahres noch ein bis zwei Zinserhöhungen eingepreist. Jetzt werde einem weiteren Zinsschritt eine Wahrscheinlichkeit von 75 Prozent eingeräumt. Vor der EZB entscheiden noch die Norges Bank bzw. die Bank of England (BoE) über ihre Geldpolitik. Mit Blick auf die BoE wird eine Erhöhung um 25 Basispunkte erwartet. Daneben steht die Veröffentlichung des Ifo-Geschäftsklimaindex für Dezember an; es wird eine wenig veränderte Lesung von 90,5 prognostiziert. Angesichts zuletzt eher enttäuschender Konjunkturdaten wäre ein Unterschreiten aus Börsensicht vermutlich keine allzu große Überraschung. Rückblick: Zur Portfoliobereinigung vor Jahresende kamen noch schlechte Nachrichten aus der Autoindustrie. Überdies zeugten Einkaufsmanagerindizes aus der Eurozone davon, dass sich die Wirtschaftsaktivität verlangsamt. Deutlichen Druck mit über 2 Prozent Minus gab es bei Autowerten und Rüstung. Bei Autos verdarb eine Gewinnwarnung von Hella die Stimmung. Sie habe den Mix aus Kostendruck und Absatzproblemen besonders auf Zulieferer deutlich gemacht, hieß es. Hella gaben nur 3,8 Prozent ab, da ihre Aktien mehrheitlich in den Händen der französischen Forvia liegen, dafür brachen deren Aktien über 11 Prozent ein. Stellantis verloren 9 Prozent nach Berichten, der Autohersteller wolle einige Zulieferer wegen Liquiditätsproblemen erst später bezahlen. Renault, BMW und VW kamen mit 2,2 bis 3 Prozent Minus noch gut davon. Die Aktien des Zulieferers Schaeffler verloren 2,5 Prozent, Conti nur 0,9 Prozent. Rüstungsaktien wurden mit Blick auf die Neupositionierung für 2027 nach einem belanglosen Jahresverlauf abverkauft. Besonders deutlich ging es für TKMS mit 6,7 Prozent tiefer. Sie waren zusätzlich von der Citi auf "Neutral" nach "Buy" abgestuft worden. Rheinmetall und andere Rüstungskonzerne wie BAE Systems gaben je rund 5 Prozent nach. Bei Saab, CSG und Vincorion ging es über 3 Prozent tiefer. Aber auch Thales, Safran, MTU Aero und Airbus zeigten Verluste über 2 Prozent. Bei Hensoldt und Leonardo ging es bis knapp 3 Prozent nach unten. Tech-Werte zeigten sich europaweite noch recht stabil, was Infineon um 1,2 Prozent höher schließen ließ. Hintergrund war die Einigung der Präsidenten der USA und Chinas, Donald Trump und Xi Jinping, im Rahmen des G20-Treffens auf eine engere Zusammenarbeit im Chip-Sektor. STMicro ragten mit 6,2 Prozent Plus positiv hervor, hier gab es zudem einen Auftrag von AWS. DAX/MDAX/SDAX/TECDAX Schwach - Nach einer positiven Studie der Deutschen Bank haussierten Singulus um fast 14 Prozent. Gerresheimer stiegen um 1,9 Prozent auf 38,24 Euro. Am Hersteller von Verpackungen aus Glas, Spezialglas und Kunststoffen gibt es Übernahmeinteresse für 45 Euro je Aktie. Immobilienaktien wie TAG Immobbilien legten leicht zu um 0,4 Prozent. Hier stützte das Vorhaben der Bundesregierung, Enteignungen in Berlin zu verhindern. XETRA-NACHBÖRSE Es wurden nachbörslich keine wichtigen Unternehmensmeldungen bekannt. USA - AKTIEN (MORE TO FOLLOW) Dow Jones Newswires December 17, 2026 ET ( GMT)
+
+## 07:31 MORNING BRIEFING - Deutschland/Europa -2- Marktberichte/Unternehmensnachrichten / Dow Jones Newswires
+
+17.12.2026 / MORNING BRIEFING - Deutschland/Europa -2- (Dow Jones Newswires) Freundlich - Händler sprachen von einer Gegenreaktion auf die Verluste der Vortage. Vor allem die Technologie-Werte zeigten sich mit Gewinnen. Übergeordnet bremste allerdings die Erwartung weiterer Zinserhöhungen der US-Notenbank die Kauflust. Unter den Einzelwerten legten Nvidia um 3,4 Prozent zu. Teilnehmer verwiesen auf einen Bericht des chinesischen Außenministeriums, dem zufolge US-Präsident Donald Trump seinem chinesischen Amtskollegen Xi Jinping zugesichert hat, dass die USA mehr Chips nach China exportieren würden. Allerdings hat die New Yorker Staatsanwaltschaft informierten Personen zufolge eine Untersuchung wegen der Affären von Nvidia-CEO Jensen Huang und wegen der Geschäfte des Unternehmens mit Megaspeed eingeleitet. Advanced Micro Devices rückten um 9,3 Prozent vor und Intel um 4,5 Prozent. Micron (+7,9) profitierten von einem 8,5 Milliarden Dollar schweren Auftrag von Apple (-0,3%) zur Lieferung von Speicherchips. Nach Vorlage überzeugender Geschäftszahlen und einer Ausblickerhöhung legten Jabil, ein Dienstleister für die Infrastruktur von Rechenzentren, um 21 Prozent zu. Alkermes sprangen um 27,2 Prozent. Ein Mittel zur Behandlung von idiopathischer Hypersomnie hatte in einer Phase-2-Studie ermutigende Ergebnisse gezeigt. Für Xenon Pharmaceuticals ging es um 25 Prozent aufwärts, nachdem ein Medikament des Unternehmens zur Behandlung von Depressionen in einer Phase-3-Studie positiv abgeschnitten hatte. USA - ANLEIHEN US-Treasuries Rendite +/- 2 Jahre 4,71 +0,02 10 Jahre 4,89 +0,05 Zinserhöhungserwartungen trieben die Renditen der US-Anleihen nach oben. Die Zehnjahresrendite stieg um 5 Basispunkte auf 4,89 Prozent. +++++ DEVISENMARKT +++++ DEVISEN zuletzt +/- % +/- abs. Schluss Vortag Mi, Uhr EUR/USD 1,0679 +0,1 0,0013 1,0666 1,0673 EUR/JPY 173,11 +0,1 0,1000 173,0100 173,1000 EUR/CHF 0,9315 +0,1 0,0005 0,9310 0,9316 EUR/GBP 0,8362 +0,1 0,0004 0,8358 0,8382 USD/JPY 162,08 -0,1 -0,1400 162,2200 162,1800 GBP/USD 1,2765 +0,1 0,0011 1,2754 1,2732 USD/CNY 6,7136 +0,0 0,0026 6,7110 6,7110 USD/CNH 6,719 0,0 0,0001 6,7189 6,7188 AUS/USD 0,6405 +0,3 0,0018 0,6387 0,6379 Bitcoin/USD 44.946,71 +2,3 1.019,00 43.927,71 42.597,17 Der Dollar folgte den US-Marktzinsen nach oben und erreichte den höchsten Stand seit März 2025. Damit steuert er auf sein bestes Jahr seit 2015 zu. Der Euro fiel nach enttäuschenden europäischen Einkaufsmanagerindizes auf rund 1,0670 Dollar. +++++ ROHSTOFFE +++++ METALLE Metalle zuletzt +/- % +/- abs. Schluss Vortag Gold 3.679,21 +0,6 20,76 3.658,45 Silber 43,11 +1,7 0,70 42,41 Platin 1.315,49 +1,9 24,04 1.291,45 Der Anstieg der Anleiherenditen und der festere Dollar drückten den Goldpreis. Die Feinunze ermäßigte sich um 2,7 Prozent auf 3.618 Dollar. ÖL ROHÖL zuletzt +/- % +/- abs. Schluss Vortag WTI/Nymex 79,91 +2,0 1,57 78,34 Brent/ICE 88,08 +2,2 1,90 86,18 Die Ölpreise zogen kräftig an. Marktteilnehmer verwiesen auf die eskalierenden Angriffe auf Schiffe in der Golfregion. Das Barrel Brentöl verteuerte sich um 3,6 Prozent auf 86,18 Dollar. Im asiatischen Handel bauen die Ölpreise ihre Gewinne weiter aus. Brent steigt hier über die Marke von 88 Dollar je Fass. +++++ MELDUNGEN SEIT VORTAG 17.30 UHR +++++ HANDELSABKOMMEN EU / INDIEN Das Handelsabkommen zwischen der Europäischen Union und Indien ist unterzeichnet. Durch das Handelsabkommen - das noch der Zustimmung des Europäischen Parlaments bedarf - würden die Zölle für die überwiegende Mehrheit der zwischen beiden Regionen gehandelten Produkte gesenkt oder abgeschafft. Die Kommission, das Exekutivorgan der EU, erklärte, das Abkommen könne bis 2037 zu einem Anstieg der Exporte nach Indien um 54 Prozent gegenüber dem derzeitigen Niveau führen. DHL Die Pilotengewerkschaft Vereinigung Cockpit hat ihre Mitglieder bei der DHL-Tochter European Air Transport Leipzig GmbH (EAT) zum Warnstreik aufgerufen. Sie sollen die Arbeit von Donnerstag um Uhr bis Freitag um Uhr niederlegen, wie die Gewerkschaft mitteilte. Betroffen seien alle Flüge der EAT, die im genannten Zeitraum von deutschen Flughäfen starten, sowie Bereitschafts- und Reservetätigkeiten und bestimmte dienstlich veranlasste Reisen des Cockpitpersonals innerhalb Deutschlands. REPSOL schließt sich mit den indischen Energiekonzernen Reliance Industries und ONGC Videsh zusammen, um ein venezolanisches Ölfeld zu erschließen. Nach Schätzungen der venezolanischen Regierung erfordert das Projekt Investitionen von 7,5 Milliarden US-Dollar. APPLE / MICRON wollen im Rahmen einer Partnerschaft die Produktion spezialisierter Speicherchips in den USA erhöhen. Wie die US-Technologiekonzerne mitteilten, hat sich Apple dazu verpflichtet, für 8,5 Milliarden US-Dollar jene Speicherchips für seine Mobilfunkmodems zu kaufen, die iPhones und anderen Mobilgeräten die Kommunikation mit Mobilfunknetzen ermöglichen. Micron wird 1 Milliarde Dollar in den Ausbau der Kapazitäten seines Werks in Virginia investieren zur Herstellung der Chips. SAMSUNG ELECTRONICS wird seine Investitionen in die Halbleiterfertigung in den USA auf 133 Milliarden US-Dollar erhöhen und plant den Bau von drei weiteren Chipfabriken im texanischen Taylor. === HINWEIS: Dieses Briefing kann Meldungselemente enthalten, die mit Künstlicher Intelligenz automatisch aus der ursprünglich englischen Version ins Deutsche übersetzt wurden. Die englischsprachige Version sollte als die maßgebliche Fassung betrachtet werden. Kontakt zum Autor: maerkte.de@dowjones.com DJG/cln/ros (END) Dow Jones Newswires December 17, 2026 ET ( GMT)
+
+## 07:45 MORNING BRIEFING - USA/Asien Marktberichte/Unternehmensnachrichten / Dow Jones Newswires
+
+17.12.2026 / MORNING BRIEFING - USA/Asien (Dow Jones Newswires) === +++++ TAGESTHEMA +++++ Anthropic verhandelt laut einem Bloomberg-Bericht mit Kreditgebern über die Aufnahme von 17 Milliarden Dollar, um damit hochmoderne KI-Chips von Nvidia zu kaufen. Es wäre das erste Geschäft im Rahmen einer Anfang des Jahres angekündigten Partnerschaft im Umfang von 500 Milliarden Dollar zur Finanzierung weiterer KI-Infrastrukturinvestitionen. Nvidia-Chef Jensen Huang hatte erklärt, sein Unternehmen könne dabei bis zu 25 Prozent der Geschäfte finanziell absichern. An den Gesprächen zur Strukturierung der Chipfinanzierung sollen laut Bloomberg Apollo Global, Blackstone und Goldman Sachs beteiligt sein. Reuters zufolge soll die Vereinbarung im neuen Jahr abgeschlossen werden. Zuvor hatte das Wall Street Journal berichtet, dass die Wall-Street-Unternehmen bislang noch keine Mittel im Rahmen der 500-Milliarden-Dollar-Partnerschaft bereitgestellt hätten. Hintergrund sei die zunehmende Skepsis der Anleger gegenüber dem KI-Anlagethema. +++++ AUSBLICK UNTERNEHMEN ++++++ US/Micron Technology Inc, Ergebnis 1Q US/Nike Inc, Ergebnis 2Q +++++ AUSBLICK KONJUNKTUR +++++ - US Baubeginne/-genehmigungen November Baubeginne PROGNOSE: -4,5% gg Vm zuvor: +9,9% gg Vm Baugenehmigungen PROGNOSE: +0,4% gg Vm zuvor: -7,4% gg Vm Erstanträge Arbeitslosenhilfe (Woche) PROGNOSE: 195.000 zuvor: 193.000 Import- und Exportpreise November Importpreise PROGNOSE: -0,2% gg Vm zuvor: +1,1% gg Vm Philadelphia-Fed-Index Dezember PROGNOSE: 10,0 zuvor: 6,3 +++++ ÜBERSICHT INDIZES +++++ zuletzt +/- % E-Mini-Future S&P-500 7.020,75 +0,7 E-Mini-Future Nasdaq-100 26.577,75 +1,3 S&P/ASX 200 (Sydney) 8.724,40 +0,0 Topix-500 (Tokio) 3.815,97 +1,8 Kospi (Seoul) 5.153,66 +2,3 Shanghai-Composite 3.613,86 -0,2 Hang-Seng-Index (Hongkong) 21.904,05 -0,2 +++++ FINANZMÄRKTE +++++ OSTASIEN (VERLAUF) Uneinheitlich - Die Erholung an der Wall Street sorgt für Kaufbereitschaft, wenngleich die Börsen in China die Erholung nicht mitmachen, nachdem sie zsich zuvor aber auch den starken Verlusten teils hatten entziehen können. Treiber der Aufwärtsbewegung in den USA waren Technologiewerte. Besonders Halbleiteraktien legten zu vor dem Hintergrund einer Reihe neuer Vereinbarungen in der Branche. Unter anderem soll Micron Technology für über 8,5 Milliarden Dollar Speicherchips für Apple fertigen und Samsung Electronics plant, seine Halbleiterproduktion in den USA auszubauen. Daneben wirkten die am Vortag bereits bekannt gewordenen Berichte positiv, über eine mögliche Ausweitung der US-Chipexporte nach China. Unterdessen soll Anthropic laut einem Bloomberg-Bericht mit Kreditgebern über die Aufnahme von 17 Milliarden Dollar verhandeln, um damit moderne KI-Chips von Nvidia zu kaufen. Trotz der Erholung hielten sich Zweifel, ob die hohen Ausgaben für KI-Infrastruktur in den kommenden Jahren anhielten und sich für die Unternehmen rentierten, werden Marktteilnehmer nicht müde, zu betonen. Auch die politischen und finanziellen Risiken im Chipgeschäft blieben ein Thema. Im Blick habe man daher den Auftritt von US-Handelsminister Howard Lutnick, der vom Kongress zu den Exporten fortschrittlicher KI-Chips nach China befragt werde. Zumindest leicht bremsend könnten die anstehenden, allgemein erwarteten Zinserhöhungen der Notenbanken wirken. Entscheidender für die Börsen dürfte sein, welche Zinssignale die Notenbanken für die Zeit danach senden. WALL STREET INDEX zuletzt +/- % +/- abs. Schluss Vortag DJIA 47.916,42 +0,4 +202,91 47.713,51 S&P-500 6.974,08 +1,2 +80,62 6.893,46 NASDAQ Comp 23.448,50 +1,5 +342,07 23.448,50 NASDAQ 100 26.252,68 +2,0 +524,20 26.252,68 Mittwoch Dienstag Umsatz NYSE (Aktien) 1,58 Mrd 1,36 Mrd Gewinner 1.343 605 Verlierer 1.346 2.098 Unverändert 69 64 Freundlich - Händler sprachen von einer Gegenreaktion auf die Verluste der Vortage, als Erholungsversuche jeweils gescheitert waren. Vor allem Technologiewerte legten zu, auch wenn übergeordnet die Erwartung weiterer Zinserhöhungen durch die US-Notenbank weiter Thema war. Nvidia legten um 3,4 Prozent zu. Hier wie auch bei anderen Branchenaktien trieb ein Bericht des chinesischen Außenministeriums, wonach die USA mehr Chips nach China exportieren wollen. AMD machten einen Satz um 9,3 Prozent, Intel gewannen 4,5 Prozent. Micron stiegen um 7,9 Prozent mit der Nachricht eines 8,5 Milliarden Dollar schweren Auftrags von Apple zur Lieferung von Speicherchips. Apple tendierten knapp behauptet. Nach Vorlage überzeugender Geschäftszahlen und einer Ausblickerhöhung legten Jabil um 21 Prozent zu. Das Unternehmen ist ein Dienstleister für die Infrastruktur von Rechenzentren. Positive Studienergebnisse sorgten bei Alkermes für ein Plus von 27,2 Prozent und bei Xenon Pharmaceuticals für ein Plus von 25 Prozent. US-ANLEIHEN Rendite +/- 2 Jahre 4,71 +0,02 10 Jahre 4,89 +0,05 Mit der endlich gelungenen Erholung am Aktienmarkt wurden wieder Gelder aus dem Anleihemarkt in Aktien zurückgesteuert, wie Marktbeobachter sagten. Daneben hätten die weiter schwelenden Zinserhöhungserwartungen dazu beigetragen, dass es mit den Renditen der Anleihen nach oben ging, verstärkt durch entsprechende Signale von US-Notenbankern. DEVISEN zuletzt +/- % Mi, % YTD EUR/USD 1,0679 +0,1 1,0666 1,0740 -9,1 EUR/JPY 173,11 +0,1 173,01 174,01 -5,9 EUR/GBP 0,8362 +0,1 0,8358 0,8385 -4,1 USD/JPY 162,07 -0,1 162,22 162,02 +3,5 USD/KRW 1.345,40 -0,7 1.354,69 1.349,47 -6,6 USD/CNY 6,7133 +0,0 6,7110 6,7075 -4,0 USD/CNH 6,7187 0,0 6,7189 6,7127 -3,7 USD/HKD 7,8322 -0,0 7,8354 7,8326 +0,6 AUD/USD 0,6405 +0,3 0,6387 0,6413 -4,0 NZD/USD 0,5315 -0,0 0,5317 0,5343 -7,7 BTC/USD 45.118,45 +2,7 43.927,71 44.224,90 -48,6 Der Dollar folgte den US-Marktzinsen nach oben und erreichte den höchsten Stand seit März 2025. Damit steuert er laut Marktexperten auf sein bestes Jahr seit 2015 zu. Dem Euro hätten zugleich enttäuschende europäische Einkaufsmanagerindizes zugesetzt, er kostete zuletzt im US-Handel rund 1,0670 Dollar. ++++ ROHSTOFFE +++++ METALLE zuletzt +/- % +/- abs. Schluss Vortag Gold 3.680,81 +0,6 22,36 3.658,45 Silber 43,18 +1,8 0,77 42,41 Platin 1.314,13 +1,8 22,68 1.291,45 Der Anstieg der Anleiherenditen und der festere Dollar drückten auf den Goldpreis. Die Feinunze verbilligte sich um 0,8 Prozent auf 3.662 Dollar im späten US-Geschäft. ÖL zuletzt +/- % +/- abs. Schluss Vortag WTI/Nymex 79,61 +1,6 1,27 78,34 Brent/ICE 87,96 +2,1 1,78 86,18 Bei den Ölpreisen kam es zu einer Gegenreaktion auf die zuletzt fast kontinuierliche Abwärtsbewegung. Das Barrel Brentöl verteuerte sich um 3,6 Prozent auf 86,18 Dollar. +++++ MELDUNGEN SEIT MITTWOCH 20.00 UHR +++++ AUSTRALIEN - Konjunktur Australiens Arbeitslosenquote ist im November leicht auf 4,8 (Oktober: 4,9) Prozent gesunken, während die Beschäftigung um 17.900 Stellen zulegte. NEUSEELAND - Konjunktur Die neuseeländische Wirtschaft ist im dritten Quartal lediglich um 0,3 (Konsens: 0,5) Prozent zum Vorquartal und um 1,7 (2,1) Prozent im Jahresvergleich gewachsen. Während acht Dienstleistungsbranchen - allen voran die Unternehmensdienstleistungen - das BIP stützten, verzeichneten der Primärsektor sowie das warenproduzierende Gewerbe (insbesondere das Baugewerbe) Rückgänge. SINGAPUR - Außenhandel Singapurs Nicht-Öl-Exporte sind im November im Jahresvergleich um 28,3 Prozent gewachsen und blieben damit deutlich unter dem Oktober-Plus von 79,8 Prozent sowie der Ökonomenprognose von 49,6 Prozent. === HINWEIS: Dieses Briefing kann Meldungselemente enthalten, die mit Künstlicher Intelligenz automatisch aus der ursprünglich englischen Version ins Deutsche übersetzt wurden. Die englischsprachige Version sollte als die maßgebliche Fassung betrachtet werden. Kontakt zum Autor: maerkte.de@dowjones.com DJG/cln/ros/gos (END) Dow Jones Newswires December 17, 2026 ET ( GMT)
