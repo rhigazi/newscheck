@@ -16,6 +16,7 @@ from aggregator.quellen.boerse_stuttgart import (
     bezugsdatum_standard,
     erkenne_blockade,
     extrahiere_artikeltext,
+    extrahiere_termin_datum,
     finde_tagesvorschau,
 )
 
@@ -287,3 +288,120 @@ def test_t12_http_blockadestatus_und_normale_seite():
 
     normale_uebersicht = _abruf(_lies("uebersicht.html"), status_code=200)
     assert erkenne_blockade(normale_uebersicht) is None
+
+
+def test_t67_finde_tagesvorschau_erkennt_ausgeschriebenen_deutschen_monatsnamen():
+    html = """<main><article>
+      <a href="/de-de/nachrichten/uebersicht/nachricht/?id=abc">
+        <p>17:36</p>
+        <p>TAGESVORSCHAU: Termine am 17. Dezember 2026</p>
+      </a>
+    </article></main>"""
+
+    eintrag = finde_tagesvorschau(html, UEBERSICHT_URL, date(2026, 12, 16))
+
+    assert eintrag is not None
+    assert eintrag.titel == "TAGESVORSCHAU: Termine am 17. Dezember 2026"
+    assert eintrag.url == (
+        "https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=abc"
+    )
+    assert eintrag.veroeffentlicht_am is None
+    assert finde_tagesvorschau(html, UEBERSICHT_URL, date(2026, 12, 17)) is None
+
+
+def test_t68_deutsche_monate_jahreswechsel_und_vorrang_expliziter_datumsangaben():
+    jahreswechsel_html = """<main><article>
+      <a href="/de-de/nachrichten/detail/tagesvorschau-1-januar-2027">
+        TAGESVORSCHAU: Termine am 1. Januar 2027
+      </a>
+    </article></main>"""
+    jahreswechsel = finde_tagesvorschau(
+        jahreswechsel_html, UEBERSICHT_URL, date(2026, 12, 31)
+    )
+    assert jahreswechsel is not None
+    assert jahreswechsel.titel == "TAGESVORSCHAU: Termine am 1. Januar 2027"
+    assert jahreswechsel.veroeffentlicht_am is None
+
+    oktober_html = """<main><article>
+      <a href="/de-de/nachrichten/detail/tagesvorschau-3-oktober-2026">
+        TAGESVORSCHAU: Termine am 3.  OKTOBER   2026
+      </a>
+    </article></main>"""
+    oktober = finde_tagesvorschau(oktober_html, UEBERSICHT_URL, date(2026, 10, 2))
+    assert oktober is not None
+    assert oktober.titel == "TAGESVORSCHAU: Termine am 3. OKTOBER 2026"
+    assert oktober.veroeffentlicht_am is None
+
+    klein_html = """<main><article>
+      <a href="/de-de/nachrichten/detail/tagesvorschau-4-november-2026">
+        TAGESVORSCHAU: Termine am 4.  november  2026
+      </a>
+    </article></main>"""
+    november = finde_tagesvorschau(klein_html, UEBERSICHT_URL, date(2026, 11, 3))
+    assert november is not None
+    assert november.veroeffentlicht_am is None
+
+    ungueltig_html = """<main><article>
+      <a href="/de-de/nachrichten/detail/tagesvorschau-31-februar-2026">
+        TAGESVORSCHAU: Termine am 31. Februar 2026
+      </a>
+    </article></main>"""
+    assert (
+        finde_tagesvorschau(ungueltig_html, UEBERSICHT_URL, date(2026, 2, 27)) is None
+    )
+
+    time_html = """<main><article>
+      <a href="/de-de/nachrichten/detail/tagesvorschau-17-dezember-2026">
+        TAGESVORSCHAU: Termine am 17. Dezember 2026
+      </a>
+      <time datetime="2026-12-16T17:35:00+01:00">16.12.2026, 17:35</time>
+    </article></main>"""
+    mit_time = finde_tagesvorschau(time_html, UEBERSICHT_URL, date(2026, 12, 16))
+    assert mit_time is not None
+    assert mit_time.veroeffentlicht_am == datetime(2026, 12, 16, 17, 35, tzinfo=BERLIN)
+    # Vorhandenes <time> bleibt vorrangig; Titel-Terminsdatum greift nicht ersatzweise.
+    assert finde_tagesvorschau(time_html, UEBERSICHT_URL, date(2026, 12, 17)) is None
+
+    numerisch_html = """<main><article>
+      <a href="/de-de/nachrichten/detail/tagesvorschau-18-dezember-2026">
+        TAGESVORSCHAU: Termine am 18. Dezember 2026
+      </a>
+      <span class="date">17.12.2026, 17:40</span>
+    </article></main>"""
+    mit_numerisch = finde_tagesvorschau(
+        numerisch_html, UEBERSICHT_URL, date(2026, 12, 17)
+    )
+    assert mit_numerisch is not None
+    assert mit_numerisch.veroeffentlicht_am == datetime(
+        2026, 12, 17, 17, 40, tzinfo=BERLIN
+    )
+
+
+def test_t69_extrahiere_termin_datum_liefert_datum_aus_ueberschrift_oder_titel():
+    dezember_html = (
+        "<html><body><article><h1>TAGESVORSCHAU: Termine am 17. Dezember 2026"
+        "</h1></article></body></html>"
+    )
+    assert extrahiere_termin_datum(dezember_html) == date(2026, 12, 17)
+    assert (
+        extrahiere_termin_datum("", titel="TAGESVORSCHAU: Termine am 17. Dezember 2026")
+        == date(2026, 12, 17)
+    )
+
+    januar_html = (
+        "<html><body><main><h1>TAGESVORSCHAU: Termine am 1. Januar 2027"
+        "</h1></main></body></html>"
+    )
+    assert extrahiere_termin_datum(januar_html) == date(2027, 1, 1)
+
+    assert (
+        extrahiere_termin_datum(
+            "<html><body><h1>TAGESVORSCHAU: Termine heute</h1></body></html>"
+        )
+        is None
+    )
+    assert (
+        extrahiere_termin_datum("", titel="TAGESVORSCHAU: Termine am 31. Februar 2026")
+        is None
+    )
+    assert extrahiere_termin_datum("") is None

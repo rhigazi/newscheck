@@ -18,6 +18,26 @@ TITEL_PRAEFIX = "TAGESVORSCHAU:"
 
 BERLIN = ZoneInfo("Europe/Berlin")
 
+_DE_MONATE = {
+    "januar": 1,
+    "februar": 2,
+    "märz": 3,
+    "maerz": 3,
+    "april": 4,
+    "mai": 5,
+    "juni": 6,
+    "juli": 7,
+    "august": 8,
+    "september": 9,
+    "oktober": 10,
+    "november": 11,
+    "dezember": 12,
+}
+_DE_DATUM_RE = re.compile(
+    r"(\d{1,2})\.\s*(" + "|".join(_DE_MONATE) + r")\s+(\d{4})\b",
+    re.IGNORECASE,
+)
+
 _DATUM_RE = re.compile(
     r"(\d{1,2})\.(\d{1,2})\.(\d{4})(?:[ ,|]*(\d{1,2}):(\d{2}))?"
 )
@@ -114,6 +134,18 @@ def _parse_datum_zeit(text: str) -> tuple[date, datetime | None] | None:
     return datum, zeitpunkt
 
 
+def _parse_deutsches_datum(text: str) -> date | None:
+    for treffer in _DE_DATUM_RE.finditer(text):
+        tag = int(treffer.group(1))
+        monat = _DE_MONATE[treffer.group(2).lower()]
+        jahr = int(treffer.group(3))
+        try:
+            return date(jahr, monat, tag)
+        except ValueError:
+            continue
+    return None
+
+
 def _parse_iso_zeitpunkt(wert: str) -> datetime | None:
     wert = wert.strip()
     if not wert:
@@ -146,6 +178,14 @@ def _titel_bereinigen(text: str) -> str:
     datum_am_ende = _DATUM_AM_ENDE_RE.search(titel)
     if datum_am_ende is not None and datum_am_ende.start() > 0:
         titel = titel[: datum_am_ende.start()].rstrip(" |,–-")
+    return titel
+
+
+def _titel_aus_link(link) -> str:
+    titel = _titel_bereinigen(link.get_text(" ", strip=True))
+    praefix = re.search(re.escape(TITEL_PRAEFIX), titel, re.IGNORECASE)
+    if praefix is not None and praefix.start() > 0:
+        titel = _titel_bereinigen(titel[praefix.start() :])
     return titel
 
 
@@ -197,16 +237,21 @@ def finde_tagesvorschau(
     treffer: list[tuple[datetime, TagesvorschauEintrag]] = []
 
     for link in soup.find_all("a", href=True):
-        titel = _titel_bereinigen(link.get_text(" ", strip=True))
-        if not titel.startswith(TITEL_PRAEFIX):
+        titel = _titel_aus_link(link)
+        if not titel.lower().startswith(TITEL_PRAEFIX.lower()):
             continue
         container = _eintrag_container(link)
         geparst = _datum_aus_container(link, container)
         if geparst is None:
-            continue
-        datum, zeitpunkt = geparst
-        if datum != bezugsdatum:
-            continue
+            termin_datum = _parse_deutsches_datum(titel)
+            if termin_datum != bezugsdatum + timedelta(days=1):
+                continue
+            datum = bezugsdatum
+            zeitpunkt = None
+        else:
+            datum, zeitpunkt = geparst
+            if datum != bezugsdatum:
+                continue
         url = urljoin(basis_url, link["href"])
         eintrag = TagesvorschauEintrag(
             titel=titel, url=url, veroeffentlicht_am=zeitpunkt
@@ -225,6 +270,22 @@ def finde_tagesvorschau(
             bester = eintrag
             bester_key = sortier_key
     return bester
+
+
+def extrahiere_termin_datum(html: str, titel: str | None = None) -> date | None:
+    """Terminsdatum aus der TAGESVORSCHAU-Überschrift (``h1``/Titel), sonst ``None``."""
+
+    if titel is not None:
+        return _parse_deutsches_datum(titel)
+    soup = BeautifulSoup(html, "html.parser")
+    ueberschrift = soup.find("h1")
+    if ueberschrift is not None:
+        datum = _parse_deutsches_datum(ueberschrift.get_text(" ", strip=True))
+        if datum is not None:
+            return datum
+    if soup.title is not None:
+        return _parse_deutsches_datum(soup.title.get_text(" ", strip=True))
+    return None
 
 
 def _finde_veroeffentlicht_am(root) -> datetime | None:
