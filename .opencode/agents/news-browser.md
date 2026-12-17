@@ -1,7 +1,7 @@
 ---
 description: Führt den Browser-/Recherche-Lauf über Moli aus — schreibt nur Belege unter daten/roh/** und daten/laeufe/**, keine Code-, Git- oder Wissensänderungen
 mode: subagent
-model: opencode-go/deepseek-v4.1-flash
+model: opencode-go/hy4-flash
 color: "#38d9a9"
 permissions:
   - action: edit

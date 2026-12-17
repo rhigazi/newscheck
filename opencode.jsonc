@@ -1,9 +1,9 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  // Alle Agenten (Hauptagent + Subagenten) laufen auf DeepSeek V4.1 Flash.
-  // Subagenten (planner, coder, reviewer, tester, documenter) nutzen ebenfalls
-  // opencode-go/deepseek-v4.1-flash — explizit definiert in agents/*.md.
-  "model": "opencode-go/deepseek-v4.1-flash",
+  // Alle Agenten (Hauptagent + Subagenten) laufen auf Hy4 flash.
+  // Subagenten (planner, coder, reviewer, tester, documenter, news-browser) nutzen
+  // opencode-go/hy4-flash — explizit definiert in agents/*.md.
+  "model": "opencode-go/hy4-flash",
   // Berechtigungen: alles ohne Rückfrage erlauben.
   // .env-Dateien sind gesperrt (letzter Treffer gewinnt).
   "permissions": [

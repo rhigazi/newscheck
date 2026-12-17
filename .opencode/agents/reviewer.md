@@ -1,7 +1,7 @@
 ---
 description: Prüft Änderungen auf Korrektheit, Regressionsrisiken und Stilverstöße — rein lesend, ohne Dateien zu ändern
 mode: subagent
-model: opencode-go/deepseek-v4.1-flash
+model: opencode-go/hy4-flash
 color: "#ff6b6b"
 permissions:
   - action: edit

@@ -1,7 +1,7 @@
 ---
 description: Erstellt und pflegt Dokumentation, README und Kommentare passend zum Projekt
 mode: subagent
-model: opencode-go/deepseek-v4.1-flash
+model: opencode-go/hy4-flash
 color: "#ffd43b"
 permissions:
   - action: shell

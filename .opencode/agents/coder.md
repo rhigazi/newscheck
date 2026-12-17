@@ -1,7 +1,7 @@
 ---
 description: Implementiert Code-Änderungen sauber und konsistent zum bestehenden Projektstil
 mode: subagent
-model: opencode-go/deepseek-v4.1-flash
+model: opencode-go/hy4-flash
 color: "#4dabf7"
 ---
 

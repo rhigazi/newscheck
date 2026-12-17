@@ -56,6 +56,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 - **Begründung:** Alle vier Punkte sind fachlich tragfähig, reversibel und halten den Live-Nachweis für die Projektleitung prüfbar; Q1 bewahrt die S1-Belege, Q4 verhindert stille Erfolgsmeldungen ohne Beleg.
 - **Auswirkung:** Umsetzung P1–P5 startet; die Planung bleibt in der A9-Aufgabe dokumentiert, S1/S2 werden durch den `tester` ausgeführt.
 
+## 2026-12-17: Alle Subagenten laufen ab jetzt auf Hy4 flash
+
+- **Aufgabe:** keine Aufgabe (Projektleitung)
+- **Kontext:** Bisher war in den Subagenten-Definitionen und in `opencode.jsonc` `opencode-go/deepseek-v4.1-flash` eingestellt; die Projektleitung hat verlangt, ab jetzt Hy4 flash für alle Subagenten zu nutzen. Die Master-Session läuft bereits auf Hy4 flash.
+- **Entscheidung:** Alle Subagenten (`planner`, `coder`, `reviewer`, `tester`, `documenter`, `news-browser`) nutzen ab sofort `opencode-go/hy4-flash` (Frontmatter in `.opencode/agents/*.md`). Der globale Modellwert in `opencode.jsonc` wurde ebenfalls auf `opencode-go/hy4-flash` gesetzt, damit neu gestartete Sessions konsistent laufen. Bereits laufende Subagenten behalten ihr gestartetes Modell; alle neu gestarteten nutzen Hy4 flash.
+- **Begründung:** Einheitliches Modell für Master und Subagenten nach ausdrücklichem Wunsch der Projektleitung; keine fachliche Änderung an Aufgaben oder Code.
+- **Auswirkung:** Geändert: `.opencode/agents/coder.md`, `documenter.md`, `planner.md`, `reviewer.md`, `tester.md`, `news-browser.md` und `opencode.jsonc`. Keine neuen Abhängigkeiten; keine Aufgaben- oder Tagesplan-Änderung.
+
 ## 2026-12-17: Tagesvorschau-Agent blättert selbstständig rückwärts; Q1 in A9 mit Option (c) beantwortet
 
 - **Aufgabe:** [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md)
