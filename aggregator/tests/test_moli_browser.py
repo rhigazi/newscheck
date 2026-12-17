@@ -700,52 +700,31 @@ def test_t72_warte_auf_bedingung_pollt_mit_timeout(monkeypatch):
         )
 
 
-def test_t73_klicke_text_klickt_sichtbaren_aktiven_button_per_maus():
-    rechteck = {"x": 10.0, "y": 20.0, "breite": 100.0, "hoehe": 40.0}
-    cdp = _FakeTransportCdp([{"result": {"value": rechteck}}])
+def test_t73_klicke_text_klickt_sichtbaren_aktiven_button_per_dom():
+    cdp = _FakeTransportCdp([{"result": {"value": True}}])
     transport = _transport_mit_cdp(cdp, timeout=5.0)
 
     assert transport.klicke_text("  Weitere Finanznachrichten  ") is True
 
     methoden = [methode for methode, _params, _timeout in cdp.befehle]
-    assert methoden == [
-        "Runtime.evaluate",
-        "Input.dispatchMouseEvent",
-        "Input.dispatchMouseEvent",
-    ]
+    assert methoden == ["Runtime.evaluate"]
     ausdruck = cdp.befehle[0][1]["expression"]
     assert "getBoundingClientRect" in ausdruck
     assert "disabled" in ausdruck
     assert "aria-disabled" in ausdruck
+    assert "hidden" in ausdruck
     assert "display" in ausdruck
     assert "visibility" in ausdruck
-    assert ".click(" not in ausdruck
+    assert ".click(" in ausdruck
+    assert "Input.dispatchMouseEvent" not in ausdruck
     assert json.dumps("weitere finanznachrichten") in ausdruck
-
-    maus_befehle = [
-        params
-        for methode, params, _timeout in cdp.befehle
-        if methode == "Input.dispatchMouseEvent"
-    ]
-    assert [befehl["type"] for befehl in maus_befehle] == [
-        "mousePressed",
-        "mouseReleased",
-    ]
-    for befehl in maus_befehle:
-        assert befehl["x"] == 60.0
-        assert befehl["y"] == 40.0
-        assert befehl["button"] == "left"
-        assert befehl["clickCount"] == 1
+    assert cdp.befehle[0][2] == 5.0
 
 
 @pytest.mark.parametrize(
     "antwort",
-    [
-        None,
-        {"x": 10.0, "y": 20.0, "breite": 0.0, "hoehe": 0.0},
-        {"x": 10.0, "y": 20.0, "breite": 100.0, "hoehe": 0.0},
-    ],
-    ids=["fehlend_deaktiviert_unsichtbar", "groesse_0x0", "hoehe_0"],
+    [None, False, 0, ""],
+    ids=["kein_ergebnis", "false", "null", "leer"],
 )
 def test_t73_klicke_text_ohne_klick_bei_fehlend_deaktiviert_unsichtbar(
     antwort,
@@ -758,7 +737,17 @@ def test_t73_klicke_text_ohne_klick_bei_fehlend_deaktiviert_unsichtbar(
     methoden = [methode for methode, _params, _timeout in cdp.befehle]
     assert methoden == ["Runtime.evaluate"]
     ausdruck = cdp.befehle[0][1]["expression"]
-    assert "disabled" in ausdruck
-    assert "aria-disabled" in ausdruck
-    assert "display" in ausdruck
-    assert "visibility" in ausdruck
+    assert ".click(" in ausdruck
+    vor_dem_klick = ausdruck.split(".click(", 1)[0]
+    for merkmal in (
+        "disabled",
+        "aria-disabled",
+        "hidden",
+        "display",
+        "visibility",
+        "getBoundingClientRect",
+        "rect.width<=0",
+        "rect.height<=0",
+    ):
+        assert merkmal in vor_dem_klick
+    assert "Input.dispatchMouseEvent" not in ausdruck

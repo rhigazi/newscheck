@@ -509,7 +509,6 @@ class MoliServeTransport:
     def klicke_text(
         self, text: str, timeout: float | None = None
     ) -> bool:
-        AbrufFehler = _abruffehler_klasse()
         ziel = json.dumps(self._normalisiere_text(text))
         ausdruck = (
             "(function(){"
@@ -536,60 +535,14 @@ class MoliServeTransport:
             "||style.visibility==='collapse'))continue;"
             "var rect=el.getBoundingClientRect();"
             "if(!rect||rect.width<=0||rect.height<=0)continue;"
-            "return {x:rect.left,y:rect.top,"
-            "breite:rect.width,hoehe:rect.height};"
+            "if(el.scrollIntoView)el.scrollIntoView({block:'center'});"
+            "el.click();"
+            "return true;"
             "}"
-            "return null;"
+            "return false;"
             "})()"
         )
-        wert = self.js_auswerten(ausdruck, timeout=timeout)
-        if not isinstance(wert, dict):
-            return False
-        try:
-            x = float(wert["x"])
-            y = float(wert["y"])
-            breite = float(wert["breite"])
-            hoehe = float(wert["hoehe"])
-        except (KeyError, TypeError, ValueError):
-            return False
-        if breite <= 0 or hoehe <= 0:
-            return False
-        mitte_x = x + breite / 2.0
-        mitte_y = y + hoehe / 2.0
-        cdp = self._cdp_verbindung()
-        befehl_timeout = self.timeout if timeout is None else timeout
-        try:
-            cdp.befehl(
-                "Input.dispatchMouseEvent",
-                {
-                    "type": "mousePressed",
-                    "x": mitte_x,
-                    "y": mitte_y,
-                    "button": "left",
-                    "buttons": 1,
-                    "clickCount": 1,
-                },
-                timeout=befehl_timeout,
-            )
-            cdp.befehl(
-                "Input.dispatchMouseEvent",
-                {
-                    "type": "mouseReleased",
-                    "x": mitte_x,
-                    "y": mitte_y,
-                    "button": "left",
-                    "buttons": 0,
-                    "clickCount": 1,
-                },
-                timeout=befehl_timeout,
-            )
-        except AbrufFehler:
-            raise
-        except Exception as exc:
-            raise AbrufFehler(
-                f"Text-Klick auf {text!r} fehlgeschlagen: {exc}"
-            ) from exc
-        return True
+        return self.js_auswerten(ausdruck, timeout=timeout) is True
 
     def screenshot(self) -> bytes:
         AbrufFehler = _abruffehler_klasse()
