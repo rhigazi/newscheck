@@ -56,6 +56,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 - **Begründung:** Alle vier Punkte sind fachlich tragfähig, reversibel und halten den Live-Nachweis für die Projektleitung prüfbar; Q1 bewahrt die S1-Belege, Q4 verhindert stille Erfolgsmeldungen ohne Beleg.
 - **Auswirkung:** Umsetzung P1–P5 startet; die Planung bleibt in der A9-Aufgabe dokumentiert, S1/S2 werden durch den `tester` ausgeführt.
 
+## 2026-12-17: A11 zweistufig – Börse-Stuttgart-Ergebnisse zuerst, extern nur bei Bedarf
+
+- **Aufgabe:** [A11: Ergebnisse der Vortags-Termine im Internet recherchieren](/aufgaben/a11-ergebnisrecherche-im-internet.md)
+- **Kontext:** Die Projektleitung hat die Recherche-Strategie präzisiert: Die Nachrichten zu den Terminen werden **an demselben Tag veröffentlicht, an dem die Tagesvorschau stattgefunden hat**. Wenn wir die Nachrichten des Vortags auf Börse Stuttgart durchforsten, finden sich die Ergebnisse dort bereits. Externe Suchen sollen nur für Termine nötig werden, bei denen wir dort nichts finden. Bisher speichert der Browser pro Seite nur Screenshots und kurze Textauszüge; die Einträge liegen nur als Anzahl/Signatur vor (`_eintraege_info`).
+- **Entscheidung:** A11 wird zweistufig umgesetzt: (1) Beim Rückwärtsblättern werden zusätzlich **Titel + URL jedes gesehenen Artikels** in `daten/roh/<bezug>/nachrichten_eintraege.json` mitgezeichnet (additiv, Live-Verhalten unverändert). Der Runner matched Termine anhand von `subjekt`/`beschreibung` mit diesen Einträgen, holt den Artikeltext, übernimmt Zahlen + Interpretation als `ergebnis` und die URL als `quellen`. (2) Nur Termine **ohne lokalen Treffer** gehen gebündelt an den `rechercheur`-Agenten (Hy4 flash), der zuerst mit `site:boerse-stuttgart.de` und dem Vortagsdatum sucht und erst bei keinem Treffer allgemein im Internet. Beide Mengen werden über A3 normalisiert und von A4 nach `donnerstag.txt` geschrieben. Der Schalter `--mit-recherche` bleibt opt-in; der Default unverändert. A9 wird dafür nicht reaktiviert; die Änderung an `recherche_browser.py` ist additiv und im Log dokumentiert.
+- **Begründung:** Die eigene, bereits durchsuchte Quelle ist konsistenter und schneller als externe Suche; sie vermeidet Anomalie-Seiten von Suchdiensten und nutzt die vorhandenen Belege. Externe Recherche bleibt als Fallback erhalten, ohne Ergebnisse zu erfinden.
+- **Auswirkung:** Geändert: A11-Aufgaben-Datei, Tagesplan (Schritte 50–54 ergänzt, A9 40–42 erledigt). Umsetzung durch den laufenden `coder`; Verdrahtung in `e2e_lauf.py` ist bereits committed (`f261699`). Keine Änderung an A3/A4/A5/A6-Dateien, kein Parser-Eingriff.
+
 ## 2026-12-17: A11 – gebündelte Internet-Recherche der Termine mit Quellenpflicht
 
 - **Aufgabe:** [A11: Ergebnisse der Vortags-Termine im Internet recherchieren](/aufgaben/a11-ergebnisrecherche-im-internet.md)

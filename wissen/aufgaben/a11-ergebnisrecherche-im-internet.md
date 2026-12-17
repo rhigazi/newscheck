@@ -1,7 +1,7 @@
 ---
 type: Task
 title: 'A11: Ergebnisse der Vortags-Termine im Internet recherchieren'
-description: Gebündelter Hy4-Recherche-Agent ermittelt je Termin Zahlen und Interpretation mit Quellen; A3 normalisiert, A4 schreibt in den Folgetag.
+description: Zweistufig - Börse-Stuttgart-Nachrichten des Vortags zuerst, externer Hy4-Agent nur bei Bedarf; A3 normalisiert, A4 schreibt in den Folgetag.
 task_status: offen
 phase: 2 Planung
 priority: hoch
@@ -17,6 +17,7 @@ Als Projektleitung möchte ich, dass die Termine der Tagesvorschau des Vortags i
 
 # Akzeptanzkriterien
 
+- **Zweistufig:** Zuerst werden die beim Rückwärtsblättern erfassten Börse-Stuttgart-Nachrichten des Vortags nach Ergebnissen durchsucht; nur Termine ohne lokalen Treffer gehen an den externen Agenten. Ein lokaler Treffer darf nicht durch eine externe Suche überschrieben werden.
 - Für jeden Termin des 16.12.-Artikels entsteht ein `RechercheErgebnis` mit `termin_id`, `status`, `ergebnis` (Zahlen + Interpretation in Fließtext), `quellen` (mindestens eine echte URL bei `status == "gefunden"`) und `konfidenz`.
 - Die Recherche läuft **gebündelt in einem Agentendurchlauf**: ein `auftrag.json` enthält alle Termine; der Agent schreibt `daten/laeufe/<bezug>/recherche_ergebnisse.json`.
 - Der Aufruf erfolgt über `opencode run --standalone --agent rechercheur --format json --auto --model opencode-go/hy4-flash …`; ohne Modell-Override darf nicht gearbeitet werden.
@@ -34,13 +35,14 @@ Als Projektleitung möchte ich, dass die Termine der Tagesvorschau des Vortags i
 
 # Kontext
 
-A3 (`aggregator/recherche.py`) stellt `RechercheAuftrag`, `RechercheErgebnis`, `normalisiere_rechercheergebnis` und `recherchiere_termine` bereit. A4 (`aggregator/writer.py`) schreibt `Ergebnis/Status/Quellen` bereits in die Wochendatei. Bisher fehlt ein **echter Runner**: `aggregator/e2e_lauf.py` nutzt `KeinErgebnisRunner()` → beim letzten Lauf `recherchiert: 0`, `nicht_gefunden: 32`, alle Ergebnisfelder leer. Die Projektleitung hat am 2026-12-17 der Empfehlung zugestimmt: gebündelter Agent, Hy4 flash, Quellenpflicht, Fail-closed, später ausbaubar. Zeitmodell: Vortag (16.12.) liefert die Termine, Auswertung und Schreiben erfolgen am Folgetag (17.12., Donnerstag).
+A3 (`aggregator/recherche.py`) stellt `RechercheAuftrag`, `RechercheErgebnis`, `normalisiere_rechercheergebnis` und `recherchiere_termine` bereit. A4 (`aggregator/writer.py`) schreibt `Ergebnis/Status/Quellen` bereits in die Wochendatei. Bisher fehlt ein **echter Runner**: `aggregator/e2e_lauf.py` nutzt `KeinErgebnisRunner()` → beim letzten Lauf `recherchiert: 0`, `nicht_gefunden: 32`, alle Ergebnisfelder leer. Die Projektleitung hat am 2026-12-17 der Empfehlung zugestimmt: gebündelter Agent, Hy4 flash, Quellenpflicht, Fail-closed, später ausbaubar. Am selben Tag präzisiert: Die Nachrichten zu den Terminen werden **am Tag der Tagesvorschau selbst** auf Börse Stuttgart veröffentlicht – beim Durchforsten der Vortags-Nachrichten sind also bereits Ergebnisse vorhanden. Daher zweistufig: vorhandene Ergebnisse zuerst aus den eigenen Belegen holen, andere erst extern recherchieren. Zeitmodell: Vortag (16.12.) liefert die Termine, Auswertung und Schreiben erfolgen am Folgetag (17.12., Donnerstag).
 
 # Betroffene Dateien
 
 - neu: `aggregator/recherche_runner.py`, `aggregator/tests/test_recherche_runner.py`
 - neu: `.opencode/agents/rechercheur.md` (websearch/webfetch erlaubt, Schreiben nur `daten/laeufe/**`)
-- Verdrahtung (nach A9-Finallauf): `aggregator/e2e_lauf.py`, `aggregator/tests/test_e2e_lauf.py`
+- `aggregator/recherche_browser.py` (additiv: Titel + URL der gesehenen Artikel als `nachrichten_eintraege.json` mitzeichnen)
+- Verdrahtung: `aggregator/e2e_lauf.py`, `aggregator/tests/test_e2e_lauf.py` (Schalter `--mit-recherche`, Default unverändert)
 
 Keine Änderung an `aggregator/parser.py`, A5-/A6-Dateien oder `news-browser.md`. A9 läuft parallel; die Verdrahtung in `e2e_lauf.py` erst nach A9-Commit/Push.
 
