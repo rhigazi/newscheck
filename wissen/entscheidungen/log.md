@@ -16,6 +16,22 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 
 **Regeln:** Genau ein Eintrag je Entscheidung (kein Sammelabschnitt; Codezäune zählen nicht mit). Der Bestand wird nicht nachträglich umgeschrieben — Korrekturen laufen über eine Revision. Werte dürfen umbrochen werden (Fortsetzungszeilen ohne Feldnamen). Fragment-Links können nach Split/Archiv ins Leere zeigen; stabil bleiben Datum und Kernsatz (QMD).
 
+## 2026-12-17: A9-Planung akzeptiert; Q1–Q4 als Defaults festgelegt
+
+- **Aufgabe:** [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md)
+- **Kontext:** Der `planner` hat die TDD-Feinplanung mit T21–T36 und den Paketen P1–P7 geliefert. Vier Punkte waren als nicht blockierende Default-Annahmen markiert.
+- **Entscheidung:** Die Defaults gelten: Q1 S2-Blockade über lokalen Fixture-Server mit `--uebersicht-url` und eigenem Bezugsdatum; Q2 `nicht_gefunden` endet mit Exit `1` und vorhandenem `lauf.json`; Q3 `.opencode/agents/news-browser.md` wird in A9 angelegt, A6 verdrahtet `opencode run`; Q4 fehlender Erfolgs-Screenshot führt zu `fehler`/`screenshot_fehler`.
+- **Begründung:** Alle vier Punkte sind fachlich tragfähig, reversibel und halten den Live-Nachweis für die Projektleitung prüfbar; Q1 bewahrt die S1-Belege, Q4 verhindert stille Erfolgsmeldungen ohne Beleg.
+- **Auswirkung:** Umsetzung P1–P5 startet; die Planung bleibt in der A9-Aufgabe dokumentiert, S1/S2 werden durch den `tester` ausgeführt.
+
+## 2026-12-17: Statusprüfung alle 15 Minuten als Automation eingerichtet
+
+- **Aufgabe:** keine Aufgabe (Projektleitung)
+- **Kontext:** Die Projektleitung möchte, dass der Master den Status regelmäßig prüft und bei Handlungsbedarf per Telegram meldet.
+- **Entscheidung:** Eine Automation (`Newscheck Statusprüfung (alle 15 Minuten)`) ruft die Master-Session alle 15 Minuten mit einer Statusprüfung auf (Session-Registry, Postfach, Aufgaben, Tagesplan, Git). Bei Handlungsbedarf oder Abschluss wird per Telegram gemeldet (Projektname `Newscheck` und betroffene Session zuerst); ohne Handlungsbedarf bleibt die Prüfung still.
+- **Begründung:** Regelmäßige Prüfung ohne manuelles Nachfragen; Telegram bleibt auf Handlungsbedarf beschränkt.
+- **Auswirkung:** Automation `aut_281f9e515001ssXY2SXFuxiUh1` ist aktiv (Intervall 15 Minuten). Der Tagesplan wird bei Änderungen vom Master nachgeführt.
+
 ## 2026-12-17: A9 durch die Projektleitung freigegeben
 
 - **Aufgabe:** [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md)
