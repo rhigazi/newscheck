@@ -111,7 +111,7 @@ opencode run --standalone --agent news-browser --format json --auto \
 ## Beschaffungseinstieg `recherche_lauf` (Option c)
 
 - **CLI:** `python3 -m aggregator.recherche_lauf [--datum YYYY-MM-DD] [--profil PFAD] [--uebersicht-url URL] [--port N] [--moli-bin PFAD] [--max-klicks N] [--timeout S]`.
-- **Optionen/Defaults:** `--datum` = Vortag in `Europe/Berlin` (`bezugsdatum_standard`), `--profil` = `.browser-profile/`, `--uebersicht-url` = Börse-Stuttgart-Übersicht, `--port` = freier Port, `--moli-bin` = `/root/.local/bin/moli`, `--max-klicks` = `15`, `--timeout` = `60.0` s. Ungültige Argumente → Exit `2` (stderr, keine Dateien).
+- **Optionen/Defaults:** `--datum` = Vortag in `Europe/Berlin` (`bezugsdatum_standard`), `--profil` = `.browser-profile/`, `--uebersicht-url` = Börse-Stuttgart-Übersicht, `--port` = freier Port, `--moli-bin` = `/root/.local/bin/moli`, `--max-klicks` = `40`, `--timeout` = `180.0` s. Ungültige Argumente → Exit `2` (stderr, keine Dateien).
 - **Ablageorte:** `daten/roh/<datum>/uebersicht.html`, `uebersicht_klicks.json`, `artikel.html`, `artikel.txt`, `artikel.png` (Erfolg) bzw. `blockade_uebersicht.png`/`blockade_artikel.png` (Blockade); `daten/laeufe/<datum>/lauf.json` im bestehenden `Laufbericht`-Format. Stdout nennt `status`, `artikel_url`, `klicks`, `laufbericht`, `beleg_*`, ggf. `fehler_code`/`fehler`.
 - **Exit-Codes:** `0` = erfolg, `3` = blockiert, `1` = `nicht_gefunden`/`fehler` (inkl. `hydration_timeout`, `screenshot_fehler`), `2` = Aufruffehler. `aggregator/live_lauf.py` bleibt für den Ein-Seiten-Pfad und T28–T30 unverändert.
 
