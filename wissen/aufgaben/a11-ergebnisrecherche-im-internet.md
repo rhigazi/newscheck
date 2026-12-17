@@ -49,3 +49,4 @@ Keine Änderung an `aggregator/parser.py`, A5-/A6-Dateien oder `news-browser.md`
 # Ergebnisse
 
 - **2026-12-17 (Master):** Freigabe erteilt; Runner, Agent und Verdrahtung committed (`b8f0b16`, `f261699`). Zweistufige Strategie (Börse Stuttgart zuerst, extern nur bei Bedarf) beschlossen; Umsetzung läuft.
+- **2026-12-17 (Master):** Echte 3-Termin-Probe nach Fix `9f2f051` erfolgreich: `recherchiert=3`, `nicht_gefunden=0`. Lokal gefunden: Thyssenkrupp Nucera, Unitedhealth (Status `veroeffentlicht`, echte boerse-stuttgart.de-URL + dpa-AFX-Text über Moli). Extern gefunden: Handelsbilanz 11/26 (site:-Suche lieferte nur Produktseiten; Zahlen aus Yahoo Finance/Investing.com mit echten Quellen). 63 fokussierte / 359 Gesamttests grün. Vollständiger Lauf über alle Termine mit `--mit-recherche` gestartet; Ziel `donnerstag.txt` (17.12.).

@@ -56,6 +56,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 - **Begründung:** Alle vier Punkte sind fachlich tragfähig, reversibel und halten den Live-Nachweis für die Projektleitung prüfbar; Q1 bewahrt die S1-Belege, Q4 verhindert stille Erfolgsmeldungen ohne Beleg.
 - **Auswirkung:** Umsetzung P1–P5 startet; die Planung bleibt in der A9-Aufgabe dokumentiert, S1/S2 werden durch den `tester` ausgeführt.
 
+## 2026-12-17: A11 – 3-Termin-Probe erfolgreich; zweistufige Strategie verifiziert
+
+- **Aufgabe:** [A11: Ergebnisse der Vortags-Termine im Internet recherchieren](/aufgaben/a11-ergebnisrecherche-im-internet.md)
+- **Kontext:** Nach dem Korrektur-Commit `9f2f051` (Moli-Loader statt `urllib`, Exit-Code nur als Warnung bei frischer Ergebnisdatei, Prompt „früh schreiben und beenden") wurde dieselbe echte 3-Termin-Probe erneut gefahren (Master-Verifikation, Temporary-Skript in `/tmp/opencode/`, kein Projektcode). Ergebnis: **`recherchiert=3`, `nicht_gefunden=0`**. Thyssenkrupp Nucera und Unitedhealth wurden **lokal** über die 250 Börse-Stuttgart-Einträge gefunden (Status `veroeffentlicht`, echte Artikel-URL als Quelle, dpa-AFX-Artikeltext über Moli geladen). Handelsbilanz 11/26 wurde **extern** recherchiert: `site:boerse-stuttgart.de` lieferte nur Produktseiten, die allgemeine Suche fand Yahoo Finance/Reuters und Investing.com mit echten Zahlen (Defizit 1,216 Billionen Yen vs. Prognose 602,1 Mrd. Yen). 63 fokussierte / 359 Gesamttests grün.
+- **Entscheidung:** Die zweistufige Strategie ist funktional bestätigt. Der vollständige Lauf über alle Termine des 16.12. mit `--mit-recherche` wird als Master-Verifikation gestartet; das Ergebnis fließt in die Zieldatei `donnerstag.txt` (17.12.). A11 bleibt bis dahin `in Umsetzung`, danach zur Abnahme.
+- **Begründung:** Beide Stufen sind jetzt an echten Daten nachgewiesen; die Such-Reihenfolge (lokal zuerst, extern nur bei Bedarf) und die Quellenpflicht greifen. Der vollständige Lauf ist Abnahme-Prüfung der Umsetzung, keine neue fachliche Entscheidung und kein Code-Eingriff des Masters.
+- **Auswirkung:** Kein Produktivcode durch den Master. Die 250 Einträge und die Agenten-Probe-Ergebnisse bleiben als Belege unter `daten/roh/2026-12-16/` und `daten/laeufe/2026-12-16/` erhalten. Alte Belege zusätzlich unter `/tmp/opencode/roh_backup/`.
+
 ## 2026-12-17: A11 – Live-Probe deckt zwei Fehler auf; Rücklauf an coder
 
 - **Aufgabe:** [A11: Ergebnisse der Vortags-Termine im Internet recherchieren](/aufgaben/a11-ergebnisrecherche-im-internet.md)
