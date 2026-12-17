@@ -56,6 +56,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 - **Begründung:** Alle vier Punkte sind fachlich tragfähig, reversibel und halten den Live-Nachweis für die Projektleitung prüfbar; Q1 bewahrt die S1-Belege, Q4 verhindert stille Erfolgsmeldungen ohne Beleg.
 - **Auswirkung:** Umsetzung P1–P5 startet; die Planung bleibt in der A9-Aufgabe dokumentiert, S1/S2 werden durch den `tester` ausgeführt.
 
+## 2026-12-17: A11 abgeschlossen – zur Abnahme
+
+- **Aufgabe:** [A11: Ergebnisse der Vortags-Termine im Internet recherchieren](/aufgaben/a11-ergebnisrecherche-im-internet.md)
+- **Kontext:** Nach vier Volläufen und den Rückläufen (Zahlenpflicht, Boilerplate, Merge) liefert der finale Lauf Exit 0, `recherchiert=25`, `nicht_gefunden=6`, Ziel `donnerstag.txt` (Lauf `76f3a86e30de`, Commit `5b2a8f6`). Verifiziert: 25 Einträge mit `Status: veroeffentlicht`, 23 mit Dezimal-Kennzahl, 0 Video-Blöcke, 0 Related-News, 0 TAGESVORSCHAU-Selbstreferenzen. Tests: 114 fokussierte / 381 Gesamttests grün.
+- **Entscheidung:** A11 auf `zur Abnahme` (Phase 9) gesetzt, Index und Tagesplan (Schritte 51–54) abgeschlossen. Die sechs `nicht_gefunden` sind dokumentierte Sonderfälle: zwei Video-Dauerzeilen als Termine (bewusst nicht repariert, A10 verworfen), zwei PMI-Termine mit identischem `termin_id` (der datumsgebundene Cache kann nur einen halten), zwei Termine deren frühere „Ergebnisse" zu Recht verworfen wurden (InfraGO-Zitat ohne marktrelevante Zahl, TAGESVORSCHAU-Selbstreferenz).
+- **Begründung:** Alle fachlichen Akzeptanzkriterien sind erfüllt; die verbleibenden Fälle sind entweder bewusst ausgeschlossen oder fair fail-closed. Die Abnahme selbst ist ein Menschen-Recht und steht der Projektleitung zu.
+- **Auswirkung:** `donnerstag.txt` enthält jetzt fünf Laufblöcke (A9-Archiv, zurückgewiesener Lauf, drei weitere Läufe); der letzte Block ist maßgeblich. A11 erfordert keine weitere Implementierung; A12 bleibt offen und wartet auf Freigabe/Antworten.
+
 ## 2026-12-17: A11 – datumsgebundener Merge gegen Agenten-Variabilität
 
 - **Aufgabe:** [A11: Ergebnisse der Vortags-Termine im Internet recherchieren](/aufgaben/a11-ergebnisrecherche-im-internet.md)

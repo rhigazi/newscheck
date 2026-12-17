@@ -5,7 +5,7 @@ Alle Aufgaben liegen als eigene Dateien in diesem Verzeichnis. Das Format ist in
 # Offene Aufgaben
 
 - [A7: Erweiterbare Quellenarchitektur für zehn weitere Aggregationsaufgaben](/aufgaben/a7-erweiterbare-quellen.md) — offen · Phase 2 Planung · Priorität mittel
-- [A11: Ergebnisse der Vortags-Termine im Internet recherchieren](/aufgaben/a11-ergebnisrecherche-im-internet.md) — in Umsetzung · Phase 4 Umsetzung · Priorität hoch · freigegeben
+
 - [A12: Risikobewertung aus Tages- und Wochenvorschau für den Handelstag](/aufgaben/a12-risikobewertung-tages-und-wochenvorschau.md) — offen · Phase 2 Planung · Priorität hoch · Fragen an die Projektleitung offen
 
 # Laufende Aufgaben
@@ -18,6 +18,7 @@ Alle Aufgaben liegen als eigene Dateien in diesem Verzeichnis. Das Format ist in
 - [A8: Laufnachweis, Fehlerbehandlung und manueller Fallback](/aufgaben/a8-laufnachweis-und-fallback.md) — zur Abnahme · Phase 9 Abnahme · Priorität mittel
 - [A4: Informationen tagesgenau in Wochendateien ablegen](/aufgaben/a4-wochendateien-befuellen.md) — zur Abnahme · Phase 9 Abnahme · Priorität hoch
 - [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md) — zur Abnahme · Phase 9 Abnahme · Priorität hoch
+- [A11: Ergebnisse der Vortags-Termine im Internet recherchieren](/aufgaben/a11-ergebnisrecherche-im-internet.md) — zur Abnahme · Phase 9 Abnahme · Priorität hoch
 
 # Abgeschlossene Aufgaben
 
