@@ -56,6 +56,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 - **Begründung:** Alle vier Punkte sind fachlich tragfähig, reversibel und halten den Live-Nachweis für die Projektleitung prüfbar; Q1 bewahrt die S1-Belege, Q4 verhindert stille Erfolgsmeldungen ohne Beleg.
 - **Auswirkung:** Umsetzung P1–P5 startet; die Planung bleibt in der A9-Aufgabe dokumentiert, S1/S2 werden durch den `tester` ausgeführt.
 
+## 2026-12-17: A11 – Live-Probe deckt zwei Fehler auf; Rücklauf an coder
+
+- **Aufgabe:** [A11: Ergebnisse der Vortags-Termine im Internet recherchieren](/aufgaben/a11-ergebnisrecherche-im-internet.md)
+- **Kontext:** Die Master-Session hat nach dem Commit `8167678` eine echte Live-Probe gefahren (Temporary-Skript in `/tmp/opencode/`, kein Projektcode): `recherche_lauf --datum 2026-12-16` speicherte **250 echte Nachrichten-Einträge** mit URLs; die anschließende 3-Termin-Recherche (Thyssenkrupp Nucera, Unitedhealth, Handelsbilanz) ergab jedoch `recherchiert=0`, `nicht_gefunden=3`. Diagnose: (1) `_standard_artikel_lader` nutzt `urllib.request.urlopen` gegen boerse-stuttgart.de → **HTTP 403** auch mit User-Agent, deshalb verwarf Stufe 1 alle lokalen Treffer, obwohl `_passt_eintrag` korrekt matcht. (2) Der Agent lieferte `recherche_ergebnisse.json` mit drei vollständigen, gut belegten Ergebnissen (Zahlen + Interpretation + echte Quellen), der Runner wertete den Exit-Code 1 aber als Totalfehler und setzte alles auf `nicht_gefunden`.
+- **Entscheidung:** Rücklauf an den `coder`: Stufe 1 muss den Artikeltext über die vorhandene **Moli-Browser-Anbindung** holen (kein HTTP-Fallback); bei Exit-Code 1 sind eine vorhandene, frische und gültige Ergebnisdatei zu übernehmen und der Exit-Code nur als Hinweis zu vermerken – nur ohne gültige/frische Datei bleibt es bei fail-closed. Der Agent soll die Ergebnisdatei früh schreiben und danach beenden. Ergänzende Tests und grüne Testläufe sind Bedingung. Kein Parser-Eingriff, keine neuen Abhängigkeiten.
+- **Begründung:** Die lokale Quelle ist mit 250 Einträgen vorhanden und die externe Suche liefert qualitative Ergebnisse; beide Fehler sind Implementierungsdetails, keine fachliche Entscheidung und gehören in den Rücklauf, nicht in die Master-Session.
+- **Auswirkung:** Keine Produktivcode-Änderung durch den Master. Die Korrektur läuft im `coder`-Subagenten; die bereits gespeicherten 250 Einträge und die bereits geschriebene `recherche_ergebnisse.json` bleiben als Belege erhalten. Alte Belege zusätzlich unter `/tmp/opencode/roh_backup/` gesichert.
+
 ## 2026-12-17: A11 zweistufig – Börse-Stuttgart-Ergebnisse zuerst, extern nur bei Bedarf
 
 - **Aufgabe:** [A11: Ergebnisse der Vortags-Termine im Internet recherchieren](/aufgaben/a11-ergebnisrecherche-im-internet.md)
