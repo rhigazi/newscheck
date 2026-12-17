@@ -16,6 +16,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 
 **Regeln:** Genau ein Eintrag je Entscheidung (kein Sammelabschnitt; Codezäune zählen nicht mit). Der Bestand wird nicht nachträglich umgeschrieben — Korrekturen laufen über eine Revision. Werte dürfen umbrochen werden (Fortsetzungszeilen ohne Feldnamen). Fragment-Links können nach Split/Archiv ins Leere zeigen; stabil bleiben Datum und Kernsatz (QMD).
 
+## 2026-12-17: A1 plant zuerst den deterministischen Kern; Browser-Worker und Runner bleiben A5/A6
+
+- **Aufgabe:** [A1: Tagesvorschau auf Börse Stuttgart finden und Artikel extrahieren](/aufgaben/a1-tagesvorschau-erfassen.md)
+- **Kontext:** Vor der TDD-Planung von A1 wurden Scope und Randbedingungen zwischen Master und Projektleitung abgestimmt; die Projektleitung folgt den vorgeschlagenen Defaults und hat A1 in der App freigegeben.
+- **Entscheidung:** A1 wird als deterministischer Kern geplant (Quellen-Adapter `boerse-stuttgart`, Artikelauswahl mit exaktem Bezugsdatum = Vortag in Europe/Berlin, Beleg- und Rohdatenablage unter `daten/roh/<datum>/`, Blockadeerkennung mit Beleg, Laufberichts-Ausschnitt), getestet mit Fixtures und Mock-Agent ohne Live-Website. Browser-Worker (`aggregator/browser.py`, `.opencode/agents/news-browser.md`) und OpenCode-Runner/CLI bleiben bei A5/A6; A1 definiert nur die Schnittstellen. Kein passender Artikel ergibt Status `nicht_gefunden`. `daten/roh/` und `daten/laeufe/` sind gitignored; `moli` liegt unter `/root/.local/bin/moli` und wird über absoluten Pfad bzw. PATH-Erweiterung aufgerufen. Das Live-Szenario testet der `tester`.
+- **Begründung:** Der deterministische Kern ist sofort testbar und vermeidet dreifache Implementierung von Browser-Worker und Runner; die Projektleitung hat die Defaults bestätigt. Exakter Datumsabgleich verhindert die Verarbeitung eines falschen Artikels; gitignored Laufdaten halten das Repo sauber; der absolute Moli-Pfad funktioniert ohne PATH-Anpassung.
+- **Auswirkung:** Der `planner` plant A1 in TDD-Paketen mit Fixtures/Mock und offenen Schnittstellen zu A5/A6; die Live-Integration von A1 folgt nach deren Schnittstellen. Die Session A1 ist aktiv; A2–A8 bleiben ohne Freigabe.
+
 ## 2026-12-17: Erste Aufgaben A1–A8 entsprechen je einer User Story
 
 - **Aufgabe:** keine Aufgabe (Projektleitung)
