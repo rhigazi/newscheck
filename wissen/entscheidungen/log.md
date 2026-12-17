@@ -16,6 +16,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 
 **Regeln:** Genau ein Eintrag je Entscheidung (kein Sammelabschnitt; Codezäune zählen nicht mit). Der Bestand wird nicht nachträglich umgeschrieben — Korrekturen laufen über eine Revision. Werte dürfen umbrochen werden (Fortsetzungszeilen ohne Feldnamen). Fragment-Links können nach Split/Archiv ins Leere zeigen; stabil bleiben Datum und Kernsatz (QMD).
 
+## 2026-12-17: Abnahme nur mit echtem Live-Testergebnis; A9 integriert den Moli-Browser und macht Ergebnisse sichtbar
+
+- **Aufgabe:** [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md)
+- **Kontext:** A1 ist zur Abnahme gemeldet, wurde aber nur mit Fixtures und Mock-Browser getestet; der `MoliBrowser` ist ein Stub, und ein echter Lauf gegen die Börse-Stuttgart-Seite hat noch nicht stattgefunden. Die Projektleitung verlangt, dass Aufgaben mit einem echten, einsehbaren Ergebnis getestet werden, bevor sie abgenommen werden.
+- **Entscheidung:** A1 wird ohne echten Live-Test nicht abgenommen. Als nächste Aufgabe wird A9 angelegt (Priorität hoch): echte Moli-Browser-Anbindung über `/root/.local/bin/moli` und `moli serve` mit persistentem Profil, ausführbarer Live-Lauf für A1 mit Belegen und Laufbericht unter `daten/`, für die Projektleitung einsehbares Ergebnis sowie ein dokumentiertes Live-Prüfmuster, sodass jedes `tester`-Szenario einer Aufgabe ein konkretes reales Ergebnis vorweist. Mock-/Fixture-Tests allein gelten künftig nicht als Abnahme-Nachweis.
+- **Begründung:** Fixture-Tests belegen die Logik, nicht das Zusammenspiel mit der blockierenden Zielseite und dem Browser; ohne realen Lauf ist die Funktion für die Projektleitung nicht überprüfbar.
+- **Auswirkung:** A9 ist als Aufgabe `a9-moli-browser-live-tests.md` angelegt, in Index und Features verlinkt und noch nicht freigegeben. A1 bleibt auf `zur Abnahme`; seine Abnahme ist im Tagesplan bis zum Live-Nachweis aus A9 zurückgestellt. A5 und A6 bleiben für die generische Ausbaustufe bestehen; der `planner` grenzt die Schnittstelle von A9 ab.
+
 ## 2026-12-17: A1 plant zuerst den deterministischen Kern; Browser-Worker und Runner bleiben A5/A6
 
 - **Aufgabe:** [A1: Tagesvorschau auf Börse Stuttgart finden und Artikel extrahieren](/aufgaben/a1-tagesvorschau-erfassen.md)

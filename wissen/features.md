@@ -23,9 +23,11 @@ tags: [features, steuerung]
   - [A2: Termine aus der Tagesvorschau strukturiert zerlegen](/aufgaben/a2-termine-strukturieren.md)
   - [A3: Ergebnis je Termin im Internet recherchieren](/aufgaben/a3-ergebnisse-recherchieren.md)
   - [A4: Informationen tagesgenau in Wochendateien ablegen](/aufgaben/a4-wochendateien-befuellen.md)
+  - [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md)
 - [Agentischer Browser-Worker](/features/agentischer-browser-worker.md) — Menschenähnliche Moli-Navigation über OpenCode mit Blockade- und Beleg-Erkennung. **Priorität hoch** **Status offen**
   - [A5: Agentischer Browser-Worker mit menschenähnlicher Navigation](/aufgaben/a5-agentischer-browser-worker.md)
   - [A8: Laufnachweis, Fehlerbehandlung und manueller Fallback](/aufgaben/a8-laufnachweis-und-fallback.md)
+  - [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md)
 - [OpenCode-Tageslauf](/features/opencode-tageslauf.md) — Täglicher nicht-interaktiver Gesamtlauf mit CLI, Timeout und Laufbericht. **Priorität hoch** **Status offen**
   - [A6: Täglichen Gesamtlauf über OpenCode automatisieren](/aufgaben/a6-opencode-tageslauf.md)
   - [A8: Laufnachweis, Fehlerbehandlung und manueller Fallback](/aufgaben/a8-laufnachweis-und-fallback.md)

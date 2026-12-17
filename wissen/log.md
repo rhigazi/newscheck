@@ -1,6 +1,7 @@
 # Update-Log Wissensdatenbank
 
 ## 2026-12-17
+- **Creation:** Neue Aufgabe [A9](/aufgaben/a9-moli-browser-live-tests.md) für echte Moli-Browser-Integration und Live-Tests mit sichtbarem Ergebnis angelegt; in [aufgaben/index.md](/aufgaben/index.md) und [features.md](/features.md) verlinkt; Abnahme von A1 bis zum Live-Nachweis zurückgestellt.
 - **Creation:** Erste Aufgaben A1 bis A8 aus den User Stories US-01..US-08 angelegt, eindeutig nummeriert und in [aufgaben/index.md](/aufgaben/index.md) sowie [features.md](/features.md) verlinkt.
 - **Update:** OKF-Frontmatter der acht User Stories unter [projekt/user-stories/](/projekt/user-stories/index.md) korrigiert (Titel mit Doppelpunkt gequotet); YAML ist wieder gültig.
 - **Update:** Protokolldateien unter `sessions/logs/` tragen OKF-Frontmatter (`type: Session Log`); `tools/tagesstart.py` schreibt den Kopf beim Anlegen neuer Protokoll- und Rotationsdateien automatisch (Test angepasst).
