@@ -1,9 +1,11 @@
-- 2026-12-17T01:22:02.333030+00:00 Start: sses_d7e68c33effeT00ZigUOD2d7MC (PM)
-- 2026-12-17T01:51:26.293000+00:00 Start: sses_d7e4e945cffeORX2dN31c3BshX (PM)
-- 2026-12-17T01:51:30.105102+00:00 Sperre erworben: a1-tagesvorschau-erfassen (Halter sses_d7e4e945cffeORX2dN31c3BshX)
-- 2026-12-17T01:51:47.377404+00:00 Unter-Agent: ses_d7e4d4894ffezyqYEDprK3NS1r (planner) unter ses_d7e4e945cffeORX2dN31c3BshX
-- 2026-12-17T01:55:26.876599+00:00 Unter-Agent: ses_d7e49fc59ffesgJKnXIXP6n47Y (coder) unter ses_d7e4e945cffeORX2dN31c3BshX
-- 2026-12-17T02:01:32.956724+00:00 Unter-Agent: ses_d7e445d56ffeMSatm92SYUBong (reviewer) unter ses_d7e4e945cffeORX2dN31c3BshX
-- 2026-12-17T02:11:06.713281+00:00 Unter-Agent: ses_d7e3b99eaffe0BfM6i9Awv8gfm (tester) unter ses_d7e4e945cffeORX2dN31c3BshX
-- 2026-12-17T02:13:21.301794+00:00 Unter-Agent: ses_d7e39862affe9VaRhs64FuWHjw (documenter) unter ses_d7e4e945cffeORX2dN31c3BshX
-- 2026-12-17T02:15:51.940689+00:00 Sperre freigegeben: a1-tagesvorschau-erfassen (Halter sses_d7e4e945cffeORX2dN31c3BshX, Dauer 24 min 21 s, Ergebnis A1 zur Abnahme (Commit 47e2720), 30 Tests grün, Unter-Agenten: keine, Datei-Sperren: Noch keine Einträge — die Planung ergänzt die betroffenen Dateien.)
+# Session-Log
+
+Append-only-Historie der Arbeitssessions: Start, Ende, Unter-Agenten, Lösch-Markierungen und Sperren-Freigaben. Heartbeats werden nicht geloggt.
+
+Format: `- <ISO-Zeitstempel> <Ereignis>`
+- 2026-12-17T08:49:27.752900+00:00 Start: sses_d7ccf524effdkSX9jWzCwRfCza (PM)
+- 2026-12-17T08:55:34.743404+00:00 Start: sses_d7cc94c2affeCsqLZb6l8N1Vka (coder)
+- 2026-12-17T08:55:35.226387+00:00 Start: sses_d7cc94c33ffe4XSeFQBTKsjaM0 (coder)
+- 2026-12-17T08:55:38.565900+00:00 Unter-Agent: sses_d7cc94c33ffe4XSeFQBTKsjaM0 (coder) unter ses_d7ccf524effdkSX9jWzCwRfCza
+- 2026-12-17T08:55:39.474336+00:00 Unter-Agent: sses_d7cc94c2affeCsqLZb6l8N1Vka (coder) unter ses_d7ccf524effdkSX9jWzCwRfCza
+- 2026-12-17T08:55:44.642375+00:00 Sperre erworben: a12-risikobewertung-tages-und-wochenvorschau (Halter sses_d7cc94c33ffe4XSeFQBTKsjaM0)

@@ -2,8 +2,8 @@
 type: Task
 title: 'A12: Risikobewertung aus Tages- und Wochenvorschau für den Handelstag'
 description: Für den aktuellen Tag und die nächsten Tage aus Tagesvorschau und Wochenvorschau die marktrelevanten Termine mit Uhrzeit und Marktstimmung bewerten und beides zusätzlich in die Zieldatei schreiben.
-task_status: offen
-phase: 2 Planung
+task_status: in Umsetzung
+phase: 4 Umsetzung
 priority: hoch
 assigned_to: coder
 user_story: /projekt/user-stories/us-09-risikobewertung.md
@@ -64,3 +64,4 @@ Keine Änderung an A9-/A11-Läufen, `aggregator/parser.py` (nur additiv), `e2e_l
 # Ergebnisse
 
 - **2026-12-17 (Master):** Aufgabe angenommen (`06a9f89`), freigegeben (log `85d5d3d`). Der `planner` hat einen TDD-Plan geliefert: **A12.1** Fixtures/Datenvertrag → **A12.2** Wochenvorschau-Extraktor ∥ **A12.3** Beschaffung/Quervergleich → **A12.4** regelbasierte Bewertung ∥ **A12.5** additiver Writer → **A12.6** eigener Runner + Live-Probe → **A12.7** Verifikation → **A12.8** Dokumentation durch `documenter`. Zentraler Fund: `daten/roh/2026-12-16/nachrichten_eintraege.json` enthält die echte Nachricht `WOCHENVORSCHAU: Termine bis 30. Dezember 2026` (ID `6253425828455213106`) – Q3 damit ohne neues Tool erfüllbar. `parser.py` und `e2e_lauf.py` bleiben unverändert; eigenes Modul `aggregator/risikobewertung_lauf.py`. Q1–Q5 laufen nach dokumentierten Defaults. Aktueller letzter Block von `donnerstag.txt`: `fb015b8f7f58` (804 Zeilen). Umsetzung an `coder` vergeben.
+- **2026-12-17 (Master, PM-Neustart):** Status auf `in Umsetzung`/Phase 4 korrigiert (Tagesplan Nr. 57 läuft). Die Session-Registry war nach Container-Neustart leer; das ehemalige Coder-Sperr- und Arbeits-Update ist nicht mehr belegt. `aggregator/risikobewertung_lauf.py` und zugehörige Tests liegen noch nicht vor — die Umsetzung muss von einem neu gestarteten `coder` aufgenommen werden.

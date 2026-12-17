@@ -2,8 +2,8 @@
 type: Task
 title: 'A13: Morning-Briefing- und PRESSESPIEGEL-Artikel automatisch in den Tagestext einfügen'
 description: Die täglichen Morning-Briefing- und PRESSESPIEGEL-Meldungen von Börse Stuttgart automatisch in der Nachrichtenliste erkennen, ihre Artikeltexte auslesen und in die Tagesdatei einfügen.
-task_status: abgeschlossen
-phase: 2 Planung
+task_status: in Umsetzung
+phase: 4 Umsetzung
 priority: hoch
 assigned_to: coder
 user_story: /projekt/user-stories/us-10-morning-briefing-und-pressespiegel.md
@@ -79,3 +79,4 @@ Keine Änderung an `aggregator/parser.py`, A9-/A11-Logik selbst, `donnerstag.txt
 
 - **2026-12-17 (Master):** Aufgabe angenommen (`1850045`), PRESSESPIEGEL ergänzt (`a5ee45e`). Projektleitung hat **Q1–Q4 beantwortet**: (1) `donnerstag.txt`, eigener Abschnitt additiv; (2) alle Teile in richtiger Reihenfolge (chronologisch, Basis → `-2-` → `-3-`); (3) vollständiger Text, **keine Links** in der Tagesdatei (Quelle nur intern geprüft); (4) **aktueller Tag 17.12.**, nicht der 16.12. als Inhaltsquelle. Antworten und Verarbeitung direkt unter den Fragen dokumentiert; Akzeptanzkriterien, Testfälle und Kontext entsprechend korrigiert. **Q5** (PRESSESPIEGEL-Duplikatstrategie) bleibt offen; die dokumentierte Default-Annahme (beide Varianten behalten) ist verbindlich. Die Projektleitung hat A13 inzwischen **freigegeben**; Planung und Umsetzung laufen.
 - **2026-12-17 (Master):** TDD-Plan des `planner` eingegangen: **T01–T04** Erkennung (Titel beginnt mit Uhrzeit `HH:MM ` – naives `startswith` würde 0 Treffer liefern!), Kategorien/Fortsetzungen, PRESSESPIEGEL-Ressorts und stabile chronologische Sortierung `(uhrzeit, teil, index)`; **T05–T07** Bezug 17.12. strikt, vollständiger Artikeltext ohne A11-Zahlenfilter, Boilerplate-Schnitt, fail-closed; **T08** additiver Writer ohne URLs; **T09** opt-in-Schalter `--mit-nachrichtentexten`, Default byte-identisch; **T10** Integration, **T11** Live-Probe, **G12** Regressionsgate. Neues Modul `aggregator/nachrichten_texte.py`; A11-Bausteine werden importiert, nicht kopiert. Ein `coder` für P1+P2+P4, keiner weiteren gleichzeitig in `nachrichten_texte.py`/`writer.py`/`e2e_lauf.py`. Umsetzung vergeben.
+- **2026-12-17 (Master, PM-Neustart):** Status von `abgeschlossen` auf `in Umsetzung`/Phase 4 korrigiert — Tagesplan Nr. 58 läuft, ein falsch gesetzter Status hatte die Aufgabe aus den Startprompts entfernt. Die Session-Registry war nach Container-Neustart leer; `aggregator/nachrichten_texte.py` und zugehörige Tests liegen noch nicht vor. Die Umsetzung muss von einem neu gestarteten `coder` aufgenommen werden; Q5 läuft weiter nach dokumentiertem Default.

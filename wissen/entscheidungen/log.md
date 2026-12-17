@@ -16,6 +16,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 
 **Regeln:** Genau ein Eintrag je Entscheidung (kein Sammelabschnitt; Codezäune zählen nicht mit). Der Bestand wird nicht nachträglich umgeschrieben — Korrekturen laufen über eine Revision. Werte dürfen umbrochen werden (Fortsetzungszeilen ohne Feldnamen). Fragment-Links können nach Split/Archiv ins Leere zeigen; stabil bleiben Datum und Kernsatz (QMD).
 
+## 2026-12-17: Nach Absturz A12/A13 parallel neu beauftragt; Dateibereiche getrennt
+
+- **Aufgabe:** [A12: Risikobewertung aus Tages- und Wochenvorschau](/aufgaben/a12-risikobewertung-tages-und-wochenvorschau.md) und [A13: Morning-Briefing- und PRESSESPIEGEL-Artikel](/aufgaben/a13-morning-briefing-in-tagentext.md)
+- **Kontext:** Das System stürzte während der Bearbeitung von A12/A13 ab. Die Session-Registry war danach leer, beide Coder-Sperren und ihre uncommittete Arbeit sind verloren; `aggregator/risikobewertung_lauf.py` und `aggregator/nachrichten_texte.py` existieren nicht. A13 trug zusätzlich fälschlich `task_status: abgeschlossen`, obwohl der Tagesplan Nr. 58 `läuft` meldete; dadurch fehlte sie in den Startprompts.
+- **Entscheidung:** Beide Aufgaben werden sofort an je einen frischen `coder` parallel vergeben. A12 besitzt nur `risikobewertung_lauf.py` samt Tests/Fixtures, A13 besitzt `nachrichten_texte.py`, `writer.py` und `e2e_lauf.py`. Kein Coder schreibt live in `donnerstag.txt`; die Live-Proben laufen anschließend sequentiell (A12 nach A13). Coder committen/pushen nicht — der Master committed nach beiden Läufen. Status A12/A13 auf `in Umsetzung`/Phase 4 korrigiert.
+- **Begründung:** Die getrennten Dateibereiche erhalten die Parallelität ohne Konflikte; die stratifizierten Live-Proben vermeiden doppelte Writes auf die Zieldatei. Die zentral verwalteten Commits verhindern, dass ein Absturz erneut nachweislich grünen Stand verliert.
+- **Auswirkung:** `wissen/sessions/tagesplan.md` (Nr. 57/58 mit neuen Session-IDs), Frontmatter und Ergebnis-Einträge beider Aufgaben; Tagesplan/Gate bleiben bei Nr. 59–61.
+
 ## 2026-12-17: A5-Planung akzeptiert; Q1–Q7 als Defaults festgelegt
 
 - **Aufgabe:** [A5: Agentischer Browser-Worker mit menschenähnlicher Navigation](/aufgaben/a5-agentischer-browser-worker.md)
