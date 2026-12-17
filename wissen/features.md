@@ -18,7 +18,7 @@ tags: [features, steuerung]
 
 # Offene Features
 
-- [Tagesvorschau-Aggregation](/features/tagesvorschau-aggregation.md) — Börse-Stuttgart-TAGESVORSCHAU finden, Termine zerlegen, Ergebnisse recherchieren, Wochendateien befüllen. **Priorität hoch** **Status in Umsetzung** (A1 und A2 zur Abnahme, A3–A4 offen)
+- [Tagesvorschau-Aggregation](/features/tagesvorschau-aggregation.md) — Börse-Stuttgart-TAGESVORSCHAU finden, Termine zerlegen, Ergebnisse recherchieren, Wochendateien befüllen. **Priorität hoch** **Status in Umsetzung** (A1, A2 und A4 zur Abnahme, A3 offen)
   - [A1: Tagesvorschau auf Börse Stuttgart finden und Artikel extrahieren](/aufgaben/a1-tagesvorschau-erfassen.md)
   - [A2: Termine aus der Tagesvorschau strukturiert zerlegen](/aufgaben/a2-termine-strukturieren.md)
   - [A3: Ergebnis je Termin im Internet recherchieren](/aufgaben/a3-ergebnisse-recherchieren.md)
