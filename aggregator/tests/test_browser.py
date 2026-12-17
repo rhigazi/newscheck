@@ -2,14 +2,18 @@
 
 from __future__ import annotations
 
+import inspect
 import json
 import os
 import random
+import re
 import subprocess
 import threading
 import time
+import typing
 import urllib.request
 from datetime import date, datetime
+from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import pytest
@@ -18,6 +22,7 @@ from aggregator.browser import (
     BrowserFehler,
     BrowserWorker,
     MenschlicheNavigation,
+    MoliNavigationsTransport,
     Rechteck,
     ZeitKonfig,
     Zeitsteuerung,
@@ -1336,3 +1341,346 @@ def test_regr_zeitbudget_wird_pro_navigation_zurueckgesetzt(tmp_path):
 
     assert erste and sum(erste) <= 1.0 + 1e-9
     assert zweite and sum(zweite) <= 1.0 + 1e-9
+
+
+def test_t60_agentendatei_erlaubt_browser_cli_fail_closed():
+    pfad = (
+        Path(__file__).resolve().parents[2]
+        / ".opencode"
+        / "agents"
+        / "news-browser.md"
+    )
+    assert pfad.exists()
+    text = pfad.read_text(encoding="utf-8")
+    teile = text.split("---", 2)
+    assert len(teile) == 3
+    frontmatter = teile[1]
+    eintraege = re.findall(
+        r"- action:\s*(\S+)\s*\n\s+resource:\s*\"([^\"]*)\"\s*\n"
+        r"\s+effect:\s*(\S+)",
+        frontmatter,
+    )
+    assert ("shell", "python3 -m aggregator.browser *", "allow") in eintraege
+    assert ("edit", "**", "deny") in eintraege
+    assert ("edit", "daten/roh/**", "allow") in eintraege
+    assert ("edit", "daten/laeufe/**", "allow") in eintraege
+    assert ("shell", "*", "deny") in eintraege
+    assert ("shell", "git *", "deny") in eintraege
+    assert ("shell", "rm *", "deny") in eintraege
+    assert ("subagent", "*", "deny") in eintraege
+    assert ("webfetch", "*", "deny") in eintraege
+    assert ("websearch", "*", "deny") in eintraege
+
+    edit_erlaubt = {
+        resource
+        for action, resource, effect in eintraege
+        if action == "edit" and effect == "allow"
+    }
+    assert edit_erlaubt == {"daten/roh/**", "daten/laeufe/**"}
+    shell_erlaubt = {
+        resource
+        for action, resource, effect in eintraege
+        if action == "shell" and effect == "allow"
+    }
+    assert {
+        "/root/.local/bin/moli *",
+        "python3 -m aggregator.live_lauf *",
+        "python3 -m aggregator.browser *",
+    } <= shell_erlaubt
+    assert shell_erlaubt <= {
+        "/root/.local/bin/moli *",
+        "python3 -m aggregator.live_lauf *",
+        "python3 -m aggregator.browser *",
+    }
+    assert "python3 -m aggregator.browser --url" in text
+    assert "--bezugsdatum" in text
+    assert "--erwartetes-element" in text
+    for code in ("0", "3", "1"):
+        assert f"`{code}`" in text
+
+
+def test_t61_integration_moli_browser_protocols_unveraendert():
+    from aggregator.beschaffung import Browser, MoliBrowser, Seitenabruf
+    from aggregator.moli_browser import MoliServeTransport
+
+    for name in ("starte", "navigiere", "screenshot", "beende"):
+        assert callable(getattr(MoliServeTransport, name))
+    assert list(inspect.signature(MoliServeTransport.navigiere).parameters) == [
+        "self",
+        "url",
+    ]
+    assert typing.get_type_hints(MoliServeTransport.navigiere)["return"] == (
+        tuple[str, str, int]
+    )
+    assert list(inspect.signature(MoliBrowser.lade).parameters) == ["self", "url"]
+    assert list(inspect.signature(MoliBrowser.screenshot).parameters) == ["self"]
+    assert list(inspect.signature(MoliBrowser.schliesse).parameters) == ["self"]
+
+    class _MoliFake:
+        def __init__(self) -> None:
+            self.gestartet = 0
+            self.beendet = 0
+            self.navigiert: list[str] = []
+            self.screenshot_aufrufe = 0
+
+        def starte(self) -> None:
+            self.gestartet += 1
+
+        def navigiere(self, url: str) -> tuple[str, str, int]:
+            self.navigiert.append(url)
+            return (url + "/final", "<html>ok</html>", 200)
+
+        def screenshot(self) -> bytes:
+            self.screenshot_aufrufe += 1
+            return PNG
+
+        def beende(self) -> None:
+            self.beendet += 1
+
+    fake = _MoliFake()
+    for name in ("starte", "navigiere", "screenshot", "beende"):
+        assert callable(getattr(fake, name))
+    browser = MoliBrowser(transport=fake, uhr=FIXE_UHR)
+    assert isinstance(browser, Browser)
+    abruf = browser.lade("https://boerse.test/seite")
+    assert isinstance(abruf, Seitenabruf)
+    assert abruf.url == "https://boerse.test/seite/final"
+    assert abruf.status_code == 200
+    assert browser.screenshot() == PNG
+    browser.schliesse()
+    assert fake.beendet == 1
+    assert fake.gestartet == 1
+
+
+_CDP_EXCEPTION = object()
+
+
+class _FakeCdp:
+    def __init__(self, element_antworten: dict[str, object] | None = None):
+        self.element_antworten = dict(element_antworten or {})
+        self.befehle: list[tuple[str, dict, float | None]] = []
+
+    def befehl(self, methode: str, params: dict | None = None, timeout=None):
+        parameter = dict(params or {})
+        self.befehle.append((methode, parameter, timeout))
+        if methode == "Runtime.evaluate":
+            ausdruck = str(parameter.get("expression", ""))
+            for selektor, antwort in sorted(
+                self.element_antworten.items(), key=lambda p: -len(p[0])
+            ):
+                if json.dumps(selektor) in ausdruck:
+                    if isinstance(antwort, Exception):
+                        raise antwort
+                    if antwort is _CDP_EXCEPTION:
+                        return {"exceptionDetails": {"text": "SyntaxError"}}
+                    return {"result": {"value": antwort}}
+            return {"result": {"value": None}}
+        return {}
+
+
+class _FakeMoliTransport:
+    def __init__(
+        self,
+        *,
+        seiten: dict[str, tuple[str, str, int]] | None = None,
+        cdp: _FakeCdp | None = None,
+        screenshot_bytes: bytes = PNG,
+    ) -> None:
+        self.seiten = dict(seiten or {})
+        self._cdp = cdp
+        self.timeout = 5.0
+        self.screenshot_bytes = screenshot_bytes
+        self.gestartet = 0
+        self.beendet = 0
+        self.navigiert: list[str] = []
+        self.screenshot_aufrufe = 0
+        self.navigiere_fehler: Exception | None = None
+
+    def starte(self) -> None:
+        self.gestartet += 1
+
+    def navigiere(self, url: str) -> tuple[str, str, int]:
+        self.navigiert.append(url)
+        if self.navigiere_fehler is not None:
+            raise self.navigiere_fehler
+        if url not in self.seiten:
+            raise RuntimeError(f"Keine Testseite für {url}")
+        return self.seiten[url]
+
+    def screenshot(self) -> bytes:
+        self.screenshot_aufrufe += 1
+        return self.screenshot_bytes
+
+    def beende(self) -> None:
+        self.beendet += 1
+
+
+def test_t61_moli_navigations_transport_cdp_primitive(tmp_path):
+    cdp = _FakeCdp(
+        {
+            "#sichtbar": {
+                "x": 10,
+                "y": 20,
+                "breite": 100,
+                "hoehe": 40,
+                "navigiert": True,
+            },
+            "#fehlt": None,
+            "#ungueltig": _CDP_EXCEPTION,
+        }
+    )
+    fake = _FakeMoliTransport(cdp=cdp)
+    adapter = MoliNavigationsTransport(
+        profile_dir=tmp_path / "profil", transport=fake, timeout=5.0
+    )
+    adapter.starte()
+    assert fake.gestartet == 1
+
+    rechteck = adapter.finde_element("#sichtbar")
+    assert isinstance(rechteck, Rechteck)
+    assert (rechteck.x, rechteck.y, rechteck.breite, rechteck.hoehe) == (
+        10.0,
+        20.0,
+        100.0,
+        40.0,
+    )
+    assert rechteck.navigiert is True
+    assert adapter.finde_element("#fehlt") is None
+    assert adapter.finde_element("#ungueltig") is None
+    ausdruecke = [
+        params.get("expression", "")
+        for methode, params, _timeout in cdp.befehle
+        if methode == "Runtime.evaluate"
+    ]
+    assert any(
+        "querySelector" in ausdruck
+        and "try" in ausdruck
+        and "catch" in ausdruck
+        for ausdruck in ausdruecke
+    )
+
+    adapter.rad("unten", 90)
+    adapter.rad("oben", 30)
+    with pytest.raises(BrowserFehler):
+        adapter.rad("links", 10)
+    wheel_deltas = [
+        params.get("deltaY")
+        for methode, params, _timeout in cdp.befehle
+        if methode == "Input.dispatchMouseEvent"
+        and params.get("type") == "mouseWheel"
+    ]
+    assert wheel_deltas == [90, -30]
+
+    adapter.maus_bewegen(12.5, 13.5)
+    adapter.hover(12.5, 13.5)
+    adapter.klick(12.5, 13.5)
+    maus_befehle = [
+        params
+        for methode, params, _timeout in cdp.befehle
+        if methode == "Input.dispatchMouseEvent"
+        and params.get("type") != "mouseWheel"
+    ]
+    assert [b["type"] for b in maus_befehle] == [
+        "mouseMoved",
+        "mouseMoved",
+        "mousePressed",
+        "mouseReleased",
+    ]
+    for befehl in maus_befehle[:2]:
+        assert befehl["x"] == 12.5 and befehl["y"] == 13.5
+        assert befehl.get("buttons") == 0
+    gedrueckt, losgelassen = maus_befehle[2], maus_befehle[3]
+    assert gedrueckt["button"] == "left"
+    assert gedrueckt["clickCount"] == 1
+    assert losgelassen["button"] == "left"
+    assert losgelassen["clickCount"] == 1
+    assert gedrueckt["x"] == 12.5 and gedrueckt["y"] == 13.5
+    assert losgelassen["x"] == 12.5 and losgelassen["y"] == 13.5
+
+    assert adapter.screenshot() == PNG
+    adapter.beende()
+    assert fake.beendet == 1
+
+
+def test_t61_moli_navigations_transport_worker_sequenz(tmp_path):
+    url = "https://boerse.test/uebersicht"
+    html = (
+        '<html><body><main id="main">Inhalt</main>'
+        '<a id="intern" href="#abschnitt">Anker</a></body></html>'
+    )
+    rechteck = {
+        "x": 20,
+        "y": 30,
+        "breite": 80,
+        "hoehe": 24,
+        "navigiert": False,
+    }
+    cdp = _FakeCdp({"main": rechteck, "#intern": rechteck})
+    fake = _FakeMoliTransport(
+        seiten={url: (url, html, 200)}, cdp=cdp
+    )
+    adapter = MoliNavigationsTransport(
+        profile_dir=tmp_path / "profil", transport=fake, timeout=5.0
+    )
+    worker = BrowserWorker(
+        adapter,
+        zeit=_fake_zeit([], seed=1),
+        projekt_root=tmp_path,
+        uhr=FIXE_UHR,
+        bezugsdatum=BEZUGSDATUM,
+        klick_selektor="#intern",
+        scroll_schritte=2,
+        rueckwaerts_wahrscheinlichkeit=0.0,
+    )
+
+    ergebnis = worker.navigiere_wie_mensch(
+        url, erwartete_elemente=("main",)
+    )
+    worker.schliesse()
+
+    assert ergebnis.status == "erfolg"
+    assert fake.gestartet == 1
+    assert fake.beendet == 1
+    assert fake.navigiert == [url]
+    methoden = [methode for methode, _p, _t in cdp.befehle]
+    assert "Runtime.evaluate" in methoden
+    assert "Input.dispatchMouseEvent" in methoden
+    maus_typen = [
+        params.get("type")
+        for methode, params, _t in cdp.befehle
+        if methode == "Input.dispatchMouseEvent"
+    ]
+    assert "mouseWheel" in maus_typen
+    assert "mousePressed" in maus_typen
+    assert "mouseReleased" in maus_typen
+
+
+def test_t61_moli_navigations_transport_zurueck_history(tmp_path):
+    url1 = "https://boerse.test/eins"
+    url2 = "https://boerse.test/zwei"
+    seite1 = (url1, "<html><body><main>Eins</main></body></html>", 200)
+    seite2 = (url2, "<html><body><main>Zwei</main></body></html>", 200)
+    cdp = _FakeCdp()
+    fake = _FakeMoliTransport(seiten={url1: seite1, url2: seite2}, cdp=cdp)
+    adapter = MoliNavigationsTransport(
+        profile_dir=tmp_path / "profil", transport=fake, timeout=5.0
+    )
+    adapter.starte()
+
+    assert adapter.oeffne(url1) == seite1
+    assert adapter.oeffne(url2) == seite2
+    assert adapter.zurueck() == seite1
+    assert fake.navigiert == [url1, url2, url1]
+
+    with pytest.raises(BrowserFehler):
+        adapter.zurueck()
+    assert fake.navigiert == [url1, url2, url1]
+
+    assert adapter.oeffne(url2) == seite2
+    fake.navigiere_fehler = RuntimeError("cdp weg")
+    with pytest.raises(BrowserFehler):
+        adapter.zurueck()
+    fake.navigiere_fehler = None
+    assert adapter.zurueck() == seite1
+    adapter.beende()
+    assert fake.beendet == 1

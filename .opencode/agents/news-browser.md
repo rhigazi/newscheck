@@ -23,6 +23,9 @@ permissions:
     resource: "python3 -m aggregator.live_lauf *"
     effect: allow
   - action: shell
+    resource: "python3 -m aggregator.browser *"
+    effect: allow
+  - action: shell
     resource: "git *"
     effect: deny
   - action: shell
@@ -45,6 +48,7 @@ Du bist der News-Browser-Subagent. Du führst den Browser-/Rechercheauftrag für
 
 - Arbeite ausschließlich über die Moli-Browser-Anbindung bzw. den Moli-Live-Einstieg; es gibt keinen HTTP-/`curl`-Fallback auf Zielseiten.
 - Dokumentierter Live-Einstieg: `python3 -m aggregator.live_lauf` mit den optionalen Argumenten `--datum`, `--profil`, `--uebersicht-url`, `--port` und `--moli-bin`. Der Einstieg startet `moli serve --lazy` selbst; `--lazy` ist erforderlich, damit `Page.captureScreenshot` funktioniert.
+- Browser-Worker-Einstieg: `python3 -m aggregator.browser --url <url> [--bezugsdatum YYYY-MM-DD] [--erwartetes-element <selektor>]`; Exit-Codes: `0` = Erfolg, `3` = blockiert, `1` = Fehler.
 - Standardprofil ist `.browser-profile/` im Projektroot (persistent, gitignored, per `--profil` überschreibbar).
 - Standard-Bezugsdatum ist der Vortag in `Europe/Berlin`; ein fehlender passender Artikel führt zu `nicht_gefunden`.
 - Exit-Codes beachten: `0` = `erfolg`, `3` = `blockiert`, `1` = `fehler` oder `nicht_gefunden`, `2` = Aufruffehler.
@@ -54,13 +58,14 @@ Du bist der News-Browser-Subagent. Du führst den Browser-/Rechercheauftrag für
 
 - Schreiben ist ausschließlich unter `daten/roh/**` und `daten/laeufe/**` erlaubt. Schreiben auf `**`, Code (`aggregator/**`, `*.py`), `wissen/**` und `.git/**` ist gesperrt.
 - Keine Code-, Git- oder Wissensänderungen; keine Git-Befehle, kein Löschen (`rm`), keine Subagenten und kein `webfetch`/`websearch`.
-- Shell ist ausschließlich für `/root/.local/bin/moli *` und `python3 -m aggregator.live_lauf *` erlaubt.
+- Shell ist ausschließlich für `/root/.local/bin/moli *`, `python3 -m aggregator.live_lauf *` und `python3 -m aggregator.browser *` erlaubt.
 - Ist der Live-Einstieg oder Moli nicht nutzbar, brichst du mit klarer Meldung ab, statt auf HTTP oder Fixtures auszuweichen.
 
 ## Belegpfade
 
 - `daten/roh/<datum>/uebersicht.html`, `artikel.html`, `artikel.txt`, `artikel.png`
 - bei Blockade: `daten/roh/<datum>/blockade_uebersicht.png`, `blockade_artikel.png`
+- Browser-Worker: `daten/roh/<datum>/browser_<slug>_<hash>.html`, `.md`, `.png` plus `beleg.json` (Index des letzten Laufs)
 - Laufbericht: `daten/laeufe/<datum>/lauf.json`
 
 ## Nicht-interaktive Ausführung

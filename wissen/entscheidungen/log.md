@@ -16,6 +16,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 
 **Regeln:** Genau ein Eintrag je Entscheidung (kein Sammelabschnitt; Codezäune zählen nicht mit). Der Bestand wird nicht nachträglich umgeschrieben — Korrekturen laufen über eine Revision. Werte dürfen umbrochen werden (Fortsetzungszeilen ohne Feldnamen). Fragment-Links können nach Split/Archiv ins Leere zeigen; stabil bleiben Datum und Kernsatz (QMD).
 
+## 2026-12-17: A5-Planung akzeptiert; Q1–Q7 als Defaults festgelegt
+
+- **Aufgabe:** [A5: Agentischer Browser-Worker mit menschenähnlicher Navigation](/aufgaben/a5-agentischer-browser-worker.md)
+- **Kontext:** Der `planner` hat die TDD-Feinplanung für A5 mit T37–T61 und den Paketen P1–P6 geliefert. Sieben Punkte waren als nicht blockierende Default-Annahmen (Q1–Q7) markiert.
+- **Entscheidung:** Die Defaults gelten: Q1 eigene, quellunabhängige generische Blockadeerkennung in `aggregator/browser.py` (inkl. `element_fehlt`), keine Änderung an Quellen-Adaptern und A1 bleibt unberührt; Q2 globale Obergrenze `obergrenze_s=30.0` pro Navigation/Worker-Lauf, konfigurierbar, Aktionspausen 0,4–1,5 s, Lesepausen 2–5 s; Q3 Quellen-Sperre seriell je Quelle/Host über `threading.Lock`, unterschiedliche Quellen dürfen parallel laufen, keine dauerhafte Prozesssperre; Q4 `moli serve`-Prozess und Profilpfad bleiben in A9 (`MoliServeTransport`, `.browser-profile/`), A5 definiert nur die injizierbare Transport-/Navigationsschnittstelle und integriert P6 additiv nach A9-Commit; Q5 `.opencode/agents/news-browser.md` legt A9 an, A5 ergänzt nach A9-Commit nur additiv `python3 -m aggregator.browser *` (keine Neuanlage); Q6 Belegschema `browser_<slug>_<hash>.html/.md/.png` plus `beleg.json` unter `daten/roh/<datum>/`, kein Überschreiben der A9-Belege `uebersicht.html`/`artikel.html`; Q7 Rückwärtsbewegung mit Wahrscheinlichkeit 0,15 (konfigurierbar), maximal eine Rückwärtsbewegung pro Navigation, nur bei vorhandenem Verlauf, keine Schleife.
+- **Begründung:** Die Defaults halten A5 von A1/A9 entkoppelt, machen das Zeitverhalten endlich und belegbar und verhindern Kollisionen der Belegpfade; die Schnittstellen bleiben injizierbar und testbar.
+- **Auswirkung:** Umsetzung P1–P6 erfolgte auf dieser Grundlage (`aggregator/browser.py`, `aggregator/tests/test_browser.py`, additives Agentenrecht); die Planung bleibt in der A5-Aufgabe dokumentiert. Aufgabe [A5](/aufgaben/a5-agentischer-browser-worker.md) steht auf `zur Abnahme`.
+
 ## 2026-12-17: A6 nutzt eigenen Laufbericht, optionalen Writer-Port und Exit-Codes 0–3
 
 - **Aufgabe:** [A6: Täglichen Gesamtlauf über OpenCode automatisieren](/aufgaben/a6-opencode-tageslauf.md)

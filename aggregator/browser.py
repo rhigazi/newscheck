@@ -1130,10 +1130,12 @@ def schreibe_belege(
 
 
 class MoliNavigationsTransport:
-    """Dünner Adapter um A9 `MoliServeTransport` für die CLI.
+    """Moli-Transport über `moli serve`/CDP für den Browser-Worker (P6).
 
-    Menschenähnliche Primitive (Elemente, Scrollen, Maus, Klick) folgen
-    additiv in P6; bis dahin sind sie neutrale No-ops.
+    Delegiert Start/Stop/Navigation/Screenshot an `MoliServeTransport` und
+    nutzt dessen CDP-Client (`_transport._cdp`) für die menschlichen
+    Primitive. Der optionale Parameter `transport` erlaubt das Injizieren
+    eines kompatiblen Transports/Fakes für Tests ohne echten Moli-Prozess.
     """
 
     def __init__(
@@ -1145,18 +1147,42 @@ class MoliNavigationsTransport:
         port: int | None = None,
         timeout: float = 30.0,
         uhr: Callable[[], datetime] | None = None,
+        transport: object | None = None,
     ) -> None:
-        from aggregator.moli_browser import MOLI_BIN, MoliServeTransport
+        self.timeout = float(timeout)
+        if transport is not None:
+            self._transport = transport
+        else:
+            from aggregator.moli_browser import MOLI_BIN, MoliServeTransport
 
-        self._transport = MoliServeTransport(
-            moli_bin=moli_bin if moli_bin is not None else MOLI_BIN,
-            profile_dir=profile_dir,
-            host=host,
-            port=port,
-            timeout=timeout,
-            uhr=uhr,
-        )
+            self._transport = MoliServeTransport(
+                moli_bin=moli_bin if moli_bin is not None else MOLI_BIN,
+                profile_dir=profile_dir,
+                host=host,
+                port=port,
+                timeout=timeout,
+                uhr=uhr,
+            )
         self._verlauf: list[str] = []
+
+    def _cdp(self):
+        cdp = getattr(self._transport, "_cdp", None)
+        if cdp is None:
+            raise BrowserFehler(
+                "moli serve ist nicht gestartet (kein CDP-Client verfügbar)"
+            )
+        return cdp
+
+    def _befehl(self, methode: str, params: dict | None = None) -> dict:
+        cdp = self._cdp()
+        try:
+            return cdp.befehl(methode, params, timeout=self.timeout)
+        except BrowserFehler:
+            raise
+        except Exception as exc:
+            raise BrowserFehler(
+                f"CDP-Befehl {methode} fehlgeschlagen: {exc}"
+            ) from exc
 
     def starte(self) -> None:
         self._transport.starte()
@@ -1171,30 +1197,137 @@ class MoliNavigationsTransport:
             raise BrowserFehler(
                 "Rückwärtsbewegung ohne Verlauf nicht möglich"
             )
+        ziel = self._verlauf[-2]
+        try:
+            ergebnis = self._transport.navigiere(ziel)
+        except BrowserFehler:
+            raise
+        except Exception as exc:
+            raise BrowserFehler(
+                f"Rückwärtsbewegung zu {ziel} fehlgeschlagen: {exc}"
+            ) from exc
         self._verlauf.pop()
-        ziel = self._verlauf[-1]
-        return self._transport.navigiere(ziel)
+        self._verlauf[-1] = ergebnis[0] or ziel
+        return ergebnis
 
     def finde_element(self, selektor: str) -> Rechteck | None:
-        return None
+        selektor_js = json.dumps(str(selektor))
+        ausdruck = (
+            "(function(){"
+            "try{"
+            f"var el=document.querySelector({selektor_js});"
+            "if(!el)return null;"
+            "var style=window.getComputedStyle?window.getComputedStyle(el):null;"
+            "if(style&&(style.display==='none'||style.visibility==='hidden'"
+            "||style.visibility==='collapse'))return null;"
+            "if(el.hidden===true)return null;"
+            "var rect=el.getBoundingClientRect();"
+            "if(!rect||rect.width<=0||rect.height<=0)return null;"
+            "var link=(el.tagName==='A'&&el.getAttribute('href'))?el:"
+            "(el.closest?el.closest('a[href]'):null);"
+            "var navigiert=false;"
+            "if(link){"
+            "var roh=String(link.getAttribute('href')||'').trim();"
+            "var klein=roh.toLowerCase();"
+            "if(roh&&!klein.startsWith('#')&&!klein.startsWith('javascript:')){"
+            "var ziel=String(link.href||roh).split('#')[0];"
+            "var aktuell=String((window.location&&window.location.href)||'')"
+            ".split('#')[0];"
+            "navigiert=ziel!==aktuell;"
+            "}"
+            "}"
+            "return {x:rect.left,y:rect.top,breite:rect.width,"
+            "hoehe:rect.height,navigiert:navigiert};"
+            "}catch(e){return null;}"
+            "})()"
+        )
+        try:
+            antwort = self._cdp().befehl(
+                "Runtime.evaluate",
+                {"expression": ausdruck, "returnByValue": True},
+                timeout=self.timeout,
+            )
+        except BrowserFehler:
+            raise
+        except Exception as exc:
+            raise BrowserFehler(
+                f"CDP-Auswertung für Selektor {selektor!r} fehlgeschlagen: {exc}"
+            ) from exc
+        if "exceptionDetails" in antwort:
+            return None
+        wert = antwort.get("result", {}).get("value")
+        if not isinstance(wert, dict):
+            return None
+        return _normalisiere_rechteck(wert)
 
     def rad(self, richtung: str, delta_px: int) -> None:
-        return None
+        if richtung == "unten":
+            delta_y = abs(int(delta_px))
+        elif richtung == "oben":
+            delta_y = -abs(int(delta_px))
+        else:
+            raise BrowserFehler(f"Unbekannte Scrollrichtung: {richtung}")
+        self._befehl(
+            "Input.dispatchMouseEvent",
+            {
+                "type": "mouseWheel",
+                "x": 0,
+                "y": 0,
+                "deltaX": 0,
+                "deltaY": delta_y,
+                "button": "none",
+                "buttons": 0,
+            },
+        )
+
+    def _mausbewegt(self, x: float, y: float) -> None:
+        self._befehl(
+            "Input.dispatchMouseEvent",
+            {
+                "type": "mouseMoved",
+                "x": float(x),
+                "y": float(y),
+                "button": "none",
+                "buttons": 0,
+            },
+        )
 
     def maus_bewegen(self, x: float, y: float) -> None:
-        return None
+        self._mausbewegt(x, y)
 
     def hover(self, x: float, y: float) -> None:
-        return None
+        self._mausbewegt(x, y)
 
     def klick(self, x: float, y: float) -> None:
-        return None
+        self._befehl(
+            "Input.dispatchMouseEvent",
+            {
+                "type": "mousePressed",
+                "x": float(x),
+                "y": float(y),
+                "button": "left",
+                "buttons": 1,
+                "clickCount": 1,
+            },
+        )
+        self._befehl(
+            "Input.dispatchMouseEvent",
+            {
+                "type": "mouseReleased",
+                "x": float(x),
+                "y": float(y),
+                "button": "left",
+                "buttons": 0,
+                "clickCount": 1,
+            },
+        )
 
     def screenshot(self) -> bytes:
         return self._transport.screenshot()
 
     def beende(self) -> None:
         self._transport.beende()
+        self._verlauf.clear()
 
 
 def _baue_parser() -> argparse.ArgumentParser:

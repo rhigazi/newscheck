@@ -85,6 +85,14 @@ opencode run --standalone --agent news-browser --format json --auto \
 - **Belege:** `daten/roh/<datum>/uebersicht.html`, `artikel.html`, `artikel.txt` und `artikel.png` (Erfolgs-Screenshot der Artikelseite; Pflicht im Erfolgspfad) unter `daten/roh/<datum>/`; bei Blockade `blockade_uebersicht.png` bzw. `blockade_artikel.png`. Quell-URL und Abrufzeitpunkt stehen im Laufbericht. Fehlt `artikel.png` bzw. schlägt der Screenshot fehl, gilt der Lauf als `fehler` mit `fehler_code: "screenshot_fehler"`.
 - **Fallback:** Wenn `moli serve` nicht startet oder keine Navigation möglich ist, bricht der Lauf mit klarer Meldung ab; kein Rückfall auf rohes `curl`/`requests` gegen blockierende Seiten.
 
+### Umsetzung A5 (Browser-Worker)
+
+- **Modul:** `aggregator/browser.py` mit `ZeitKonfig`/`Zeitsteuerung` (Defaults Aktionspausen 0,4–1,5 s, Lesepausen 2–5 s, `obergrenze_s=30.0`; Uhr, Sleep und RNG injizierbar), `BrowserTransport`-Protocol, `MenschlicheNavigation` (schrittweises Scrollen, Mausbewegung/Hover, Klick nur auf sichtbare, nicht navigierende Ziele, Warten mit Timeout, höchstens eine Rückwärtsbewegung je Navigation), `QuellenSperre` (`threading.Lock` je Quelle/Host, seriell), quellunabhängiger Blockadeerkennung (`http_403`/`http_429`/`http_503`, `cloudflare_marker`, `captcha_marker`, `leerer_inhalt`, `element_fehlt`), `BrowserWorker`, Belegschreiben und CLI.
+- **Belege:** `daten/roh/<datum>/browser_<slug>_<hash>.html`, `.md`, `.png` sowie kanonisches Manifest `<basis>.beleg.json` (URL, `abgerufen_am` mit Zeitzone, Status, Statuscode, Fehler-Code, relative Belegpfade); `beleg.json` im Datumsordner ist der Index des zuletzt geschriebenen Laufs. Alle Dateien werden atomar geschrieben; A9-Belege (`uebersicht.html`, `artikel.html`) bleiben unberührt.
+- **CLI:** `python3 -m aggregator.browser --url <url> [--bezugsdatum YYYY-MM-DD] [--erwartetes-element <selektor>] [--projekt-root <pfad>]`; Exit-Codes `0` = Erfolg, `3` = blockiert, `1` = Fehler (inkl. `moli serve`-Startfehler, kein HTTP-Fallback).
+- **Moli-Integration:** `MoliNavigationsTransport` in `aggregator/browser.py` nutzt den CDP-Client von `MoliServeTransport` (Elementerkennung, Maus, Scrollen, Klick, Zurück, Screenshot; Start/Stop/Profil in A9); additiv nach A9-Commit ergänzt, Protokolle in `aggregator/moli_browser.py`/`aggregator/beschaffung.py` unverändert.
+- **Agentenrecht:** `.opencode/agents/news-browser.md` erlaubt additiv `python3 -m aggregator.browser *`; alle übrigen Rechte bleiben fail-closed.
+
 ## Live-Einstieg und Live-Prüfung
 
 - **Modul:** `aggregator/live_lauf.py`, Aufruf `python3 -m aggregator.live_lauf [--datum YYYY-MM-DD] [--profil PFAD] [--uebersicht-url URL] [--port N] [--moli-bin PFAD]`.
