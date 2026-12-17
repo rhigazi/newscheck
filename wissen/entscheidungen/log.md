@@ -56,6 +56,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 - **Begründung:** Alle vier Punkte sind fachlich tragfähig, reversibel und halten den Live-Nachweis für die Projektleitung prüfbar; Q1 bewahrt die S1-Belege, Q4 verhindert stille Erfolgsmeldungen ohne Beleg.
 - **Auswirkung:** Umsetzung P1–P5 startet; die Planung bleibt in der A9-Aufgabe dokumentiert, S1/S2 werden durch den `tester` ausgeführt.
 
+## 2026-12-17: A11 Ergebnisse zurückgewiesen – vollständiger Artikel und echte Zahlen gefordert
+
+- **Aufgabe:** [A11: Ergebnisse der Vortags-Termine im Internet recherchieren](/aufgaben/a11-ergebnisrecherche-im-internet.md)
+- **Kontext:** Die Projektleitung hat die gelieferten Ergebnisse geprüft und die Ergebnisse **nicht akzeptiert**: Von 27 `veroeffentlicht`-Einträgen enthalten 13 keine verwertbaren Kennzahlen. Ursache: `_ergebnis_aus_artikel` (`aggregator/recherche_runner.py`) bricht nach ~600 Zeichen ab, damit stehen nur Headline und erster Absatz im Eintrag; die Zahlen weiter unten im Artikel fehlen. Beispiele: Thyssenkrupp Nucera nur Kursreaktion (+3,1 % / 7,16 Euro) statt der Jahreszahlen; mehrere PMI-/PPI-Termine ohne Indexwert; der Agent vermerkt teils selbst „ein konkreter Indexwert steht in der gefundenen Schlagzeile nicht". Wörtlich: „Jeder gefundene Artikel, der zu einem Eintrag aus der Tagesvorschau passt, muss gelesen und ausgewertet werden, bevor er dort eingetragen wird. Sonst macht das keinen Sinn." Und: „Es reicht mir nicht einfach nur positiv/negativ, sondern die jeweiligen Zahlen."
+- **Entscheidung:** **Abnahme-Blocker.** A11 bleibt `in Umsetzung`; neue verbindliche Akzeptanzkriterien: (1) vollständiger Artikel, keine 600-Zeichen-Kürzung, (2) je `veroeffentlicht`-Eintrag mindestens eine konkrete Zahl mit Einheit und Bezugsgröße (Indexwert, Inflationsrate, Umsatz, Gewinn, EPS, Prognose/Vormonat/Vorjahr), (3) ohne Zahlen im Artikel → `nicht_gefunden` mit Hinweis, kein Platzhalter oder Stimmungsurteil. Rücklauf an den `coder` mit höchster Priorität, zusätzlich zu den mittleren/niedrigen Review-Punkten. Danach erneute Live-Prüfung und Abnahme durch die Projektleitung.
+- **Begründung:** Ohne die Zahlen aus dem vollständigen Artikel ist die Recherche fachlich wertlos – genau dafür wurde A11 beauftragt. Die 27 gefundenen Quellen und 4 fail-closed-Einträge bleiben als Belege erhalten; der Fehler ist Implementierungsdetail, keine fachliche Entscheidung.
+- **Auswirkung:** Kein Produktivcode durch den Master; `donnerstag.txt` bleibt zunächst im Zustand des zurückgewiesenen Laufs (`18d47af`) und wird nach dem Fix neu geschrieben. Tagesplan-Schritt 51 zurück auf `läuft`, Schritt 52 auf `offen` (erneutes Review nach Fix).
+
 ## 2026-12-17: A11 Vollauf erfolgreich – 27 von 31 Terminen recherchiert
 
 - **Aufgabe:** [A11: Ergebnisse der Vortags-Termine im Internet recherchieren](/aufgaben/a11-ergebnisrecherche-im-internet.md)
