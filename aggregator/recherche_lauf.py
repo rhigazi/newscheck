@@ -21,6 +21,7 @@ from aggregator.quellen.boerse_stuttgart import UEBERSICHT_URL, bezugsdatum_stan
 from aggregator.recherche_browser import (
     Blaetterergebnis,
     MoliPagingBrowser,
+    schreibe_nachrichten_eintraege,
     suche_und_extrahiere,
 )
 
@@ -424,6 +425,7 @@ def haupt(
         bericht.fehler_code = ergebnis.fehler_code
 
         schritt_belege_schreiben()
+        schreibe_nachrichten_eintraege(ergebnis, bezugsdatum, root)
 
         artikel_screenshot: bytes | None = None
         if ergebnis.status == "blockiert":

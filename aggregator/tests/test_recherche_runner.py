@@ -266,6 +266,164 @@ def test_r7_agentendatei_rechercheur_fail_closed():
 
     body = teile[2]
     assert "recherche_ergebnisse.json" in body
+    assert "site:boerse-stuttgart.de" in body
     assert "dpa-AFX" in body
     assert "Börse Stuttgart" in body
     assert "Nie Zahlen erfinden" in body
+
+
+EINTRAG_URL = (
+    "https://www.boerse-stuttgart.de/de-de/nachrichten/detail/verbraucherpreise"
+)
+
+
+def _auftrag_fuer(termin_id: str, subjekt: str) -> RechercheAuftrag:
+    return RechercheAuftrag(
+        termin_id=termin_id,
+        termin_datum="2026-12-17",
+        kategorie="konjunktur",
+        uhrzeit="14:00",
+        land="DE",
+        subjekt=subjekt,
+        beschreibung=f"Veröffentlichung zu {subjekt}",
+        bezugsdatum=BEZUG,
+    )
+
+
+def _schreibe_eintraege(root: Path, eintraege: list[dict]) -> Path:
+    pfad = root / "daten" / "roh" / BEZUG / "nachrichten_eintraege.json"
+    pfad.parent.mkdir(parents=True, exist_ok=True)
+    pfad.write_text(json.dumps(eintraege, ensure_ascii=False), encoding="utf-8")
+    return pfad
+
+
+def _artikel_lader(text: str):
+    def laden(url: str) -> str:
+        del url
+        return (
+            "<html><body><article><h1>Verbraucherpreise</h1>"
+            f"<p>{text}</p></article></body></html>"
+        )
+
+    return laden
+
+
+LOKALER_TEXT = (
+    "Die Verbraucherpreise stiegen im Dezember um 3,2 Prozent. "
+    "Analysten erwarten eine moderate Entwicklung im kommenden Jahr."
+)
+
+
+def test_r8_lokaler_treffer_ohne_agentenaufruf(tmp_path):
+    _schreibe_eintraege(
+        tmp_path,
+        [{"titel": "Verbraucherpreise steigen im Dezember", "url": EINTRAG_URL}],
+    )
+    agent = FakeAgentRunner([])
+
+    lauf = recherchiere_gebuendelt(
+        [_auftrag("t1")],
+        projekt_root=tmp_path,
+        agent_runner=agent,
+        artikel_lader=_artikel_lader(LOKALER_TEXT),
+    )
+
+    assert agent.aufrufe == []
+    assert lauf.recherchiert == 1
+    assert lauf.ergebnisse[0].status == "veroeffentlicht"
+    assert "3,2 Prozent" in lauf.ergebnisse[0].ergebnis
+    assert [q.url for q in lauf.ergebnisse[0].quellen] == [EINTRAG_URL]
+
+
+def test_r9_nur_unmatched_termine_gehen_an_den_agenten(tmp_path):
+    _schreibe_eintraege(
+        tmp_path,
+        [{"titel": "Verbraucherpreise steigen im Dezember", "url": EINTRAG_URL}],
+    )
+    agent = FakeAgentRunner(
+        [
+            {
+                "termin_id": "t2",
+                "status": "gefunden",
+                "ergebnis": "Industrieproduktion legte um 1,1 Prozent zu",
+                "quellen": ["https://www.destatis.de/presse/2026"],
+            }
+        ]
+    )
+
+    lauf = recherchiere_gebuendelt(
+        [_auftrag("t1"), _auftrag_fuer("t2", "Industrieproduktion")],
+        projekt_root=tmp_path,
+        agent_runner=agent,
+        artikel_lader=_artikel_lader(LOKALER_TEXT),
+    )
+
+    assert len(agent.aufrufe) == 1
+    auftrag_pfad = (
+        tmp_path / "daten" / "laeufe" / BEZUG / "recherche_auftrag.json"
+    )
+    auftrag = json.loads(auftrag_pfad.read_text(encoding="utf-8"))
+    assert [eintrag["termin_id"] for eintrag in auftrag["termine"]] == ["t2"]
+    assert [q.url for q in lauf.ergebnisse[0].quellen] == [EINTRAG_URL]
+    assert lauf.ergebnisse[1].ergebnis == (
+        "Industrieproduktion legte um 1,1 Prozent zu"
+    )
+
+
+def test_r10_fehlende_eintraege_datei_geht_an_agent(tmp_path):
+    assert not (
+        tmp_path / "daten" / "roh" / BEZUG / "nachrichten_eintraege.json"
+    ).exists()
+    agent = FakeAgentRunner(
+        [
+            {
+                "termin_id": "t1",
+                "status": "gefunden",
+                "ergebnis": "Extern recherchiert",
+                "quellen": ["https://www.destatis.de/presse/2026"],
+            }
+        ]
+    )
+
+    lauf = recherchiere_gebuendelt(
+        [_auftrag("t1")],
+        projekt_root=tmp_path,
+        agent_runner=agent,
+        artikel_lader=_artikel_lader(LOKALER_TEXT),
+    )
+
+    assert len(agent.aufrufe) == 1
+    assert lauf.ergebnisse[0].ergebnis == "Extern recherchiert"
+
+
+def test_r11_lokaler_treffer_ohne_quelle_wird_nicht_uebernommen(tmp_path):
+    _schreibe_eintraege(
+        tmp_path,
+        [
+            {"titel": "Verbraucherpreise steigen im Dezember", "url": ""},
+            {"titel": "Verbraucherpreise: weitere Meldung", "url": "/relativ"},
+        ],
+    )
+    agent = FakeAgentRunner(
+        [
+            {
+                "termin_id": "t1",
+                "status": "gefunden",
+                "ergebnis": "Extern mit Beleg",
+                "quellen": ["https://www.destatis.de/presse/2026"],
+            }
+        ]
+    )
+
+    lauf = recherchiere_gebuendelt(
+        [_auftrag("t1")],
+        projekt_root=tmp_path,
+        agent_runner=agent,
+        artikel_lader=_artikel_lader(LOKALER_TEXT),
+    )
+
+    assert len(agent.aufrufe) == 1
+    assert lauf.ergebnisse[0].ergebnis == "Extern mit Beleg"
+    assert [q.url for q in lauf.ergebnisse[0].quellen] == [
+        "https://www.destatis.de/presse/2026"
+    ]

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import inspect
+import json
 from datetime import date, datetime
 from pathlib import Path
 from urllib.parse import urljoin
@@ -13,10 +14,13 @@ from aggregator.beschaffung import AbrufFehler, Seitenabruf
 from aggregator.quellen.boerse_stuttgart import UEBERSICHT_URL
 from aggregator.recherche_browser import (
     _JS_HYDRATION,
+    _eintraege_als_daten,
     _eintraege_info,
     _js_eintraege_geaendert,
+    Blaetterergebnis,
     MoliPagingBrowser,
     PagingBrowser,
+    schreibe_nachrichten_eintraege,
     suche_und_extrahiere,
 )
 
@@ -846,3 +850,41 @@ def test_default_grenzen_decken_live_lauf_ab():
     parameter = inspect.signature(suche_und_extrahiere).parameters
     assert parameter["max_klicks"].default == 40
     assert parameter["timeout_s"].default == 180.0
+
+
+def test_nachrichten_eintraege_als_strukturiertes_beleg(tmp_path):
+    html = (
+        "<html><body>"
+        '<a href="/nachrichten/detail/a">Verbraucherpreise</a>'
+        '<a href="https://www.boerse-stuttgart.de/nachrichten/detail/b">'
+        "Industrieproduktion</a>"
+        '<a href="/nachrichten/uebersicht">Menü</a>'
+        "</body></html>"
+    )
+
+    eintraege = _eintraege_als_daten(html, UEBERSICHT_URL)
+
+    assert [eintrag["titel"] for eintrag in eintraege] == [
+        "Verbraucherpreise",
+        "Industrieproduktion",
+    ]
+    assert eintraege[0]["url"] == urljoin(
+        UEBERSICHT_URL, "/nachrichten/detail/a"
+    )
+    assert eintraege[1]["url"] == (
+        "https://www.boerse-stuttgart.de/nachrichten/detail/b"
+    )
+
+    ergebnis = Blaetterergebnis(
+        status="erfolg", nachrichten_eintraege=eintraege
+    )
+    ziel = schreibe_nachrichten_eintraege(ergebnis, BEZUGSDATUM, tmp_path)
+
+    assert ziel == (
+        tmp_path
+        / "daten"
+        / "roh"
+        / "2026-12-16"
+        / "nachrichten_eintraege.json"
+    )
+    assert json.loads(ziel.read_text(encoding="utf-8")) == eintraege

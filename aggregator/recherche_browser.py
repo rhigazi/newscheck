@@ -10,6 +10,7 @@ from dataclasses import dataclass, field
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Callable, Protocol, runtime_checkable
+from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
 
@@ -120,6 +121,26 @@ def _eintraege_info(html: str) -> tuple[int, str]:
     return len(teile), "\n".join(teile)
 
 
+def _eintraege_als_daten(html: str, basis_url: str) -> list[dict]:
+    """Strukturiert die im DOM gesehenen Nachrichten-Links (Titel + absolute URL)."""
+
+    _anzahl, signatur = _eintraege_info(html)
+    eintraege: list[dict] = []
+    gesehen: set[str] = set()
+    for zeile in signatur.splitlines():
+        if "|" not in zeile:
+            continue
+        href, titel = zeile.split("|", 1)
+        if not titel:
+            continue
+        url = urljoin(basis_url, href)
+        if url in gesehen:
+            continue
+        gesehen.add(url)
+        eintraege.append({"titel": titel, "url": url})
+    return eintraege
+
+
 def _normalisiere_text(text: str) -> str:
     return " ".join((text or "").split())
 
@@ -157,6 +178,31 @@ class Blaetterergebnis:
     fehler_code: str | None = None
     quellen_abrufe: list[dict] = field(default_factory=list)
     schritte: list[dict] = field(default_factory=list)
+    nachrichten_eintraege: list[dict] = field(default_factory=list)
+
+
+def schreibe_nachrichten_eintraege(
+    ergebnis: Blaetterergebnis,
+    bezugsdatum: date | str,
+    projekt_root: Path | None = None,
+) -> Path | None:
+    """Legt die beim Blättern gesehenen Nachrichten als Beleg ab (best effort)."""
+
+    datum_text = (
+        bezugsdatum if isinstance(bezugsdatum, str) else bezugsdatum.isoformat()
+    )
+    root = Path(projekt_root) if projekt_root is not None else Path.cwd()
+    ziel = root / "daten" / "roh" / datum_text / "nachrichten_eintraege.json"
+    inhalt = (
+        json.dumps(ergebnis.nachrichten_eintraege, ensure_ascii=False, indent=2)
+        + "\n"
+    )
+    try:
+        ziel.parent.mkdir(parents=True, exist_ok=True)
+        ziel.write_text(inhalt, encoding="utf-8")
+    except OSError:
+        return None
+    return ziel
 
 
 @runtime_checkable
@@ -393,7 +439,15 @@ def suche_und_extrahiere(
         ergebnis.fehler = meldung
         return ergebnis
 
+    def sammle_eintraege(html: str, url: str | None) -> None:
+        vorhanden = {eintrag["url"] for eintrag in ergebnis.nachrichten_eintraege}
+        for eintrag in _eintraege_als_daten(html, url or ""):
+            if eintrag["url"] not in vorhanden:
+                ergebnis.nachrichten_eintraege.append(eintrag)
+                vorhanden.add(eintrag["url"])
+
     def erfasse_schritt(name: str, html: str, url: str | None) -> None:
+        sammle_eintraege(html, url)
         titel, text_auszug = _schritt_metadaten(html)
         eintrag: dict = {
             "schritt": name,
@@ -520,6 +574,7 @@ def suche_und_extrahiere(
     protokolliere_abruf(uebersicht_abruf, uebersicht_url)
     ergebnis.uebersicht_html = uebersicht_abruf.html or ""
     basis_url = uebersicht_abruf.url or uebersicht_url
+    sammle_eintraege(ergebnis.uebersicht_html, basis_url)
     blockade_code = erkenne_blockade(uebersicht_abruf)
     if blockade_code is not None:
         erfasse_schritt("blockade", ergebnis.uebersicht_html, basis_url)

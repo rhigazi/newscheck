@@ -3,14 +3,21 @@
 from __future__ import annotations
 
 import json
+import re
 import subprocess
+import urllib.request
 from collections.abc import Callable, Iterable, Mapping, Sequence
 from dataclasses import asdict, dataclass
 from datetime import datetime
 from pathlib import Path
 from typing import Protocol
+from urllib.parse import urlsplit
 
 from aggregator.beschaffung import uhr_jetzt
+from aggregator.quellen.boerse_stuttgart import (
+    LeererInhaltFehler,
+    extrahiere_artikeltext,
+)
 from aggregator.recherche import (
     RechercheAuftrag,
     RechercheErgebnis,
@@ -24,6 +31,8 @@ STANDARD_MODELL = "opencode-go/hy4-flash"
 STANDARD_TIMEOUT_SEKUNDEN = 1200.0
 AUFTRAG_DATEINAME = "recherche_auftrag.json"
 ERGEBNISSE_DATEINAME = "recherche_ergebnisse.json"
+EINTRAEGE_DATEINAME = "nachrichten_eintraege.json"
+ARTIKEL_TIMEOUT_SEKUNDEN = 15.0
 
 # Der Agent meldet „gefunden"; A3 kennt diesen Status nicht und erwartet einen
 # seiner STATUS_WERTE. „veroeffentlicht" ist die passende Entsprechung.
@@ -78,9 +87,11 @@ def baue_recherche_befehl(
 def _baue_prompt(bezug: str, anzahl: int) -> str:
     return (
         f"Lies den angehängten Rechercheauftrag (Bezug {bezug}, {anzahl} Termine) "
-        "und recherchiere zu JEDEM Termin im Internet das Ergebnis: Zahlen und "
-        "deren Interpretation aus Nachrichten (z. B. dpa-AFX, Börse Stuttgart, "
-        "Finanzportale). Schreibe das Ergebnis als JSON-Array mit einem Objekt je "
+        "und recherchiere zu JEDEM Termin das Ergebnis. Suche zuerst mit "
+        f"site:boerse-stuttgart.de und dem Vortagsdatum; erst bei keinem Treffer "
+        "allgemein im Internet (z. B. dpa-AFX, Finanzportale). Zahlen und deren "
+        "Interpretation stammen ausschließlich aus den gefundenen Nachrichten. "
+        "Schreibe das Ergebnis als JSON-Array mit einem Objekt je "
         f"Termin nach daten/laeufe/{bezug}/{ERGEBNISSE_DATEINAME}. Jeder Eintrag "
         "enthält termin_id, status, ergebnis, quellen (URL-Liste), hinweis und "
         "konfidenz. Bei keinem Fund: status 'nicht_gefunden', leeres ergebnis, "
@@ -179,6 +190,158 @@ def _bereite_eintrag_vor(roh: object) -> object:
     return daten
 
 
+_STOPWORTER = frozenset(
+    {
+        "und", "der", "die", "das", "den", "dem", "des", "mit", "von", "vom",
+        "zum", "zur", "im", "in", "am", "an", "auf", "bei", "für", "aus",
+        "neu", "neue", "nach", "sich", "ist", "sind", "wird", "werden",
+    }
+)
+_TOKEN_MUSTER = re.compile(r"[^a-z0-9äöüß]+")
+_SATZ_MUSTER = re.compile(r"(?<=[.!?])\s+")
+
+
+def _tokens(text: object) -> set[str]:
+    if not isinstance(text, str):
+        return set()
+    return {
+        token
+        for token in _TOKEN_MUSTER.split(text.casefold())
+        if len(token) >= 4 and token not in _STOPWORTER
+    }
+
+
+def _gueltige_url(wert: object) -> str | None:
+    if not isinstance(wert, str):
+        return None
+    url = wert.strip()
+    try:
+        teile = urlsplit(url)
+    except ValueError:
+        return None
+    if teile.scheme.lower() not in ("http", "https") or not teile.hostname:
+        return None
+    return url
+
+
+def _passt_eintrag(auftrag: RechercheAuftrag, eintrag: Mapping) -> bool:
+    titel_tokens = _tokens(eintrag.get("titel"))
+    subjekt_tokens = _tokens(auftrag.subjekt)
+    if not titel_tokens or not subjekt_tokens:
+        return False
+    treffer = len(subjekt_tokens & titel_tokens)
+    if len(subjekt_tokens) == 1:
+        return treffer == 1
+    if treffer >= max(2, len(subjekt_tokens) - 1):
+        return True
+    return treffer >= 1 and bool(_tokens(auftrag.beschreibung) & titel_tokens)
+
+
+def _lade_eintraege(root: Path, bezug: str) -> list[Mapping]:
+    pfad = root / "daten" / "roh" / bezug / EINTRAEGE_DATEINAME
+    try:
+        daten = json.loads(pfad.read_text(encoding="utf-8"))
+    except (OSError, ValueError, TypeError):
+        return []
+    if isinstance(daten, Mapping):
+        daten = daten.get("eintraege")
+    if not isinstance(daten, list):
+        return []
+    return [eintrag for eintrag in daten if isinstance(eintrag, Mapping)]
+
+
+def _standard_artikel_lader(url: str) -> str | None:
+    try:
+        with urllib.request.urlopen(
+            url, timeout=ARTIKEL_TIMEOUT_SEKUNDEN
+        ) as antwort:
+            return antwort.read().decode("utf-8", errors="replace")
+    except Exception:
+        return None
+
+
+def _ergebnis_aus_artikel(text: object) -> str:
+    """Übernimmt Zahlen und Interpretation aus dem Artikeltext (ohne Zusatz)."""
+
+    normalisiert = " ".join(str(text or "").split())
+    if not normalisiert:
+        return ""
+    auswahl: list[str] = []
+    laenge = 0
+    for satz in _SATZ_MUSTER.split(normalisiert):
+        if auswahl and laenge + len(satz) > 600:
+            break
+        auswahl.append(satz)
+        laenge += len(satz)
+    return " ".join(auswahl)
+
+
+def _lokale_ergebnisse(
+    auftraege: Sequence[RechercheAuftrag],
+    root: Path,
+    bezug: str,
+    artikel_lader: Callable[[str], str | None],
+    uhr: Callable[[], datetime],
+) -> dict[str, RechercheErgebnis]:
+    """Stufe 1: Treffer aus den lokal gesammelten Börse-Stuttgart-Einträgen."""
+
+    eintraege = _lade_eintraege(root, bezug)
+    gefunden: dict[str, RechercheErgebnis] = {}
+    for auftrag in auftraege:
+        for eintrag in eintraege:
+            if not _passt_eintrag(auftrag, eintrag):
+                continue
+            url = _gueltige_url(eintrag.get("url"))
+            if url is None:
+                continue
+            try:
+                html = artikel_lader(url)
+                if not html:
+                    continue
+                artikel = extrahiere_artikeltext(html, url)
+                ergebnis_text = _ergebnis_aus_artikel(artikel.text)
+            except (LeererInhaltFehler, OSError, ValueError, TypeError):
+                continue
+            if not ergebnis_text:
+                continue
+            roh = {
+                "termin_id": auftrag.termin_id,
+                "status": "veroeffentlicht",
+                "ergebnis": ergebnis_text,
+                "quellen": [url],
+                "hinweis": f"Lokaler Treffer: {str(eintrag.get('titel') or '').strip()}",
+            }
+            gefunden[auftrag.termin_id] = normalisiere_rechercheergebnis(
+                auftrag.termin_id, _bereite_eintrag_vor(roh), uhr=uhr
+            )
+            break
+    return gefunden
+
+
+def _kombiniere(
+    termin_ids: Sequence[str],
+    lokale: Mapping[str, RechercheErgebnis],
+    uhr: Callable[[], datetime],
+    *,
+    agent_ergebnisse: Mapping[str, RechercheErgebnis] | None = None,
+    hinweis: str | None = None,
+) -> RechercheLaufErgebnis:
+    """Führt Stufe 1 und 2 in der ursprünglichen Terminreihenfolge zusammen."""
+
+    agent_ergebnisse = agent_ergebnisse or {}
+    ergebnisse: list[RechercheErgebnis] = []
+    for termin_id in termin_ids:
+        if termin_id in lokale:
+            ergebnisse.append(lokale[termin_id])
+        elif termin_id in agent_ergebnisse:
+            ergebnisse.append(agent_ergebnisse[termin_id])
+        else:
+            ergebnisse.append(
+                _nicht_gefunden(termin_id, hinweis or "Kein Ergebnis", uhr)
+            )
+    return RechercheLaufErgebnis(ergebnisse=tuple(ergebnisse))
+
+
 def recherchiere_gebuendelt(
     termine: Iterable[object],
     *,
@@ -186,17 +349,17 @@ def recherchiere_gebuendelt(
     projekt_root: Path | None = None,
     ziel_verzeichnis: Path | None = None,
     agent_runner: AgentRunner | None = None,
+    artikel_lader: Callable[[str], str | None] | None = None,
     opencode_bin: str = OPENCODE_BIN,
     agent: str = STANDARD_AGENT,
     modell: str = STANDARD_MODELL,
     timeout_sekunden: float = STANDARD_TIMEOUT_SEKUNDEN,
     uhr: Callable[[], datetime] = uhr_jetzt,
 ) -> RechercheLaufErgebnis:
-    """Gibt alle Termine gebündelt an einen Agenten und normalisiert die Results.
+    """Erst lokale Börse-Stuttgart-Treffer, dann der Agent für den Rest.
 
-    Bei jedem Fehler (Auftrag, Agent, Zeitüberschreitung, Ergebnisdatei) fallen
-    alle Termine fail-closed auf ``nicht_gefunden`` zurück; es gibt keine
-    Exception nach außen.
+    Fehler in Stufe 1 oder 2 erzeugen keine erfundenen Ergebnisse; betroffene
+    Termine werden fail-closed auf ``nicht_gefunden`` gesetzt.
     """
 
     termin_liste = list(termine)
@@ -221,6 +384,17 @@ def recherchiere_gebuendelt(
             "unbekannt",
         )
 
+    lader = artikel_lader if artikel_lader is not None else _standard_artikel_lader
+    try:
+        lokale = _lokale_ergebnisse(auftraege, root, bezug_text, lader, uhr)
+    except Exception:
+        lokale = {}
+    verbleibende = [
+        auftrag for auftrag in auftraege if auftrag.termin_id not in lokale
+    ]
+    if not verbleibende:
+        return _kombiniere(termin_ids, lokale, uhr)
+
     lauf_dir = (
         Path(ziel_verzeichnis)
         if ziel_verzeichnis is not None
@@ -230,11 +404,11 @@ def recherchiere_gebuendelt(
     ergebnisse_pfad = lauf_dir / ERGEBNISSE_DATEINAME
     auftrag_daten = {
         "bezug": bezug_text,
-        "termine": [asdict(auftrag) for auftrag in auftraege],
+        "termine": [asdict(auftrag) for auftrag in verbleibende],
     }
     befehl = baue_recherche_befehl(
         auftrag_pfad,
-        _baue_prompt(bezug_text, len(auftraege)),
+        _baue_prompt(bezug_text, len(verbleibende)),
         opencode_bin=opencode_bin,
         agent=agent,
         modell=modell,
@@ -247,8 +421,11 @@ def recherchiere_gebuendelt(
             encoding="utf-8",
         )
     except OSError as exc:
-        return _alle_nicht_gefunden(
-            termin_ids, f"Rechercheauftrag konnte nicht geschrieben werden: {exc}", uhr
+        return _kombiniere(
+            termin_ids,
+            lokale,
+            uhr,
+            hinweis=f"Rechercheauftrag konnte nicht geschrieben werden: {exc}",
         )
 
     runner = agent_runner if agent_runner is not None else _subprocess_agent_runner
@@ -257,25 +434,35 @@ def recherchiere_gebuendelt(
             befehl, cwd=root, timeout_sekunden=timeout_sekunden
         )
     except Exception as exc:
-        return _alle_nicht_gefunden(
-            termin_ids, f"Agentenfehler: {type(exc).__name__}: {exc}", uhr
+        return _kombiniere(
+            termin_ids,
+            lokale,
+            uhr,
+            hinweis=f"Agentenfehler: {type(exc).__name__}: {exc}",
         )
     if isinstance(agenten_ergebnis, AgentenErgebnis) and not agenten_ergebnis.erfolg:
-        return _alle_nicht_gefunden(
+        return _kombiniere(
             termin_ids,
-            agenten_ergebnis.fehler or "Agentendurchlauf fehlgeschlagen",
+            lokale,
             uhr,
+            hinweis=agenten_ergebnis.fehler or "Agentendurchlauf fehlgeschlagen",
         )
 
     try:
         rohdaten = json.loads(ergebnisse_pfad.read_text(encoding="utf-8"))
     except (OSError, ValueError, TypeError) as exc:
-        return _alle_nicht_gefunden(
-            termin_ids, f"Ergebnisdatei nicht lesbar: {exc}", uhr
+        return _kombiniere(
+            termin_ids,
+            lokale,
+            uhr,
+            hinweis=f"Ergebnisdatei nicht lesbar: {exc}",
         )
     if not isinstance(rohdaten, list):
-        return _alle_nicht_gefunden(
-            termin_ids, "Ergebnisdatei enthält kein JSON-Array", uhr
+        return _kombiniere(
+            termin_ids,
+            lokale,
+            uhr,
+            hinweis="Ergebnisdatei enthält kein JSON-Array",
         )
 
     eintraege: dict[str, object] = {}
@@ -285,19 +472,18 @@ def recherchiere_gebuendelt(
             if isinstance(termin_id, str) and termin_id.strip():
                 eintraege[termin_id.strip()] = roh
 
-    ergebnisse: list[RechercheErgebnis] = []
-    for termin_id in termin_ids:
+    agent_ergebnisse: dict[str, RechercheErgebnis] = {}
+    for auftrag in verbleibende:
+        termin_id = auftrag.termin_id
         roh = eintraege.get(termin_id)
         if roh is None:
-            ergebnisse.append(
-                _nicht_gefunden(
-                    termin_id, "Kein Agenteneintrag für diesen Termin", uhr
-                )
+            agent_ergebnisse[termin_id] = _nicht_gefunden(
+                termin_id, "Kein Agenteneintrag für diesen Termin", uhr
             )
-            continue
-        ergebnisse.append(
-            normalisiere_rechercheergebnis(
+        else:
+            agent_ergebnisse[termin_id] = normalisiere_rechercheergebnis(
                 termin_id, _bereite_eintrag_vor(roh), uhr=uhr
             )
-        )
-    return RechercheLaufErgebnis(ergebnisse=tuple(ergebnisse))
+    return _kombiniere(
+        termin_ids, lokale, uhr, agent_ergebnisse=agent_ergebnisse
+    )
