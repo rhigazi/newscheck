@@ -1,0 +1,66 @@
+---
+type: Task
+title: 'A13: Morning-Briefing-Artikel automatisch finden und in den Tagestext einfügen'
+description: Die täglichen Morning-Briefing-Meldungen von Börse Stuttgart (Deutschland/Europa sowie USA/Asien) automatisch in der Nachrichtenliste erkennen, ihre Artikeltexte auslesen und in die Tagesdatei einfügen.
+task_status: offen
+phase: 2 Planung
+priority: hoch
+assigned_to: coder
+user_story: /projekt/user-stories/us-03-ergebnisse-recherchieren.md
+owner: ai
+freigabe: false
+---
+
+# Ziel
+
+Als Projektleitung möchte ich, dass die **Morning-Briefing-Veröffentlichungen** von Börse Stuttgart jeden Morgen automatisch gefunden und in den **Tages-Text** eingefügt werden. Die Artikel beginnen immer mit der Bezeichnung `MORNING BRIEFING` – einmal für **Deutschland/Europa**, einmal für **USA/Asien**. Die Projektleitung hat dazu ein Screenshot-Beispiel geliefert (Uhrzeit 07:31, Titel `MORNING BRIEFING - Deutschland/Europa -2-` bzw. `MORNING BRIEFING - Deutschland/Europa`, Quelle `Marktberichte/Unternehmensnachrichten / Dow Jones Newswires`).
+
+ Es reicht nicht, nur die Schlagzeilen zu übernehmen – der **Artikeltext** soll in die Tagesdatei aufgenommen werden (analog zur vollständigen Artikelauswertung aus A11).
+
+# Akzeptanzkriterien
+
+- Die Erkennung findet in der Nachrichtenliste von Börse Stuttgart alle Einträge, deren Titel mit `MORNING BRIEFING` beginnt; die Zuordnung zu **Deutschland/Europa** und **USA/Asien** erfolgt anhand des Titels.
+- Fortsetzungsausgaben (z. B. `-2-`, `-3-`) werden als eigene Einträge erkannt und nicht überschrieben oder fälschlich zusammengeführt.
+- Für jeden erkannten Eintrag wird der **vollständige Artikeltext** über die vorhandene Moli-Browser-Anbindung gelesen (wie in A11, inklusive Blockade-Erkennung, ohne HTTP-Fallback, ohne Boilerplate/Video-Blöcke).
+- Jeder übernommene Text nennt eine **echte Quellen-URL**; ohne echten Fund bleibt der Eintrag leer mit Hinweis (`nicht_gefunden`), es werden keine Texte erfunden.
+- Die Texte werden als neuer Abschnitt `MORNING BRIEFING` in die **Tagesdatei des aktuellen Tages** (`donnerstag.txt`, 17.12.) geschrieben – additiv, ohne bestehende Abschnitte (`[TERMINE …]`, A11-Ergebnisse, Archivblöcke) zu verändern.
+- Der neue Schalter ist **opt-in**; das Default-Verhalten des Aggregators und der A9-/A11-Läufe bleibt unverändert.
+- Bestehende Tests bleiben grün; keine neuen Abhängigkeiten ohne Ansage; kein Video-Parser (A10 verworfen).
+
+# Testfälle (TDD)
+
+- Erkennung: Titel `MORNING BRIEFING - Deutschland/Europa`, `…-2-`, `…USA/Asien` → drei Einträge mit korrekter Kategorie und Reihenfolge.
+- Negativ: Titel ohne `MORNING BRIEFING`-Präfix → kein Treffer; `Video`-Einträge → kein Treffer.
+- Extraktion: vollständiger Artikeltext mitten im Text (jenseits 600 Zeichen) landet im Eintrag; Boilerplate (`Wertpapiere im Kontext`, `Weitere relevante Nachrichten`, `Videos`) wird abgeschnitten; Quelle ist die echte Artikel-URL.
+- Fail-closed: Blockade/403 oder fehlender Artikel → `nicht_gefunden` mit Hinweis, keine Quelle, kein erfundener Text.
+- Writer: `MORNING BRIEFING`-Abschnitt erscheint in `donnerstag.txt`, bestehende Blöcke bleiben byte-identisch erhalten; ohne Schalter kein Abschnitt.
+- Live-Probe: echte Börse-Stuttgart-Nachrichtenliste des aktuellen Tages, Morning-Briefing-Treffer mit Text und Quelle prüfen.
+
+# Kontext
+
+Im Projekt liegen bereits strukturierte Belege vor: `daten/roh/2026-12-16/nachrichten_eintraege.json` enthält **fünf** Morning-Briefing-Einträge (07:30 `MORNING BRIEFING - Deutschland/Europa` samt `-2-`/`-3-`, 07:45 `MORNING BRIEFING - USA/Asien` samt `-2-`), jeweils mit Titel und URL. Die Wochendateien `montag.txt`, `freitag.txt` enthalten bereits Abschnitte `# MORNING BRIEFING - Deutschland/Europa` und `# MORNING BRIEFING - USA/Asien` – diese Formatkonvention ist zu übernehmen. A11 stellt den Moli-Artikel-Lader, die Blockade-Erkennung, die vollständige Artikelauswertung und den Boilerplate-Schnitt bereit; diese Logik ist wiederzuverwenden, nicht zu duplizieren. A4 schreibt die Wochendateien; der neue Abschnitt wird additiv ergänzt.
+
+Zeitmodell: Die Morning Briefings erscheinen **am Morgen des aktuellen Handelstags**; die Tagesvorschau des Vortags liefert die Termine. Ziel ist die Tagesdatei des aktuellen Tages (17.12. → `donnerstag.txt`). Die bereits erfassten Einträge vom 16.12. dienen als Beleg und Fallback, aber die Briefings des 17.12. müssen eigens beschafft werden (siehe Fragen).
+
+# Betroffene Dateien
+
+- neu: `aggregator/morning_briefing.py` (Erkennung + Extraktion) und `aggregator/tests/test_morning_briefing.py`
+- `aggregator/writer.py` (additiv: Abschnitt `MORNING BRIEFING`)
+- `aggregator/e2e_lauf.py` (additiv: opt-in-Schalter, Default unverändert)
+- Wiederverwendung aus A11: `aggregator/recherche_runner.py` (Moli-Loader, Blockade, Artikelauswertung, Boilerplate-Schnitt)
+
+Keine Änderung an `aggregator/parser.py`, A9-/A11-Logik selbst, `donnerstag.txt` von Hand. Kein Video-Parser (A10 verworfen, Kennung nicht wiederverwenden).
+
+# Fragen an die Projektleitung
+
+- Q1 – Zieldatei und Abschnitt: Ist mit „Tages Text" die aktuelle Tagesdatei `donnerstag.txt` (17.12.) gemeint und soll der Abschnitt `MORNING BRIEFING` dort additiv ergänzt werden? Offene Entscheidung: Ziel und Position. Bis zur Antwort prüfe ich die bestehenden `MORNING BRIEFING`-Abschnitte in den Wochendateien. **Default-Annahme:** ja, `donnerstag.txt`, eigener Abschnitt am Ende, bestehende Blöcke unverändert.
+
+- Q2 – Fortsetzungen: Die Liste enthält `MORNING BRIEFING - Deutschland/Europa`, `-2-`, `-3-` und `USA/Asien`, `-2-`. Sollen **alle Teile** übernommen werden oder nur die Basisausgabe je Region? Offene Entscheidung: Umfang. Bis zur Antwort inventarisiere ich die fünf vorhandenen Einträge. **Default-Annahme:** alle gefundenen Teile, in der Reihenfolge der Nachrichtenliste, mit Teil-Kennzeichnung im Titel.
+
+- Q3 – Textumfang: Soll der **vollständige Artikeltext** (wie bei A11) übernommen werden – oder genügt ein Auszug? Offene Entscheidung: Umfang pro Eintrag. Bis zur Antwort prüfe ich die Wiederverwendbarkeit des A11-Extraktors. **Default-Annahme:** vollständiger Artikeltext, echte Quelle, keine Boilerplate/Video-Blöcke.
+
+- Q4 – Zeitmodell/Quelle: Die Morning Briefings erscheinen am Morgen des **17.12.**, die vorhandenen 250 Einträge stammen vom **16.12.**. Soll A13 einen eigenen Börse-Stuttgart-Browse für den 17.12. machen und die 16.12.-Einträge nur als Fallback nutzen? Offene Entscheidung: Beschaffungsweg. Bis zur Antwort prüfe ich, wie `recherche_lauf`/`recherche_browser` datumsgesteuert arbeiten. **Default-Annahme:** eigener Browse für den aktuellen Tag, vorhandene Einträge als Fallback und Beleg.
+
+# Ergebnisse
+
+*Noch keine.*

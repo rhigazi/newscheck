@@ -7,6 +7,7 @@ Alle Aufgaben liegen als eigene Dateien in diesem Verzeichnis. Das Format ist in
 - [A7: Erweiterbare Quellenarchitektur für zehn weitere Aggregationsaufgaben](/aufgaben/a7-erweiterbare-quellen.md) — offen · Phase 2 Planung · Priorität mittel
 
 - [A12: Risikobewertung aus Tages- und Wochenvorschau für den Handelstag](/aufgaben/a12-risikobewertung-tages-und-wochenvorschau.md) — offen · Phase 2 Planung · Priorität hoch · Fragen an die Projektleitung offen
+- [A13: Morning-Briefing-Artikel automatisch finden und in den Tagestext einfügen](/aufgaben/a13-morning-briefing-in-tagentext.md) — offen · Phase 2 Planung · Priorität hoch · Fragen an die Projektleitung offen
 
 # Laufende Aufgaben
 

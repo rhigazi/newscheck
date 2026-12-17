@@ -56,6 +56,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 - **Begründung:** Alle vier Punkte sind fachlich tragfähig, reversibel und halten den Live-Nachweis für die Projektleitung prüfbar; Q1 bewahrt die S1-Belege, Q4 verhindert stille Erfolgsmeldungen ohne Beleg.
 - **Auswirkung:** Umsetzung P1–P5 startet; die Planung bleibt in der A9-Aufgabe dokumentiert, S1/S2 werden durch den `tester` ausgeführt.
 
+## 2026-12-17: A13 angenommen – Morning Briefings automatisch in den Tagestext
+
+- **Aufgabe:** [A13: Morning-Briefing-Artikel automatisch finden und in den Tagestext einfügen](/aufgaben/a13-morning-briefing-in-tagentext.md)
+- **Kontext:** Die Projektleitung hat direkt im Chat eine weitere Aufgabe beauftragt: Jeden Morgen erscheinen in der Börse-Stuttgart-Nachrichtenliste mehrere Artikel, die mit `MORNING BRIEFING` beginnen – einmal für Deutschland/Europa, einmal für USA/Asien. Diese Texte sollen automatisch gefunden und in den Tages-Text eingefügt werden. Ein Screenshot-Beispiel zeigt `07:31 MORNING BRIEFING - Deutschland/Europa -2-` und `…- Deutschland/Europa` (Quelle `Marktberichte/Unternehmensnachrichten / Dow Jones Newswires`). QMD-Suche nach „Morning Briefing" lieferte keine Treffer; `rg` fand jedoch fünf passende Einträge in `daten/roh/2026-12-16/nachrichten_eintraege.json` und `# MORNING BRIEFING`-Abschnitte in `montag.txt`/`freitag.txt`.
+- **Entscheidung:** Kennung **A13** sofort bei Annahme vergeben, Datei `a13-morning-briefing-in-tagentext.md` mit Ziel, Akzeptanzkriterien, TDD-Testfällen und Kontext angelegt, Index-Eintrag ergänzt und sofort gepusht (Sofort-Push, vor Planung und Beauftragung). `freigabe: false` – keine Umsetzung ohne ausdrückliche Freigabe. Vier offene Fragen (Zieldatei/Abschnitt, Fortsetzungen, Textumfang, Beschaffungsweg) mit dokumentierten Default-Annahmen; Beantwortung im Chat durch die Projektleitung.
+- **Begründung:** Mehrere fachliche Details sind ohne die Projektleitung nicht verantwortbar (Ziel `donnerstag.txt`, alle Teile oder nur Basis, Volltext oder Auszug, eigener Browse oder Fallback). Die Default-Annahmen erlauben unabhängige Vorarbeit. Die A11-Bausteine (Moli-Loader, Blockade-Erkennung, vollständige Artikelauswertung, Boilerplate-Schnitt) sind wiederzuverwenden; kein Video-Parser (A10 verworfen).
+- **Auswirkung:** Kein Produktivcode, keine Beauftragung. A11 bleibt zur Abnahme, A12 weiter offen. Die 16.12.-Einträge und die Screenshot-Info bleiben als Belege erhalten.
+
 ## 2026-12-17: A11 abgeschlossen – zur Abnahme
 
 - **Aufgabe:** [A11: Ergebnisse der Vortags-Termine im Internet recherchieren](/aufgaben/a11-ergebnisrecherche-im-internet.md)
