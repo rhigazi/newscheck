@@ -4,9 +4,8 @@ Alle Aufgaben liegen als eigene Dateien in diesem Verzeichnis. Das Format ist in
 
 # Offene Aufgaben
 
-- [A4: Informationen tagesgenau in Wochendateien ablegen](/aufgaben/a4-wochendateien-befuellen.md) — offen · Phase 2 Planung · Priorität hoch
 - [A7: Erweiterbare Quellenarchitektur für zehn weitere Aggregationsaufgaben](/aufgaben/a7-erweiterbare-quellen.md) — offen · Phase 2 Planung · Priorität mittel
-- [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md) — offen · Phase 2 Planung · Priorität hoch
+- [A10: Video-Dauerzeilen im A2-Parser filtern](/aufgaben/a10-video-dauerzeilen-filtern.md) — offen · Phase 2 Planung · Priorität hoch · freigegeben
 
 # Laufende Aufgaben
 
@@ -16,6 +15,8 @@ Alle Aufgaben liegen als eigene Dateien in diesem Verzeichnis. Das Format ist in
 - [A6: Täglichen Gesamtlauf über OpenCode automatisieren](/aufgaben/a6-opencode-tageslauf.md) — zur Abnahme · Phase 9 Abnahme · Priorität hoch
 - [A5: Agentischer Browser-Worker mit menschenähnlicher Navigation](/aufgaben/a5-agentischer-browser-worker.md) — zur Abnahme · Phase 9 Abnahme · Priorität hoch
 - [A8: Laufnachweis, Fehlerbehandlung und manueller Fallback](/aufgaben/a8-laufnachweis-und-fallback.md) — zur Abnahme · Phase 9 Abnahme · Priorität mittel
+- [A4: Informationen tagesgenau in Wochendateien ablegen](/aufgaben/a4-wochendateien-befuellen.md) — zur Abnahme · Phase 9 Abnahme · Priorität hoch
+- [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md) — im Test · Phase 6 Test · Priorität hoch
 
 # Abgeschlossene Aufgaben
 

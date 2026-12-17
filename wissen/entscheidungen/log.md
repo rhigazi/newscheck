@@ -56,6 +56,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 - **Begründung:** Alle vier Punkte sind fachlich tragfähig, reversibel und halten den Live-Nachweis für die Projektleitung prüfbar; Q1 bewahrt die S1-Belege, Q4 verhindert stille Erfolgsmeldungen ohne Beleg.
 - **Auswirkung:** Umsetzung P1–P5 startet; die Planung bleibt in der A9-Aufgabe dokumentiert, S1/S2 werden durch den `tester` ausgeführt.
 
+## 2026-12-17: A10 für Video-Dauerzeilen anlegen und donnerstag.txt wiederherstellen
+
+- **Aufgabe:** [A10: Video-Dauerzeilen im A2-Parser filtern](/aufgaben/a10-video-dauerzeilen-filtern.md)
+- **Kontext:** Der A9-Live-Lauf schrieb 32 statt 29 Termine nach `donnerstag.txt`; die drei Zusatztermine stammen aus „Aktuelle Videos" (`30:15`, `55:46`, `29:55`) und sind Dauerangaben, keine Uhrzeiten. A9 darf A2-Dateien wegen der Dateigrenzen nicht ändern. Die Projektleitung hat auf die Frage zur Wiederherstellung von `donnerstag.txt` und zur separaten Parser-Baustelle mit „Mach, was nötig ist" geantwortet.
+- **Entscheidung:** `donnerstag.txt` wurde aus Git wiederhergestellt (`git checkout -- donnerstag.txt`), damit der falsche 17.12.-Inhalt des Testlaufs entfernt ist. Für den Parser-Fehler wird die neue Aufgabe **A10** mit eindeutiger, fortlaufender Kennung angelegt, mit `freigabe: true` freigegeben (ausdrücklicher Chat-Auftrag der Projektleitung) und an einen `coder` delegiert. Der Index wurde nachgezogen (A4/A9-Status korrigiert, A10 als offen/freigegeben eingetragen). A9 bleibt bei der Vortagsregel-Korrektur; Dateigrenzen bleiben gewahrt.
+- **Begründung:** Die Datei enthielt nachweislich falsche Testdaten; die Wiederherstellung ist mit Git sauber und ohne Datenverlust möglich. Ein eigener Auftrag hält die Dateigrenzen zwischen A9 und A2 ein und macht den Parser-Fix testbar statt ihn in eine bereits abgenommene Aufgabe hineinzudrücken.
+- **Auswirkung:** Geändert: `donnerstag.txt` (wiederhergestellt), `wissen/aufgaben/a10-video-dauerzeilen-filtern.md` (neu), `wissen/aufgaben/index.md`. Betroffene Dateien der Umsetzung: `aggregator/parser.py`, `aggregator/tests/test_parser.py`. Keine neue Abhängigkeit.
+
 ## 2026-12-17: Immer die TAGESVORSCHAU des Vortags – +1-Fallback ist ein Fehler
 
 - **Aufgabe:** [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md)
