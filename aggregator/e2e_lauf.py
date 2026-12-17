@@ -184,7 +184,10 @@ def _erstelle_parser() -> argparse.ArgumentParser:
         type=_datum_parsen,
         default=None,
         metavar="YYYY-MM-DD",
-        help="Terminsdatum (überschreibt das Datum aus der Überschrift)",
+        help=(
+            "Terminsdatum als expliziter Override; ohne Override muss das Datum "
+            "aus der Artikelüberschrift exakt dem Bezugsdatum entsprechen"
+        ),
     )
     parser.add_argument(
         "--quelle",
@@ -591,6 +594,26 @@ def fuehre_e2e_aus(
         if termin_override is None
         else None
     )
+    if termin_override is None:
+        if titel_datum is None:
+            return abschluss(
+                "fehler",
+                fehler=(
+                    "Terminsdatum aus der Artikelüberschrift nicht verifizierbar "
+                    f"(Bezugsdatum {bezug.isoformat()})"
+                ),
+                fehler_code="termin_datum_abweichung",
+            )
+        if titel_datum != bezug:
+            return abschluss(
+                "fehler",
+                fehler=(
+                    "Terminsdatum aus der Artikelüberschrift "
+                    f"{titel_datum.isoformat()} weicht vom Bezugsdatum "
+                    f"{bezug.isoformat()} ab"
+                ),
+                fehler_code="termin_datum_abweichung",
+            )
     effektives_termin_datum = termin_override or titel_datum or bezug
     bericht["termin_datum"] = effektives_termin_datum.isoformat()
 

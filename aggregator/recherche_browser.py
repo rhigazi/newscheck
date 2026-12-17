@@ -31,6 +31,7 @@ from aggregator.quellen.boerse_stuttgart import (
     TagesvorschauEintrag,
     erkenne_blockade,
     extrahiere_artikeltext,
+    extrahiere_termin_datum,
     finde_tagesvorschau,
 )
 
@@ -486,6 +487,24 @@ def suche_und_extrahiere(
         erfasse_schritt(
             "artikel", artikel_abruf.html or "", artikel_abruf.url or treffer.url
         )
+        artikel_html = artikel_abruf.html or ""
+        termin_datum = extrahiere_termin_datum(artikel_html, artikel.titel)
+        if termin_datum is None:
+            termin_datum = extrahiere_termin_datum(artikel_html)
+        if termin_datum is None:
+            return beende(
+                "fehler",
+                "termin_datum_abweichung",
+                f"Terminsdatum im Artikel nicht verifizierbar "
+                f"(Bezugsdatum {bezugsdatum.isoformat()})",
+            )
+        if termin_datum != bezugsdatum:
+            return beende(
+                "fehler",
+                "termin_datum_abweichung",
+                f"Terminsdatum im Artikel {termin_datum.isoformat()} weicht vom "
+                f"Bezugsdatum {bezugsdatum.isoformat()} ab",
+            )
         return beende("erfolg", None, None)
 
     try:

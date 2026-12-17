@@ -174,8 +174,12 @@ def test_t83_e2e_erfolg_von_live_beleg_bis_tagesgenaue_wochendatei(tmp_path):
     lauf_vorher = lauf_pfad.read_bytes()
     runner = FakeRechercheRunner()
 
+    # Der Fixture-Artikel trägt den 18.12.; der explizite Override erlaubt
+    # den tagesgenauen Schreiblauf trotz abweichendem Bezugsdatum (16.12.).
     exit_code, ausgabe, fehler_ausgabe = _haupt(
-        tmp_path, ["--datum", DATUM], runner=runner
+        tmp_path,
+        ["--datum", DATUM, "--termin-datum", "2026-12-18"],
+        runner=runner,
     )
 
     assert exit_code == 0
@@ -284,22 +288,17 @@ def _fall_wochendatei(
         assert not (root / dateiname).exists()
 
 
-def test_t84_tagesgenaue_zuordnung_titel_datum_wochenende_override(tmp_path):
+def test_t84_tagesgenaue_zuordnung_nur_exakt_mit_bezugsdatum(tmp_path):
+    # Ohne Override muss das Titel-Datum exakt dem Bezugsdatum entsprechen.
     _fall_wochendatei(
         tmp_path / "a",
-        titel="TAGESVORSCHAU: Termine am 17. Dezember 2026",
+        titel="TAGESVORSCHAU: Termine am 16. Dezember 2026",
         argv=["--datum", "2026-12-16"],
-        erwartete_datei="donnerstag.txt",
-        erwartetes_datum="2026-12-17",
+        erwartete_datei="mittwoch.txt",
+        erwartetes_datum="2026-12-16",
         mit_altbestand=True,
     )
-    _fall_wochendatei(
-        tmp_path / "b",
-        titel="TAGESVORSCHAU: Termine am 19. Dezember 2026",
-        argv=["--datum", "2026-12-16"],
-        erwartete_datei="samstag.txt",
-        erwartetes_datum="2026-12-19",
-    )
+    # Der explizite Override bleibt möglich und bestimmt das Schreibziel.
     _fall_wochendatei(
         tmp_path / "c",
         titel="TAGESVORSCHAU: Termine am 18. Dezember 2026",
@@ -307,13 +306,47 @@ def test_t84_tagesgenaue_zuordnung_titel_datum_wochenende_override(tmp_path):
         erwartete_datei="montag.txt",
         erwartetes_datum="2026-12-21",
     )
-    _fall_wochendatei(
-        tmp_path / "d",
-        titel="TAGESVORSCHAU: Termine ohne Datum",
-        argv=["--datum", "2026-12-16"],
-        erwartete_datei="mittwoch.txt",
-        erwartetes_datum="2026-12-16",
-    )
+
+
+@pytest.mark.parametrize(
+    ("ordner", "titel", "hinweis"),
+    [
+        (
+            "a_falsch",
+            "TAGESVORSCHAU: Termine am 17. Dezember 2026",
+            "2026-12-17",
+        ),
+        (
+            "b_wochenende",
+            "TAGESVORSCHAU: Termine am 19. Dezember 2026",
+            "2026-12-19",
+        ),
+        ("c_ohne_datum", "TAGESVORSCHAU: Termine ohne Datum", "nicht verifizierbar"),
+    ],
+)
+def test_t84b_abweichendes_titel_datum_bricht_ohne_writer_ab(
+    tmp_path, ordner, titel, hinweis
+):
+    root = tmp_path / ordner
+    _schreibe_beschaffung(root, artikel_text=_artikel_mit_titel(titel))
+    (root / "montag.txt").write_text("Altbestand\n", encoding="utf-8")
+
+    exit_code, ausgabe, _ = _haupt(root, ["--datum", DATUM])
+
+    assert exit_code == 1
+    assert "status=fehler" in ausgabe
+    e2e = _e2e_daten(root)
+    assert e2e["status"] == "fehler"
+    assert e2e["fehler_code"] == "termin_datum_abweichung"
+    assert hinweis in e2e["fehler"]
+    assert e2e["schreibziele"] == []
+    assert e2e["archiviert"] == []
+    # Keine neue Wochendatei, kein Archiv - der Altbestand bleibt unberührt.
+    assert (root / "montag.txt").read_text(encoding="utf-8") == "Altbestand\n"
+    for dateiname in WOCHENDATEIEN:
+        if dateiname != "montag.txt":
+            assert not (root / dateiname).exists(), dateiname
+    assert not (root / "daten" / "archiv").exists()
 
 
 def test_t85_standard_runner_erfindet_nichts_und_e2e_bericht_vollstaendig(
@@ -321,7 +354,9 @@ def test_t85_standard_runner_erfindet_nichts_und_e2e_bericht_vollstaendig(
 ):
     _schreibe_beschaffung(tmp_path)
 
-    exit_code, ausgabe, fehler_ausgabe = _haupt(tmp_path, ["--datum", DATUM])
+    exit_code, ausgabe, fehler_ausgabe = _haupt(
+        tmp_path, ["--datum", DATUM, "--termin-datum", "2026-12-18"]
+    )
 
     assert exit_code == 0
     assert fehler_ausgabe == ""
@@ -408,7 +443,9 @@ def test_t86_fehlerpfade_schreiben_keine_wochendatei(tmp_path, monkeypatch):
     # (c) Artikeltext ohne Termine
     leer = tmp_path / "c_leer"
     _schreibe_beschaffung(leer, artikel_text=OHNE_TERMINE_TEXT)
-    exit_code, _, _ = _haupt(leer, ["--datum", DATUM])
+    exit_code, _, _ = _haupt(
+        leer, ["--datum", DATUM, "--termin-datum", "2026-12-18"]
+    )
     assert exit_code == 1
     e2e = _e2e_daten(leer)
     assert e2e["status"] == "keine_termine"
@@ -427,7 +464,9 @@ def test_t86_fehlerpfade_schreiben_keine_wochendatei(tmp_path, monkeypatch):
     monkeypatch.setattr(
         "aggregator.e2e_lauf.schreibe_wochendateien", kaputter_writer
     )
-    exit_code, _, _ = _haupt(writer_fehler, ["--datum", DATUM])
+    exit_code, _, _ = _haupt(
+        writer_fehler, ["--datum", DATUM, "--termin-datum", "2026-12-18"]
+    )
     assert exit_code == 1
     e2e = _e2e_daten(writer_fehler)
     assert e2e["status"] == "fehler"
@@ -466,7 +505,7 @@ def test_t87_mit_agent_nutzt_opencode_vertrag_und_protokolliert(tmp_path):
 
     exit_code, ausgabe, fehler_ausgabe = _haupt(
         tmp_path,
-        ["--datum", DATUM, "--mit-agent"],
+        ["--datum", DATUM, "--termin-datum", "2026-12-18", "--mit-agent"],
         agent_runner=fake,
     )
 
@@ -622,7 +661,8 @@ def test_k2_default_agent_runner_liefert_modell_im_echten_argv(
         "aggregator.e2e_lauf._baue_prozess_start_mit_modell", baue_mit_fake
     )
     exit_code, ausgabe, fehler_ausgabe = _haupt(
-        tmp_path, ["--datum", DATUM, "--mit-agent"]
+        tmp_path,
+        ["--datum", DATUM, "--termin-datum", "2026-12-18", "--mit-agent"],
     )
     assert exit_code == 0, fehler_ausgabe
     assert fehler_ausgabe == ""
@@ -646,7 +686,12 @@ def test_k2_default_agent_runner_liefert_modell_im_echten_argv(
     _schreibe_beschaffung(custom_root)
     exit_code, _, _ = _haupt(
         custom_root,
-        ["--datum", DATUM, "--mit-agent", "--model", "opencode-go/test"],
+        [
+            "--datum", DATUM,
+            "--termin-datum", "2026-12-18",
+            "--mit-agent",
+            "--model", "opencode-go/test",
+        ],
     )
     assert exit_code == 0
     assert len(aufrufe) == 2

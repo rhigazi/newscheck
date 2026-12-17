@@ -25,7 +25,7 @@ FIXE_UHR = lambda: FESTE_ZEIT  # noqa: E731
 BEZUGSDATUM = date(2026, 12, 16)
 ARTIKEL_URL = urljoin(
     UEBERSICHT_URL,
-    "/de-de/nachrichten/detail/tagesvorschau-termine-am-17-dezember-2026",
+    "/de-de/nachrichten/detail/tagesvorschau-termine-am-16-dezember-2026",
 )
 WEITERE = "Weitere Finanznachrichten"
 FILTER = "Termine"
@@ -38,7 +38,7 @@ PNG = (
 
 ARTIKEL_HTML = """\
 <html><body><main><article>
-<h1>TAGESVORSCHAU: Termine am 17. Dezember 2026</h1>
+<h1>TAGESVORSCHAU: Termine am 16. Dezember 2026</h1>
 <time datetime="2026-12-16T17:45:00+01:00">16.12.2026 17:45</time>
 <p>Vollständiger Artikeltext für den Test.</p>
 </article></main></body></html>
@@ -56,13 +56,13 @@ def _eintraege_links(anzahl: int, praefix: str = "meldung") -> str:
 
 
 def _uebersicht_mit_treffer(
-    titel: str = "TAGESVORSCHAU: Termine am 17. Dezember 2026",
+    titel: str = "TAGESVORSCHAU: Termine am 16. Dezember 2026",
     extra: int = 2,
 ) -> str:
     links = _eintraege_links(extra)
     treffer = (
         '<article><a href="/de-de/nachrichten/detail/'
-        'tagesvorschau-termine-am-17-dezember-2026">'
+        'tagesvorschau-termine-am-16-dezember-2026">'
         f"{titel}</a></article>"
     )
     return f"<html><body><main>{links}{treffer}</main></body></html>"
@@ -104,7 +104,7 @@ def _dpa_seite(anzahl: int, *, absolut: bool = False) -> str:
 
 
 def _dpa_uebersicht_mit_treffer(
-    titel: str = "TAGESVORSCHAU: Termine am 17. Dezember 2026",
+    titel: str = "TAGESVORSCHAU: Termine am 16. Dezember 2026",
     extra: int = 2,
     *,
     id: str = DPA_ID,
@@ -648,8 +648,8 @@ def _uebersicht_mit_titel_treffer() -> str:
     return (
         "<html><head><title>Übersicht Treffer</title></head><body><main>"
         '<article><a href="/de-de/nachrichten/detail/'
-        'tagesvorschau-termine-am-17-dezember-2026">'
-        "TAGESVORSCHAU: Termine am 17. Dezember 2026</a></article>"
+        'tagesvorschau-termine-am-16-dezember-2026">'
+        "TAGESVORSCHAU: Termine am 16. Dezember 2026</a></article>"
         "</main></body></html>"
     )
 
@@ -658,7 +658,7 @@ def _artikel_seite_mit_titel() -> dict[str, Seitenabruf]:
     html = (
         "<html><head><title>  Artikel   Titel  </title></head><body>"
         "<script>geheimer script text</script><main><article>"
-        "<h1>TAGESVORSCHAU: Termine am 17. Dezember 2026</h1>"
+        "<h1>TAGESVORSCHAU: Termine am 16. Dezember 2026</h1>"
         '<time datetime="2026-12-16T17:45:00+01:00">16.12.2026 17:45</time>'
         "<p>Vollständiger Artikeltext für den Test.</p>"
         "</article></main><style>.geheim{color:red}</style></body></html>"
@@ -732,6 +732,59 @@ def test_t83_screenshot_fehler_laesst_suche_erfolgreich_laufen():
     for schritt in ergebnis.schritte:
         assert schritt["screenshot"] is None
         assert "moli nicht verfügbar" in schritt["screenshot_fehler"]
+
+
+def test_t79a_post_load_terminsdatum_abweichung_schlaegt_fehl():
+    """Ein falsches Artikeldatum darf trotz Treffer in der Übersicht keinen Erfolg geben."""
+    falscher_artikel = ARTIKEL_HTML.replace(
+        "16. Dezember 2026", "17. Dezember 2026"
+    )
+    fake = _FakePagingBrowser(
+        _uebersicht_mit_treffer(),
+        seiten=_artikel_seite(html=falscher_artikel),
+    )
+
+    ergebnis = suche_und_extrahiere(fake, BEZUGSDATUM, uhr=FIXE_UHR)
+
+    assert ergebnis.status == "fehler"
+    assert ergebnis.fehler_code == "termin_datum_abweichung"
+    assert ergebnis.fehler
+    assert "2026-12-17" in ergebnis.fehler
+    assert "2026-12-16" in ergebnis.fehler
+    assert ergebnis.artikel is not None
+    assert [s["schritt"] for s in ergebnis.schritte] == ["hydration", "artikel"]
+
+
+def test_t79b_post_load_terminsdatum_nicht_verifizierbar_schlaegt_fehl():
+    """Fehlt das Datum im Artikel, wird fail-closed abgebrochen."""
+    artikel_ohne_datum = ARTIKEL_HTML.replace(
+        "TAGESVORSCHAU: Termine am 16. Dezember 2026",
+        "TAGESVORSCHAU: Termine ohne Datum",
+    )
+    fake = _FakePagingBrowser(
+        _uebersicht_mit_treffer(),
+        seiten=_artikel_seite(html=artikel_ohne_datum),
+    )
+
+    ergebnis = suche_und_extrahiere(fake, BEZUGSDATUM, uhr=FIXE_UHR)
+
+    assert ergebnis.status == "fehler"
+    assert ergebnis.fehler_code == "termin_datum_abweichung"
+    assert "nicht verifizierbar" in ergebnis.fehler
+    assert ergebnis.artikel is not None
+
+
+def test_t79c_post_load_korrektes_terminsdatum_behaelt_erfolg():
+    fake = _FakePagingBrowser(
+        _uebersicht_mit_treffer(),
+        seiten=_artikel_seite(),
+    )
+
+    ergebnis = suche_und_extrahiere(fake, BEZUGSDATUM, uhr=FIXE_UHR)
+
+    assert ergebnis.status == "erfolg"
+    assert ergebnis.fehler_code is None
+    assert ergebnis.fehler is None
 
 
 class _FetchErgebnis:

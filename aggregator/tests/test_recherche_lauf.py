@@ -21,7 +21,7 @@ FESTE_ZEIT = datetime(2026, 12, 16, 18, 0, tzinfo=BERLIN)
 FIXE_UHR = lambda: FESTE_ZEIT  # noqa: E731
 ARTIKEL_URL = urljoin(
     UEBERSICHT_URL,
-    "/de-de/nachrichten/detail/tagesvorschau-termine-am-17-dezember-2026",
+    "/de-de/nachrichten/detail/tagesvorschau-termine-am-16-dezember-2026",
 )
 WEITERE = "Weitere Finanznachrichten"
 PNG = (
@@ -35,7 +35,7 @@ LAUFBERICHT = "daten/laeufe/2026-12-16/lauf.json"
 
 ARTIKEL_HTML = """\
 <html><body><main><article>
-<h1>TAGESVORSCHAU: Termine am 17. Dezember 2026</h1>
+<h1>TAGESVORSCHAU: Termine am 16. Dezember 2026</h1>
 <time datetime="2026-12-16T17:45:00+01:00">16.12.2026 17:45</time>
 <p>Vollständiger Artikeltext für den Test.</p>
 </article></main></body></html>
@@ -57,12 +57,12 @@ def _seite(anzahl: int, praefix: str = "meldung") -> str:
 
 
 def _uebersicht_mit_treffer(
-    titel: str = "TAGESVORSCHAU: Termine am 17. Dezember 2026",
+    titel: str = "TAGESVORSCHAU: Termine am 16. Dezember 2026",
     extra: int = 2,
 ) -> str:
     treffer = (
         '<article><a href="/de-de/nachrichten/detail/'
-        'tagesvorschau-termine-am-17-dezember-2026">'
+        'tagesvorschau-termine-am-16-dezember-2026">'
         f"{titel}</a></article>"
     )
     return f"<html><body><main>{_links(extra)}{treffer}</main></body></html>"
@@ -274,6 +274,30 @@ def test_t79_erfolg_belege_klickprotokoll_und_laufbericht(tmp_path):
     assert len(erzeugte) == 1
     assert erzeugte[0].geschlossen is True
     assert erzeugte[0].screenshot_aufrufe == 1
+
+
+def test_t79b_terminsdatum_abweichung_wird_im_laufbericht_dokumentiert(tmp_path):
+    falscher_artikel = ARTIKEL_HTML.replace(
+        "16. Dezember 2026", "17. Dezember 2026"
+    )
+    fabrik = _fabrik(
+        [],
+        html=_uebersicht_mit_treffer(),
+        seiten={ARTIKEL_URL: _abruf(ARTIKEL_URL, falscher_artikel)},
+    )
+
+    exit_code, ausgabe, _ = _aufruf(
+        tmp_path, fabrik, ["--datum", "2026-12-16"]
+    )
+
+    assert exit_code == 1
+    assert "status=fehler" in ausgabe
+    assert "fehler_code=termin_datum_abweichung" in ausgabe
+    daten = json.loads((tmp_path / LAUFBERICHT).read_text(encoding="utf-8"))
+    assert daten["status"] == "fehler"
+    assert daten["fehler_code"] == "termin_datum_abweichung"
+    assert "2026-12-17" in daten["fehler"]
+    assert "2026-12-16" in daten["fehler"]
 
 
 # --- T80: Status-, Exit- und Belegpfade für Fehlerfälle ---------------------
