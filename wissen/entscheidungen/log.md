@@ -56,6 +56,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 - **Begründung:** Alle vier Punkte sind fachlich tragfähig, reversibel und halten den Live-Nachweis für die Projektleitung prüfbar; Q1 bewahrt die S1-Belege, Q4 verhindert stille Erfolgsmeldungen ohne Beleg.
 - **Auswirkung:** Umsetzung P1–P5 startet; die Planung bleibt in der A9-Aufgabe dokumentiert, S1/S2 werden durch den `tester` ausgeführt.
 
+## 2026-12-17: A10 verworfen – Fokus auf Vortagsregel, keine Video-Verarbeitung
+
+- **Aufgabe:** [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md)
+- **Kontext:** Die Master-Session hatte die drei zusätzlichen Termine des 17.12.-Artikels (Video-Dauerzeilen `30:15`, `55:46`, `29:55`) als eigenes Problem interpretiert und dafür Aufgabe A10 angelegt sowie einen `coder` beauftragt. Die Projektleitung hat klargestellt: **Videos sind völlig irrelevant, es braucht keine Video-Verarbeitung**; die Master-Session soll sich auf den eigentlichen Fehler konzentrieren. Mit dem korrekten 16.12.-Artikel (Vortagsregel) enthält der Artikel gar keinen Video-Abschnitt, sodass sich die Terminanzahl von selbst auf 29 korrigiert. Ein Parser-Fix wäre damit ein Scheinproblem.
+- **Entscheidung:** A10 wird verworfen; die Aufgaben-Datei wird entfernt und der Index-Eintrag zurückgenommen. Die vom `coder` bereits angelegten drei Tests in `aggregator/tests/test_parser.py` wurden zurückgesetzt (`git checkout --`), `aggregator/parser.py` blieb unverändert. Die Kennung A10 wird nicht wiederverwendet (Lücken werden nicht aufgefüllt). Der einzige offene Fehlerpfad bleibt die Vortagsregel in A9 (`+1`-Fallback in `finde_tagesvorschau` entfernen, exakten Datumsabgleich und Verifikation nach dem Laden, Ziel `mittwoch.txt`, echter Hy4-Neulauf mit `--datum 2026-12-16`). Die Wiederherstellung von `donnerstag.txt` bleibt bestehen.
+- **Begründung:** Kein Aufwand für ein nicht existentes Problem; die Terminanzahl 32 war eine Folge der falschen Datumsauswahl, keine eigenständige Parser-Schwäche. Fokus auf die eine Ursache.
+- **Auswirkung:** Gelöscht: `wissen/aufgaben/a10-video-dauerzeilen-filtern.md`; zurückgesetzt: `aggregator/tests/test_parser.py`; angepasst: `wissen/aufgaben/index.md`. Keine Änderung an `aggregator/parser.py`, A5- oder A6-Dateien. A9-Session bleibt mit der Vortagsregel-Korrektur beauftragt.
+
 ## 2026-12-17: A10 für Video-Dauerzeilen anlegen und donnerstag.txt wiederherstellen
 
 - **Aufgabe:** [A10: Video-Dauerzeilen im A2-Parser filtern](/aufgaben/a10-video-dauerzeilen-filtern.md)

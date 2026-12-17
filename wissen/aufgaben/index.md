@@ -5,7 +5,6 @@ Alle Aufgaben liegen als eigene Dateien in diesem Verzeichnis. Das Format ist in
 # Offene Aufgaben
 
 - [A7: Erweiterbare Quellenarchitektur für zehn weitere Aggregationsaufgaben](/aufgaben/a7-erweiterbare-quellen.md) — offen · Phase 2 Planung · Priorität mittel
-- [A10: Video-Dauerzeilen im A2-Parser filtern](/aufgaben/a10-video-dauerzeilen-filtern.md) — offen · Phase 2 Planung · Priorität hoch · freigegeben
 
 # Laufende Aufgaben
 
