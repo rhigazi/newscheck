@@ -22,6 +22,8 @@ class Laufbericht:
     fehler: str | None = None
     fehler_code: str | None = None
     quellen_abrufe: list[dict] = field(default_factory=list)
+    recherchiert: int = 0
+    nicht_gefunden: int = 0
 
 
 def schreibe_laufbericht(pfad: Path, bericht: Laufbericht) -> None:

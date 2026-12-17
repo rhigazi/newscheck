@@ -43,3 +43,35 @@ def test_t20_laufbericht_schreiber_ist_atomar_und_utf8_sicher(tmp_path):
     assert daten["quellen_abrufe"][0]["status"] == 200
     # Keine Temp-Datei im Zielverzeichnis zurückgeblieben.
     assert [eintrag.name for eintrag in Path(tmp_path).iterdir()] == ["lauf.json"]
+
+
+def test_t58_laufbericht_weist_recherche_zaehler_mit_default_0_aus(tmp_path):
+    bericht = Laufbericht(
+        lauf_id="l-1",
+        datum="2026-12-16",
+        quelle="boerse-stuttgart",
+        status="erfolg",
+    )
+    ziel = tmp_path / "lauf.json"
+
+    schreibe_laufbericht(ziel, bericht)
+
+    assert bericht.recherchiert == 0
+    assert bericht.nicht_gefunden == 0
+    daten = json.loads(ziel.read_bytes().decode("utf-8"))
+    assert daten["recherchiert"] == 0
+    assert daten["nicht_gefunden"] == 0
+
+    bericht_mit_werten = Laufbericht(
+        lauf_id="l-2",
+        datum="2026-12-16",
+        quelle="boerse-stuttgart",
+        status="erfolg",
+        recherchiert=2,
+        nicht_gefunden=1,
+    )
+    schreibe_laufbericht(ziel, bericht_mit_werten)
+
+    daten_mit_werten = json.loads(ziel.read_bytes().decode("utf-8"))
+    assert daten_mit_werten["recherchiert"] == 2
+    assert daten_mit_werten["nicht_gefunden"] == 1

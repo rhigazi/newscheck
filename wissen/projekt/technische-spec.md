@@ -128,6 +128,14 @@ opencode run --standalone --agent news-browser --format json --auto \
 - `konfidenz`: `hoch` | `mittel` | `niedrig`
 - `hinweis`: optional (z. B. „Termin lag in der Zukunft“)
 
+**Recherche (A3, `aggregator/recherche.py`):**
+- Deterministische Normalisierung/Orchestrierung ohne eigenen Netzwerk-, Browser- oder OpenCode-Zugriff; der Runner wird injiziert (`runner(auftrag: RechercheAuftrag) -> Mapping | JSON-String`), die reale Anbindung erfolgt über A5/A6.
+- Funktionen: `normalisiere_rechercheergebnis(termin_id, rohdaten, uhr=uhr_jetzt)`, `klassifiziere_quelle(url, ...)` (`offiziell` | `agentur` | `sonstige`), `quellen_prioritaet(url, ...)`, `bestimme_konfidenz(quellen)`, `auftrag_aus_termin(termin)`, `recherchiere_termin(termin, runner, uhr=...)`, `recherchiere_termine(termine, runner, uhr=...)`; `RechercheLaufErgebnis.aktualisiere_laufbericht(bericht)` setzt `recherchiert` und `nicht_gefunden` idempotent und gibt den Bericht zurück.
+- Regeln: Quellen müssen gültige `http`/`https`-URLs mit Host sein (sonst verworfen); ohne gültige Quelle wird das Ergebnis `nicht_gefunden`. Quellen werden nach URL dedupliziert und nach Priorität `offiziell` → `agentur` → `sonstige` sortiert. Konfidenz deterministisch aus Quellen: `hoch` bei mindestens einer offiziellen Quelle, `mittel` bei Agenturquelle oder ≥2 sonstigen Quellen, `niedrig` sonst/leer; Agenten-Konfidenz wird ignoriert. Ungültige/fehlende Agentenantworten und Runner-Ausnahmen führen je Termin zu `nicht_gefunden` mit `hinweis`; fehlende/ungültige `abgerufen_am`-Angaben werden über die injizierte Uhr (`Europe/Berlin`) ergänzt.
+- Laufbericht-Zähler: `recherchiert` = Anzahl Termine mit Status ≠ `nicht_gefunden`; `nicht_gefunden` = Anzahl Termine mit Status `nicht_gefunden`.
+- Default-Annahmen Q1–Q5 sind umgesetzt und bleiben offen zur Antwort der Projektleitung (siehe [A3](/aufgaben/a3-ergebnisse-recherchieren.md)).
+
+
 **Laufbericht (`daten/laeufe/<datum>/lauf.json`):**
 - `lauf_id`, `datum`, `quelle`, `status` (`erfolg` | `teilweise` | `blockiert` | `fehler` | `nicht_gefunden`; `nicht_gefunden` gilt, wenn kein passender Quellenartikel für das Bezugsdatum existiert)
 - `session_id` (OpenCode), `dauer_sekunden`, `artikel_url`, `terminanzahl`, `recherchiert`, `nicht_gefunden`, `schreibziele`, `fehler`, `belege`
