@@ -11,6 +11,9 @@ import pytest
 from aggregator.beschaffung import AbrufFehler, Seitenabruf
 from aggregator.quellen.boerse_stuttgart import UEBERSICHT_URL
 from aggregator.recherche_browser import (
+    _JS_HYDRATION,
+    _eintraege_info,
+    _js_eintraege_geaendert,
     PagingBrowser,
     suche_und_extrahiere,
 )
@@ -70,6 +73,62 @@ def _seite(anzahl: int, praefix: str = "meldung") -> str:
         f"{_eintraege_links(anzahl, praefix)}"
         "</main></body></html>"
     )
+
+
+DPA_PFAD = "/de-de/nachrichten/uebersicht/nachricht/"
+DPA_ID = "abc"
+DPA_ARTIKEL_URL = urljoin(UEBERSICHT_URL, f"{DPA_PFAD}?id={DPA_ID}")
+
+
+def _dpa_eintraege_links(
+    anzahl: int, *, id_praefix: str = "abc", absolut: bool = False
+) -> str:
+    teile = []
+    for index in range(anzahl):
+        href = f"{DPA_PFAD}?id={id_praefix}{index}"
+        if absolut:
+            href = urljoin(UEBERSICHT_URL, href)
+        teile.append(
+            f'<article><a href="{href}">Dpa-Meldung {index}</a></article>'
+        )
+    return "".join(teile)
+
+
+def _dpa_seite(anzahl: int, *, absolut: bool = False) -> str:
+    return (
+        "<html><body><main>"
+        f"{_dpa_eintraege_links(anzahl, absolut=absolut)}"
+        "</main></body></html>"
+    )
+
+
+def _dpa_uebersicht_mit_treffer(
+    titel: str = "TAGESVORSCHAU: Termine am 17. Dezember 2026",
+    extra: int = 2,
+    *,
+    id: str = DPA_ID,
+    absolut: bool = False,
+) -> str:
+    href = f"{DPA_PFAD}?id={id}"
+    if absolut:
+        href = urljoin(UEBERSICHT_URL, href)
+    treffer = f'<article><a href="{href}">{titel}</a></article>'
+    return (
+        "<html><body><main>"
+        f"{_dpa_eintraege_links(extra, absolut=absolut)}{treffer}"
+        "</main></body></html>"
+    )
+
+
+def _dpa_artikel_seite(url: str = DPA_ARTIKEL_URL) -> dict[str, Seitenabruf]:
+    return {
+        url: Seitenabruf(
+            url=url,
+            html=ARTIKEL_HTML,
+            status_code=200,
+            abgerufen_am=FESTE_ZEIT,
+        )
+    }
 
 
 class _FakePagingBrowser:
@@ -420,3 +479,146 @@ def test_t78b_blockade_auf_artikel_beendet_ohne_weitere_klicks(
     assert fake.klicke_aufrufe == []
     assert fake.lade_aufrufe == [UEBERSICHT_URL, ARTIKEL_URL]
     assert urllib_spy.aufrufe == []
+
+
+def test_eintraege_info_zaehlt_dpa_afx_und_detail_aber_kein_menue():
+    html = (
+        f'<a href="{DPA_PFAD}?id=abc">dpa-relativ</a>'
+        f'<a href="{urljoin(UEBERSICHT_URL, DPA_PFAD)}?id=def">dpa-absolut</a>'
+        '<a href="/de-de/nachrichten/detail/statisch">statisch</a>'
+        f'<a href="{UEBERSICHT_URL}">Uebersicht</a>'
+        '<a href="/de-de/blog/foo">Blog</a>'
+        '<a href="/de-de/nachrichten/presse/">Presse</a>'
+    )
+
+    anzahl, signatur = _eintraege_info(html)
+
+    assert anzahl == 3
+    assert f"{DPA_PFAD}?id=abc|dpa-relativ" in signatur
+    assert f"{urljoin(UEBERSICHT_URL, DPA_PFAD)}?id=def|dpa-absolut" in signatur
+    assert "/de-de/nachrichten/detail/statisch|statisch" in signatur
+    assert "Uebersicht" not in signatur
+    assert "Blog" not in signatur
+    assert "Presse" not in signatur
+
+
+def test_js_ausdruecke_decken_dpa_afx_und_detail_links_ab():
+    marker = "/nachrichten/uebersicht/nachricht/?id="
+    for ausdruck in (_JS_HYDRATION, _js_eintraege_geaendert("alt")):
+        assert marker in ausdruck
+        assert "/nachrichten/detail/" in ausdruck
+        assert 'a[href*="/nachrichten/"]' in ausdruck
+
+
+def test_t74_hydration_mit_dpa_afx_id_link():
+    fake = _FakePagingBrowser(
+        "<html><body><main><div aria-busy=\"true\">Skeleton</div></main></body></html>",
+        seiten=_dpa_artikel_seite(),
+    )
+    abfragen = {"anzahl": 0}
+
+    def warte_auf(browser, ausdruck, timeout):
+        for _ in range(2):
+            abfragen["anzahl"] += 1
+            if abfragen["anzahl"] >= 2:
+                browser.html_text = _dpa_uebersicht_mit_treffer(extra=3)
+                return True
+        return False
+
+    fake._warte_auf_handler = warte_auf
+    ergebnis = suche_und_extrahiere(fake, BEZUGSDATUM, uhr=FIXE_UHR)
+
+    assert ergebnis.status == "erfolg"
+    assert ergebnis.klicks == 0
+    assert ergebnis.artikel_url == DPA_ARTIKEL_URL
+    assert ergebnis.eintrag is not None
+    assert ergebnis.eintrag.url == DPA_ARTIKEL_URL
+    assert ergebnis.artikel is not None
+    hydrat = next(
+        eintrag
+        for eintrag in ergebnis.klick_protokoll
+        if eintrag["ereignis"] == "hydration"
+    )
+    assert hydrat["zustand"] == "hydriert"
+    assert hydrat["eintraege"] == 4
+
+
+def test_t74_hydration_mit_absolutem_dpa_afx_id_link():
+    fake = _FakePagingBrowser(
+        "<html><body><main><div aria-busy=\"true\">Skeleton</div></main></body></html>",
+        seiten=_dpa_artikel_seite(),
+    )
+    abfragen = {"anzahl": 0}
+
+    def warte_auf(browser, ausdruck, timeout):
+        for _ in range(2):
+            abfragen["anzahl"] += 1
+            if abfragen["anzahl"] >= 2:
+                browser.html_text = _dpa_uebersicht_mit_treffer(
+                    extra=3, absolut=True
+                )
+                return True
+        return False
+
+    fake._warte_auf_handler = warte_auf
+    ergebnis = suche_und_extrahiere(fake, BEZUGSDATUM, uhr=FIXE_UHR)
+
+    assert ergebnis.status == "erfolg"
+    assert ergebnis.artikel_url == DPA_ARTIKEL_URL
+    hydrat = next(
+        eintrag
+        for eintrag in ergebnis.klick_protokoll
+        if eintrag["ereignis"] == "hydration"
+    )
+    assert hydrat["eintraege"] == 4
+
+
+def test_t75_rueckwaertsblaettern_mit_dpa_afx_eintraegen():
+    fake = _FakePagingBrowser(_dpa_seite(10), seiten=_dpa_artikel_seite())
+    zustaende = [
+        _dpa_seite(10),
+        _dpa_seite(20),
+        _dpa_uebersicht_mit_treffer(extra=30),
+    ]
+    clicks = {"anzahl": 0}
+
+    def klick(browser, text):
+        if text != WEITERE:
+            return False
+        clicks["anzahl"] += 1
+        browser.html_text = zustaende[clicks["anzahl"]]
+        return True
+
+    fake._klick_handler = klick
+    fake._warte_auf_handler = lambda browser, ausdruck, timeout: True
+    ergebnis = suche_und_extrahiere(fake, BEZUGSDATUM, uhr=FIXE_UHR)
+
+    assert ergebnis.status == "erfolg"
+    assert ergebnis.klicks == 2
+    assert ergebnis.artikel_url == DPA_ARTIKEL_URL
+    klick_ereignisse = [
+        eintrag
+        for eintrag in ergebnis.klick_protokoll
+        if eintrag.get("ereignis") == "klick"
+    ]
+    assert [e["eintraege_vorher"] for e in klick_ereignisse] == [10, 20]
+    assert [e["eintraege_nachher"] for e in klick_ereignisse] == [20, 31]
+    assert all(e["zustand"] == "neue_eintraege" for e in klick_ereignisse)
+
+
+def test_t76b_keine_neuen_dpa_afx_eintraege():
+    fake = _FakePagingBrowser(_dpa_seite(10))
+    fake._klick_handler = lambda browser, text: text == WEITERE
+    fake._warte_auf_handler = lambda browser, ausdruck, timeout: True
+    ergebnis = suche_und_extrahiere(fake, BEZUGSDATUM, uhr=FIXE_UHR)
+
+    assert ergebnis.status == "nicht_gefunden"
+    assert ergebnis.fehler_code == "keine_neuen_eintraege"
+    assert ergebnis.klicks == 1
+    klick_ereignis = next(
+        eintrag
+        for eintrag in ergebnis.klick_protokoll
+        if eintrag["ereignis"] == "klick"
+    )
+    assert klick_ereignis["eintraege_vorher"] == 10
+    assert klick_ereignis["eintraege_nachher"] == 10

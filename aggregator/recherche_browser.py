@@ -35,10 +35,34 @@ from aggregator.quellen.boerse_stuttgart import (
 WEITERE_TEXT = "Weitere Finanznachrichten"
 FILTER_TEXT = "Termine"
 
-_JS_HYDRATION = (
-    "(function(){"
+# Statische Detail-Artikel und dynamisch nachgeladene dpa-AFX-Einträge sind
+# beide Listeneinträge. Die Marker kommen in relativen wie absoluten URLs vor.
+# JS und Python verwenden dieselben Marker für Erkennung und Signatur.
+_LISTENEINTRAG_MARKER = (
+    "/nachrichten/detail/",
+    "/nachrichten/uebersicht/nachricht/?id=",
+)
+
+_JS_IST_LISTENEINTRAG = (
+    "function istListeneintrag(href){"
+    f"var marker={json.dumps(list(_LISTENEINTRAG_MARKER))};"
+    "for(var i=0;i<marker.length;i++){"
+    "if(href.indexOf(marker[i])!==-1)return true;"
+    "}"
+    "return false;"
+    "}"
+)
+
+_JS_HYDRATION = "(function(){" + _JS_IST_LISTENEINTRAG + (
     "function normalisiere(wert){"
     "return String(wert||'').replace(/\\s+/g,' ').trim().toLowerCase();"
+    "}"
+    "function hatEintraege(scope){"
+    "var links=scope.querySelectorAll('a[href*=\"/nachrichten/\"]');"
+    "for(var i=0;i<links.length;i++){"
+    "if(istListeneintrag(links[i].getAttribute('href')||''))return true;"
+    "}"
+    "return false;"
     "}"
     "var bereich=null;"
     "var kandidaten=document.querySelectorAll('section, div, main');"
@@ -51,31 +75,34 @@ _JS_HYDRATION = (
     "}"
     "if(bereich!==null){"
     "if(bereich.querySelectorAll('[aria-busy=\"true\"]').length>0)return false;"
-    "if(bereich.querySelectorAll('a[href*=\"/nachrichten/detail/\"]').length>0){"
-    "return true;"
-    "}"
+    "if(hatEintraege(bereich))return true;"
     "}"
     "if(document.querySelectorAll('[aria-busy=\"true\"]').length>0)return false;"
-    "return document.querySelectorAll('a[href*=\"/nachrichten/detail/\"]').length>0;"
+    "return hatEintraege(document);"
     "})()"
 )
 
 
 def _js_eintraege_geaendert(alte_signatur: str) -> str:
     ziel = json.dumps(alte_signatur)
-    return (
-        "(function(){"
+    return "(function(){" + _JS_IST_LISTENEINTRAG + (
         f"var alt={ziel};"
         "var teile=[];"
-        "var links=document.querySelectorAll('a[href*=\"/nachrichten/detail/\"]');"
+        "var links=document.querySelectorAll('a[href*=\"/nachrichten/\"]');"
         "for(var i=0;i<links.length;i++){"
         "var a=links[i];"
+        "var href=a.getAttribute('href')||'';"
+        "if(!istListeneintrag(href))continue;"
         "var text=String(a.textContent||'').replace(/\\s+/g,' ').trim();"
-        "teile.push((a.getAttribute('href')||'')+'|'+text);"
+        "teile.push(href+'|'+text);"
         "}"
         "return teile.join('\\n')!==alt;"
         "})()"
     )
+
+
+def _ist_listeneintrag(href: str) -> bool:
+    return any(marker in href for marker in _LISTENEINTRAG_MARKER)
 
 
 def _eintraege_info(html: str) -> tuple[int, str]:
@@ -83,7 +110,7 @@ def _eintraege_info(html: str) -> tuple[int, str]:
     teile: list[str] = []
     for link in soup.find_all("a", href=True):
         href = str(link.get("href") or "")
-        if "/nachrichten/detail/" not in href:
+        if not _ist_listeneintrag(href):
             continue
         text = " ".join(link.get_text(" ", strip=True).split())
         teile.append(f"{href}|{text}")
