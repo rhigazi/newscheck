@@ -2,8 +2,8 @@
 type: Task
 title: 'A11: Ergebnisse der Vortags-Termine im Internet recherchieren'
 description: Zweistufig - Börse-Stuttgart-Nachrichten des Vortags zuerst, externer Hy4-Agent nur bei Bedarf; A3 normalisiert, A4 schreibt in den Folgetag.
-task_status: offen
-phase: 2 Planung
+task_status: in Umsetzung
+phase: 4 Umsetzung
 priority: hoch
 assigned_to: coder
 user_story: /projekt/user-stories/us-03-ergebnisse-recherchieren.md
@@ -48,4 +48,4 @@ Keine Änderung an `aggregator/parser.py`, A5-/A6-Dateien oder `news-browser.md`
 
 # Ergebnisse
 
-*Noch keine.*
+- **2026-12-17 (Master):** Freigabe erteilt; Runner, Agent und Verdrahtung committed (`b8f0b16`, `f261699`). Zweistufige Strategie (Börse Stuttgart zuerst, extern nur bei Bedarf) beschlossen; Umsetzung läuft.
