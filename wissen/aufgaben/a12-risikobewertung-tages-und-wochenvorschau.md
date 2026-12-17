@@ -2,8 +2,8 @@
 type: Task
 title: 'A12: Risikobewertung aus Tages- und Wochenvorschau für den Handelstag'
 description: Für den aktuellen Tag und die nächsten Tage aus Tagesvorschau und Wochenvorschau die marktrelevanten Termine mit Uhrzeit und Marktstimmung bewerten und beides zusätzlich in die Zieldatei schreiben.
-task_status: im Review
-phase: 5 Review
+task_status: in Umsetzung
+phase: 4 Umsetzung
 priority: hoch
 assigned_to: coder
 user_story: /projekt/user-stories/us-09-risikobewertung.md
@@ -71,3 +71,4 @@ Der Abschnitt `# Betroffene Dateien` enthält ausschließlich tatsächlich zu ä
 - **2026-12-17 (Master):** Aufgabe angenommen (`06a9f89`), freigegeben (log `85d5d3d`). Der `planner` hat einen TDD-Plan geliefert: **A12.1** Fixtures/Datenvertrag → **A12.2** Wochenvorschau-Extraktor ∥ **A12.3** Beschaffung/Quervergleich → **A12.4** regelbasierte Bewertung ∥ **A12.5** additiver Writer → **A12.6** eigener Runner + Live-Probe → **A12.7** Verifikation → **A12.8** Dokumentation durch `documenter`. Zentraler Fund: `daten/roh/2026-12-16/nachrichten_eintraege.json` enthält die echte Nachricht `WOCHENVORSCHAU: Termine bis 30. Dezember 2026` (ID `6253425828455213106`) – Q3 damit ohne neues Tool erfüllbar. `parser.py` und `e2e_lauf.py` bleiben unverändert; eigenes Modul `aggregator/risikobewertung_lauf.py`. Q1–Q5 laufen nach dokumentierten Defaults. Aktueller letzter Block von `donnerstag.txt`: `fb015b8f7f58` (804 Zeilen). Umsetzung an `coder` vergeben.
 - **2026-12-17 (Master, PM-Neustart):** Status auf `in Umsetzung`/Phase 4 korrigiert (Tagesplan Nr. 57 läuft). Die Session-Registry war nach Container-Neustart leer; das ehemalige Coder-Sperr- und Arbeits-Update ist nicht mehr belegt. `aggregator/risikobewertung_lauf.py` und zugehörige Tests liegen noch nicht vor — die Umsetzung muss von einem neu gestarteten `coder` aufgenommen werden.
 - **2026-12-17 (Master):** A12 vom neu gestarteten `coder` umgesetzt: `aggregator/risikobewertung_lauf.py`, `aggregator/tests/test_risikobewertung_lauf.py` (23 Tests) und Fixtures. Master-Verifikation: 99/99 Tests grün (23 fokussiert + 76 Nachbarn `test_parser`, `test_writer`, `test_recherche_browser`). Kein Live-Schreiben auf `donnerstag.txt`. Status auf `im Review`/Phase 5; Review an `reviewer` vergeben. Das echte `daten/roh/2026-12-16/nachrichten_eintraege.json` ist nach dem Crash nicht mehr vorhanden (gitignored) — Live-Probe braucht neu beschaffte Rohdaten.
+- **2026-12-17 (Master, Review-Rücklauf):** Review ergab keine kritischen Befunde, aber drei nachvollziehbare Lücken: (1) Writer liest Altbestand und prüft den Laufmarker vor `flock` (TOCTOU bei parallelen Läufen mit verschiedenen `lauf_id`); (2) nur Wochenvorschau-Termine werden bewertet, die A11-Tagesvorschau aus `donnerstag.txt` fehlt als zweite Grundlage; (3) `erwartung.md` wird entgegen AK4 nicht als Belegquelle genutzt. Master entscheidet Rücklauf an `coder` für diese drei Punkte (mit Tests); Tagesvorschau bleibt unverändert, A13-Dateien bleiben tabu. TDD-Fall 5 (Live-Probe) folgt nach Neubeschaffung der Rohdaten. Status zurück auf `in Umsetzung`/Phase 4.
