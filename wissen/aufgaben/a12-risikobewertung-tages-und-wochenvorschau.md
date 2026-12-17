@@ -2,8 +2,8 @@
 type: Task
 title: 'A12: Risikobewertung aus Tages- und Wochenvorschau für den Handelstag'
 description: Für den aktuellen Tag und die nächsten Tage aus Tagesvorschau und Wochenvorschau die marktrelevanten Termine mit Uhrzeit und Marktstimmung bewerten und beides zusätzlich in die Zieldatei schreiben.
-task_status: in Umsetzung
-phase: 4 Umsetzung
+task_status: im Test
+phase: 6 Test
 priority: hoch
 assigned_to: coder
 user_story: /projekt/user-stories/us-09-risikobewertung.md
@@ -72,3 +72,4 @@ Der Abschnitt `# Betroffene Dateien` enthält ausschließlich tatsächlich zu ä
 - **2026-12-17 (Master, PM-Neustart):** Status auf `in Umsetzung`/Phase 4 korrigiert (Tagesplan Nr. 57 läuft). Die Session-Registry war nach Container-Neustart leer; das ehemalige Coder-Sperr- und Arbeits-Update ist nicht mehr belegt. `aggregator/risikobewertung_lauf.py` und zugehörige Tests liegen noch nicht vor — die Umsetzung muss von einem neu gestarteten `coder` aufgenommen werden.
 - **2026-12-17 (Master):** A12 vom neu gestarteten `coder` umgesetzt: `aggregator/risikobewertung_lauf.py`, `aggregator/tests/test_risikobewertung_lauf.py` (23 Tests) und Fixtures. Master-Verifikation: 99/99 Tests grün (23 fokussiert + 76 Nachbarn `test_parser`, `test_writer`, `test_recherche_browser`). Kein Live-Schreiben auf `donnerstag.txt`. Status auf `im Review`/Phase 5; Review an `reviewer` vergeben. Das echte `daten/roh/2026-12-16/nachrichten_eintraege.json` ist nach dem Crash nicht mehr vorhanden (gitignored) — Live-Probe braucht neu beschaffte Rohdaten.
 - **2026-12-17 (Master, Review-Rücklauf):** Review ergab keine kritischen Befunde, aber drei nachvollziehbare Lücken: (1) Writer liest Altbestand und prüft den Laufmarker vor `flock` (TOCTOU bei parallelen Läufen mit verschiedenen `lauf_id`); (2) nur Wochenvorschau-Termine werden bewertet, die A11-Tagesvorschau aus `donnerstag.txt` fehlt als zweite Grundlage; (3) `erwartung.md` wird entgegen AK4 nicht als Belegquelle genutzt. Master entscheidet Rücklauf an `coder` für diese drei Punkte (mit Tests); Tagesvorschau bleibt unverändert, A13-Dateien bleiben tabu. TDD-Fall 5 (Live-Probe) folgt nach Neubeschaffung der Rohdaten. Status zurück auf `in Umsetzung`/Phase 4.
+- **2026-12-17 (Master, Rücklauf abgeschlossen):** Alle drei Fixes umgesetzt und master-seitig mit 108/108 Tests verifiziert (32 fokussiert + 76 Nachbarn): `read`/Marker/Inhaltsaufbau jetzt unter `fcntl.flock` (Thread-Test mit zwei `lauf_id`); `lies_tagesvorschau_aus_zieldatei()` übernimmt 31 echte A11-Termine lesend als `parser.Termin`; `lade_erwartung()` zitiert nur durch vorhandene `okf-regeln/` gedeckte Bezugsregeln und nutzt Richtung/Volumen als Stimmungsfaktor (Preisspanne bewusst nicht als Risiko). TDD-Fall 5 gegen die echten 262 Einträge: WOCHENVORSCHAU-ID 6253425828455213106 trotz Zeitstempel im Titel über URL erkannt. **Befund:** Die Moli-Einträge enthalten nur Titel/URL, keinen Body — daher `nicht_gefunden` statt erfundener Termine. Status `im Test`/Phase 6; der WOCHENVORSCHAU-Artikel-Body wird per Moli nachbeschafft, dann folgt die Live-Probe.
