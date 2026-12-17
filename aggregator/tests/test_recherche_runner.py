@@ -241,7 +241,7 @@ def test_r6_zielverzeichnis_ist_injizierbar(tmp_path):
             {
                 "termin_id": "t1",
                 "status": "gefunden",
-                "ergebnis": "Ergebnis mit Beleg",
+                "ergebnis": "Ergebnis mit Beleg: 2,1 Prozent",
                 "quellen": ["https://www.boerse-stuttgart.de/nachrichten"],
             }
         ]
@@ -405,7 +405,7 @@ def test_r10_fehlende_eintraege_datei_geht_an_agent(tmp_path):
             {
                 "termin_id": "t1",
                 "status": "gefunden",
-                "ergebnis": "Extern recherchiert",
+                "ergebnis": "Extern recherchiert: +0,7 Prozent",
                 "quellen": ["https://www.destatis.de/presse/2026"],
             }
         ]
@@ -419,7 +419,7 @@ def test_r10_fehlende_eintraege_datei_geht_an_agent(tmp_path):
     )
 
     assert len(agent.aufrufe) == 1
-    assert lauf.ergebnisse[0].ergebnis == "Extern recherchiert"
+    assert lauf.ergebnisse[0].ergebnis == "Extern recherchiert: +0,7 Prozent"
 
 
 def test_r11_lokaler_treffer_ohne_quelle_wird_nicht_uebernommen(tmp_path):
@@ -435,7 +435,7 @@ def test_r11_lokaler_treffer_ohne_quelle_wird_nicht_uebernommen(tmp_path):
             {
                 "termin_id": "t1",
                 "status": "gefunden",
-                "ergebnis": "Extern mit Beleg",
+                "ergebnis": "Extern mit Beleg: 3,2 Prozent",
                 "quellen": ["https://www.destatis.de/presse/2026"],
             }
         ]
@@ -449,7 +449,7 @@ def test_r11_lokaler_treffer_ohne_quelle_wird_nicht_uebernommen(tmp_path):
     )
 
     assert len(agent.aufrufe) == 1
-    assert lauf.ergebnisse[0].ergebnis == "Extern mit Beleg"
+    assert lauf.ergebnisse[0].ergebnis == "Extern mit Beleg: 3,2 Prozent"
     assert [q.url for q in lauf.ergebnisse[0].quellen] == [
         "https://www.destatis.de/presse/2026"
     ]
@@ -662,7 +662,7 @@ def test_r18_datums_plausibilisierung_im_lokalen_match(
             {
                 "termin_id": "t1",
                 "status": "gefunden",
-                "ergebnis": "Extern recherchiert",
+                "ergebnis": "Extern recherchiert: +0,7 Prozent",
                 "quellen": ["https://www.destatis.de/presse/2026"],
             }
         ]
@@ -680,7 +680,7 @@ def test_r18_datums_plausibilisierung_im_lokalen_match(
         assert "3,2 Prozent" in lauf.ergebnisse[0].ergebnis
     else:
         assert len(agent.aufrufe) == 1
-        assert lauf.ergebnisse[0].ergebnis == "Extern recherchiert"
+        assert lauf.ergebnisse[0].ergebnis == "Extern recherchiert: +0,7 Prozent"
 
 
 def test_r19_warnungen_nur_bei_bedarf_persistiert(tmp_path):
@@ -863,3 +863,133 @@ def test_r24_tagesvorschau_selbstreferenz_wird_nicht_uebernommen(
     assert lauf.ergebnisse[0].ergebnis == ""
     assert lauf.ergebnisse[0].quellen == ()
     assert "TAGESVORSCHAU" in (lauf.ergebnisse[0].hinweis or "")
+
+
+CACHE_URL = "https://www.destatis.de/presse/2026/pmi"
+CACHE_EINTRAG = {
+    "termin_id": "t1",
+    "status": "gefunden",
+    "ergebnis": "Der PMI lag bei 53,0 Punkten und damit über der Wachstumsschwelle.",
+    "quellen": [CACHE_URL],
+    "hinweis": "aus früherem Lauf",
+}
+
+
+def _schreibe_cache(root: Path, eintraege: list[dict], bezug: str = BEZUG) -> Path:
+    pfad = root / "daten" / "laeufe" / bezug / "recherche_ergebnisse.json"
+    pfad.parent.mkdir(parents=True, exist_ok=True)
+    pfad.write_text(json.dumps(eintraege, ensure_ascii=False), encoding="utf-8")
+    return pfad
+
+
+def test_r25_alter_fund_bleibt_bei_neuem_fehlschlag(tmp_path):
+    cache_pfad = _schreibe_cache(tmp_path, [CACHE_EINTRAG])
+    agent = FakeAgentRunner(
+        None, rueckgabe=AgentenErgebnis(False, "Agentenfehler (exit 1)")
+    )
+
+    lauf = recherchiere_gebuendelt(
+        [_auftrag("t1")], projekt_root=tmp_path, agent_runner=agent
+    )
+
+    assert lauf.recherchiert == 1
+    assert lauf.nicht_gefunden == 0
+    assert lauf.ergebnisse[0].status == "veroeffentlicht"
+    assert "53,0 Punkten" in lauf.ergebnisse[0].ergebnis
+    assert [q.url for q in lauf.ergebnisse[0].quellen] == [CACHE_URL]
+    gemischt = json.loads(cache_pfad.read_text(encoding="utf-8"))
+    assert any(eintrag.get("termin_id") == "t1" for eintrag in gemischt)
+
+
+def test_r26_neuer_fund_gewinnt_gegenueber_cache(tmp_path):
+    _schreibe_cache(tmp_path, [CACHE_EINTRAG])
+    neu = {
+        "termin_id": "t1",
+        "status": "gefunden",
+        "ergebnis": "Der PMI stieg auf 55,5 Punkte im Vergleich zum Vormonat.",
+        "quellen": ["https://www.destatis.de/presse/2026/neu"],
+    }
+
+    lauf = recherchiere_gebuendelt(
+        [_auftrag("t1")],
+        projekt_root=tmp_path,
+        agent_runner=FakeAgentRunner([neu]),
+    )
+
+    assert lauf.recherchiert == 1
+    assert "55,5 Punkte" in lauf.ergebnisse[0].ergebnis
+    assert "53,0 Punkten" not in lauf.ergebnisse[0].ergebnis
+    assert [q.url for q in lauf.ergebnisse[0].quellen] == [
+        "https://www.destatis.de/presse/2026/neu"
+    ]
+
+
+def test_r27_cache_anderen_bezugs_wird_ignoriert(tmp_path):
+    _schreibe_cache(tmp_path, [CACHE_EINTRAG], bezug="2026-12-15")
+    agent = FakeAgentRunner(
+        None, rueckgabe=AgentenErgebnis(False, "Agentenfehler (exit 1)")
+    )
+
+    lauf = recherchiere_gebuendelt(
+        [_auftrag("t1")], projekt_root=tmp_path, agent_runner=agent
+    )
+
+    assert lauf.recherchiert == 0
+    assert lauf.nicht_gefunden == 1
+    assert lauf.ergebnisse[0].status == "nicht_gefunden"
+    assert lauf.ergebnisse[0].quellen == ()
+
+
+@pytest.mark.parametrize(
+    "cache_eintrag",
+    [
+        {
+            **CACHE_EINTRAG,
+            "quellen": [],
+        },
+        {
+            **CACHE_EINTRAG,
+            "ergebnis": "Die Lage hat sich deutlich verbessert.",
+        },
+    ],
+)
+def test_r28_cache_ohne_quelle_oder_zahl_wird_nicht_uebernommen(
+    tmp_path, cache_eintrag
+):
+    _schreibe_cache(tmp_path, [cache_eintrag])
+    agent = FakeAgentRunner(
+        None, rueckgabe=AgentenErgebnis(False, "Agentenfehler (exit 1)")
+    )
+
+    lauf = recherchiere_gebuendelt(
+        [_auftrag("t1")], projekt_root=tmp_path, agent_runner=agent
+    )
+
+    assert lauf.recherchiert == 0
+    assert lauf.nicht_gefunden == 1
+    assert lauf.ergebnisse[0].status == "nicht_gefunden"
+    assert lauf.ergebnisse[0].ergebnis == ""
+
+
+def test_r29_ohne_cache_verhaelt_sich_wie_bisher(tmp_path):
+    assert not (
+        tmp_path / "daten" / "laeufe" / BEZUG / "recherche_ergebnisse.json"
+    ).exists()
+    neu = {
+        "termin_id": "t1",
+        "status": "gefunden",
+        "ergebnis": "Die Inflationsrate lag bei 3,2 Prozent im Vormonat.",
+        "quellen": ["https://www.destatis.de/presse/2026/inflation"],
+    }
+
+    lauf = recherchiere_gebuendelt(
+        [_auftrag("t1")],
+        projekt_root=tmp_path,
+        agent_runner=FakeAgentRunner([neu]),
+    )
+
+    assert lauf.recherchiert == 1
+    assert "3,2 Prozent" in lauf.ergebnisse[0].ergebnis
+    assert [q.url for q in lauf.ergebnisse[0].quellen] == [
+        "https://www.destatis.de/presse/2026/inflation"
+    ]

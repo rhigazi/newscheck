@@ -386,6 +386,90 @@ def _ist_selbstreferenz(text: object) -> bool:
     return _TAGESVORSCHAU_MUSTER.search(str(text or "")) is not None
 
 
+def _hat_kennzahl(text: object) -> bool:
+    return any(
+        _hat_konkrete_zahl(satz) for satz in _SATZ_MUSTER.split(str(text or ""))
+    )
+
+
+def _hat_echte_url(roh: object) -> bool:
+    if not isinstance(roh, Mapping):
+        return False
+    quellen = roh.get("quellen")
+    if isinstance(quellen, Mapping):
+        quellen = [quellen]
+    if not isinstance(quellen, (list, tuple)):
+        return False
+    return any(
+        _gueltige_url(quelle.get("url") if isinstance(quelle, Mapping) else quelle)
+        for quelle in quellen
+    )
+
+
+def _ist_gefunden_status(roh: object) -> bool:
+    return isinstance(roh, Mapping) and str(roh.get("status") or "").strip().lower() in (
+        "gefunden",
+        "veroeffentlicht",
+    )
+
+
+def _ist_verwertbares_ergebnis(roh: object) -> bool:
+    """Gefunden-Eintrag mit echter Quelle und belastbarer Kennzahl."""
+
+    return (
+        _ist_gefunden_status(roh)
+        and _hat_echte_url(roh)
+        and isinstance(roh, Mapping)
+        and _hat_kennzahl(roh.get("ergebnis"))
+    )
+
+
+def _lade_cache(pfad: Path, bezug: str) -> dict[str, Mapping]:
+    """Liest frühere Ergebnisse ausschließlich aus dem eigenen Bezugsordner."""
+
+    try:
+        daten = json.loads(pfad.read_text(encoding="utf-8"))
+    except (OSError, ValueError, TypeError):
+        return {}
+    if isinstance(daten, Mapping):
+        cache_bezug = str(daten.get("bezug") or "").strip()
+        if cache_bezug and cache_bezug != bezug:
+            return {}
+        daten = daten.get("ergebnisse")
+    if not isinstance(daten, list):
+        return {}
+    eintraege: dict[str, Mapping] = {}
+    for roh in daten:
+        if not isinstance(roh, Mapping):
+            continue
+        termin_id = roh.get("termin_id")
+        if not (isinstance(termin_id, str) and termin_id.strip()):
+            continue
+        fremd = roh.get("bezugsdatum")
+        if isinstance(fremd, str) and fremd.strip() and fremd.strip() != bezug:
+            continue
+        eintraege[termin_id.strip()] = roh
+    return eintraege
+
+
+def _mtime_ns(pfad: Path) -> int | None:
+    try:
+        return pfad.stat().st_mtime_ns
+    except OSError:
+        return None
+
+
+def _schreibe_ergebnisdatei(pfad: Path, eintraege: Sequence[object]) -> None:
+    inhalt = (
+        json.dumps(list(eintraege), ensure_ascii=False, indent=2) + "\n"
+    )
+    try:
+        pfad.parent.mkdir(parents=True, exist_ok=True)
+        pfad.write_text(inhalt, encoding="utf-8")
+    except OSError:
+        pass
+
+
 def _ergebnis_aus_artikel(text: object) -> str:
     """Wertet den gesamten Artikel aus und liefert Sätze mit konkreten Zahlen.
 
@@ -598,6 +682,8 @@ def recherchiere_gebuendelt(
 
     auftrag_pfad = lauf_dir / AUFTRAG_DATEINAME
     ergebnisse_pfad = lauf_dir / ERGEBNISSE_DATEINAME
+    cache = _lade_cache(ergebnisse_pfad, bezug_text)
+    cache_mtime = _mtime_ns(ergebnisse_pfad)
     auftrag_daten = {
         "bezug": bezug_text,
         "termine": [asdict(auftrag) for auftrag in verbleibende],
@@ -657,72 +743,73 @@ def recherchiere_gebuendelt(
     def warnungen_sichern() -> None:
         _schreibe_warnungen(lauf_dir, bezug_text, warnungen)
 
-    # Ein Agenten-Exit-Code ist nicht fatal, wenn er die Ergebnisdatei frisch
-    # und vollständig geschrieben hat. Nur dann werden seine Ergebnisse
-    # übernommen; sonst bleibt der Lauf fail-closed.
+    # Ein Agenten-Exit-Code ist nicht fatal: Frische Agentenergebnisse
+    # gewinnen, sonst greift der Cache desselben Bezugsdatums. Nur wenn
+    # beides nicht verwertbar ist, wird fail-closed nicht_gefunden gesetzt.
+    frisch = False
     try:
         rohdaten = json.loads(ergebnisse_pfad.read_text(encoding="utf-8"))
-    except (OSError, ValueError, TypeError) as exc:
-        warnungen_sichern()
-        return _kombiniere(
-            termin_ids,
-            lokale,
-            uhr,
-            hinweis=agenten_fehler or f"Ergebnisdatei nicht lesbar: {exc}",
-            warnungen=warnungen,
+        mtime = _mtime_ns(ergebnisse_pfad)
+        frisch = (
+            isinstance(rohdaten, list)
+            and mtime is not None
+            and (cache_mtime is None or mtime > cache_mtime)
+            and _ist_frische_ergebnisdatei(ergebnisse_pfad, auftrag_pfad)
         )
-    if not isinstance(rohdaten, list):
-        warnungen_sichern()
-        return _kombiniere(
-            termin_ids,
-            lokale,
-            uhr,
-            hinweis=agenten_fehler or "Ergebnisdatei enthält kein JSON-Array",
-            warnungen=warnungen,
-        )
-    if not _ist_frische_ergebnisdatei(ergebnisse_pfad, auftrag_pfad):
-        warnungen_sichern()
-        return _kombiniere(
-            termin_ids,
-            lokale,
-            uhr,
-            hinweis=agenten_fehler or "Ergebnisdatei ist nicht aktuell",
-            warnungen=warnungen,
-        )
-    if not any(
-        isinstance(roh, Mapping)
-        and isinstance(roh.get("termin_id"), str)
-        and roh.get("termin_id").strip()
-        for roh in rohdaten
-    ):
-        warnungen_sichern()
-        return _kombiniere(
-            termin_ids,
-            lokale,
-            uhr,
-            hinweis=agenten_fehler or "Ergebnisdatei enthält keine Einträge",
-            warnungen=warnungen,
-        )
+        if not isinstance(rohdaten, list):
+            rohdaten = []
+    except (OSError, ValueError, TypeError):
+        rohdaten = []
+    if not frisch:
+        rohdaten = []
 
-    eintraege: dict[str, object] = {}
+    neue_eintraege: dict[str, Mapping] = {}
     for roh in rohdaten:
         if isinstance(roh, Mapping):
             termin_id = roh.get("termin_id")
             if isinstance(termin_id, str) and termin_id.strip():
-                eintraege[termin_id.strip()] = roh
+                neue_eintraege[termin_id.strip()] = roh
 
+    gemischt: dict[str, object] = {
+        termin_id: roh
+        for termin_id, roh in cache.items()
+        if _ist_verwertbares_ergebnis(roh)
+    }
     agent_ergebnisse: dict[str, RechercheErgebnis] = {}
     for auftrag in verbleibende:
         termin_id = auftrag.termin_id
-        roh = eintraege.get(termin_id)
-        if roh is None:
-            agent_ergebnisse[termin_id] = _nicht_gefunden(
-                termin_id, "Kein Agenteneintrag für diesen Termin", uhr
-            )
+        neu = neue_eintraege.get(termin_id)
+        alt = cache.get(termin_id)
+        if _ist_verwertbares_ergebnis(neu):
+            gewaehlt = neu
+        elif _ist_verwertbares_ergebnis(alt):
+            gewaehlt = alt
+        elif neu is not None and _ist_gefunden_status(neu) and _hat_echte_url(neu):
+            # Ohne verwertbaren Cache-Konkurrenten bleibt das bisherige
+            # Übernahmeverhalten erhalten (Quellenpflicht gilt weiterhin).
+            gewaehlt = neu
+        elif (
+            isinstance(neu, Mapping)
+            and str(neu.get("status") or "").strip().lower() == "nicht_gefunden"
+        ):
+            gewaehlt = neu
         else:
-            agent_ergebnisse[termin_id] = normalisiere_rechercheergebnis(
-                termin_id, _bereite_eintrag_vor(roh), uhr=uhr
-            )
+            gewaehlt = {
+                "termin_id": termin_id,
+                "status": "nicht_gefunden",
+                "ergebnis": "",
+                "quellen": [],
+                "hinweis": (
+                    "Kein verwertbares Ergebnis mit Quelle und Kennzahl "
+                    f"für Suchbegriff '{auftrag.subjekt}'"
+                ),
+            }
+        gemischt[termin_id] = gewaehlt
+        agent_ergebnisse[termin_id] = normalisiere_rechercheergebnis(
+            termin_id, _bereite_eintrag_vor(gewaehlt), uhr=uhr
+        )
+
+    _schreibe_ergebnisdatei(ergebnisse_pfad, list(gemischt.values()))
     if warnungen:
         agent_ergebnisse = {
             termin_id: replace(
