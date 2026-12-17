@@ -1,6 +1,6 @@
 ---
 type: User Story
-title: US-07: Erweiterbare Quellenarchitektur für zehn weitere Aggregationsaufgaben
+title: "US-07: Erweiterbare Quellenarchitektur für zehn weitere Aggregationsaufgaben"
 description: Weitere Informationsquellen können als eigene Adapter in der Registry ergänzt werden, ohne den Aggregator-Kern umzubauen.
 story_status: offen
 priority: mittel

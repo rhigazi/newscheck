@@ -1,8 +1,23 @@
 ---
-type: "Behavioral Rule"
+type: "Causal Behavioral Rule"
+id: "regel-pre-event-paralyse"
 title: "OKF-Regel 1: Vor-Ereignis-Paralyse und Volatilitätskompression"
 description: "Verhaltensökonomische Gesetzmäßigkeit zur institutionellen Risikoaversion und Liquiditätsaustrocknung vor binären Makro- und Polit-Ereignissen."
 konfidenz: 0.90
+kausal_schema:
+  ursache_x:
+    typ: "BINAERES_MAKRO_EVENT"
+    schwellenwert: "Binäres Makro- oder Event-Risiko (CPI, PPI, Fed-Entscheid, Mega-Earnings) binnen 24–48 Stunden"
+  wirkung_y:
+    typ: "INSTITUTIONELLER_ORDERBUCHRUECKZUG"
+    effekt: "Risikobudgets werden eingefroren, institutionelle Aktivität und Orderbuchliquidität nehmen ab"
+  regime_z:
+    typ: "BINARE_EVENT_PARALYSE"
+    indikatoren: "Verminderte institutionelle Aktivität ('Abwarten', 'Zurückhaltung') in den Marktberichten"
+  resultat_d:
+    index_reaktion: "neutral_stabil"
+    volumen_signatur: "unterdurchschnittlich (< 0.70x des 10-Tages-Durchschnitts; bei akkumulierter Unsicherheit < 0.40x)"
+    spannen_kompression: "<= 0.70% des Indexwerts"
 generated:
   by: "process:antigravity"
   at: "2026-11-13T03:50:55Z"

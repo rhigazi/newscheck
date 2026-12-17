@@ -1,8 +1,22 @@
 ---
-type: "Behavioral Rule"
+type: "Causal Behavioral Rule"
+id: "regel-relief-rally-gridlock"
 title: "OKF-Regel 2: Post-Event Relief Rally und Gridlock-Illusion"
 description: "Verhaltensökonomische Gesetzmäßigkeit zur Entlastungseuphorie, Short-Eindeckung und dem Mythos des handlungsunfähigen Parlaments nach Wahlen."
 konfidenz: 0.80
+kausal_schema:
+  ursache_x:
+    typ: "ENTSCHIEDENES_BINAERES_EREIGNIS"
+    schwellenwert: "Binäres Großereignis ist entschieden; Narrativ 'Befreiungsschlag / Klare Verhältnisse / Gridlock schützt die Wirtschaft'; Eröffnungs-Gap > +1.5%"
+  wirkung_y:
+    typ: "DE_HEDGING_KASKADE"
+    effekt: "Short-Eindeckung und mechanische Entlastungsrallye ohne fundierte Neubewertung"
+  regime_z:
+    typ: "POST_EVENT_RELIEF_GRIDLOCK"
+    indikatoren: "Stark steigendes Volumen (> 140% des 10-Tages-Mittels) nach entschiedenem Ereignis"
+  resultat_d:
+    index_reaktion: "Entlastungsrallye mit typischer Halbwertszeit von 12 bis 36 Handelsstunden; erhöhtes Bull-Trap-Risiko am Folgetag"
+    volumen_signatur: "stark steigend (> 140% des 10-Tages-Mittels)"
 generated:
   by: "process:antigravity"
   at: "2026-11-07T07:23:00Z"

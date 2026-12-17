@@ -1,8 +1,22 @@
 ---
-type: "Behavioral Rule"
+type: "Causal Behavioral Rule"
+id: "regel-bull-trap-realitaetsschock"
 title: "OKF-Regel 3: Bull Trap, kaskadierender Realitätsschock und Panik-Liquidation"
 description: "Verhaltensökonomische Gesetzmäßigkeit zum abrupten Kippen von Gier in Panik bei Konfrontation von Scheineuphorie mit Gewinnwarnungen und Regulierungsrisiken."
 konfidenz: 0.85
+kausal_schema:
+  ursache_x:
+    typ: "FUNDAMENTALER_SCHOCK_NACH_EUPHORIE"
+    schwellenwert: "Euphorische Eröffnung auf neuem Hoch; Guidance-Senkungen führender Industriewerte oder regulatorische Schockmeldungen; Intraday-Rückfall unter Vortagseröffnung"
+  wirkung_y:
+    typ: "BULL_TRAP_PANIK_KIPPUNG"
+    effekt: "Gier schlägt in Panik um; Abverkauf eskaliert zum Climax-Tag"
+  regime_z:
+    typ: "POST_EUPHORIE_REALITAETSSCHOCK"
+    indikatoren: "Konfrontation von Scheineuphorie mit Gewinnwarnungen und Regulierungsrisiken"
+  resultat_d:
+    index_reaktion: "kaskadierender Abverkauf; Tagestief ist kritische Unterstützungszone, deren Bruch eine übergeordnete Baisse signalisiert"
+    volumen_signatur: "Climax-Volumen > 250% des 10-Tages-Durchschnitts"
 generated:
   by: "process:antigravity"
   at: "2026-11-07T07:23:00Z"

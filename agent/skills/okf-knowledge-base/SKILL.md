@@ -1,14 +1,13 @@
 ---
 name: okf-knowledge-base
-description: Open Knowledge Format (OKF) v0.2 guidance. Use when creating,
-  reading, reviewing, or maintaining an OKF bundle; responding to OpenKnowledge
-  `okf` plugin warnings; or choosing types, provenance, links, indexes, or logs.
-compatibility: Any agent host with the OpenKnowledge MCP server configured. The
-  optional `okf` plugin provides continuous conformance feedback.
+description: "Open Knowledge Format (OKF) v0.2 guidance. Use when creating, reading, reviewing, or maintaining an OKF bundle; responding to OpenKnowledge `okf` plugin warnings; or choosing types, provenance, links, indexes, or logs."
+compatibility: "Any agent host with the OpenKnowledge MCP server configured. The optional `okf` plugin provides continuous conformance feedback."
+# This skill may live inside an OKF bundle, so it carries the required type.
+type: Document
 metadata:
-  plugin: okf
-  author: Inkeep
-  repository: https://github.com/inkeep/open-knowledge-skills
+  plugin: "okf"
+  author: "Inkeep"
+  repository: "https://github.com/inkeep/open-knowledge-skills"
 ---
 # Open Knowledge Format (OKF)
 

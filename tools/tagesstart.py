@@ -141,12 +141,24 @@ def _datum_text(jetzt: datetime | None = None) -> str:
     return (jetzt or session.jetzt()).date().isoformat()
 
 
+def _log_kopf(ziel: Path) -> str:
+    """OKF-Frontmatter für neu angelegte Protokolldateien unter ``sessions/logs``."""
+    if ziel.stem.endswith("-tagesstart"):
+        titel = f"Tagesstart-Protokoll {ziel.stem.removesuffix('-tagesstart')}"
+    else:
+        titel = f"Protokoll {ziel.stem}"
+    return f"---\ntype: Session Log\ntitle: {json.dumps(titel, ensure_ascii=False)}\n---\n\n"
+
+
 def log_zeile(pfad, text, jetzt=None) -> Path:
     """Hängt eine Zeile an einen eigenen Log-Strom an (getrennt vom Session-Log)."""
     zeit = jetzt or session.jetzt()
     ziel = Path(pfad)
     ziel.parent.mkdir(parents=True, exist_ok=True)
+    neu = not ziel.exists() or ziel.stat().st_size == 0
     with ziel.open("a", encoding="utf-8") as datei:
+        if neu and ziel.suffix.lower() == ".md":
+            datei.write(_log_kopf(ziel))
         datei.write(f"- {zeit.isoformat()} {text}\n")
     return ziel
 
@@ -165,8 +177,11 @@ def rotiere_log(pfad, archiv_verzeichnis, jetzt=None) -> Path | None:
         return None
     ziel = Path(archiv_verzeichnis) / f"{_datum_text(jetzt)}.md"
     ziel.parent.mkdir(parents=True, exist_ok=True)
+    neu = not ziel.exists() or ziel.stat().st_size == 0
     with ziel.open("a", encoding="utf-8") as datei:
-        if ziel.stat().st_size > 0:
+        if neu and ziel.suffix.lower() == ".md":
+            datei.write(_log_kopf(ziel))
+        elif ziel.stat().st_size > 0:
             datei.write("\n")
         datei.write(inhalt if inhalt.endswith("\n") else inhalt + "\n")
     quelle.write_text("", encoding="utf-8")

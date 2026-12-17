@@ -20,7 +20,8 @@ Follow these steps in order.
 command -v duckdb
 ```
 
-If not found, delegate to `/duckdb-skills:install-duckdb` and then continue.
+If not found, install the DuckDB CLI from the official releases
+(https://github.com/duckdb/duckdb/releases) and then continue.
 
 ## Step 2 — Ensure required extensions are installed
 
@@ -40,14 +41,17 @@ There are two search indexes available:
 
 | Index | Remote URL | Local cache filename | Versions | Use when |
 |-------|-----------|---------------------|----------|----------|
-| **DuckDB docs + blog** | `https://duckdb.org/data/docs-search.duckdb` | `duckdb-docs.duckdb` | `lts`, `current`, `blog` | Default — any DuckDB question |
-| **DuckLake docs** | `https://ducklake.select/data/docs-search.duckdb` | `ducklake-docs.duckdb` | `stable`, `preview` | Query mentions DuckLake, catalogs, or DuckLake-specific features |
+| **DuckDB docs + blog** | `https://duckdb.org/data/docs-search.duckdb` | `duckdb-docs.duckdb` | z. B. `2.0`, `blog` (Stand 2026-12-17) | Default — any DuckDB question |
+| **DuckLake docs** | `https://ducklake.select/data/docs-search.duckdb` | `ducklake-docs.duckdb` | Versionswerte im Index prüfen | Query mentions DuckLake, catalogs, or DuckLake-specific features |
+
+Die Versionswerte ändern sich mit den DuckDB-Releases. Vor einem Filter immer
+im lokalen Index prüfen: `SELECT DISTINCT version FROM docs_chunks;`.
 
 Both indexes share the same schema:
 
 | Column | Type | Description |
 |--------|------|-------------|
-| `chunk_id` | `VARCHAR` (PK) | e.g. `stable/sql/functions/numeric#absx` |
+| `chunk_id` | `VARCHAR` (PK) | e.g. `2.0/sql/functions/numeric#absx` (oder `stable/…` im DuckLake-Index) |
 | `page_title` | `VARCHAR` | Page title from front matter |
 | `section` | `VARCHAR` | Section heading (null for page intros) |
 | `breadcrumb` | `VARCHAR` | e.g. `SQL > Functions > Numeric` |
@@ -55,11 +59,12 @@ Both indexes share the same schema:
 | `version` | `VARCHAR` | See table above |
 | `text` | `TEXT` | Full markdown of the chunk |
 
-By default, search **DuckDB docs** and filter to `version = 'lts'`. Use different versions when:
+By default, search **DuckDB docs** without a version filter (all versions). If a
+filter is needed, use a value that actually exists in the index:
 
-- The user explicitly asks about `current`/nightly features → `version = 'current'`
-- The user asks about a blog post or wants background/motivation → `version = 'blog'`
-- The user asks about DuckLake → search the DuckLake index with `version = 'stable'`
+- The user explicitly asks about a specific release → that version (e.g. `version = '2.0'`)
+- The user asks specifically about a blog post → `version = 'blog'`
+- The user asks about DuckLake → search the DuckLake index
 - When unsure, omit the version filter to search across all versions.
 
 ### Search terms
@@ -114,26 +119,27 @@ Replace `REMOTE_URL` and `CACHE_FILENAME` per Step 3. If the fetch fails (networ
 ```bash
 duckdb "$HOME/.duckdb/docs/CACHE_FILENAME" -readonly -json -c "
 LOAD fts;
-SELECT
-    chunk_id, page_title, section, breadcrumb, url, version, text,
-    fts_main_docs_chunks.match_bm25(chunk_id, 'SEARCH_QUERY') AS score
-FROM docs_chunks
+SELECT chunk_id, page_title, section, breadcrumb, url, version, text, score
+FROM (
+    SELECT *,
+           fts_main_docs_chunks.match_bm25(chunk_id, 'SEARCH_QUERY') AS score
+    FROM docs_chunks
+)
 WHERE score IS NOT NULL
-  AND version = 'VERSION'
 ORDER BY score DESC
 LIMIT 8;
 "
 ```
 
-Replace `CACHE_FILENAME`, `SEARCH_QUERY`, and `VERSION` per Step 3. Remove the `AND version = 'VERSION'` line if searching across all versions.
-
-If the user's question could benefit from both DuckDB docs and blog results, run two queries (one with `version = 'stable'`, one with `version = 'blog'`) or omit the version filter entirely.
+Replace `CACHE_FILENAME` and `SEARCH_QUERY` per Step 3. To restrict to one
+version, add `WHERE version = 'VERSION'` inside the subquery (before the closing
+`FROM docs_chunks`), using a version value that exists in the index.
 
 ## Step 6 — Handle errors
 
 - **Extension not installed** (`httpfs` or `fts` not found): run `duckdb :memory: -c "INSTALL httpfs; INSTALL fts;"` and retry.
 - **ATTACH fails / network unreachable**: inform the user that the docs index is unavailable and suggest checking their internet connection. The DuckDB index is hosted at `https://duckdb.org/data/docs-search.duckdb` and the DuckLake index at `https://ducklake.select/data/docs-search.duckdb`.
-- **No results** (all scores NULL or empty result set): try broadening the query — drop the least specific term, or try a single-word version of the query — then retry Step 5. If still no results, tell the user no matching documentation was found and suggest visiting https://duckdb.org/docs or https://ducklake.select/docs directly.
+- **No results** (all scores NULL or empty result set): check that the `version` filter matches a value in the index (`SELECT DISTINCT version FROM docs_chunks;`), then try broadening the query — drop the least specific term, or try a single-word version of the query — and retry Step 5. If still no results, tell the user no matching documentation was found and suggest visiting https://duckdb.org/docs or https://ducklake.select/docs directly.
 
 ## Step 7 — Present results
 

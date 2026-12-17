@@ -1,6 +1,6 @@
 ---
 type: User Story
-title: US-03: Ergebnis je Termin im Internet recherchieren
+title: "US-03: Ergebnis je Termin im Internet recherchieren"
 description: Für jeden geparsten Termin recherchiert der Aggregator das tatsächliche Ergebnis im Internet und dokumentiert es mit Status und Quellenangabe.
 story_status: offen
 priority: hoch

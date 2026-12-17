@@ -1,8 +1,22 @@
 ---
-type: "Behavioral Rule"
+type: "Causal Behavioral Rule"
+id: "regel-idiosynkratischer-schock-rotation"
 title: "OKF-Regel 6: Idiosynkratischer Key-Person-Schock und Binnen-Sektorrotation"
 description: "Verhaltensökonomische Gesetzmäßigkeit zur Begrenzung von Schockwellen bei Führungskrisen marktführender Einzeltitel durch selektive Umschichtung in sektorale Substitute statt pauschaler Marktliquidation."
 konfidenz: 0.85
+kausal_schema:
+  ursache_x:
+    typ: "IDIOSYNKRATISCHER_EINZELSCHOCK"
+    schwellenwert: "Abrupter personeller oder Governance-bedingter Einzelschock bei dominantem Branchenprimus ('Market Darling')"
+  wirkung_y:
+    typ: "INTRA_SEKTOR_ROTATION"
+    effekt: "Sofortige sektorale Kapitalumschichtung in direkte Peer-Unternehmen mit Kursgewinnen > 5%"
+  regime_z:
+    typ: "INTAKTER_BRANCHENTREND"
+    indikatoren: "Fundamentaler Branchentrend bleibt durch das Ereignis unberührt; Abwarten bis zur nächsten fundamentalen Bestätigung"
+  resultat_d:
+    index_reaktion: "DJIA/DIA verbleibt in moderater Konsolidierungsspanne (< 0.5% Tagesverlust), da Umschichtungseffekte den Einbruch absorbieren"
+    volumen_signatur: "unter 50% des 10-Tages-Durchschnitts"
 generated:
   by: "process:antigravity"
   at: "2026-11-13T03:50:55Z"

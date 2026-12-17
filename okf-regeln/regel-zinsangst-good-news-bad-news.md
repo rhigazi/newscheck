@@ -1,8 +1,22 @@
 ---
-type: "Behavioral Rule"
+type: "Causal Behavioral Rule"
+id: "regel-zinsangst-good-news-bad-news"
 title: "OKF-Regel 4: Zinsangst und das 'Good News is Bad News'-Dilemma"
 description: "Verhaltensökonomische Gesetzmäßigkeit zur Invertierung makroökonomischer Stärkesignale in Zinsfurcht bei gleichzeitigem angebotsseitigem Inflationsdruck."
 konfidenz: 0.85
+kausal_schema:
+  ursache_x:
+    typ: "MAKRO_INFLATIONSSPRUNG"
+    schwellenwert: "CPI/PPI oberhalb der Konsenserwartungen"
+  wirkung_y:
+    typ: "ZINSANGST_ERHOLUNGS_DECKELUNG"
+    effekt: "Erholungsbewegungen werden an relevanten Widerständen gedeckelt"
+  regime_z:
+    typ: "RESTRIKTIVES_FED_BIAS"
+    indikatoren: "Signal restriktiver Notenbankpolitik bei angebotsseitigem Inflationsdruck"
+  resultat_d:
+    index_reaktion: "DIA bleibt unter dem oberen Band von 527.00 USD gedeckelt, solange keine Entwarnung an der Zinsfront vorliegt"
+    volumen_signatur: "normal"
 generated:
   by: "process:antigravity"
   at: "2026-11-13T03:50:55Z"

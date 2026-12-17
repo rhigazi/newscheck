@@ -182,7 +182,9 @@ def test_t1_log_rotation_archiviert_und_leert(bundle):
 
     assert archiv == bundle / "sessions" / "logs" / "2026-12-13.md"
     assert log.read_text(encoding="utf-8") == ""
-    assert "- alter Eintrag" in archiv.read_text(encoding="utf-8")
+    inhalt = archiv.read_text(encoding="utf-8")
+    assert inhalt.startswith('---\ntype: Session Log\ntitle: "Protokoll 2026-12-13"\n---\n\n')
+    assert "- alter Eintrag" in inhalt
 
 
 def test_t1_zweiter_start_haengt_an(bundle):
@@ -211,10 +213,13 @@ def test_t1_getrennte_log_stroeme(bundle):
 
     tagesstart.log_zeile(pfad, "Nachricht gesendet", JETZT)
 
-    zeilen = pfad.read_text(encoding="utf-8").splitlines()
-    assert len(zeilen) == 1
-    assert zeilen[0].startswith("- 2026-12-13T06:00:00")
-    assert zeilen[0].endswith("Nachricht gesendet")
+    inhalt = pfad.read_text(encoding="utf-8")
+    assert inhalt.startswith(
+        '---\ntype: Session Log\ntitle: "Protokoll 2026-12-13-telegram"\n---\n\n'
+    )
+    zeile = inhalt.splitlines()[-1]
+    assert zeile.startswith("- 2026-12-13T06:00:00")
+    assert zeile.endswith("Nachricht gesendet")
 
 
 # --- P3/T2+T3: Session-Bereinigung ------------------------------------------

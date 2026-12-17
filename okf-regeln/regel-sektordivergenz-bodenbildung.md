@@ -1,8 +1,22 @@
 ---
-type: "Behavioral Rule"
+type: "Causal Behavioral Rule"
+id: "regel-sektordivergenz-bodenbildung"
 title: "OKF-Regel 5: Asymmetrische Panik-Absorption und selektives Dip-Buying"
 description: "Verhaltensökonomische Gesetzmäßigkeit zur selektiven Schnäppchenjagd in überverkauften Qualitätswerten bei gleichzeitiger Beharrung klassischer Standardwerte im Abwärtstrend."
 konfidenz: 0.80
+kausal_schema:
+  ursache_x:
+    typ: "PANISCHER_GESAMTMARKTABVERKAUF"
+    schwellenwert: "> 3% Verlust im Leitindex unter Spitzenvolumen, gefolgt von verhaltener Stabilisierung"
+  wirkung_y:
+    typ: "SELEKTIVES_DIP_BUYING"
+    effekt: "Überverkaufte Technologiewerte erholen sich zuerst; klassische Standardwerte reagieren träge"
+  regime_z:
+    typ: "INTAKTES_INVESTITIONSZYKLUS_NARRATIV"
+    indikatoren: "Analysten verteidigen das übergeordnete Makronarrativ; Zinsängste und Gewinnrevisionen belasten traditionelle Sektoren"
+  resultat_d:
+    index_reaktion: "DJIA/DIA reagiert unterproportional träge und kann weitere Verluste verbuchen; gezielte Einzeltitel-Selektion ist dem breiten Index überlegen"
+    volumen_signatur: "keine spezifische Signatur"
 generated:
   by: "process:antigravity"
   at: "2026-11-07T07:23:00Z"

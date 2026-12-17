@@ -1,5 +1,8 @@
 # Änderungsprotokoll (Log)
 
+## 2026-12-17: Schema-Angleichung an market-causal-patterns
+- Alle sechs Regeldateien auf `type: "Causal Behavioral Rule"` umgestellt sowie `id` und `kausal_schema` (X, Y, Z, D) gemäß [market-causal-patterns](../.agents/skills/market-causal-patterns/SKILL.md) ergänzt; übrige Inhalte unverändert.
+
 ## 2026-11-13: Synthese der Handelswoche KW 46 (09.–13.11.2026), Integration von Regel 6 & Soll-Prognose
 - Quantitative Aktualisierung der Marktdatenbasis (`marktdaten-analyse-dia.md`) auf den 10-Tages-Zeitraum vom 30.10. bis 12.11.2026 (10-Tages-Durchschnittsvolumen: 4.477.982 Anteile).
 - Verhaltensökonomische Auswertung der jüngsten Nachrichten und Marktreaktionen:

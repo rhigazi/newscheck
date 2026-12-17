@@ -439,6 +439,20 @@ def _hole_eintrag(projekt: Path, dokument: str, anker: str, als_json: bool) -> i
     return 0
 
 
+def _pruefe_index(projekt: Path) -> None:
+    """Bricht ab, wenn der projektlokale QMD-Index fehlt.
+
+    Ohne diese Prüfung würde ``qmd search/query`` gegen einen globalen oder
+    leeren Index laufen und still „keine Treffer“ liefern (Exit 0).
+    """
+    if not (projekt / INDEX_REL).is_file():
+        raise QmdError(
+            "Projektlokaler QMD-Index fehlt. Einmalig einrichten mit "
+            "`bash tools/qmd_setup.sh .`. Fallback ohne QMD: "
+            '`rg -n "<begriff>" wissen/`.'
+        )
+
+
 def _auto_update(projekt: Path, aktiv: bool) -> None:
     """Frischt einen vorhandenen, veralteten Index vor der Suche best effort auf.
 
@@ -623,10 +637,14 @@ def _dispatch(args: argparse.Namespace) -> int:
         _run(projekt, argumente, timeout=_embed_timeout())
         return 0
     if args.befehl == "suche":
+        finde_qmd(projekt)
+        _pruefe_index(projekt)
         _auto_update(projekt, aktiv=not args.kein_update)
         _run(projekt, _suche_argumente(args, args.modus))
         return 0
     if args.befehl == "frage":
+        finde_qmd(projekt)
+        _pruefe_index(projekt)
         _auto_update(projekt, aktiv=not args.kein_update)
         _run(projekt, _suche_argumente(args, "query"))
         return 0

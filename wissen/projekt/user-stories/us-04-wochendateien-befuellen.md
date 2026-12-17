@@ -1,6 +1,6 @@
 ---
 type: User Story
-title: US-04: Informationen tagesgenau in Wochendateien ablegen
+title: "US-04: Informationen tagesgenau in Wochendateien ablegen"
 description: Der Aggregator schreibt die gefundenen Termine und Ergebnisse kalendertagsbezogen und idempotent in die Wochendateien montag.txt bis samstag.txt.
 story_status: offen
 priority: hoch

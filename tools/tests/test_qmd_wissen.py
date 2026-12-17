@@ -91,6 +91,8 @@ def test_init_ohne_force_laesst_konfiguration_unangetastet(projekt):
 
 
 def test_suche_reicht_optionen_an_qmd_weiter(projekt, qmd_log):
+    _index_anlegen(projekt)
+    qmd_wissen._stand_schreiben(projekt)
     assert (
         qmd_wissen.main(
             [
@@ -118,6 +120,8 @@ def test_suche_reicht_optionen_an_qmd_weiter(projekt, qmd_log):
 
 def test_suche_json_haelt_stdout_frei_von_fortschritt(projekt, qmd_log, capsys):
     """Mit ``--json`` bleibt stdout reines JSON; die Fortschrittszeile geht nach stderr."""
+    _index_anlegen(projekt)
+    qmd_wissen._stand_schreiben(projekt)
     assert qmd_wissen.main(["--projekt", str(projekt), "suche", "Freigabe", "--json"]) == 0
 
     ausgabe = capsys.readouterr()
@@ -128,6 +132,8 @@ def test_suche_json_haelt_stdout_frei_von_fortschritt(projekt, qmd_log, capsys):
 
 def test_frage_nutzt_query_modus(projekt, qmd_log):
     query = "intent: Wellen-Freigabe finden\nlex: Welle Freigabe\nvec: Wer darf eine Welle freigeben?"
+    _index_anlegen(projekt)
+    qmd_wissen._stand_schreiben(projekt)
 
     assert qmd_wissen.main(["--projekt", str(projekt), "frage", query, "-n", "3"]) == 0
 
@@ -540,6 +546,16 @@ def test_explizites_projekt_ohne_wissen_faellt_nicht_auf_cwd_zurueck(
     assert str(ohne_wissen) in fehler
     assert not (projekt / ".qmd" / "index.yml").exists()
     assert not (ohne_wissen / ".qmd" / "index.yml").exists()
+
+
+@pytest.mark.parametrize("befehl", ["suche", "frage"])
+def test_suche_und_frage_ohne_index_brechen_ab(projekt, qmd_log, befehl, capsys):
+    """Fehlt der Projektindex, darf die Suche nicht still Exit 0 liefern."""
+    assert qmd_wissen.main(["--projekt", str(projekt), befehl, "Wellen"]) == 1
+    fehler = capsys.readouterr().err
+    assert "QMD-Index fehlt" in fehler
+    assert "qmd_setup.sh" in fehler
+    assert not qmd_log.exists() or qmd_log.read_text(encoding="utf-8").strip() == ""
 
 
 def _index_anlegen(projekt: Path) -> None:
