@@ -298,7 +298,7 @@ def test_t67_finde_tagesvorschau_erkennt_ausgeschriebenen_deutschen_monatsnamen(
       </a>
     </article></main>"""
 
-    eintrag = finde_tagesvorschau(html, UEBERSICHT_URL, date(2026, 12, 16))
+    eintrag = finde_tagesvorschau(html, UEBERSICHT_URL, date(2026, 12, 17))
 
     assert eintrag is not None
     assert eintrag.titel == "TAGESVORSCHAU: Termine am 17. Dezember 2026"
@@ -306,7 +306,48 @@ def test_t67_finde_tagesvorschau_erkennt_ausgeschriebenen_deutschen_monatsnamen(
         "https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=abc"
     )
     assert eintrag.veroeffentlicht_am is None
+    # Kein +1-Fallback: der 17.12.-Titel passt nicht zum Bezugsdatum 16.12.
+    assert finde_tagesvorschau(html, UEBERSICHT_URL, date(2026, 12, 16)) is None
+
+
+def test_t67b_titel_terminsdatum_gilt_exakt_und_nicht_am_vortag():
+    html = """<main><article>
+      <a href="/de-de/nachrichten/detail/tagesvorschau-16-dezember-2026">
+        TAGESVORSCHAU: Termine am 16. Dezember 2026
+      </a>
+    </article></main>"""
+
+    treffer = finde_tagesvorschau(html, UEBERSICHT_URL, date(2026, 12, 16))
+
+    assert treffer is not None
+    assert treffer.titel == "TAGESVORSCHAU: Termine am 16. Dezember 2026"
+    assert treffer.veroeffentlicht_am is None
     assert finde_tagesvorschau(html, UEBERSICHT_URL, date(2026, 12, 17)) is None
+
+
+def test_t67c_gemischte_liste_waehlt_exakt_den_eintrag_des_terminsdatums():
+    html = """<main>
+      <article>
+        <a href="/de-de/nachrichten/detail/tagesvorschau-16-dezember-2026">
+          TAGESVORSCHAU: Termine am 16. Dezember 2026
+        </a>
+      </article>
+      <article>
+        <a href="/de-de/nachrichten/detail/tagesvorschau-17-dezember-2026">
+          TAGESVORSCHAU: Termine am 17. Dezember 2026
+        </a>
+      </article>
+    </main>"""
+
+    am_16 = finde_tagesvorschau(html, UEBERSICHT_URL, date(2026, 12, 16))
+    assert am_16 is not None
+    assert "16-dezember-2026" in am_16.url
+    assert "17-dezember-2026" not in am_16.url
+
+    am_17 = finde_tagesvorschau(html, UEBERSICHT_URL, date(2026, 12, 17))
+    assert am_17 is not None
+    assert "17-dezember-2026" in am_17.url
+    assert "16-dezember-2026" not in am_17.url
 
 
 def test_t68_deutsche_monate_jahreswechsel_und_vorrang_expliziter_datumsangaben():
@@ -316,7 +357,7 @@ def test_t68_deutsche_monate_jahreswechsel_und_vorrang_expliziter_datumsangaben(
       </a>
     </article></main>"""
     jahreswechsel = finde_tagesvorschau(
-        jahreswechsel_html, UEBERSICHT_URL, date(2026, 12, 31)
+        jahreswechsel_html, UEBERSICHT_URL, date(2027, 1, 1)
     )
     assert jahreswechsel is not None
     assert jahreswechsel.titel == "TAGESVORSCHAU: Termine am 1. Januar 2027"
@@ -327,7 +368,7 @@ def test_t68_deutsche_monate_jahreswechsel_und_vorrang_expliziter_datumsangaben(
         TAGESVORSCHAU: Termine am 3.  OKTOBER   2026
       </a>
     </article></main>"""
-    oktober = finde_tagesvorschau(oktober_html, UEBERSICHT_URL, date(2026, 10, 2))
+    oktober = finde_tagesvorschau(oktober_html, UEBERSICHT_URL, date(2026, 10, 3))
     assert oktober is not None
     assert oktober.titel == "TAGESVORSCHAU: Termine am 3. OKTOBER 2026"
     assert oktober.veroeffentlicht_am is None
@@ -337,7 +378,7 @@ def test_t68_deutsche_monate_jahreswechsel_und_vorrang_expliziter_datumsangaben(
         TAGESVORSCHAU: Termine am 4.  november  2026
       </a>
     </article></main>"""
-    november = finde_tagesvorschau(klein_html, UEBERSICHT_URL, date(2026, 11, 3))
+    november = finde_tagesvorschau(klein_html, UEBERSICHT_URL, date(2026, 11, 4))
     assert november is not None
     assert november.veroeffentlicht_am is None
 

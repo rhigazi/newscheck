@@ -244,7 +244,7 @@ def finde_tagesvorschau(
         geparst = _datum_aus_container(link, container)
         if geparst is None:
             termin_datum = _parse_deutsches_datum(titel)
-            if termin_datum != bezugsdatum + timedelta(days=1):
+            if termin_datum != bezugsdatum:
                 continue
             datum = bezugsdatum
             zeitpunkt = None
