@@ -5,7 +5,8 @@ Alle Aufgaben liegen als eigene Dateien in diesem Verzeichnis. Das Format ist in
 # Offene Aufgaben
 
 - [A7: Erweiterbare Quellenarchitektur für zehn weitere Aggregationsaufgaben](/aufgaben/a7-erweiterbare-quellen.md) — offen · Phase 2 Planung · Priorität mittel
-- [A11: Ergebnisse der Vortags-Termine im Internet recherchieren](/aufgaben/a11-ergebnisrecherche-im-internet.md) — offen · Phase 2 Planung · Priorität hoch · freigegeben
+- [A11: Ergebnisse der Vortags-Termine im Internet recherchieren](/aufgaben/a11-ergebnisrecherche-im-internet.md) — in Umsetzung · Phase 4 Umsetzung · Priorität hoch · freigegeben
+- [A12: Risikobewertung aus Tages- und Wochenvorschau für den Handelstag](/aufgaben/a12-risikobewertung-tages-und-wochenvorschau.md) — offen · Phase 2 Planung · Priorität hoch · Fragen an die Projektleitung offen
 
 # Laufende Aufgaben
 

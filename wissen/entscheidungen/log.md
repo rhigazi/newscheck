@@ -56,6 +56,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 - **Begründung:** Alle vier Punkte sind fachlich tragfähig, reversibel und halten den Live-Nachweis für die Projektleitung prüfbar; Q1 bewahrt die S1-Belege, Q4 verhindert stille Erfolgsmeldungen ohne Beleg.
 - **Auswirkung:** Umsetzung P1–P5 startet; die Planung bleibt in der A9-Aufgabe dokumentiert, S1/S2 werden durch den `tester` ausgeführt.
 
+## 2026-12-17: A12 angenommen – Risikobewertung aus Tages- und Wochenvorschau
+
+- **Aufgabe:** [A12: Risikobewertung aus Tages- und Wochenvorschau für den Handelstag](/aufgaben/a12-risikobewertung-tages-und-wochenvorschau.md)
+- **Kontext:** Die Projektleitung hat die nächste Aufgabe direkt im Chat beauftragt: Für den aktuellen Tag und die nächsten Tage soll recherchiert werden, welche Termine/Ereignisse hohe Marktrelevanz haben, damit beim Handeln auf die Uhrzeit geachtet und die Position nicht „kaputt gemacht" wird. Dafür sind Tagesvorschau **und** Wochenvorschau heranzuziehen und zusätzlich in `donnerstag.txt` (17.12.) aufzunehmen; Haltung und Stimmung am Markt sind Teil der Bewertung. QMD-Suche nach „Risikobewertung"/„Wochenvorschau" lieferte keine Treffer – das Konzept ist neu. `rg` fand jedoch bereits WOCHENVORSCHAU-Abschnitte in `termine.md`, `montag.txt`, `dienstag.txt`, `mittwoch.txt`, `freitag.txt`; `donnerstag.txt` hat bisher keinen solchen Abschnitt.
+- **Entscheidung:** Kennung **A12** sofort bei Annahme vergeben, Titel und Datei `a12-risikobewertung-tages-und-wochenvorschau.md` angelegt, Index-Eintrag ergänzt und sofort gepusht (Sofort-Push, vor Planung und Beauftragung). `freigabe: false` – die Umsetzung bleibt fail-closed, bis die Projektleitung freigibt. Fünf offene Fragen (Scope „nach Gericht", Zeitfenster, Wochenvorschau-Quelle, Stimmungs-Methodik, Ausgabeformat) mit dokumentierten Default-Annahmen in der Aufgaben-Datei; Beantwortung im Chat durch die Projektleitung.
+- **Begründung:** Mehrere fachliche Entscheidungen sind ohne die Projektleitung nicht verantwortbar. Planung und Beauftragung erfolgen erst nach Klärung; die Default-Annahmen erlauben aber schon jetzt unabhängige Vorarbeit (Quelleninventar, Methodik-Prüfung). Der Skill `market-causal-patterns` bleibt für Regel-/Erwartungsarbeit maßgeblich.
+- **Auswirkung:** Keine Produktivcode-Änderung und keine Beauftragung. Der laufende A11-Vollauf wird nicht unterbrochen. A11 im Index von „offen" auf „in Umsetzung" korrigiert.
+
 ## 2026-12-17: A11 – 3-Termin-Probe erfolgreich; zweistufige Strategie verifiziert
 
 - **Aufgabe:** [A11: Ergebnisse der Vortags-Termine im Internet recherchieren](/aufgaben/a11-ergebnisrecherche-im-internet.md)

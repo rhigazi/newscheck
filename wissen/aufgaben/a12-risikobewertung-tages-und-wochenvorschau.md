@@ -1,0 +1,66 @@
+---
+type: Task
+title: 'A12: Risikobewertung aus Tages- und Wochenvorschau für den Handelstag'
+description: Für den aktuellen Tag und die nächsten Tage aus Tagesvorschau und Wochenvorschau die marktrelevanten Termine mit Uhrzeit und Marktstimmung bewerten und beides zusätzlich in die Zieldatei schreiben.
+task_status: offen
+phase: 2 Planung
+priority: hoch
+assigned_to: coder
+user_story: /projekt/user-stories/us-03-ergebnisse-recherchieren.md
+owner: ai
+freigabe: false
+---
+
+# Ziel
+
+Als Projektleitung möchte ich für den **aktuellen Handelstag und die nächsten Tage** eine **Risikobewertung**: Es soll recherchiert werden, welche Termine/Ereignisse eine hohe Relevanz am Markt haben, damit beim Handeln auf die **Uhrzeit** geachtet wird und die Position nicht „kaputt gemacht" wird. Grundlage sind die **Tagesvorschau** (Vortag, 16.12. → 17.12.) und die **Wochenvorschau**. Für die Bewertung sind **Haltung und Stimmung am Markt** wichtig.
+
+Beide Quellen – Tagesvorschau **und** Wochenvorschau – sollen **zusätzlich in dieselbe Datei** (`donnerstag.txt`, 17.12.) aufgenommen werden, in der bereits die Rechercheergebnisse aus A11 stehen.
+
+# Akzeptanzkriterien
+
+- Die Tagesvorschau des 16.12. (Termine für den 17.12.) ist in `donnerstag.txt` vorhanden (A9/A11-Lauf) und bleibt unverändert erhalten.
+- Eine **Wochenvorschau** wird für den aktuellen Zeitraum beschafft und als eigener Abschnitt (`WOCHENVORSCHAU`) in `donnerstag.txt` ergänzt. Vorhandene Fassungen (`termine.md`, `montag.txt`, `dienstag.txt`, `mittwoch.txt`, `freitag.txt`) werden als Quervergleich genutzt.
+- Für jeden als relevant eingestuften Termin/outcome werden **Uhrzeit**, **Marktrelevanz** und **Risiko für eine offene Position** ausgewiesen; die Bewertung ist nachvollziehbar begründet.
+- **Marktstimmung/Haltung** geht als Faktor in die Bewertung ein; die verwendeten Regeln/Belege sind benannt (bestehende OKF-Kausalregeln unter `okf-regeln/` und `erwartung.md`, Skill `market-causal-patterns`).
+- **Keine erfundenen Fakten:** Jede Bewertung nennt eine echte Quelle; ohne Beleg wird der Eintrag als `nicht_gefunden` bzw. „nicht bewertbar" markiert.
+- Die Risikobewertung steht als eigener Abschnitt (`RISIKOBEWERTUNG`) in `donnerstag.txt`; A11-Ergebnisse und das Default-Verhalten des Aggregators bleiben unangetastet.
+- Keine neuen Abhängigkeiten ohne Ansage; bestehende Tests bleiben grün.
+
+# Testfälle (TDD)
+
+- Parser/Extraktor liefert aus einer Wochenvorschau-Terminliste strukturierte Einträge mit Datum, Uhrzeit, Titel.
+- Bewertungsfunktion ordnet einem Termin Relevanz/Risiko nach dokumentierter Regel zu und liefert eine Begründung + Quelle.
+- Ohne Quelle → `nicht_gefunden` / „nicht bewertbar", niemals eine erfundene Zahl.
+- Writer Ergänzung: `WOCHENVORSCHAU` und `RISIKOBEWERTUNG` erscheinen in `donnerstag.txt`, ohne bestehende Abschnitte zu überschreiben.
+- Live-Probe: echte Wochenvorschau des aktuellen Zeitraums beschaffen, Bewertung stichprobenhaft gegen Quellen prüfen.
+
+# Kontext
+
+Im Projekt existiert bereits eine Wochenvorschau-Sektion in mehreren Wochendateien (`# WOCHENVORSCHAU: Termine bis … 2026`) und als `termine.md` (KW 46). In `donnerstag.txt` fehlt sie bisher; die Datei enthält nur `[TERMINE UNTERNEHMEN]`, `[TERMINE KONJUNKTUR]`, `[SONSTIGE TERMINE]` (160 Zeilen, lauf `3f884050eba6`). Die Wochenvorschau wird als eigenständige Quelle des Börse-Stuttgart-Auftritts behandelt, analog zur Tagesvorschau aus A1/A9. Das Zeitmodell bleibt: Vortag liefert Termine, Auswertung und Schreiben am Folgetag (17.12. → `donnerstag.txt`).
+
+Für die Stimmungsbewertung liegen bereits verhaltensökonomische Kausalregeln vor (`okf-regeln/pre-event-paralyse`, `zinsangst-good-news-bad-news`, `idiosynkratischer-schock-rotation`, `synthese-verhaltensregeln`) sowie `erwartung.md`. Bei Regel-/Expectation-Arbeit ist der Skill `market-causal-patterns` maßgeblich. Zusätzlich stehen 250 echte Börse-Stuttgart-Nachrichten des Vortags (`daten/roh/2026-12-16/nachrichten_eintraege.json`) als Stimmungsbasis bereit.
+
+# Betroffene Dateien
+
+- `donnerstag.txt` (additiv: Abschnitte `WOCHENVORSCHAU` und `RISIKOBEWERTUNG`)
+- `aggregator/` (additiv: Wochenvorschau-Quelle, Bewertungslogik, Writer-Erweiterung) – genaue Dateien nach Planung durch `planner`
+- `okf-regeln/` / `erwartung.md` nur bei Bedarf; dann Skill `market-causal-patterns` anwenden
+
+Keine Änderung an A9-/A11-Läufen, `aggregator/parser.py` (nur additiv), `e2e_lauf.py` (Default unverändert). Kein Video-/Parser-Fix (A10 verworfen).
+
+# Fragen an die Projektleitung
+
+- **Q1 – „nach Gericht":** In deinem Satz „welche **nach Gericht** für heute und für die nächsten Tage eine hohe Relevanz am Markt hat" ist mir die genaue Bedeutung unklar. Sind damit **Gerichtsurteile / Gerichtstermine** (z. B. Kartell-, Zoll-, Regulierungsverfahren) gemeint, oder allgemein **Termine/Ereignisse mit Marktrelevanz**? Kontext: Die Risikobewertung soll die Uhrzeit-Sensitivität beim Handeln abdecken. Offene Entscheidung: Scope der Ereignisse. Bis zur Antwort prüfe ich Quellenlage und Methodik. **Default-Annahme:** alle Termine/Ereignisse aus Tages- und Wochenvorschau mit Marktrelevanz, Gerichtstermine eingeschlossen, aber nicht exklusiv.
+
+- **Q2 – Zeitfenster:** „heute und die nächsten Tage" – wie weit reicht der Horizont konkret (nur 17.12., Restwoche bis 21.12., oder ganze Woche bis 25.12.)? Offene Entscheidung: Bewertungszeitraum. Bis zur Antwort inventarisiere ich die vorhandenen Wochenvorschau-Fassungen. **Default-Annahme:** 17.12.–21.12. (Restwoche), Wochenvorschau bis 25.12. als Kontext.
+
+- **Q3 – Wochenvorschau-Quelle:** Soll die Wochenvorschau für den aktuellen Tag **neu auf Börse Stuttgart recherchiert** werden (analog `termine.md`) oder genügt die **Übernahme der vorhandenen Fassung** aus den Wochendateien? Offene Entscheidung: Beschaffungsweg. Bis zur Antwort vergleiche ich die vorhandenen Fassungen. **Default-Annahme:** eigene Recherche für den aktuellen Zeitraum, vorhandene Wochendateien als Quervergleich; `donnerstag.txt` erhält eine `WOCHENVORSCHAU`-Sektion.
+
+- **Q4 – Marktstimmung operationalisieren:** Soll die Stimmung aus den **vorhandenen OKF-Kausalregeln** (`okf-regeln/`, `erwartung.md`) + den 250 Vortags-Nachrichten abgeleitet werden, oder ist eine **zusätzliche externe Sentiment-Recherche** gewünscht? Offene Entscheidung: Methodik. Bis zur Antwort prüfe ich die vorhandenen Regeln auf Eignung. **Default-Annahme:** vorhandene Regeln + Vortags-Nachrichten als Stimmungsbasis, kein neues externes Sentiment-Tool.
+
+- **Q5 – Ausgabeformat:** Soll die Risikobewertung ein eigener Abschnitt `RISIKOBEWERTUNG` in `donnerstag.txt` sein (mit Uhrzeit, Relevanz, Risiko, Begründung, Quelle) – zusätzlich zur `WOCHENVORSCHAU`-Sektion? Offene Entscheidung: Zielstruktur. Bis zur Antwort dokumentiere ich die aktuelle Struktur von `donnerstag.txt`. **Default-Annahme:** ja, beide Abschnitte additiv, bestehende A11-Ergebnisse unverändert.
+
+# Ergebnisse
+
+*Noch keine.*
