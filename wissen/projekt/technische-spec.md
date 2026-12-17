@@ -119,7 +119,7 @@ opencode run --standalone --agent news-browser --format json --auto \
 
 - **Modul:** `aggregator/recherche_browser.py` mit `Blaetterergebnis`, Protocol `PagingBrowser` und `MoliPagingBrowser` (kombiniert `MoliServeTransport` und `MoliBrowser`; `MoliTransport`/`MoliBrowser`-Protocol in `aggregator/beschaffung.py` bleiben unverändert).
 - **Layout-Befund:** `MoliPagingBrowser` nutzt `moli serve` im Standardmodus `layout="mock"` (kein Layout-Flag), weil nur dort der Bereich „Finanznachrichten“ real hydratisiert (`aria-busy=0`, 10 dpa-Einträge; Befund 2026-12-17). Mit `--lazy`/`--realtime` blieben in Proben `aria-busy=true`-Skeletons. `MoliServeTransport` akzeptiert additiv `layout="lazy"|"realtime"|"mock"` (Default `lazy`) sowie `js_auswerten`, `html_auslesen`, `warte_auf_bedingung` und `klicke_text` (CDP-Mausklick, kein JS-`.click()`-Bypass).
-- **Ablauf:** JS-Prädikat wartet auf gerenderte Nachrichten-Links ohne `aria-busy="true"` (Timeout statt Endlosschleife); `finde_tagesvorschau` erkennt ausgeschriebene deutsche Monatsnamen. Ohne Treffer klickt der Ablauf sichtbar/aktiv „Weitere Finanznachrichten“, wartet auf neue Einträge und wiederholt bis Treffer oder Abbruchgrenze: `max_klicks` (Default 15), Gesamt-Timeout, kein/deaktivierter Button (`kein_weiterer_button`), unveränderte Einträge (`keine_neuen_eintraege`), `max_klicks_erreicht`. Einmaliger Fallback „Termine“-Filter, kein zweiter Versuch.
+- **Ablauf:** JS-Prädikat wartet auf gerenderte Nachrichten-Links ohne `aria-busy="true"` (Timeout statt Endlosschleife); `finde_tagesvorschau` erkennt ausgeschriebene deutsche Monatsnamen. Ohne Treffer klickt der Ablauf sichtbar/aktiv „Weitere Finanznachrichten“, wartet auf neue Einträge und wiederholt bis Treffer oder Abbruchgrenze: `max_klicks` (Default 40), Gesamt-Timeout, kein/deaktivierter Button (`kein_weiterer_button`), unveränderte Einträge (`keine_neuen_eintraege`), `max_klicks_erreicht`. Einmaliger Fallback „Termine“-Filter, kein zweiter Versuch.
 - **Screenshot:** `MoliPagingBrowser.screenshot()` schließt zuerst die Serve-Sitzung (Profil-Lock) und ruft dann `/root/.local/bin/moli fetch --lazy -d screenshot --profile-dir <profil> <url>` auf; echter Moli-Browser, kein HTTP-/Fixture-Fallback, kein Layout-Wechsel-Loop.
 - **Grenzen:** Kein HTTP-/`curl`-/`requests`-Fallback, kein Fixture-Ersatz im Live-Pfad, kein Retry-/Umgehungs-Loop; Blockade beendet sofort (0 Klicks); Hydration-Timeout endet als `fehler`/`hydration_timeout` mit Belegen.
 
@@ -150,7 +150,7 @@ opencode run --standalone --agent news-browser --format json --auto \
 - **Build:** kein Build-Schritt (Python).
 - **Tageslauf:** `python3 -m aggregator run --datum 2026-12-16 --quelle boerse-stuttgart`
 - **Live-Einstieg (A9):** `python3 -m aggregator.live_lauf --datum 2026-12-16` (startet `moli serve` selbst; Belege unter `daten/roh/<datum>/`, Laufbericht `daten/laeufe/<datum>/lauf.json`)
-- **Beschaffung (Option c):** `python3 -m aggregator.recherche_lauf --datum 2026-12-16` (Default-Layout `mock`, `--max-klicks 15`, `--timeout 60`)
+- **Beschaffung (Option c):** `python3 -m aggregator.recherche_lauf --datum 2026-12-16` (Default-Layout `mock`, `--max-klicks 40`, `--timeout 180`)
 - **Live-E2E (Option c):** `python3 -m aggregator.e2e_lauf --datum 2026-12-16 --mit-agent` (OpenCode/Hy4 flash plus A2 → A3 → A4; `e2e.json`, Wochendatei, Archiv)
 - **Trockenlauf/Plan:** `python3 -m aggregator run --dry-run`
 - **Tests:** `python3 -m pytest aggregator/tests/ -q`

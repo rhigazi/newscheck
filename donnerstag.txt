@@ -1,558 +1,160 @@
-# Nachricht - Börse Stuttgart
-
-03.12.2026 / 07:31:08
-
-# MORNING BRIEFING - Deutschland/Europa
-
-(Dow Jones Newswires)
-
-\===
-
-+++++ TAGESTHEMA +++++
-
-Jenoptik hat sich neue Mittelfristziele gesetzt. Wie der im MDAX und TecDAX notierte Konzern am Vorabend seines Kapitalmarkttages mitteilte, strebt er bis zum Jahr 2030 ein jährliches durchschnittliches Umsatzwachstum im hohen einstelligen Prozentbereich an. Dabei soll die Profitabilität, dass heißt die OPDAI-Marge (Operating Profit before Depreciation, Amortisation and Impairments), bis 2030 auf 25 bis 27 Prozent steigen. Dazu beitragen sollen insbesondere ein veränderter Produktmix sowie weitere Produktivitätsverbesserungen.
-
-+++++ AUSBLICK UNTERNEHMEN +++++
-
-09:00 DE/Jenoptik AG, Kapitalmarkttag
-
-16:00 US/Nvidia Corp, Anhörung von CEO Huang vor US-Senatsausschuss
-
-22:00 US/Tesla Inc, HV
-
-+++++ AUSBLICK KONJUNKTUR +++++
-
-\- IT 
-    09:45 Einkaufsmanagerindex/PMI nicht-verarbeitendes Gewerbe November 
-          PROGNOSE: 52,0 
-          zuvor:    52,0 
-- FR 
-    09:50 Einkaufsmanagerindex/PMI nicht-verarbeitendes Gewerbe 
-          (2. Veröffentlichung) November 
-          1. Veröff.: 46,6 
-          zuvor:      46,2 
-          Einkaufsmanagerindex gesamt (2. Veröffentlichung) 
-          1. Veröff.: 46,2 
-          zuvor:      46,6 
-- DE 
-    09:55 Einkaufsmanagerindex/PMI nicht-verarbeitendes Gewerbe 
-          (2. Veröffentlichung) November 
-          1. Veröff.: 54,0 
-          zuvor:      52,5 
-          Einkaufsmanagerindex gesamt (2. Veröffentlichung) 
-          1. Veröff.: 55,0 
-          zuvor:      53,4 
-- EU 
-    10:00 Einkaufsmanagerindex/PMI nicht-verarbeitendes Gewerbe Eurozone 
-          (2. Veröffentlichung) November 
-          1. Veröff.: 51,2 
-          zuvor:      51,4 
-          Einkaufsmanagerindex gesamt (2. Veröffentlichung) 
-          1. Veröff.: 51,7 
-          zuvor:      51,7 
- 
-    11:00 Erzeugerpreise Oktober 
-          Eurozone 
-          PROGNOSE: +1,5% gg Vm/+12,6% gg Vj 
-          zuvor:    +2,5% gg Vm/+11,1% gg Vj 
-- GB 
-    10:30 Einkaufsmanagerindex/PMI nicht-verarbeitendes Gewerbe 
-          (2. Veröffentlichung) November 
-          PROGNOSE:   52,0 
-          1. Veröff.: 52,0 
-          zuvor:      52,8 
-- US 
-    14:30 Erstanträge Arbeitslosenhilfe (Woche) 
-          PROGNOSE: 196.000 
-          zuvor:    189.000 
- 
-    15:45 Einkaufsmanagerindex/PMI Service (2. Veröffentlichung) November 
-          PROGNOSE:   54,8 
-          1. Veröff.: 54,7 
-          zuvor:      57,9 
- 
-    16:00 Auftragseingang Industrie Oktober 
-          PROGNOSE: +0,5% gg Vm 
-          zuvor:    +1,8% gg Vm 
- 
-    16:00 ISM-Index nicht-verarbeitendes Gewerbe November 
-          PROGNOSE: 54,7 Punkte 
-          zuvor:    54,5 Punkte
-
-+++++ ÜBERSICHT FUTURES / INDIZES +++++
-
-Aktuell: 
-Index                       zuletzt  +/- % 
-DAX Futures               25.856,00   +0,0 
-E-Mini-Future S&P-500      7.410,50   -0,1 
-E-Mini-Future Nasdaq-100  27.517,75   +0,4 
-Topix (Tokio)              3.983,92   +1,7 
-Kospi                      5.493,76   +2,7 
-Hang-Seng (Hongk.)        22.537,58   -0,6 
-Shanghai-Comp.             3.657,62   -0,3 
- 
-Mittwoch: 
-INDEX               Schluss  +/- % 
-DAX               25.801,24   +1,0 
-DAX-Future        25.843,00   +0,9 
-MDAX              30.311,77   +1,1 
-TecDAX             3.948,96   +0,6 
-SDAX              17.639,14   +0,6 
-Euro-Stoxx-50      6.210,59   +1,2 
-Stoxx-50           5.437,54   +1,2 
-XDAX              25.845,14   +0,2 
-Dow-Jones         51.257,32   +0,6 
-S&P-500            7.401,26   -0,0 
-Nasdaq Composite  24.689,01   -0,4
-
-+++++ FINANZMÄRKTE +++++
-
-EUROPA
-
-Ausblick: Die europäischen Börsen dürften wenig verändert in den Handel am Donnerstag starten. Die Musik spielt weiter im Technologie-Sektor, wenngleich die Bedeutung für die Gesamtmärkte nachgelassen hat. Am Nachmittag muss sich Nvidia-CEO Jensen Huang in einer öffentlichen Anhörung den Fragen im US-Senat stellen. Nvidias Chefjustiziar Tim Teter zeichnete am Mittwoch bei einer Aussage hinter verschlossenen Türen ein genaueres Bild der Schwachstellen des Unternehmens im Bereich der nationalen Sicherheit, das teilweise im Widerspruch zu dem stand, was Huang den Abgeordneten am Vortag berichtet hatte. Übergeordnet wird die Lage an den Börsen im Handel als konstruktiv beschrieben. Mit der Beruhigung im Technologiebereich und der wieder normalisierten Volatilität setzten die Anleger wieder verstärkt auf die positive Saisonalität, sprich die Möglichkeit einer Jahresendrally.
-
-Rückblick: Die Aktienmärkte haben die Aufschläge im Verlauf stetig ausgebaut. Der Technologiesektor scheine das Schlimmste hinter sich zu haben, hieß es. Der Subindex im Stoxx-50 büßte dennoch 0,3 Prozent ein, hielt sich damit aber deutlich besser als die Nasdaq in den USA zum Börsenschluss in Europa. Die Anhörung von Nvidia-CEO Jensen Huang hatte keine neuen Belastungsfaktoren für die Börsen geliefert. Im Handel sprach man wieder verstärkt von einer möglichen Jahresendrally. Am Nachmittag lieferte die Zahl der Neueinstellungen laut ADP bei Arbeitgebern des privaten US-Sektors eine Steigerung im vorausgesagten Rahmen. Das Einstellungstempo zog gleichwohl wieder an. Die positiven ADP-Daten könnten eine Indikationen für die offiziellen Arbeitsmarktdaten am Freitag liefern. Eine Zinserhöhung in der kommenden Woche galt indes als ausgemacht. Nach Drittquartalszahlen über Konsens gewannen Inditex 1,8 Prozent. Argenx haussierten mit Aufschlägen von 16,7 Prozent. Laut Bernstein hatte das Biotechnologie-Unternehmen positive Daten veröffentlicht.
-
-DAX/MDAX/SDAX/TECDAX
-
-Freundlich - Im DAX lagen Airbus mit einem Aufschlag von 6,4 Prozent vorn. Im Handel wurde auf eine bullische Studie der Bank of America verwiesen. Mit Daimler Truck (+3,2%) zeigte sich eine weitere Industrie-Aktie sehr fest - ebenfalls gestützt durch positive Analystenimpulse. Nach einer Senkung des Votums durch JP Morgan hielten sich MTU Aero Engines mit plus 0,2 Prozent wacker - zwischenzeitlich hatte der Kurs rund 3 Prozent im Minus gelegen. Fraport verloren 0,9 Prozent nach einer Abstufung durch Jefferies. Auf die Ankündigung eines 100 Millionen Euro schweren Aktienrückkaufprogramms reagierten Aixtron mit plus 0,2 Prozent - etwas gebremst von schwachen US-Vorlagen an der Nasdaq, die zum Börsenschluss in Europa klar im Minus lag. Die Übernahme der südkoreanischen ISAC spielte keine Rolle bei der Kursfindung. Dafür sei der Deal zu klein, hieß es. Mit Bekanntgabe endgültiger Geschäftszahlen hatte Aurubis eine höhere Dividende in Aussicht gestellt. Der Kurs legte um 3,6 Prozent zu. OHB drehten im Verlauf 2,4 Prozent ins Plus. Zwischenzeitlich hatte das Papier deutlicher nachgegeben. Im Handel wurde auf eine kritische Studie des Leerverkäufers Grizzly Research verwiesen. Berenberg hatte sich am Morgen aber positiv zu OHB geäußert.
-
-XETRA-NACHBÖRSE
-
-Jenoptik zogen nach neuen Mittelfristzielen nachbörslich um rund 4 Prozent an.
-
-USA - AKTIEN
-
-Uneinheitlich - Während der Dow den siebten Gewinntag in Folge und damit der längsten Gewinnserie seit mehr als einem Jahr markierte, schwächelte die technologielastige Nasdaq. Der Dow habe von Umschichtungen aus dem Technologiebereich profitiert, hieß es. Die jüngste Tech-Rally schien auch angesichts weiter steigender Anleiherenditen auszulaufen, zumal sie ohnehin nur als rein technisch bedingte Gegenbewegung auf die deutlichen Verluste der vergangenen zwei Monate interpretiert wurde. Die Rendite zehnjähriger US-Staatsanleihen lag wieder klar über der Marke von 5 Prozent. Gestiegene Marktzinsen weckten erneut Zweifel an der Rentabilität von KI-Investitionen. Nvidia gaben um 3 Prozent nach, nachdem der Kongressabgeordnete Brian Mast, Vorsitzender des Ausschusses für auswärtige Angelegenheiten im Repräsentantenhaus, CEO Jensen Huang nach einer Befragung "vorsätzliche Blindheit" vorgeworfen hatte. Marvell Technology gewannen 0,2Prozent. Der Chipentwickler hatte positive Drittquartalszahlen vorgelegt, die die Sorgen über den geplanten Kauf von Lumentum (+1,2%) aber nicht zerstreuen konnten. Pfizer zogen um 1,2 Prozent an. Die FDA hatte den Antrag auf eine erweiterte Zulassung des oralen Haarausfallmedikaments Litfulo angenommen. Bei Moderna (+5,9%) kam ein Auftritt auf einer Konferenz gut an. Alphabet (-2,8%) investiert 17 Milliarden Dollar in den Bau eines neuen Rechenzentrencampus. Macy's stürzten um 15,4 Prozent ab, obwohl der Kaufhausbetreiber die Prognose angehoben hatte. Allerdings verlangsamte sich der Absatzzuwachs bei Bloomingdale's. Ford (-6,9%) hat einen Rückruf von mehr als 700.000 Fahrzeugen wegen des Risikos angekündigt, dass giftige Abgase wie Kohlenmonoxid in den Innenraum gelangen könnten.
-
-USA - ANLEIHEN
-
-US-Treasuries  Rendite    +/- 
-2 Jahre           4,86  +0,03 
-10 Jahre          5,08  +0,02
-
-Die Anleiherenditen stiegen nach positiven Arbeitsmarktdaten weiter, aber nicht mehr so rasant wie am Vortag. Die Beschäftigung im privaten Sektor hatte wie vorhergesagt zugelegt, wie aus den ADP-Daten hervorging. Die höheren Renditen wurden aber vor allem als Ausdruck gestiegener Risikoneigung interpretiert. Eine Zinserhöhung im Dezember galt als ausgemacht.
-
-(MORE TO FOLLOW) Dow Jones Newswires
-
-December 03, 2026 01:31 ET (06:31 GMT)
-
-## Aktuelle Videos
-
--   [
-    
-    ![Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?](https://i.ytimg.com/vi/jHPV8WC8rfw/hqdefault.jpg)
-    
-    Videos**Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?**
-    
-    03/12/2026 20:54
-    
-    29:55 Über 80 % der Basiskonsum-Aktien wirken aktuell historisch günstig – doch Vorsicht vor vermeintlichen Schnäppchen! Im Jahresabschluss-Gespräch mit Richard „Richy“ Dittrich (Börse Stuttgart Group) erklärt Experte Alex Fischer (Reich mit Plan), warum Co...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/12/3/dividenden-check-sind-coca-cola-co-noch-sichere-haefen/)
--   [
-    
-    ![KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart](https://i.ytimg.com/vi/QemVOYyNaJc/hqdefault.jpg)
-    
-    Videos**KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart**
-    
-    01/12/2026 11:00
-    
-    08:43 Tech-Aktien geraten ins Wanken – wird das Klumpenrisiko im MSCI World jetzt zum Problem für dein Depot? Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet ETF-Expertin Sophia Wurm (State Street) die jüngste Tech-Korrektur ein und erklärt,...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/12/1/ki-turbulenzen-reicht-der-msci-world-index-noch-boerse-stuttgart/)
--   [
-    
-    ![KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart](https://i.ytimg.com/vi/LFAdHtqGzHA/hqdefault.jpg)
-    
-    Videos**KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart**
-    
-    23/11/2026 17:53
-    
-    11:42 NVIDIA schießt nach dem CEO-Comeback um 30 % hoch – und stiehlt dem größten Tech-IPO der Geschichte die Show. Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet Vontobel-Derivate-Experte David Hartmann die Turbulenzen rund um NVIDIA, den A...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/11/23/ki-beben-an-der-boerse-nvidia-plus30-anthropic-ipo-boerse-stuttgart/)
-
-Weitere Treffer anzeigen
-
-# Nachricht - Börse Stuttgart
-
-03.12.2026 / 07:31:08
-
-# MORNING BRIEFING - Deutschland/Europa -2-
-
-(Dow Jones Newswires)
-
-+++++ DEVISENMARKT +++++
-
-DEVISEN        zuletzt  +/- %   +/- abs.  Schluss Vortag  Mi, 17:31 
-EUR/USD          1,082   -0,2    -0,0017          1,0837     1,0849 
-EUR/JPY         174,19   -0,1    -0,1100        174,3000   174,5000 
-EUR/CHF         0,9215   +0,1     0,0013          0,9202     0,9211 
-EUR/GBP         0,8343   +0,2     0,0017          0,8326     0,8333 
-USD/JPY         160,98   +0,1     0,1600        160,8200   160,8400 
-GBP/USD         1,2964   -0,4    -0,0047          1,3011     1,3016 
-USD/CNY         6,6607    0,0     0,0001          6,6606     6,6606 
-USD/CNH         6,6627   -0,0    -0,0005          6,6632     6,6620 
-AUS/USD         0,6626   -0,2    -0,0015          0,6641     0,6638 
-Bitcoin/USD  57.061,77   -3,5  -2.060,82       59.122,59  59.532,40
-
-Der Dollar-Index stieg weiter nach den US-Konjunkturdaten und markiert den höchsten Stand seit März 2025. Die Daten standen einer Zinserhöhung nicht im Wege.
-
-+++++ ROHSTOFFE +++++
-
-METALLE
-
-Metalle        zuletzt  +/- %   +/- abs.  Schluss Vortag 
-Gold          3.666,08   +0,2       6,26        3.659,82 
-Silber           45,73   +2,7       1,21           44,53 
-Platin        1.363,67   +2,2      29,19        1.334,48
-
-Der gestiegene Goldpreis (+1,4% auf 3.652 Dollar) wurde mit einer Gegenbewegung auf die jüngsten Verluste erklärt.
-
-ÖL
-
-ROHÖL          zuletzt  +/- %   +/- abs.  Schluss Vortag 
-WTI/Nymex        86,66   -0,4      -0,33           86,99 
-Brent/ICE        94,87   -0,5      -0,46           95,33
-
-Die Ölpreise legten zunächst leicht zu, kamen dann aber wieder zurück. Brent verteuerte sich um 0,6 Prozent auf 95,33 Dollardas Fass. Die Zahl der Angriffe auf Handelsschiffe rund um die Seestraße von Hormus nahm zu. Der Iran behauptet zudem, dass Tanker auf Seeminen stießen. Preis dämpfend wirkten aber auch stärker als erwartet gestiegene US-Rohöllagerbestände.
-
-+++++ MELDUNGEN SEIT VORTAG 17.30 UHR +++++
-
-KONJUNKTUR CHINA
-
-Die Aktivität im chinesischen Dienstleistungssektor hat im November schneller expandiert. Gestützt wurde dies durch ein anziehendes Neugeschäft, ungeachtet eines nachlassenden Zukunftsoptimismus, wie ein privater Indikator zeigte. Der Einkaufsmanagerindex für den Dienstleistungssektor von RatingDog, der von S&P Global zusammengestellt wird, stieg im vergangenen Monat von 50,8 im Oktober auf 51,4 Punkte. Der private Indikator stand im Gegensatz zum offiziellen Dienstleistungsindex, der von 50,0 im Oktober auf 49,7 abrutschte. Die Umfrage von RatingDog umfasst mehr private und kleinere Unternehmen als die offizielle Erhebung.
-
-SOCIETE GENERALE
-
-wird eigene Aktien im Wert von 1,25 Milliarden Euro (1,36 Milliarden US-Dollar) zurückkaufen, um überschüssige Barmittel auszuschütten. Die Bank teilte am Mittwoch mit, dass der außerordentliche Rückkauf, der in dieser Woche beginnt, ihre harte Kernkapitalquote (CET1) im laufenden Quartal um etwa 30 Basispunkte schmälern werde. Der Rückkauf folgt auf ein vergleichbares Programm über 1,5 Milliarden Euro, das im Oktober abgeschlossen wurde.
-
-SALESFORCE
-
-gab einen vorsichtigen Ausblick auf das laufende vierte Quartal. Die Ergebnisse für das dritte Quartal übertrafen dagegen die Erwartungen, was dem Konzern half, seine Gesamtjahresprognose anzuheben. Salesforce teilte mit, dass der stärkere Dollar im dritten Quartal künftig für weniger Rückenwind im Geschäft sorgen werde. Für das vierte Quartal prognostizierte Salesforce einen bereinigten Gewinn von 3,39 bis 3,41 US-Dollar je Aktie bei einem Umsatz zwischen 12,14 Milliarden und 12,29 Milliarden Dollar. Beide Kennzahlen blieben hinter den Prognosen der Wall Street zurück. Von Factset befragte Analysten erwarten für das vierte Quartal einen bereinigten Gewinn von 3,56 Dollar je Aktie bei einem Umsatz von 12,34 Milliarden Dollar.
-
-\===
-
-HINWEIS: Dieses Briefing kann Meldungselemente enthalten, die mit Künstlicher Intelligenz automatisch aus der ursprünglich englischen Version ins Deutsche übersetzt wurden. Die englischsprachige Version sollte als die maßgebliche Fassung betrachtet werden.
-
-Kontakt zum Autor: maerkte.de@dowjones.com
-
-DJG/flf/ros
-
-(END) Dow Jones Newswires
-
-December 03, 2026 01:31 ET (06:31 GMT)
-
-## Aktuelle Videos
-
--   [
-    
-    ![Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?](https://i.ytimg.com/vi/jHPV8WC8rfw/hqdefault.jpg)
-    
-    Videos**Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?**
-    
-    03/12/2026 20:54
-    
-    29:55 Über 80 % der Basiskonsum-Aktien wirken aktuell historisch günstig – doch Vorsicht vor vermeintlichen Schnäppchen! Im Jahresabschluss-Gespräch mit Richard „Richy“ Dittrich (Börse Stuttgart Group) erklärt Experte Alex Fischer (Reich mit Plan), warum Co...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/12/3/dividenden-check-sind-coca-cola-co-noch-sichere-haefen/)
--   [
-    
-    ![KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart](https://i.ytimg.com/vi/QemVOYyNaJc/hqdefault.jpg)
-    
-    Videos**KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart**
-    
-    01/12/2026 11:00
-    
-    08:43 Tech-Aktien geraten ins Wanken – wird das Klumpenrisiko im MSCI World jetzt zum Problem für dein Depot? Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet ETF-Expertin Sophia Wurm (State Street) die jüngste Tech-Korrektur ein und erklärt,...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/12/1/ki-turbulenzen-reicht-der-msci-world-index-noch-boerse-stuttgart/)
--   [
-    
-    ![KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart](https://i.ytimg.com/vi/LFAdHtqGzHA/hqdefault.jpg)
-    
-    Videos**KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart**
-    
-    23/11/2026 17:53
-    
-    11:42 NVIDIA schießt nach dem CEO-Comeback um 30 % hoch – und stiehlt dem größten Tech-IPO der Geschichte die Show. Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet Vontobel-Derivate-Experte David Hartmann die Turbulenzen rund um NVIDIA, den A...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/11/23/ki-beben-an-der-boerse-nvidia-plus30-anthropic-ipo-boerse-stuttgart/)
-
-Weitere Treffer anzeigen
-
-# Nachricht - Börse Stuttgart
-
-03.12.2026 / 07:44:59
-
-# MORNING BRIEFING - USA/Asien
-
-(Dow Jones Newswires)
-
-\===
-
-+++++ TAGESTHEMA +++++
-
-Salesforce hat im dritten Quartal einen Gewinn von 2,03 (Vorjahr: 2,09) Milliarden Dollar erzielt. Bereinigt lag der Gewinn je Aktie bei 4,14 (Analysten: 3,45) Dollar, während der Umsatz auf 11,63 (Vorjahr: 10,26; Analysten: 11,46) Milliarden Dollar stieg. Operativ profitierte der Konzern von einer beschleunigten Nutzung seiner KI-Produkte sowie einem Erlösbeitrag des übernommenen Datenmanagement-Spezialisten Informatica von 470 Millionen Dollar. Zudem kündigte Salesforce an, dass Nutzer persönliche KI-Agenten künftig kostenlos einbinden können, und brachte gemeinsam mit OpenAI ein verbessertes ChatGPT-Plugin an den Start. Trotz einer angehobenen Jahresprognose auf ein bereinigtes Ergebnis von 17,31 bis 17,33 (Analysten: 16,76) Dollar je Aktie brach die Aktie nachbörslich um 8,6 Prozent ein: Wegen Gegenwinds durch einen stärkeren Dollar verfehlte der Ausblick für das vierte Quartal mit einem bereinigten Ergebnis von 3,39 bis 3,41 (Analysten: 3,56) Dollar je Aktie und Erlösen von 12,14 bis 12,29 (Analysten: 12,34) Milliarden Dollar die Markterwartungen.
-
-+++++ AUSBLICK UNTERNEHMEN ++++++
-
-16:00 US/Nvidia Corp, Anhörung von CEO Huang vor US-Senatsausschuss
-
-22:00 US/Tesla Inc, HV
-
-+++++ AUSBLICK KONJUNKTUR +++++
-
-\- US 
-    14:30 Erstanträge Arbeitslosenhilfe (Woche) 
-          PROGNOSE: 196.000 
-          zuvor:    189.000 
- 
-    15:45 Einkaufsmanagerindex/PMI Service (2. Veröffentlichung) November 
-          PROGNOSE:   54,8 
-          1. Veröff.: 54,7 
-          zuvor:      57,9 
- 
-    16:00 Auftragseingang Industrie Oktober 
-          PROGNOSE: +0,5% gg Vm 
-          zuvor:    +1,8% gg Vm 
- 
-    16:00 ISM-Index nicht-verarbeitendes Gewerbe November 
-          PROGNOSE: 54,7 Punkte 
-          zuvor:    54,5 Punkte
-
-+++++ ÜBERSICHT INDIZES +++++
-
-                             zuletzt           +/- % 
-E-Mini-Future S&P-500        7.410,75            -0,1 
-E-Mini-Future Nasdaq-100    27.542,75            +0,5 
-Topix-500 (Tokio)            3.985,45            +1,7 
-Kospi (Seoul)                5.518,27            +3,2 
-Shanghai-Composite           3.655,53            -0,3 
-Hang-Seng-Index (Hongkong)  22.566,16            -0,4
-
-+++++ FINANZMÄRKTE +++++
-
-OSTASIEN (VERLAUF)
-
-Uneinheitlich - Weiter gesucht sind Technologie- und hier insbesondere Halbleiterwerte. Die Stimmung sei aber fragil, heißt es im Handel. Neben der Frage nach der Rentabilität der KI-Investitionen sorgten Aussagen von US-Politikern zu möglichen Verstößen von Nvidia gegen Exportbeschränkungen für Unsicherheit. Der Chefjurist von Nvidia hatte am Mittwoch vor Abgeordneten detaillierter als zuvor Vorstandschef Jensen Huang über die Einhaltung der US-Exportkontrollen berichtet. Seine Aussagen warfen Fragen zur internen Zuständigkeit für die Überwachung der Vorschriften auf. Die technologieschweren Börsen in Korea und Taiwan führen die Gewinnerliste an. An den chinesischen Börsen fallen die Kurse dagegen, obwohl neue Konjunkturdaten zumindest auf den ersten Blick ermutigend ausgefallen sind. Die von RatingDog ermittelte Aktivität im chinesischen Dienstleistungssektor hat im November stärker als erwartet zugelegt. Während der Hauptindikator auf ein schnelleres Wachstum hindeute, sei das Gesamttempo der Expansion aber verhalten und unter dem Einjahresdurchschnitt geblieben, kommentiert RatingDog die Zahlen. Im Halbleitersegment schnellen in Tokio Advantest um 8,1, Renesas um 5,1 und Tokyo Electron um 5,8 Prozent nach oben. Kioxia verteuern sich um 7,2 und Lasertec um 7,4 Prozent. Der Kurs des Technologieinvestors Softbank macht einen Satz um gut 9 Prozent. In Seoul gewinnen SK Hynix 4,0 und Samsung Electronics 2,6 Prozent.
-
-WALL STREET
-
-INDEX          zuletzt  +/- %  +/- abs.  Schluss Vortag 
-DJIA         51.257,32   +0,6   +321,99       50.935,33 
-S&P-500       7.401,26   -0,0     -2,94        7.404,20 
-NASDAQ Comp  24.689,01   -0,4   -111,03       24.800,05 
-NASDAQ 100   27.367,56   -0,6   -156,21       27.523,77 
- 
-                     Mittwoch   Dienstag 
-Umsatz NYSE (Aktien) 1,19 Mrd   1,40 Mrd 
-Gewinner             1.589      1.516 
-Verlierer            1.127      1.223 
-Unverändert             70         51
-
-Uneinheitlich - Während der Dow den siebten Gewinntag in Folge und damit die längste Gewinnserie seit mehr als einem Jahr markierte, schwächelten die Technologieaktien, gemessen am Nasdaq-Index. Der Dow habe von Umschichtungen aus dem Technologiebereich profitiert, hieß es. Die jüngste Technologierally habe auch angesichts weiter steigender Marktzinsen einen Dämpfer erhalten. Viele Marktteilnehmer hätten sie ohnehin eher als reine technisch bedingte Gegenbewegung auf die deutlichen Verluste der vergangenen zwei Monate betrachtet. Nvidia gaben um 3,0 Prozent nach, nachdem der Kongressabgeordnete Brian Mast, Vorsitzender des Ausschusses für auswärtige Angelegenheiten im Repräsentantenhaus, CEO Jensen Huang nach einer Befragung "vorsätzliche Blindheit" vorgeworfen hatte. Marvell Technology gewannen 0,2 Prozent. Der Chipentwickler hatte zwar positive Drittquartalszahlen vorgelegt und auch den Ausblick erhöht; im Handel sorgte aber die geplante Übernahme des Optikspezialisten Lumentum für Verunsicherung. Marvell will Lumentum in einer reinen Aktientransaktion übernehmen. Diese könne verwässernd wirken und bringe Risiken bei der Integration mit sich, hieß es. Lumentum stiegen um 1,2 Prozent. Pfizer zogen um 1,2 Prozent an, nachdem die FDA einen Antrag auf eine erweiterte Zulassung eines Haarausfallmedikaments angenommen hatte. Bei Moderna (+5,9%) kam ein Auftritt auf einer Konferenz gut an. Alphabet gaben um 2,8 Prozent nach mit der Nachricht, dass das Unternehmen 17 Milliarden Dollar in den Bau eines neuen Rechenzentrencampus investiert. Ford knickten mit einem Rückruf von mehr als 700.000 Fahrzeugen um 6,9 Prozent ein.
-
-USA - ANLEIHEN
-
-US-Treasuries  Rendite    +/- 
-2 Jahre           4,86  +0,03 
-10 Jahre          5,08  +0,02
-
-Die Anleiherenditen stiegen weiter, wenn auch verlangsamt. Dazu trugen erneut robuste Konjunkturdaten bei: Die Beschäftigung im privaten Sektor legte im November stärker zu als im Oktober. Die höheren Renditen wurden aber weiter auch als Ausdruck gestiegener Risikoneigung interpretiert. Eine Zinserhöhung im Dezember gilt weiter als ausgemacht.
-
-+++++ DEVISENMARKT +++++
-
-                zuletzt  +/- %      00:00       Mi, 08:05  % YTD 
-EUR/USD          1,0823   -0,1     1,0837          1,0863   -7,9 
-EUR/JPY          174,21   -0,1     174,30          174,67   -5,3 
-EUR/GBP          0,8345   +0,2     0,8326          0,8346   -4,3 
-USD/JPY          160,96   +0,1     160,82          160,80   +2,8 
-USD/KRW        1.321,30   -0,3   1.325,26        1.326,80   -8,3 
-USD/CNY          6,6618   +0,0     6,6606          6,6580   -4,7 
-USD/CNH          6,6639   +0,0     6,6632          6,6606   -4,5 
-USD/HKD          7,8322   -0,0     7,8346          7,8377   +0,6 
-AUD/USD          0,6626   -0,2     0,6641          0,6632   -0,7 
-NZD/USD          0,5401   -0,5     0,5428          0,5430   -6,2 
-BTC/USD       57.205,50   -3,2  59.122,59       59.762,48  -34,8
-
-Der Dollar zog weiter an, weiter gestützt von zuletzt robusten Konjunkturdaten und anziehenden US-Marktzinsen. Der Euro kostete im späten US-Handel 1,0839 Dollar.
-
-+++++ ROHSTOFFE +++++
-
-METALLE
-
-           zuletzt  +/- %   +/- abs.  Schluss Vortag 
-Gold      3.677,22   +0,5      17,40        3.659,82 
-Silber       45,93   +3,2       1,40           44,53 
-Platin    1.375,42   +3,1      40,94        1.334,48
-
-Der Goldpreis stieg um 1,3 Prozent auf 3.647 Dollar. Im Handel war von einer Gegenbewegung auf die jüngsten Verluste zu hören. Tendenziell sprächen der festere Dollar und die gestiegenen Markztinsen eher gegen das Gold als Anlage.
-
-ÖL
-
-             zuletzt  +/- %   +/- abs.  Schluss Vortag 
-WTI/Nymex      86,85   -0,2      -0,14           86,99 
-Brent/ICE      94,67   -0,7      -0,66           95,33
-
-Die Ölpreise legten weiter zu, wenn auch eher moderat. Brent verteuerte sich um 0,6 Prozent auf 95,33 Dollar das Fass. Die Zahl der Angriffe auf Handelsschiffe rund um die Seestraße von Hormus nehme zu, hieß es. Der Iran behaupte zudem, dass Tanker auf Seeminen stießen. Im späten Handel hatten stärker als erwartet gestiegene US-Rohöllagerbestände den Preisanstieg etwas gebremst.
-
-+++++ MELDUNGEN SEIT VORTAG, 20.00 UHR +++++
-
-CHINA - - Konjunktur
-
-Die Aktivität im chinesischen Dienstleistungssektor hat sich im November beschleunigt. Der von S&P Global erstellte RatingDog Services Einkaufsmanagerindex stieg von 50,8 im Oktober auf 51,4 Zähler. Während der Hauptindikator auf ein schnelleres Wachstum hindeutet, blieb das Gesamttempo der Expansion verhalten und liege unter dem Einjahresdurchschnitt von 52,5 Punkten, erläuterte RatingDog. Der private Indikator steht im Gegensatz zum offiziellen Dienstleistungsindex, welcher von 50,0 im Oktober auf 49,7 Zähler nachgab. Die Erhebung von RatingDog umfasst mehr private sowie kleinere Unternehmen als die offizielle Befragung.
-
-BHP / LUNDIN MINING
-
-Die beiden Unternehmen haben grünes Licht für die erste Ausbaustufe ihres gemeinsamen Kupferprojekts Vicuna in Argentinien gegeben. Dafür sind Investitionen von 8,7 Milliarden US-Dollar vorgesehen.
-
-CHEVRON
-
-will die Ausgaben für internationale Bohrprojekte im Jahr 2027 das zweite Jahr in Folge erhöhen. Gleichzeitig kürzt das Unternehmen die Mittel in reiferen US-Ölförderregionen.
-
-CINTAS / UNIFIRST
-
-(MORE TO FOLLOW) Dow Jones Newswires
-
-December 03, 2026 01:44 ET (06:44 GMT)
-
-## Weitere relevante Nachrichten
-
-## Aktuelle Videos
-
--   [
-    
-    ![Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?](https://i.ytimg.com/vi/jHPV8WC8rfw/hqdefault.jpg)
-    
-    Videos**Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?**
-    
-    03/12/2026 20:54
-    
-    29:55 Über 80 % der Basiskonsum-Aktien wirken aktuell historisch günstig – doch Vorsicht vor vermeintlichen Schnäppchen! Im Jahresabschluss-Gespräch mit Richard „Richy“ Dittrich (Börse Stuttgart Group) erklärt Experte Alex Fischer (Reich mit Plan), warum Co...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/12/3/dividenden-check-sind-coca-cola-co-noch-sichere-haefen/)
--   [
-    
-    ![KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart](https://i.ytimg.com/vi/QemVOYyNaJc/hqdefault.jpg)
-    
-    Videos**KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart**
-    
-    01/12/2026 11:00
-    
-    08:43 Tech-Aktien geraten ins Wanken – wird das Klumpenrisiko im MSCI World jetzt zum Problem für dein Depot? Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet ETF-Expertin Sophia Wurm (State Street) die jüngste Tech-Korrektur ein und erklärt,...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/12/1/ki-turbulenzen-reicht-der-msci-world-index-noch-boerse-stuttgart/)
--   [
-    
-    ![KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart](https://i.ytimg.com/vi/LFAdHtqGzHA/hqdefault.jpg)
-    
-    Videos**KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart**
-    
-    23/11/2026 17:53
-    
-    11:42 NVIDIA schießt nach dem CEO-Comeback um 30 % hoch – und stiehlt dem größten Tech-IPO der Geschichte die Show. Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet Vontobel-Derivate-Experte David Hartmann die Turbulenzen rund um NVIDIA, den A...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/11/23/ki-beben-an-der-boerse-nvidia-plus30-anthropic-ipo-boerse-stuttgart/)
-
-Weitere Treffer anzeigen
-
-# Nachricht - Börse Stuttgart
-
-03.12.2026 / 07:44:59
-
-# MORNING BRIEFING - USA/Asien -2-
-
-(Dow Jones Newswires)
-
-Cintas hat bekräftigt, die geplante Übernahme des Branchenkollegen und Ausrüsters von Arbeitskleidung UniFirst im Wert von 5,5 Milliarden US-Dollar verteidigen zu wollen. Zuvor hatten Aufsichtsbehörden versucht, das Geschäft aus Wettbewerbsbedenken zu stoppen.
-
-LOCKHEED MARTIN
-
-hat von der U.S. Navy einen Auftrag im Wert von 827,2 Millionen Dollar über 200 elektronische automatisierte Unterstützungssysteme für die Flugzeugwartung erhalten.
-
-NORTHERN STAR
-
-hat sich noch keine Meinung zu einem neuen Übernahmeangebot von Gold Fields gebildet. Die Offerte bewertet Australiens größten Goldbergbaukonzern mit rund 25 Milliarden US-Dollar. Das südafrikanische Unternehmen hatte zuvor den Baranteil für den Kauf von Northern Star um 2,50 Australische Dollar je Aktie erhöht, was 1,66 US-Dollar entspricht.
-
-TILLY'S
-
-ist im dritten Quartal mit einem Gewinn von 3,1 Millionen Dollar in die Gewinnzone zurückgekehrt bei einem Nettoumsatz von 151,9 (Vorjahr: 139,6) Millionen Dollar. Die Aktie brach nachbörslich jedoch um 24 Prozent ein, nachdem das Unternehmen für das wichtige Weihnachtsquartal beim flächenbereinigten Umsatz eine deutliche Verlangsamung auf -2 bis + 2 (Vorjahr: +10) Prozent sowie ein Ergebnis zwischen - 0,5 und +1,4 Millionen Dollar in Aussicht gestellt hatte.
-
-\===
-
-HINWEIS: Dieses Briefing kann Meldungselemente enthalten, die mit Künstlicher Intelligenz automatisch aus der ursprünglich englischen Version ins Deutsche übersetzt wurden. Die englischsprachige Version sollte als die maßgebliche Fassung betrachtet werden.
-
-Kontakt zum Autor: maerkte.de@dowjones.com
-
-DJG/flf/ros/gos
-
-(END) Dow Jones Newswires
-
-December 03, 2026 01:44 ET (06:44 GMT)
-
-## Weitere relevante Nachrichten
-
-## Aktuelle Videos
-
--   [
-    
-    ![Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?](https://i.ytimg.com/vi/jHPV8WC8rfw/hqdefault.jpg)
-    
-    Videos**Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen?**
-    
-    03/12/2026 20:54
-    
-    29:55 Über 80 % der Basiskonsum-Aktien wirken aktuell historisch günstig – doch Vorsicht vor vermeintlichen Schnäppchen! Im Jahresabschluss-Gespräch mit Richard „Richy“ Dittrich (Börse Stuttgart Group) erklärt Experte Alex Fischer (Reich mit Plan), warum Co...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/12/3/dividenden-check-sind-coca-cola-co-noch-sichere-haefen/)
--   [
-    
-    ![KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart](https://i.ytimg.com/vi/QemVOYyNaJc/hqdefault.jpg)
-    
-    Videos**KI Turbulenzen: Reicht der MSCI World Index noch? | Börse Stuttgart**
-    
-    01/12/2026 11:00
-    
-    08:43 Tech-Aktien geraten ins Wanken – wird das Klumpenrisiko im MSCI World jetzt zum Problem für dein Depot? Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet ETF-Expertin Sophia Wurm (State Street) die jüngste Tech-Korrektur ein und erklärt,...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/12/1/ki-turbulenzen-reicht-der-msci-world-index-noch-boerse-stuttgart/)
--   [
-    
-    ![KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart](https://i.ytimg.com/vi/LFAdHtqGzHA/hqdefault.jpg)
-    
-    Videos**KI Beben an der Börse : Nvidia +30 % | Anthropic IPO| Börse Stuttgart**
-    
-    23/11/2026 17:53
-    
-    11:42 NVIDIA schießt nach dem CEO-Comeback um 30 % hoch – und stiehlt dem größten Tech-IPO der Geschichte die Show. Im Interview mit Cornelia Frey (Boerse Stuttgart Group) ordnet Vontobel-Derivate-Experte David Hartmann die Turbulenzen rund um NVIDIA, den A...
-    
-    
-    
-    ](/de-de/nachrichten/uebersicht/videos/2026/11/23/ki-beben-an-der-boerse-nvidia-plus30-anthropic-ipo-boerse-stuttgart/)
-
-Weitere Treffer anzeigen
-
+===== NEWSCHECK-AGGREGAT | 2026-12-17 | boerse-stuttgart | lauf=3f884050eba6 =====
+[TERMINE UNTERNEHMEN]
+Termin: 07:00 | DEU | Thyssenkrupp Nucera
+Beschreibung: Thyssenkrupp Nucera, Jahreszahlen (endgültig) (10.00 Bilanz-Pk, 8.00 Analystencall)
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 14:00 | - | Uhr USA: Unitedhealth Group
+Beschreibung: Uhr USA: Unitedhealth Group, 2026 Enterprise Summit mit Telefonkonferenz zu den Geschäftszielen für 2027
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+[TERMINE KONJUNKTUR]
+Termin: 00:50 | JPN | Handelsbilanz 11/26
+Beschreibung: Handelsbilanz 11/26
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 00:50 | JPN | Kernrate Maschinenaufträge 10/26
+Beschreibung: Kernrate Maschinenaufträge 10/26
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 01:30 | JPN | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Beschreibung: S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 05:30 | JPN | Dienstleistungsindex 10/26
+Beschreibung: Dienstleistungsindex 10/26
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 08:00 | GBR | Verbraucherpreise 11/26
+Beschreibung: Verbraucherpreise 11/26
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 08:00 | GBR | Erzeugerpreise 11/26
+Beschreibung: Erzeugerpreise 11/26
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 09:15 | FRA | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Beschreibung: S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 09:30 | SWE | Zentralbank
+Beschreibung: Zentralbank, Zinsentscheid
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 09:30 | DEU | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Beschreibung: S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 10:00 | EUR | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Beschreibung: S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 10:00 | ITA | Verbraucherpreise 11/26 (endgültig)
+Beschreibung: Verbraucherpreise 11/26 (endgültig)
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 10:30 | GBR | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Beschreibung: S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 11:00 | ITA | Handelsbilanz 10/26
+Beschreibung: Handelsbilanz 10/26
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 11:00 | EUR | Handelsbilanz 10/26
+Beschreibung: Handelsbilanz 10/26
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 14:30 | USA | Einzelhandelsumsatz 11/26
+Beschreibung: Einzelhandelsumsatz 11/26
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 15:15 | USA | Kapazitätsauslastung 11/26
+Beschreibung: Kapazitätsauslastung 11/26
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 15:15 | USA | Industrieproduktion 11/26
+Beschreibung: Industrieproduktion 11/26
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 15:45 | USA | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Beschreibung: S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 16:00 | USA | Lagerbestände 10/26
+Beschreibung: Lagerbestände 10/26
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 16:00 | USA | NAHB-Wohnungsmarkt-Index 12/26
+Beschreibung: NAHB-Wohnungsmarkt-Index 12/26
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 16:30 | USA | EIA-Ölbericht (Woche)
+Beschreibung: EIA-Ölbericht (Woche)
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+[SONSTIGE TERMINE]
+Termin: 10:00 | DEU | Aufsichtsrat der Deutschen Bahn
+Beschreibung: Aufsichtsrat der Deutschen Bahn
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 10:00 | DEU | Hybrid-Pressegespräch Bundesverband der Energie- und Wasserwirtschaft e.V. (BDEW) zu aktuellen energiepolitischen Entwicklungen
+Beschreibung: Hybrid-Pressegespräch Bundesverband der Energie- und Wasserwirtschaft e.V. (BDEW) zu aktuellen energiepolitischen Entwicklungen und zu einem energiepolitischen Ausblick auf das Jahr 2027
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 11:00 | DEU | Pk Ifo Institut Dresden zu Wirtschaftsperspektiven und Konjunkturentwicklung in Ostdeutschland sowie Sachsen im Winter 2026
+Beschreibung: Pk Ifo Institut Dresden zu Wirtschaftsperspektiven und Konjunkturentwicklung in Ostdeutschland sowie Sachsen im Winter 2026
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 12:00 | DEU | Bundesbank veröffentlicht Aufsatz aus Monatsbericht Dezember zur Kapitalrente
+Beschreibung: Bundesbank veröffentlicht Aufsatz aus Monatsbericht Dezember zur Kapitalrente Titel: «Eine Kapitalrente für Deutschland nach schwedischem Vorbild: Zusammenhänge und Modellszenarien»
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: - | EUR | EU-Gipfel: Mit Vertagung der Haushaltsberatungen wurde der für zwei Tage geplante Gipfel (17.+18.12.26) auf ein Treffen am Abend des 16. Dezember verkürzt.
+Beschreibung: EU-Gipfel: Mit Vertagung der Haushaltsberatungen wurde der für zwei Tage geplante Gipfel (17.+18.12.26) auf ein Treffen am Abend des 16. Dezember verkürzt. Alle Angaben wurden mit größter Sorgfalt recherchiert. Dennoch übernimmt die dpa-AFX Wirtschaftsnachrichten GmbH keine Haftung für die Richtigkeit. Alle Zeitangaben erfolgen in MEZ./bwi Aktuelle Videos Videos Verpackungsaktien statt KI-Hype: Tim Schäfer über Dividenden, US-Inflation und Netflix 15/12/2026 18:00
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 30:15 | - | In diesem Video spricht Richard „Richy“ Dittrich (Boerse Stuttgart Group) mit Tim Schäfer (Wall Street-Korrespondent) über Dividenden-Chancen abseits des KI-Hypes. ►► Verpasse keinen regelmäßigen Blogbeitrag von Tim Schäfer! Melde dich jetzt im Anlege...
+Beschreibung: In diesem Video spricht Richard „Richy“ Dittrich (Boerse Stuttgart Group) mit Tim Schäfer (Wall Street-Korrespondent) über Dividenden-Chancen abseits des KI-Hypes. ►► Verpasse keinen regelmäßigen Blogbeitrag von Tim Schäfer! Melde dich jetzt im Anlege... Videos Krypto-Kapitulation, Binance-Hack und Ausblick 2027: Jetzt kaufen? | Mit @Markus_Miller_Protect 11/12/2026 18:00
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 55:46 | - | Im letzten Krypto-Update des Jahres ordnen Richard „Richy“ Dittrich (Boerse Stuttgart Group) und Experte Markus Miller (Gründer von KRYPTO-X.BIZ) die jüngsten Turbulenzen am Markt nüchtern ein. 📈 Exklusive Infos direkt vom Parkett in Stuttgart ► Abon...
+Beschreibung: Im letzten Krypto-Update des Jahres ordnen Richard „Richy“ Dittrich (Boerse Stuttgart Group) und Experte Markus Miller (Gründer von KRYPTO-X.BIZ) die jüngsten Turbulenzen am Markt nüchtern ein. 📈 Exklusive Infos direkt vom Parkett in Stuttgart ► Abon... Videos Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen? 03/12/2026 20:54
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 29:55 | - | Über 80 % der Basiskonsum-Aktien wirken aktuell historisch günstig – doch Vorsicht vor vermeintlichen Schnäppchen! Im Jahresabschluss-Gespräch mit Richard „Richy“ Dittrich (Börse Stuttgart Group) erklärt Experte Alex Fischer (Reich mit Plan)
+Beschreibung: Über 80 % der Basiskonsum-Aktien wirken aktuell historisch günstig – doch Vorsicht vor vermeintlichen Schnäppchen! Im Jahresabschluss-Gespräch mit Richard „Richy“ Dittrich (Börse Stuttgart Group) erklärt Experte Alex Fischer (Reich mit Plan), warum Co... Weitere Treffer anzeigen
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+===== ENDE NEWSCHECK-AGGREGAT | lauf=3f884050eba6 =====
