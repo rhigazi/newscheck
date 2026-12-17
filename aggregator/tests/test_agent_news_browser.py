@@ -68,6 +68,13 @@ def test_t82_agentendatei_news_browser_fail_closed_mit_rueckwaertsblaettern():
 
     # Autonome Beschaffung über recherche_lauf mit Rückwärtsblättern.
     assert "python3 -m aggregator.recherche_lauf --datum" in body
+    assert "`python3 -m aggregator.recherche_lauf --datum <YYYY-MM-DD>`" in body
+    assert "keine `--layout`-Option" in body
+    assert "kein Layout" in body
+    assert "kein Modell" in body
+    assert "echte Moli-Browser (kein Fixture/Mock)" in body
+    assert "hydratisiert die Finanznachrichten-Liste" in body
+    assert "keine Umgehungs- oder Layout-Versuche" in body
     assert "YYYY-MM-DD" in body
     assert "Rückwärtsblättern" in body
     assert "TAGESVORSCHAU" in body

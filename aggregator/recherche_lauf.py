@@ -37,7 +37,9 @@ _STATUS_EXIT_CODES = {
 }
 
 PNG_SIGNATUR = b"\x89PNG\r\n\x1a\n"
-LAYOUTS = ("lazy", "realtime", "mock")
+# Kein Layout-Flag an `moli serve`: der echte Browser-Standardmodus hydratisiert
+# die Finanznachrichten-Liste. Über die CLI ist die Wahl bewusst nicht erreichbar.
+_STANDARD_LAYOUT = "mock"
 
 
 class _AufrufFehler(Exception):
@@ -115,9 +117,15 @@ def _timeout_parsen(text: str) -> float:
 def _erstelle_parser() -> argparse.ArgumentParser:
     parser = _ArgumentParser(
         prog="python3 -m aggregator.recherche_lauf",
+        formatter_class=argparse.RawDescriptionHelpFormatter,
         description=(
-            "Erfasst die Tagesvorschau per Rückwärtsblättern über Moli und legt "
-            "Belege sowie den Laufbericht unter daten/ ab."
+            "Erfasst die Tagesvorschau per Rückwärtsblättern über den\n"
+            "echten Moli-Browser im Standardmodus (kein Fixture, kein "
+            "Mock-Ersatz).\n"
+            "Aufruf: python3 -m aggregator.recherche_lauf --datum YYYY-MM-DD\n"
+            "Es gibt keine --layout-Option; die Finanznachrichten-Liste wird "
+            "im\n"
+            "Standardmodus hydratisiert. Belege und Laufbericht unter daten/."
         ),
     )
     parser.add_argument(
@@ -158,12 +166,6 @@ def _erstelle_parser() -> argparse.ArgumentParser:
         default=15,
         metavar="N",
         help="Maximale Anzahl Rückwärts-Klicks (Standard: 15)",
-    )
-    parser.add_argument(
-        "--layout",
-        choices=LAYOUTS,
-        default="mock",
-        help="Moli-Layout für diehydrierte Liste (Standard: mock)",
     )
     parser.add_argument(
         "--timeout",
@@ -247,7 +249,7 @@ def haupt(
         host="127.0.0.1",
         port=args.port,
         timeout=args.timeout,
-        layout=args.layout,
+        layout=_STANDARD_LAYOUT,
         uhr=uhr,
     )
 
@@ -346,7 +348,7 @@ def haupt(
                 and eintrag.get("erfolg") is True
                 for eintrag in ergebnis.klick_protokoll
             ),
-            "layout": args.layout,
+            "layout": _STANDARD_LAYOUT,
             "max_klicks": args.max_klicks,
             "timeout_s": args.timeout,
             "protokoll": list(ergebnis.klick_protokoll),

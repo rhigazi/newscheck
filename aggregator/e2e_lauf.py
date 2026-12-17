@@ -392,9 +392,12 @@ def fuehre_e2e_aus(
         belegpfad_rel = _relativ(artikel_pfad, root)
         prompt = (
             f"Führe den Newscheck-Browser-Lauf für {datum_text} "
-            f"(Quelle: {quelle_text}) aus. Lege den Laufbericht unter "
-            f"daten/laeufe/{datum_text}/lauf.json und die Belege unter "
-            f"daten/roh/{datum_text}/ ab."
+            f"(Quelle: {quelle_text}) aus. Rufe exakt "
+            f"`python3 -m aggregator.recherche_lauf --datum {datum_text}` auf "
+            "(ohne --layout; Standardmodus ist der echte Moli-Browser, kein "
+            "Fixture). Bei status != erfolg keine Umgehungs-/Layout-Versuche. "
+            f"Lege den Laufbericht unter daten/laeufe/{datum_text}/lauf.json "
+            f"und die Belege unter daten/roh/{datum_text}/ ab."
         )
         auftrag = {
             "lauf_id": lauf_id_text,

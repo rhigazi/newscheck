@@ -481,6 +481,11 @@ def test_t87_mit_agent_nutzt_opencode_vertrag_und_protokolliert(tmp_path):
     auftrag_pfad = tmp_path / "daten" / "laeufe" / DATUM / "auftrag.json"
     assert Path(aufruf["auftrag_pfad"]) == auftrag_pfad
     assert aufruf["prompt"]
+    prompt = aufruf["prompt"]
+    assert f"python3 -m aggregator.recherche_lauf --datum {DATUM}" in prompt
+    assert "ohne --layout" in prompt
+    assert "Standardmodus ist der echte Moli-Browser, kein Fixture" in prompt
+    assert "Bei status != erfolg keine Umgehungs-/Layout-Versuche" in prompt
 
     befehl = baue_opencode_befehl(
         aufruf["datum"],

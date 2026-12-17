@@ -50,7 +50,7 @@ Du bist der News-Browser-Subagent. Du führst den Browser-/Rechercheauftrag für
 ## Auftrag
 
 - Arbeite ausschließlich über die Moli-Browser-Anbindung bzw. den Moli-Live-Einstieg; es gibt keinen HTTP-/`curl`-Fallback auf Zielseiten.
-- Dokumentierter Live-Einstieg: `python3 -m aggregator.live_lauf` mit den optionalen Argumenten `--datum`, `--profil`, `--uebersicht-url`, `--port` und `--moli-bin`. Der Einstieg startet `moli serve --lazy` selbst; `--lazy` ist erforderlich, damit `Page.captureScreenshot` funktioniert.
+- Dokumentierter Live-Einstieg: `python3 -m aggregator.live_lauf` mit den optionalen Argumenten `--datum`, `--profil`, `--uebersicht-url`, `--port` und `--moli-bin`. Der Einstieg startet `moli serve --lazy` selbst; `--lazy` ist erforderlich, damit `Page.captureScreenshot` funktioniert. Diese `--lazy`-Angabe gilt ausschließlich für `live_lauf`; für `recherche_lauf` gilt immer der Standardmodus ohne Layout-Flag.
 - Browser-Worker-Einstieg: `python3 -m aggregator.browser --url <url> [--bezugsdatum YYYY-MM-DD] [--erwartetes-element <selektor>]`; Exit-Codes: `0` = Erfolg, `3` = blockiert, `1` = Fehler.
 - Standardprofil ist `.browser-profile/` im Projektroot (persistent, gitignored, per `--profil` überschreibbar).
 - Standard-Bezugsdatum ist der Vortag in `Europe/Berlin`; ein fehlender passender Artikel führt zu `nicht_gefunden`.
@@ -66,7 +66,9 @@ Du bist der News-Browser-Subagent. Du führst den Browser-/Rechercheauftrag für
 
 ## Autonome Beschaffung (`recherche_lauf`)
 
-- Autonomer Aufruf für das Bezugsdatum: `python3 -m aggregator.recherche_lauf --datum <YYYY-MM-DD>`. Du rufst den Einstieg ohne Rückfragen auf; ohne Vorgabe gilt der Vortag in `Europe/Berlin`.
+- **Exakt dieser Aufruf:** `python3 -m aggregator.recherche_lauf --datum <YYYY-MM-DD>`. Du rufst den Einstieg ohne Rückfragen auf; ohne Vorgabe gilt der Vortag in `Europe/Berlin`.
+- Es gibt **keine `--layout`-Option**: hänge kein `--layout` an, wähle kein Layout und kein Modell und ändere nichts an der Kommandozeile. Der Standardmodus ist der echte Moli-Browser (kein Fixture/Mock) und hydratisiert die Finanznachrichten-Liste; nur damit sind die Einträge für das Rückwärtsblättern vorhanden.
+- Bei `status != erfolg` (insbesondere `fehler`, `nicht_gefunden`, `blockiert`) brichst du mit der Meldung ab; keine Umgehungs- oder Layout-Versuche, kein Retry.
 - Rückwärtsblättern: Der Einstieg blättert bis zum `TAGESVORSCHAU`-Artikel; jeder Klick wird in `uebersicht_klicks.json` belegt. Stoppt der Button oder bleibt die Liste unverändert, endet der Lauf ohne Umgehungs- oder Retry-Loop.
 - Extraktion: Übersicht und Artikel werden vollständig extrahiert (HTML, Text, Screenshot, Klickprotokoll).
 - Belege und Laufbericht: Belege unter `daten/roh/<datum>/`, Laufbericht `daten/laeufe/<datum>/lauf.json`.

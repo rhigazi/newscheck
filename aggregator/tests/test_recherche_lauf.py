@@ -14,7 +14,7 @@ import pytest
 from aggregator.beschaffung import AbrufFehler, Seitenabruf
 from aggregator.quellen.boerse_stuttgart import UEBERSICHT_URL
 from aggregator.recherche_browser import MoliPagingBrowser
-from aggregator.recherche_lauf import haupt
+from aggregator.recherche_lauf import _erstelle_parser, haupt
 
 BERLIN = ZoneInfo("Europe/Berlin")
 FESTE_ZEIT = datetime(2026, 12, 16, 18, 0, tzinfo=BERLIN)
@@ -438,7 +438,7 @@ def test_t81b_explizites_datum_gewinnen(tmp_path):
         ["--timeout", "0"],
         ["--timeout", "-1"],
         ["--timeout", "abc"],
-        ["--layout", "unbekannt"],
+        ["--layout", "lazy"],
     ],
 )
 def test_t81c_ungueltige_argumente_exit_2_ohne_nebeneffekte(tmp_path, argv):
@@ -483,8 +483,6 @@ def test_t81d_optionen_werden_an_fabrik_und_algorithmus_durchgereicht(tmp_path):
             "/tmp/moli-test",
             "--max-klicks",
             "5",
-            "--layout",
-            "lazy",
             "--timeout",
             "12.5",
         ],
@@ -497,7 +495,7 @@ def test_t81d_optionen_werden_an_fabrik_und_algorithmus_durchgereicht(tmp_path):
     assert optionen["port"] == 9222
     assert optionen["moli_bin"] == Path("/tmp/moli-test")
     assert optionen["host"] == "127.0.0.1"
-    assert optionen["layout"] == "lazy"
+    assert optionen["layout"] == "mock"
     assert optionen["timeout"] == 12.5
     assert optionen["uhr"] is FIXE_UHR
     assert erzeugte[0].lade_aufrufe[0] == custom_url
@@ -506,7 +504,7 @@ def test_t81d_optionen_werden_an_fabrik_und_algorithmus_durchgereicht(tmp_path):
     klicks = json.loads(
         (tmp_path / ROH / "uebersicht_klicks.json").read_text(encoding="utf-8")
     )
-    assert klicks["layout"] == "lazy"
+    assert klicks["layout"] == "mock"
     assert klicks["max_klicks"] == 5
     assert klicks["timeout_s"] == 12.5
 
@@ -530,3 +528,28 @@ def test_t81f_explizites_none_verwendet_standard_fabrik(tmp_path, monkeypatch):
     assert exit_code == 1
     assert "status=nicht_gefunden" in ausgabe
     assert len(erzeugte) == 1
+
+
+def test_t81g_kein_layout_in_cli_und_hilfe_beschreibt_echten_standardmodus(
+    tmp_path,
+):
+    hilfe = _erstelle_parser().format_help()
+
+    assert "python3 -m aggregator.recherche_lauf --datum YYYY-MM-DD" in hilfe
+    assert "echten Moli-Browser" in hilfe
+    assert "Standardmodus" in hilfe
+    assert "kein Fixture" in hilfe
+    assert "keine --layout-Option" in hilfe
+    assert "  --layout " not in hilfe
+
+    erzeugte: list[FakePagingBrowser] = []
+    fabrik = _fabrik(erzeugte, html=_uebersicht_mit_treffer())
+    exit_code, ausgabe, fehler_ausgabe = _aufruf(
+        tmp_path, fabrik, ["--datum", "2026-12-16", "--layout", "lazy"]
+    )
+
+    assert exit_code == 2
+    assert "unrecognized arguments: --layout lazy" in fehler_ausgabe
+    assert ausgabe == ""
+    assert erzeugte == []
+    assert not tmp_path.exists() or not any(tmp_path.rglob("*"))
