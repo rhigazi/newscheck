@@ -16,6 +16,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 
 **Regeln:** Genau ein Eintrag je Entscheidung (kein Sammelabschnitt; Codezäune zählen nicht mit). Der Bestand wird nicht nachträglich umgeschrieben — Korrekturen laufen über eine Revision. Werte dürfen umbrochen werden (Fortsetzungszeilen ohne Feldnamen). Fragment-Links können nach Split/Archiv ins Leere zeigen; stabil bleiben Datum und Kernsatz (QMD).
 
+## 2026-12-17: A9 durch die Projektleitung freigegeben
+
+- **Aufgabe:** [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md)
+- **Kontext:** Die Projektleitung hat über die App (`POST /api/freigabe`, 03:01:54) und anschließend ausdrücklich im Chat („freigegeben“ als Antwort auf die Telegram-Meldung) die Freigabe für A9 erteilt.
+- **Entscheidung:** A9 ist mit `freigabe: true` freigegeben; Planung und anschließende Umsetzung durch die Session A9 dürfen laufen. Die Freigabe wurde nicht von der KI gesetzt, sondern von der Projektleitung über die App und im Chat bestätigt.
+- **Begründung:** Ohne Freigabe ist die Umsetzung fail-closed gesperrt; die Freigabe ist ein Menschen-Recht. Mit der Freigabe kann die Session A9 die Moli-Browser-Integration und den echten Live-Nachweis umsetzen.
+- **Auswirkung:** Tagesplan-Schritt 7 steht auf `läuft`; die Session A9 wurde per Postfach informiert. A1 bleibt bis zum realen Live-Nachweis auf `zur Abnahme`.
+
 ## 2026-12-17: Handlungsbedarf an die Projektleitung per Telegram mit Projektname und Session
 
 - **Aufgabe:** keine Aufgabe (Projektleitung)
