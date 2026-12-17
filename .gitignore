@@ -24,3 +24,7 @@ wissen/aufgaben/.sperren/
 # QMD-Index (projektlokal, generiert)
 .qmd/
 tools/qmd-repo/
+
+# Aggregator-Laufzeitdaten
+daten/roh/
+daten/laeufe/

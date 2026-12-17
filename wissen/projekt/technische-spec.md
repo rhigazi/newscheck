@@ -129,7 +129,7 @@ opencode run --standalone --agent news-browser --format json --auto \
 - `hinweis`: optional (z. B. „Termin lag in der Zukunft“)
 
 **Laufbericht (`daten/laeufe/<datum>/lauf.json`):**
-- `lauf_id`, `datum`, `quelle`, `status` (`erfolg` | `teilweise` | `blockiert` | `fehler`)
+- `lauf_id`, `datum`, `quelle`, `status` (`erfolg` | `teilweise` | `blockiert` | `fehler` | `nicht_gefunden`; `nicht_gefunden` gilt, wenn kein passender Quellenartikel für das Bezugsdatum existiert)
 - `session_id` (OpenCode), `dauer_sekunden`, `artikel_url`, `terminanzahl`, `recherchiert`, `nicht_gefunden`, `schreibziele`, `fehler`, `belege`
 
 # Ausgabeformat der Wochendateien

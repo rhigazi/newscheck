@@ -3,7 +3,7 @@ type: Feature
 title: Tagesvorschau-Aggregation
 description: Tägliche Erfassung der Börse-Stuttgart-Tagesvorschau, Zerlegung in Termine, Ergebnisrecherche und Ablage in den Wochendateien.
 tags: [features, aggregation, news]
-status: offen
+status: in Umsetzung
 priority: hoch
 ---
 
@@ -17,6 +17,11 @@ Die tägliche Börse-Stuttgart-`TAGESVORSCHAU` wird automatisch gefunden, in ihr
 - Parser für Termine in drei Kategorien inkl. mehrzeiliger Einträge und Termine ohne Uhrzeit
 - Recherche je Termin mit Status, Ergebnis und Quellenangabe
 - Idempotenter Writer mit Altbestandsschutz und Mapping Montag–Samstag (Sonntag → `samstag.txt`)
+
+# Umsetzungsstand
+
+- [A1: Tagesvorschau auf Börse Stuttgart finden und Artikel extrahieren](/aufgaben/a1-tagesvorschau-erfassen.md) — zur Abnahme (Phase 9 Abnahme): deterministischer Kern in `aggregator/`, 30 Tests grün; Live-Anbindung über Moli/OpenCode folgt mit A5/A6.
+- A2–A4: offen.
 
 # User Stories
 

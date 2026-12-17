@@ -4,7 +4,6 @@ Alle Aufgaben liegen als eigene Dateien in diesem Verzeichnis. Das Format ist in
 
 # Offene Aufgaben
 
-- [A1: Tagesvorschau auf Börse Stuttgart finden und Artikel extrahieren](/aufgaben/a1-tagesvorschau-erfassen.md) — offen · Phase 2 Planung · Priorität hoch
 - [A2: Termine aus der Tagesvorschau strukturiert zerlegen](/aufgaben/a2-termine-strukturieren.md) — offen · Phase 2 Planung · Priorität hoch
 - [A3: Ergebnis je Termin im Internet recherchieren](/aufgaben/a3-ergebnisse-recherchieren.md) — offen · Phase 2 Planung · Priorität hoch
 - [A4: Informationen tagesgenau in Wochendateien ablegen](/aufgaben/a4-wochendateien-befuellen.md) — offen · Phase 2 Planung · Priorität hoch
@@ -15,7 +14,7 @@ Alle Aufgaben liegen als eigene Dateien in diesem Verzeichnis. Das Format ist in
 
 # Laufende Aufgaben
 
-*Noch keine.*
+- [A1: Tagesvorschau auf Börse Stuttgart finden und Artikel extrahieren](/aufgaben/a1-tagesvorschau-erfassen.md) — zur Abnahme · Phase 9 Abnahme · Priorität hoch
 
 # Abgeschlossene Aufgaben
 

@@ -1,0 +1,1 @@
+"""Gemeinsame Testkonfiguration des Aggregators."""
