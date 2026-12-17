@@ -6,7 +6,7 @@ task_status: offen
 phase: 2 Planung
 priority: hoch
 assigned_to: coder
-user_story: /projekt/user-stories/us-03-ergebnisse-recherchieren.md
+user_story: /projekt/user-stories/us-09-risikobewertung.md
 owner: ai
 freigabe: true
 ---

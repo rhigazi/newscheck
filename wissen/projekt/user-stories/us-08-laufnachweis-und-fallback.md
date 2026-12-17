@@ -2,8 +2,9 @@
 type: User Story
 title: "US-08: Laufnachweis, Fehlerbehandlung und manueller Fallback"
 description: Jeder Tageslauf ist vollständig nachvollziehbar, meldet Blockaden und Teilresultate transparent und erlaubt einen kontrollierten manuellen Nachlauf.
-story_status: offen
+story_status: abgeschlossen
 priority: mittel
+status: Geschlossen
 ---
 
 # Story

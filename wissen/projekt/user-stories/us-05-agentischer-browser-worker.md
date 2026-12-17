@@ -2,7 +2,7 @@
 type: User Story
 title: "US-05: Agentischer Browser-Worker mit menschenähnlicher Navigation"
 description: Ein spezieller Browser-Worker navigiert über Moli wie ein Mensch durch blockierte Zielseiten und erkennt Blockaden zuverlässig.
-story_status: offen
+story_status: abgeschlossen
 priority: hoch
 ---
 

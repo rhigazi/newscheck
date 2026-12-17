@@ -2,7 +2,7 @@
 type: User Story
 title: "US-01: Tagesvorschau auf Börse Stuttgart finden und Artikel extrahieren"
 description: Der Aggregator findet täglich den passenden TAGESVORSCHAU-Artikel auf der Börse-Stuttgart-Übersicht und extrahiert den vollständigen Artikeltext.
-story_status: offen
+story_status: abgeschlossen
 priority: hoch
 ---
 

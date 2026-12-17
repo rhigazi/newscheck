@@ -2,8 +2,9 @@
 type: User Story
 title: "US-02: Termine aus der Tagesvorschau strukturiert zerlegen"
 description: Der Aggregator zerlegt den Artikeltext in die Kategorien Unternehmen, Konjunktur und Sonstige Termine und parst jeden Termin in strukturierte Felder.
-story_status: offen
+story_status: abgeschlossen
 priority: hoch
+status: Geschlossen
 ---
 
 # Story

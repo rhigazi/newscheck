@@ -6,7 +6,7 @@ task_status: abgeschlossen
 phase: 2 Planung
 priority: hoch
 assigned_to: coder
-user_story: /projekt/user-stories/us-03-ergebnisse-recherchieren.md
+user_story: /projekt/user-stories/us-10-morning-briefing-und-pressespiegel.md
 owner: ai
 freigabe: true
 ---

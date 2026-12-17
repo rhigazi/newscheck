@@ -56,6 +56,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 - **Begründung:** Alle vier Punkte sind fachlich tragfähig, reversibel und halten den Live-Nachweis für die Projektleitung prüfbar; Q1 bewahrt die S1-Belege, Q4 verhindert stille Erfolgsmeldungen ohne Beleg.
 - **Auswirkung:** Umsetzung P1–P5 startet; die Planung bleibt in der A9-Aufgabe dokumentiert, S1/S2 werden durch den `tester` ausgeführt.
 
+## 2026-12-17: Erledigte User Stories geschlossen; US-09/US-10 für neue Aufgaben
+
+- **Aufgabe:** [US-03: Ergebnis je Termin im Internet recherchieren](/projekt/user-stories/us-03-ergebnisse-recherchieren.md)
+- **Kontext:** Die Projektleitung hat verlangt, alle erledigten US-Einträge zu schließen. Alle acht Stories standen auf `story_status: offen`, obwohl die zugehörigen Aufgaben A1–A6, A8, A9 und A11 inzwischen `abgeschlossen` sind; nur A7 (US-07) ist noch offen. A12 und A13 verwiesen formal auf US-03, obwohl sie fachlich neue Anforderungen (Risikobewertung bzw. Morning Briefing/PRESSESPIEGEL) sind.
+- **Entscheidung:** `story_status: abgeschlossen` für **US-01, US-02, US-03, US-04, US-05, US-06 und US-08**; **US-07** bleibt offen (A7 offen). Für die neuen Aufgaben wurden eigene Stories angelegt: **US-09** (Risikobewertung, `in Umsetzung`, A12) und **US-10** (Morning Briefing/PRESSESPIEGEL, `abgeschlossen`, A13); die `user_story`-Felder von A12/A13 wurden entsprechend umgestellt. Der Story-Index wurde entsprechend neu gefasst.
+- **Begründung:** Eine geschlossene Story darf keine offene Aufgabe halten; die fachliche Zuordnung muss zur Story passen. Die Statuswerte folgen dem Phasenmodell (`abgeschlossen` als Endzustand).
+- **Auswirkung:** Kein Produktivcode, keine Änderung an Aufgaben-Status oder Freigaben. Die laufenden A12/A13-Coder arbeiten weiter; ihre Aufgaben behalten ihre eigenen Status.
+
 ## 2026-12-17: A12 und A13 von der Projektleitung freigegeben
 
 - **Aufgabe:** [A12: Risikobewertung aus Tages- und Wochenvorschau](/aufgaben/a12-risikobewertung-tages-und-wochenvorschau.md)

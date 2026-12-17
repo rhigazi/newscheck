@@ -2,7 +2,7 @@
 type: User Story
 title: "US-06: Täglichen Gesamtlauf über OpenCode automatisieren"
 description: Ein CLI-Befehl startet den vollständigen Tageslauf, der OpenCode nicht-interaktiv ansteuert und den Bericht sowie Exit-Code liefert.
-story_status: offen
+story_status: abgeschlossen
 priority: hoch
 ---
 
