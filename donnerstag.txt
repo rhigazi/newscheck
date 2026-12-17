@@ -158,3 +158,164 @@ Ergebnis:
 Status: nicht_gefunden
 Quellen: -
 ===== ENDE NEWSCHECK-AGGREGAT | lauf=3f884050eba6 =====
+
+===== NEWSCHECK-AGGREGAT | 2026-12-17 | boerse-stuttgart | lauf=6d644fef23f2 =====
+[TERMINE UNTERNEHMEN]
+Termin: 07:00 | DEU | Thyssenkrupp Nucera
+Beschreibung: Thyssenkrupp Nucera, Jahreszahlen (endgültig) (10.00 Bilanz-Pk, 8.00 Analystencall)
+Ergebnis: 16.12.2026 / 11:51:40 AKTIE IM FOKUS: Thyssenkrupp Nucera trotzt mäßigem Ausblick FRANKFURT (dpa-AFX) - Die Aktien von Thyssenkrupp Nucera haben am Mittwoch einem verhaltenen Ausblick des Elektrolyse-Spezialisten getrotzt. Mit einem Plus von 3,1 Prozent auf 7,16 Euro sprangen sie über die 21-Tage-Linie, einen wichtigen Indikator für den kurzfristigen Trend. Börsianern zufolge wurden mäßige Perspektiven zuletzt schon eingepreist. Vor gut drei Wochen hatten sie mit 6,57 Euro ihr Rekordtief markiert, und seit Jahresbeginn steht immer noch ein Kursverlust von gut 19 Prozent zu Buche.
+Status: veroeffentlicht
+Quellen: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=494520184603301274 (abgerufen 2026-12-17T07:26:49.576762+01:00)
+Termin: 14:00 | - | Uhr USA: Unitedhealth Group
+Beschreibung: Uhr USA: Unitedhealth Group, 2026 Enterprise Summit mit Telefonkonferenz zu den Geschäftszielen für 2027
+Ergebnis: 16.12.2026 / 13:10:28 ROUNDUP: US-Krankenversicherer Unitedhealth erwartet 2027 mehr Gewinn EDEN PRAIRIE (dpa-AFX) - Der größte US-Krankenversicherer Unitedhealth nimmt sich nach seiner Krise von 2025 für das kommende Jahr noch mehr Gewinn vor. Der bereinigte Gewinn je Aktie soll auf mehr als 23,50 US-Dollar steigen, teilte der Konzern am Dienstagabend vor der für Mittwoch geplanten Investorenveranstaltung mit. Zudem hob Konzernchef Stephen Hemsley seine Prognose für 2026 zum vierten Mal an und stellte für 2027 Aktienrückkäufe im Umfang von 5 Milliarden US-Dollar (knapp 6 Mrd Euro) in Aussicht.
+Status: veroeffentlicht
+Quellen: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=2050066292215185600 (abgerufen 2026-12-17T07:26:53.313000+01:00)
+[TERMINE KONJUNKTUR]
+Termin: 00:50 | JPN | Handelsbilanz 11/26
+Beschreibung: Handelsbilanz 11/26
+Ergebnis: Meldungen vom 16./17.12.2026: Japans Exporte stiegen im November um 11,5 Prozent, zugleich verteuerten sich die Rohölimporte um 84 Prozent. Hohe Ölpreise trieben das Handelsdefizit weiter in die Höhe. Ein absoluter Saldo wird in den gefundenen Meldungen nicht genannt.
+Status: veroeffentlicht
+Quellen: https://news.google.com/rss/articles/CBMifkFVX3lxTE1NT3pET2ppOVJ4emhlZkVUUjlIOTBkZHlsNzdud1hvQ0dac1hNeGZpX2E1eG9KYzAxeTNnMTk0MjZJeUEzNzBuUjJXTFJlM2xZTGt2cEI5N3llMG4yd1UxVEhuMG5heE9vdDI0RGF3Z3ZVeno3MzlqYUpzc2RtUQ?oc=5 (abgerufen 2026-12-17T07:36:46.743953+01:00); https://news.google.com/rss/articles/CBMixwFBVV95cUxNbWw2T2RnOWotc0R5QTJKSUdBckR3bUlJN0lOdWVnSk9vQ0dEUGNMRnZvWUNoWE9uTER5eFFqTWxlYWdiOG1ZRlF6M29ySG1mQjc0aVBNbVJTX2dtdk1JOVFxTkJXRzBZejNiRjgteXo4a0NuRFV0NHdxQ2JLdnI4emo2aUswdzI4UDJTdzU3aENvR3gtb2RjUFp6SGlIRHlpenRlSkQzdHpFM2lXcnhXdG1aSWhmTDJEY2c3a3dEMUdKTGgyNXN3?oc=5 (abgerufen 2026-12-17T07:36:46.744079+01:00); https://news.google.com/rss/articles/CBMie0FVX3lxTE5qcVpNSXNiUi1XVHZBREp0LUdmdEV3YWtKZGdBVFlxTHVYRXoxaXdjc0ZFOFR3bTJtRHRscFRaWWhjcHNzWGVmUVk5N3NZTGx5SnZVdXNINm1QT3RwanlFQmowNnlaMkJ6blBwX29OdThKUkEyQXBXS3lwOA?oc=5 (abgerufen 2026-12-17T07:36:46.744108+01:00)
+Termin: 00:50 | JPN | Kernrate Maschinenaufträge 10/26
+Beschreibung: Kernrate Maschinenaufträge 10/26
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 01:30 | JPN | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Beschreibung: S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Ergebnis: Investing.com meldete am 16.12.2026, dass Japans Industrie im Dezember laut PMI-Daten das Wachstum beschleunigt hat. Ein konkreter Indexwert steht in der gefundenen Schlagzeile nicht, daher liegen keine verwertbaren Zahlen vor.
+Status: veroeffentlicht
+Quellen: https://news.google.com/rss/articles/CBMivwFBVV95cUxNVGJJS1EyNVVGdFliMURka19hbUJ5X0NndlNOb21aTVR0YkwtX2JkMmN2OFpuMnBoUXlodGNJWFJBQWdrRmxXOUFZOXRfRklyaW81clphbHpXY2RiMVZsQmVOUlNiS3Q0MVltVEQwZU13ZlZpejdaUkQ2R1FOWjR4X1pjRjZQMDBpZWhFdG9ZajdnZV9aa3B0dVFPV0dOeUh1ajRqMHhiTzdmOVRLYS1WSXN1cXlLTzh0LUIzcXlUVQ?oc=5 (abgerufen 2026-12-17T07:36:46.744395+01:00)
+Termin: 05:30 | JPN | Dienstleistungsindex 10/26
+Beschreibung: Dienstleistungsindex 10/26
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 08:00 | GBR | Verbraucherpreise 11/26
+Beschreibung: Verbraucherpreise 11/26
+Ergebnis: Die britische Verbraucherpreisinflation lag im November bei 3,6 Prozent und blieb damit unter der Prognose bzw. auf dem hohen Niveau des Vormonats; die Kerninflation betrug 2,8 Prozent. Kraftstoffe wurden billiger, Lebensmittelpreise zogen wieder an. Die Teuerung bremst die Zinserwartungen der Bank of England.
+Status: veroeffentlicht
+Quellen: https://news.google.com/rss/articles/CBMidEFVX3lxTFBjdXNSTEcxM1p5UlFTanNUYjc1TzFGYUR1RndJaGx4U2x5eG5Iam9KTnNZLUVzQ0pScXphbUdhVVV0eWhaVGp4d2ZPWjA2TGduVkJYamtxMWZHLUtBU2N3NURSX2VMenVZVnNpZ1RpTlV3NkdS?oc=5 (abgerufen 2026-12-17T07:36:46.744514+01:00); https://news.google.com/rss/articles/CBMioAFBVV95cUxOWDlEWEFldWQ4YnRiaDZlUmtpVWk0LUE0WUZnUVpWWDFsYUVqLXZLQXFMUDlkcmxhSjg2RjVJQUJCVzJ5ZlhoTEpUOVdmLWR3al9MbmxJTnFoSV9CcXNobFJMRUVvNUc3NlE0ZjR3MFlpVWszQXhYa0RQeHE1bUlzeVUycmlweDZDVnRhUnhVWV92ZjNTRmRYU3BRR1NWd3Vk?oc=5 (abgerufen 2026-12-17T07:36:46.744542+01:00); https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ3JxYllzbWozc0ppVGlfRmF0SjBiMWxnSEJXTENEbWpRR1lNN0NJck5wQlR4ck03TGJRRFhjNDBMN29kbEs5bXlQWUFSSXpmLTlPR3RpV1FpNEEzQTdYcnVwV3EyblZHaTRGZ0duaUNJQUgtS2hyN0VkMXU0Ym1YWkNObm41c1pIa0NNUGNaYnhrMEw2ZzFXbVo4RTNjNW81Y2l5aG44U2ZVRGR1S3I2bml0M09aMDR5ZmRMR2IzYXZPSVl1RUNJ?oc=5 (abgerufen 2026-12-17T07:36:46.744566+01:00)
+Termin: 08:00 | GBR | Erzeugerpreise 11/26
+Beschreibung: Erzeugerpreise 11/26
+Ergebnis: Laut Meldung vom 16.12.2026 zahlte die britische Industrie 10 Prozent mehr für Material und Brennstoffe; die Verkaufspreise stiegen nur halb so schnell. Der Druck auf die Produktionskosten war also deutlich stärker als bei den Abgabepreisen.
+Status: veroeffentlicht
+Quellen: https://news.google.com/rss/articles/CBMiigFBVV95cUxQcDB5T1BLa2p0eWYxUTgzR2kzckZqRTF3dklHQVlmZHMtejBDWGNUSkx6bkNxRFl2X1p2ZFpsb08xTGR2NzZjSjNaV3h5QmZ5NGtNWUVCQnJJQlNiclBYZFFsRVJ1MXVmR1l3MDVqeXZjTldOeGhKdHNhdkE2MkVxRzVuaFlxcWRHUVE?oc=5 (abgerufen 2026-12-17T07:36:46.744703+01:00)
+Termin: 09:15 | FRA | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Beschreibung: S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Ergebnis: Der Euro-Industrie-PMI lag im Dezember bei 53,0 und damit auf dem höchsten Stand seit Mai 2022; Frankreich schrumpfte jedoch. Eine weitere Meldung spricht von schwächerer europäischer Industrie bei nachlassendem Kostendruck und von Schwäche in Frankreich und Italien. Ein eigener französischer Indexwert wird in den gefundenen Schlagzeilen nicht genannt.
+Status: veroeffentlicht
+Quellen: https://news.google.com/rss/articles/CBMirgFBVV95cUxOSzNEYlh1UWhaR3d6TTlXcWVIcWJ5VGtoZTFZTDl1Tm1wVzhrY05WWjA4bDUwVnVQRmU5Wlh2T0JteFRxZGM1aHhWYW5RQ1g4R0R1dlFtUUFuSWF2RDV4NjdJS3U4Vnh1SERyc2tFNGpZc01MaUVQSVJSU3NibFBuMHhVNjc5azhDT2tVWVM3aW1XM2llem52LVF3NHh5QzRuSURRNndKT1JWWDl6M3c?oc=5 (abgerufen 2026-12-17T07:36:46.744774+01:00); https://news.google.com/rss/articles/CBMimAFBVV95cUxNZFJXcEFtOU1PS092a01LMGpjMmxzQ2pOX09TcEQ2bHZfMk4xcUFwYVEwcks4YTRWcWZhN1UxVE1VMTBmU3pTREUtQ0JjZ0dzcnRQSkpWbnZSQVc1UGdFajRuUTUzajJoWHB4U1FHY1Q4T2ZIN2hZdjVXSl9rZUxfR3NsZjdidUd6ak1HeHhvMHg2dWxzeU9PQQ?oc=5 (abgerufen 2026-12-17T07:36:46.744796+01:00)
+Termin: 09:30 | SWE | Zentralbank
+Beschreibung: Zentralbank, Zinsentscheid
+Ergebnis: Die schwedische Riksbank ließ den Leitzins bei 2,0 Prozent und pausierte damit; die Krone gab nach. Meldungen vom 16.12.2026 deuten auf eine mögliche Anhebung im Jahr 2027 hin; die schwedische Zehnjahresrendite lag bei 2,87 Prozent unter der deutschen.
+Status: veroeffentlicht
+Quellen: https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ3ZoR3ZvaGxQQTYzYzRZSlVONDBuYmRPOE4xZ0RleFRvdUJmaTFmVDBzY0wtQU00TDN1SE1Yc0JrWVoyRHc2ZXJQZ0pOQ1M5a2RtOXdHSUtUV0RwY1ptNURSc0hRM1l0ZnFYVzIwUHFqUXpaTXNtVUtocDVtNlBSM2JRb1NTaVFfU25UcVRkYkh4d184dGdWMWVUdHZ4U3E1Z2Zxd2RBaFJXSjNaeHNmTg?oc=5 (abgerufen 2026-12-17T07:36:46.744892+01:00); https://news.google.com/rss/articles/CBMiggFBVV95cUxQNzd5TGotX3cxbmVoVUxMemNnS0FjY3h4clFYLXhBbEVEdzkzLVp5SzhlYTdwWXNwZlVNcEtCWGxHMHFDRFB2el81aHYzNG55VlAzdjFDSzNIcTY0WE5RTGVNZ2N6VDd3bVRHZnM3N05veTVIMkVhXzBqUmQ0SkhsdDJB?oc=5 (abgerufen 2026-12-17T07:36:46.744913+01:00); https://news.google.com/rss/articles/CBMipAFBVV95cUxPTUNvVG1MRi1RbUFDWnh2TlhTaWxDRUxxWlBObkNsSC1CVGRZZEFZS3h1UmRGcXhpZUtzUXFqV0FZMnhBWU5DUElZZGJSeUtrNVljR293YjhfZUdPb3NCaUxOcDkzVFlDQUFpZWRzbWw4dWpaZGwxWmxZWGZKZU9TRnNPR3d4NEpKVXZFRnN4MVNrVGpIQmxGZ0Z0aTU2V21OTENjSg?oc=5 (abgerufen 2026-12-17T07:36:46.744933+01:00)
+Termin: 09:30 | DEU | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Beschreibung: S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Ergebnis: Zum deutschen Dezember-PMI meldeten Finanzportale am 16.12.2026, dass der Einkaufsmanagerindex die Prognose deutlich verfehlt hat; andere Meldungen sprechen von starkem Auftragsplus und Deutschland als konjunkturellem Überflieger in Europa. Die bundesdeutsche Zehnjahresrendite lag bei 3,09 Prozent. Ein exakter deutscher Indexwert steht in den gefundenen Schlagzeilen nicht.
+Status: veroeffentlicht
+Quellen: https://news.google.com/rss/articles/CBMif0FVX3lxTFBDRFN5V1U5LW1PZGJ0UGhfZzkyUUF6ZTVPQkZueEd5blZNajhiN1JGeFJvV1d6RjdmZ3JTSTV2ejRyMzljQkctY1NpdWxQUWtoQlZEZVJFVlBicllDUWkzX2RVck55dWtDaS1ua2NtU2dlaWg3UmZtM0l5S3dyZzg?oc=5 (abgerufen 2026-12-17T07:36:46.745079+01:00); https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSVIzd3NCQklkLUl0RWNaOWxobW5ERDdGTXVKOEswbGpmTUl0YlVxaDY1V0E2V1Z1b0J3UGF0bUtsMWlyRWFaazJ2bjlkWmhQaU9xMDZSVkZ1X1FyckRQRXFNZWxKb3gzUjYxUl80ek1kTVJpZ210U0JpQ0RTRDdmQXBkdE1weVMyNm90SXVWdzBsVjJIVTRBSVpsNVZSUUZCa1pFZ3Q2NDg?oc=5 (abgerufen 2026-12-17T07:36:46.745103+01:00); https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRVZsRlFWbldNWHZ5YWRwQTlrVXltdmhVQy1fQkZ4eDVRb1ppbVp1aDFHVVFudi1fSTVsTjZKU0NReVdvOHFpVTRDamZkbF9LbHE1cVRBdFBVbzhTYk5IQk1zdFBZWG1nd29HWmhpNTc0T0llYjBRVlVSYi1MeGJlX0FfaVZsekl5M1plSlBCWG11MEJ3ZkFlVXdoT0lKT2VRNWRxbDBLdG9VQQ?oc=5 (abgerufen 2026-12-17T07:36:46.745126+01:00)
+Termin: 10:00 | EUR | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Beschreibung: S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Ergebnis: Der Euro-Industrie-PMI stieg im Dezember auf 53,0 – höchster Stand seit Mai 2022 –, während der Dienstleister-PMI der Eurozone bei 51,4 lag. Eine Meldung vom 16.12.2026 spricht von schwächstem Wachstum seit sechs Monaten und davon, dass Deutschland boomt, Frankreich und Italien dagegen schwächeln; die Daten sprechen gegen eine baldige Zinswende der EZB.
+Status: veroeffentlicht
+Quellen: https://news.google.com/rss/articles/CBMirgFBVV95cUxOSzNEYlh1UWhaR3d6TTlXcWVIcWJ5VGtoZTFZTDl1Tm1wVzhrY05WWjA4bDUwVnVQRmU5Wlh2T0JteFRxZGM1aHhWYW5RQ1g4R0R1dlFtUUFuSWF2RDV4NjdJS3U4Vnh1SERyc2tFNGpZc01MaUVQSVJSU3NibFBuMHhVNjc5azhDT2tVWVM3aW1XM2llem52LVF3NHh5QzRuSURRNndKT1JWWDl6M3c?oc=5 (abgerufen 2026-12-17T07:36:46.745240+01:00); https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lVWdxQl9ncFIxcTBJT0p0R1E5TGZueWc2UHFnalhNR1cyNk5UMVZQaU5VRnhmUkw2cFdDSzE2NGRLdFR3c3dHeWIydnhGWE1RaGo4WUJfVXNBUHZFSVE?oc=5 (abgerufen 2026-12-17T07:36:46.745302+01:00); https://news.google.com/rss/articles/CBMizAFBVV95cUxQcm5MSzRKbWRENFpDbmJuYkxNSW9MMUU5VEpaTVpBZEU1NG5pNVFXTWI1c2syQ1dwcVRMeFJkQWR2Q1hzVjcwMHBDX2U2aTAtLWJNeHpwYl94UEI4WWx4LXdDbFBnWjVYV0YzM0w0TVhmVzd1VW9qbG9mTjdJZk03aGpyZ3lIcUF4QldfR2U4cVhRaURmMWJuWkpmVy1mTmZiNkdKSzREQW9DTVFzZ2xSNHRZdEpieTN1Mm9YTUxRVFNVX0hfbjMyQ0VTanY?oc=5 (abgerufen 2026-12-17T07:36:46.745325+01:00)
+Termin: 10:00 | ITA | Verbraucherpreise 11/26 (endgültig)
+Beschreibung: Verbraucherpreise 11/26 (endgültig)
+Ergebnis: ISTAT bestätigte die endgültigen November-Daten: Die harmonisierte Inflationsrate (HVPI) verharrte bei 5,6 Prozent, die nationale Teuerung lag laut IndexBox bei 5,4 Prozent. Die Euro-Inflation lag im Vergleich dazu bei 3,7 Prozent; der Wert bleibt deutlich über dem Eurozonen-Durchschnitt.
+Status: veroeffentlicht
+Quellen: https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQUJnQUhXZ1YyOWxnR0RjRktUMnE3YlF4dF9RRktFY2h3UGtXQ293SFE3RHRPaVpOaUpxbmUxOWZNeVJSSEJtd3M3Q2Nka3RHM3AyaGdGaGlCX295U2NRZTJzeXdRVXJNbkNZZVo5RmZyTVRXaEFSSXh6N2FqZE9xU013cGttRC1JX2lGM3NVMV9IaUZxV2hhWG9XbjBucWhxRW5KNWZ4Uy1LT0Rud3RVNkw5ZXZZQ0NQYmdUVmpmY2NjTWxfQ3ppTURSbTc1QTM0enc?oc=5 (abgerufen 2026-12-17T07:36:46.745450+01:00); https://news.google.com/rss/articles/CBMigwFBVV95cUxNVlVVV3o3TnVXYjd1Q0Q5ZVhsUGhIaEZXTHRPcmxGYUFfQVFwX0c2TVFpZWNRM3JvUmFkU1k5bnN4TFRRTFBoVTU4Ri0xeVZqSVdjRERJYTBJcDZqX2NpOGd4aThIWjdGYS14NjRkMFMtai1ScVcwNjFRajVHaDN5ZmlHSQ?oc=5 (abgerufen 2026-12-17T07:36:46.745472+01:00); https://news.google.com/rss/articles/CBMingFBVV95cUxNbFhSV0FfSVNEMDk0ajZRVTk0QjJSdmtsSUZBREMycWdrUlYxZlo4dG43d3p5c3QwVzBYMlRCdnhBUjBxbmdRVWxfUlNjblRNTUxpNnZsZUkyeHZjd0hJd19JTHZrWGFRYUF5dXpSZGFUQ2hhb2JmOVF5cm1ua3RSWUhQLXh6SUhnX0ZLY0xfeGh6QVBPRGZNa0NjNDR4QQ?oc=5 (abgerufen 2026-12-17T07:36:46.745493+01:00)
+Termin: 10:30 | GBR | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Beschreibung: S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Ergebnis: Der britische Einkaufsmanagerindex für Dezember fiel auf 50,5, nachdem zuvor 52,8 erwartet worden war. Damit liegt der Wert nur knapp über der Wachstumsschwelle von 50; die Meldung diskutiert, ob die Notenbanken vor den Zinsentscheiden zu früh straffen.
+Status: veroeffentlicht
+Quellen: https://news.google.com/rss/articles/CBMipgFBVV95cUxOeWtwSnRWNGtOZGJDSks3bUtpWFVjZjJiMG1kc3dPcFBZQ3hhVDBMSGVIazVFblpNU2YxcndvbHl6V28xd29RVnNrM05fRmRIV0ZYdkF6TGhvbUlXV0h1T094ZXZfUDBwRUtxZ1F2Sk5YRnhmR3V4X0sxYUtXVDBsR2RocGZVWW5yQlhETW5fazFfdFdSa2hJektpeXlNc1FMNEwybG9n?oc=5 (abgerufen 2026-12-17T07:36:46.745625+01:00)
+Termin: 11:00 | ITA | Handelsbilanz 10/26
+Beschreibung: Handelsbilanz 10/26
+Ergebnis: Meldungen vom 16./17.12.2026: Das Handelsdefizit der Eurozone weitete sich im Oktober deutlich aus; etailment beziffert das EU-Handelsdefizit auf 23,4 Milliarden Euro. Damit kippte die Handelsbilanz ins Negative.
+Status: veroeffentlicht
+Quellen: https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZUVwMDZTYVZBWWRKYzBLRkgtMnlwNXJxM1NzUlN2WW9Jei1MVkxYdmRNdC1kT0U3OFhlNDNFVWlIazlHbjZCWldCMExTWXUtdnJseGRXZGxwSHh1Vk9NZFlXbmlOY2o0bGg0TFBGQ1gtekNYaXZadHlZRTc5NThwZGtRZzUxVGhEMlEyWlo1QkV2S2trLXNxanlLUFF4UG5hdHI1b3M3cDRZejlJaVlldG90Z0dLLTZsaHJtaFU5Sk0zclU?oc=5 (abgerufen 2026-12-17T07:36:46.745798+01:00); https://news.google.com/rss/articles/CBMingFBVV95cUxPWllGNUxpTjVzeWRoVUJKM2Q2Y3Z6djFWcWNHYndZVEQ3b2VzaXNTVEo3X3BENUl0emM4SmViQXFCNHBfdERzNk5fTVFXY1VHN05CZmpyeS1kY3dFUEZGQURyeWk5TWcyXzdVZ0NNU0F5UmNwaGU0WmZKd1ZERlpEV3hIU0doWlU0OU1JUlZWUDVtenBieFlCT3M5NzFJQQ?oc=5 (abgerufen 2026-12-17T07:36:46.745808+01:00)
+Termin: 11:00 | EUR | Handelsbilanz 10/26
+Beschreibung: Handelsbilanz 10/26
+Ergebnis: Meldungen vom 16./17.12.2026: Das Handelsdefizit der Eurozone weitete sich im Oktober deutlich aus; etailment beziffert das EU-Handelsdefizit auf 23,4 Milliarden Euro. Damit kippte die Handelsbilanz ins Negative.
+Status: veroeffentlicht
+Quellen: https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZUVwMDZTYVZBWWRKYzBLRkgtMnlwNXJxM1NzUlN2WW9Jei1MVkxYdmRNdC1kT0U3OFhlNDNFVWlIazlHbjZCWldCMExTWXUtdnJseGRXZGxwSHh1Vk9NZFlXbmlOY2o0bGg0TFBGQ1gtekNYaXZadHlZRTc5NThwZGtRZzUxVGhEMlEyWlo1QkV2S2trLXNxanlLUFF4UG5hdHI1b3M3cDRZejlJaVlldG90Z0dLLTZsaHJtaFU5Sk0zclU?oc=5 (abgerufen 2026-12-17T07:36:46.745798+01:00); https://news.google.com/rss/articles/CBMingFBVV95cUxPWllGNUxpTjVzeWRoVUJKM2Q2Y3Z6djFWcWNHYndZVEQ3b2VzaXNTVEo3X3BENUl0emM4SmViQXFCNHBfdERzNk5fTVFXY1VHN05CZmpyeS1kY3dFUEZGQURyeWk5TWcyXzdVZ0NNU0F5UmNwaGU0WmZKd1ZERlpEV3hIU0doWlU0OU1JUlZWUDVtenBieFlCT3M5NzFJQQ?oc=5 (abgerufen 2026-12-17T07:36:46.745808+01:00)
+Termin: 14:30 | USA | Einzelhandelsumsatz 11/26
+Beschreibung: Einzelhandelsumsatz 11/26
+Ergebnis: Die US-Einzelhandelsumsätze für November stagnierten laut Meldungen vom 16.12.2026; n-tv nennt billigeres Benzin als eine Ursache. Die Kernumsätze überraschten nach oben, ein konkreter Prozentwert wird in den gefundenen Schlagzeilen jedoch nicht genannt.
+Status: veroeffentlicht
+Quellen: https://news.google.com/rss/articles/CBMieEFVX3lxTFBrQ3RnVG1lVTE4emRRQlRuUmJHOVN4SjRiNTlxTlpSR3dwck5rX0k5czhrRm44bnVkU0ZONjFKZzFqOGw5M0lTQlVzWkx6ckE4VkpzQmdsNzRlQWlFSmtfQ2JLWGtPcW1ab3BXSUtORXB6dVpMRHNZUA?oc=5 (abgerufen 2026-12-17T07:36:46.745902+01:00); https://news.google.com/rss/articles/CBMioAFBVV95cUxQWTk4amhRcnIzbURWZk95QXF1dUFyT1FSenVVSXY4V19TWml0S2IwSnB6T2RnWHdPNmJoWXl1QzJycnNYOUNXS2xNTE9TaWJEUFBiZVZuRTRjNEx2c1A1dGZvVTZRVDVmc3pMTEtvSjE5dHJta3h2S2twYUhIYS1heTUxSzJwVkJBRUlLQUtWMnFPb3ZKeG1wTlNGNFp2SUVq?oc=5 (abgerufen 2026-12-17T07:36:46.745923+01:00)
+Termin: 15:15 | USA | Kapazitätsauslastung 11/26
+Beschreibung: Kapazitätsauslastung 11/26
+Ergebnis: Die US-Kapazitätsauslastung lag im November bei 76,7 Prozent, gegenüber erwarteten 76,8 Prozent; der zuvor revidierte Wert betrug 76,9 Prozent. Die Auslastung ging damit leicht zurück und blieb knapp hinter der Prognose.
+Status: veroeffentlicht
+Quellen: https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdXV6OWhqV1lVQVJweTJ4eDl5LUl5WHNYMmUyZk03QUl4ejFReE80NjdveU1tZnJ2alJ4aVgzWVRGUHFycElnSEMyYi01SmpBNHN6MkQ0UkxsbXhwRG9nVl8wZG9sRU5RSlBFcTV2RS1MWXFMaGVmS19jSlM1eHN3Z2NxdDF1WGRlR0E5LUl6WVQwV2JkQTY2cEVodzdua01tNVRxajQxM3NnWHV5T1UwZ2pwREJadlR3ZUVoZkxkeFRIY09JZ2VLSGx0SXFQQmRySmd5b0VVUFJzRUYtLTdDMXdkaHdnaEFnUWhsX3dHVGd1MjIt?oc=5 (abgerufen 2026-12-17T07:36:46.746036+01:00); https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRDJlQ0JmdHltSUQxZFN0bWxVemtaX3hqanZnUU5OZTZnYkFCU2FlS0lQTUlod0dsUGtWT1ZMOFVXRDlXaGVuM0stalFKeno2RHI3M3ZoYkZ0Y0VId0ZJbXZCMEpWTUlEQjA4blFvSl93VEYxbFdMZC04Nm8xbDdyWTQ2WHNEc2ZtbHJpNjVfU2hnVURxcVNnUFU2bU9ZT1lYVlk2d09hdVFFaUZoLXhWOW5EQzN0WGhpc2U4bVVDamo?oc=5 (abgerufen 2026-12-17T07:36:46.746058+01:00)
+Termin: 15:15 | USA | Industrieproduktion 11/26
+Beschreibung: Industrieproduktion 11/26
+Ergebnis: 16.12.2026 / 14:39:32 USA: Industrieproduktion fällt unerwartet WASHINGTON (dpa-AFX) - In den USA ist die Industrieproduktion im November etwas gefallen. Sie sank im Vergleich zum Vormonat um 0,1 Prozent, wie die US-Notenbank Fed am Mittwoch in Washington mitteilte. Volkswirte hatten hingegen mit einem Plus von 0,1 Prozent gerechnet. Im Oktober war die Produktion um 0,4 Prozent gesunken. Die Kapazitätsauslastung der Industrieunternehmen sank im November um 0,2 Prozentpunkte auf 76,7 Prozent. Volkswirte hatten mit 76,8 Prozent gerechnet.
+Status: veroeffentlicht
+Quellen: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6206364039063547173 (abgerufen 2026-12-17T07:26:57.753767+01:00)
+Termin: 15:45 | USA | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Beschreibung: S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Ergebnis: In den gefundenen Meldungen zum US-PMI sinkt der S&P-Global-EMI für das verarbeitende Gewerbe im Dezember auf 52,2, der EMI für Dienstleistungen fällt auf 51,7. Eine weitere Meldung berichtet von schrumpfenden US-Fabriken bei weiter steigenden Preisen. Die Länderzuordnung der Werte 52,2/51,7 ist in der Schlagzeile nicht ausdrücklich genannt, daher nur mit Vorbehalt zu verwenden.
+Status: veroeffentlicht
+Quellen: https://news.google.com/rss/articles/CBMivAFBVV95cUxQOHliaF83N0FTYlhjcTBQczlRY0NNUU8zZFIyNjhnLWFnZHlZM1NmcC1tOTRDMUY3Y0t1Yk1jN1VBRUhxaTBidmtHekxhRVBsQlFzLVY3MUtyT255SDZGM0dlazlwWWhiSmI2b2tzMFZ0TkItdy0zbFpkaFJaVU9IYlJrNFU2NkRLUFhfRUFlQlI1TzJwZmJFeHhuSWFZdDJVTmdpM3VNbG1IUzN0TC1QZ1Q2S0VsT29BZVlmeg?oc=5 (abgerufen 2026-12-17T07:36:46.746154+01:00); https://news.google.com/rss/articles/CBMipgFBVV95cUxPbEMyb01KeGhMS090N01famhZNUJGbGZRVW8tam9TRTcxRk5tcFYyY1dNLUI4OHI1dExlM0lPaVZiZTRQX3ZIU2w1T21fRnhubU5nTllYSE1pTFVkcXpNOFd6R3NGQlBrX2Y2UXA1VDFudXk2WUhXTEVHaXBYZ2JZNGdfc05rSkJ2SEx2M3JMbnlhT3BJV1EwUWZFdkJSeUNjSDQxY0tn?oc=5 (abgerufen 2026-12-17T07:36:46.746176+01:00)
+Termin: 16:00 | USA | Lagerbestände 10/26
+Beschreibung: Lagerbestände 10/26
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 16:00 | USA | NAHB-Wohnungsmarkt-Index 12/26
+Beschreibung: NAHB-Wohnungsmarkt-Index 12/26
+Ergebnis: Der NAHB-Wohnungsmarkt-Index lag im Dezember bei 24 Punkten, gegenüber erwarteten 25 Punkten; im Vormonat hatte er ebenfalls 25 betragen. Die Bauherrenstimmung verschlechterte sich damit leicht und blieb hinter der Prognose.
+Status: veroeffentlicht
+Quellen: https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQjZnQ0NJeGhUa2dEclhpMlRMN2ZISXoyUng1ejBlSlhJc3hiUVRheEFSZ1JxcjlHd2g0bm41Wlp3T1F6MFFDSW9iTjJJMWt3OGVQeF9hTDNJclgyYlRSd19lbWt0cDlNWm5oX2tBVmd1SmxWTjd6Ym9nR2pIeVdwWW5KNVdrbjdUVDhsRFItNkpRdHV5b0lWYVUzZ2FqOWxPY0hYZDE3NGh6dTlQbjRVcmZBVUVBQnNjUkQ4VnZ6MThaQWo4aEEwNGJTam5aUXduYmlnbzZJaHdQNDlnMUE?oc=5 (abgerufen 2026-12-17T07:36:46.746283+01:00)
+Termin: 16:30 | USA | EIA-Ölbericht (Woche)
+Beschreibung: EIA-Ölbericht (Woche)
+Ergebnis: Der wöchentliche EIA-Ölbericht wies einen überraschenden Abbau der US-Rohölbestände aus; Brent und WTI stiegen daraufhin gemeinsam um rund 3 Prozent. Brent notierte bei 85,54 Dollar und später bei 86,18 Dollar (plus 3,6 Prozent). Der genaue Bestandsabbau in Barrel steht in den gefundenen Schlagzeilen nicht.
+Status: veroeffentlicht
+Quellen: https://news.google.com/rss/articles/CBMitAFBVV95cUxQcmViYU1Jckc4SlViSUJRM1FmSFczWmdtSEhtbWQxUHE4Smt3b1JURVlBVE91ZHA5VEVYQTJBdjFJMEd4ek9INjlkVTY5UHdRcC1DVEVyeG5XVElHWkNERFZfbDVBZjFOUjAwYjRvcXNKdTJhVkZlNDJEcGdZcV9Zb1dMRDNyUXZBNWR6X2JlQWlWVUtOUGdVYUxaVDBIZVdIdUlJVjVRa19DYkZOOUJXekNVbnU?oc=5 (abgerufen 2026-12-17T07:36:46.746349+01:00); https://news.google.com/rss/articles/CBMijAFBVV95cUxNYzZ3eUo2WG1fZXBWZE9zcVplOEJtc2NGcEJHVjFCOEswSzlyZ0hjS2NONzRoVTFuNWZod2ExdXc0S2JSUmFpSnA3aEVEeWFmbzdSS2N2NXpINmFRRWtNREE5MXpIcERaNE42cnJxNWowOVpLZXFkdW5jT0p0VGg2aXFLTnV0REI5NGZ5LQ?oc=5 (abgerufen 2026-12-17T07:36:46.746371+01:00); https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUVZFQWR3UE1rUVZtNWd4TUxBOFFheUFMZ3RTNUhPZ0JYWDRhZThuYVhVeHRFUFdIRENHS084bGZsd1JVanB0MlA5MDJVWGVCRlV5S3o2VktpVEpXMC1oclNMLXYtdlllZUtaSWZrVWJNWWdGOFhQWGl0QXNUMmJ6bFlIcmxlUWMtM2pqai1FSkNEeG5hNjNkZXR4QUZDcjFKel9jOVBDUzNTR3M?oc=5 (abgerufen 2026-12-17T07:36:46.746392+01:00)
+[SONSTIGE TERMINE]
+Termin: 10:00 | DEU | Aufsichtsrat der Deutschen Bahn
+Beschreibung: Aufsichtsrat der Deutschen Bahn
+Ergebnis: 16.12.2026 / 15:58:02 Bundestags-Ausschüsse stimmen Vereinbarung mit Bahn zu BERLIN (dpa-AFX) - Im Bundestag haben der Verkehrs- sowie Haushaltsausschuss einer neuen Leistungsvereinbarung des Verkehrsministeriums mit der Bahn-Infrastruktursparte InfraGo zugestimmt. Das erfuhr die Deutsche Presse-Agentur aus Teilnehmerkreisen. Der Bahn-Aufsichtsrat muss noch zustimmen, dann kann die Vereinbarung unterzeichnet werden. Geplant ist das an diesem Freitag. Mit der neuen Leistungsvereinbarung will der Bund die Bahn deutlich enger führen und Investitionen in die Schiene besser kontrollieren.
+Status: veroeffentlicht
+Quellen: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=620323099734425868 (abgerufen 2026-12-17T07:27:01.432106+01:00)
+Termin: 10:00 | DEU | Hybrid-Pressegespräch Bundesverband der Energie- und Wasserwirtschaft e.V. (BDEW) zu aktuellen energiepolitischen Entwicklungen
+Beschreibung: Hybrid-Pressegespräch Bundesverband der Energie- und Wasserwirtschaft e.V. (BDEW) zu aktuellen energiepolitischen Entwicklungen und zu einem energiepolitischen Ausblick auf das Jahr 2027
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+Termin: 11:00 | DEU | Pk Ifo Institut Dresden zu Wirtschaftsperspektiven und Konjunkturentwicklung in Ostdeutschland sowie Sachsen im Winter 2026
+Beschreibung: Pk Ifo Institut Dresden zu Wirtschaftsperspektiven und Konjunkturentwicklung in Ostdeutschland sowie Sachsen im Winter 2026
+Ergebnis: 17.12.2026 / 06:26:54 Tafeln, Ökostation, Vereine: Wen die Haushaltssperre in Sachsen-Anhalt trifft HALLE (dpa-AFX) - Vereine und Verbände fürchten in Sachsen-Anhalt um ihre Zukunft, nachdem die neue AfD-geführte Landesregierung dort eine Haushaltssperre verhängt hat. "Was momentan droht, ist wirklich ein Trägersterben, weil die nicht wissen, wie das im nächsten Jahr weitergeht", sagte die Geschäftsführerin des Paritätischen Wohlfahrtsverbandes Sachsen-Anhalt, Antje Ludwig, der Deutschen Presse-Agentur in Halle. Insbesondere kleineren Trägern drohe die Insolvenz.
+Status: veroeffentlicht
+Quellen: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=5271309217970006399 (abgerufen 2026-12-17T07:27:03.993642+01:00)
+Termin: 12:00 | DEU | Bundesbank veröffentlicht Aufsatz aus Monatsbericht Dezember zur Kapitalrente
+Beschreibung: Bundesbank veröffentlicht Aufsatz aus Monatsbericht Dezember zur Kapitalrente Titel: «Eine Kapitalrente für Deutschland nach schwedischem Vorbild: Zusammenhänge und Modellszenarien»
+Ergebnis: 17.12.2026 / 06:11:04 TAGESVORSCHAU/Donnerstag, 17.
+Status: veroeffentlicht
+Quellen: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=5391904833317541688 (abgerufen 2026-12-17T07:27:06.539217+01:00)
+Termin: - | EUR | EU-Gipfel: Mit Vertagung der Haushaltsberatungen wurde der für zwei Tage geplante Gipfel (17.+18.12.26) auf ein Treffen am Abend des 16. Dezember verkürzt.
+Beschreibung: EU-Gipfel: Mit Vertagung der Haushaltsberatungen wurde der für zwei Tage geplante Gipfel (17.+18.12.26) auf ein Treffen am Abend des 16. Dezember verkürzt. Alle Angaben wurden mit größter Sorgfalt recherchiert. Dennoch übernimmt die dpa-AFX Wirtschaftsnachrichten GmbH keine Haftung für die Richtigkeit. Alle Zeitangaben erfolgen in MEZ./bwi Aktuelle Videos Videos Verpackungsaktien statt KI-Hype: Tim Schäfer über Dividenden, US-Inflation und Netflix 15/12/2026 18:00
+Ergebnis: 17.12.2026 / 06:35:03 ROUNDUP: EU-Gipfel will Beitrittsverhandlung mit Ukraine voranbringen BRÜSSEL (dpa-AFX) - Bundeskanzler Friedrich Merz und die anderen Staats- und Regierungschefs wollen die EU-Beitrittsverhandlungen mit der Ukraine entscheidend voranbringen. Verhandlungen in den beiden verbleibenden Themenbereichen sollen noch bis Ende des Jahres begonnen werden, wie aus einer Erklärung der 27 Spitzenpolitiker nach einem Treffen in Brüssel hervorging.
+Status: veroeffentlicht
+Quellen: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=469057648533697225 (abgerufen 2026-12-17T07:27:08.721593+01:00)
+Termin: 30:15 | - | In diesem Video spricht Richard „Richy“ Dittrich (Boerse Stuttgart Group) mit Tim Schäfer (Wall Street-Korrespondent) über Dividenden-Chancen abseits des KI-Hypes. ►► Verpasse keinen regelmäßigen Blogbeitrag von Tim Schäfer! Melde dich jetzt im Anlege...
+Beschreibung: In diesem Video spricht Richard „Richy“ Dittrich (Boerse Stuttgart Group) mit Tim Schäfer (Wall Street-Korrespondent) über Dividenden-Chancen abseits des KI-Hypes. ►► Verpasse keinen regelmäßigen Blogbeitrag von Tim Schäfer! Melde dich jetzt im Anlege... Videos Krypto-Kapitulation, Binance-Hack und Ausblick 2027: Jetzt kaufen? | Mit @Markus_Miller_Protect 11/12/2026 18:00
+Ergebnis: 17.12.2026 / 05:49:06 Bundestag entscheidet über besseren Mieterschutz BERLIN (dpa-AFX) - Der Bundestag will am Donnerstag (9.00 Uhr) ein Reformpaket für einen besseren Mieterschutz beschließen. Vorgesehen sind strengere Regeln für die Vermietung möblierter Wohnungen, für Kurzzeit-Mietverträge, die von der Mietpreisbremse ausgenommen sind, sowie für Indexmietverträge, bei denen die Kaltmiete parallel zu den Verbrauchspreisen steigt.
+Status: veroeffentlicht
+Quellen: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=3505658383874666839 (abgerufen 2026-12-17T07:27:11.522455+01:00)
+Termin: 55:46 | - | Im letzten Krypto-Update des Jahres ordnen Richard „Richy“ Dittrich (Boerse Stuttgart Group) und Experte Markus Miller (Gründer von KRYPTO-X.BIZ) die jüngsten Turbulenzen am Markt nüchtern ein. 📈 Exklusive Infos direkt vom Parkett in Stuttgart ► Abon...
+Beschreibung: Im letzten Krypto-Update des Jahres ordnen Richard „Richy“ Dittrich (Boerse Stuttgart Group) und Experte Markus Miller (Gründer von KRYPTO-X.BIZ) die jüngsten Turbulenzen am Markt nüchtern ein. 📈 Exklusive Infos direkt vom Parkett in Stuttgart ► Abon... Videos Dividenden-Check: Sind Coca-Cola & Co. noch sichere Häfen? 03/12/2026 20:54
+Ergebnis: 16.12.2026 / 12:22:14 MARKT USA/Börse in Gegenbewegung etwas fester erwartet (Dow Jones Newswires) An der Wall Street zeichnet sich zur Wochenmitte eine Gegenbewegung auf die deutlichen Verluste der beiden Vortage ab. Der S&P-Future legt vorbörslich um 0,5 Prozent zu, der Nasdaq-Future gewinnt 0,8 Prozent. Vor allem Aktien mit KI-Bezug dürften sich erholen. Beobachter verweisen auf den Anstieg der Aktie von Anthropic, Entwickler des KI-Modells Claude, die am Dienstag schon kräftig gestiegen war und vorbörslich weitere 3,2 Prozent gewinnt.
+Status: veroeffentlicht
+Quellen: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6579851567776578613 (abgerufen 2026-12-17T07:27:15.436485+01:00)
+Termin: 29:55 | - | Über 80 % der Basiskonsum-Aktien wirken aktuell historisch günstig – doch Vorsicht vor vermeintlichen Schnäppchen! Im Jahresabschluss-Gespräch mit Richard „Richy“ Dittrich (Börse Stuttgart Group) erklärt Experte Alex Fischer (Reich mit Plan)
+Beschreibung: Über 80 % der Basiskonsum-Aktien wirken aktuell historisch günstig – doch Vorsicht vor vermeintlichen Schnäppchen! Im Jahresabschluss-Gespräch mit Richard „Richy“ Dittrich (Börse Stuttgart Group) erklärt Experte Alex Fischer (Reich mit Plan), warum Co... Weitere Treffer anzeigen
+Ergebnis: 17.12.2026 / 04:49:06 Bundestag entscheidet über besseren Mieterschutz BERLIN (dpa-AFX) - Der Bundestag will am Donnerstag (9.00 Uhr) ein Reformpaket für einen besseren Mieterschutz beschließen. Vorgesehen sind strengere Regeln für die Vermietung möblierter Wohnungen, für Kurzzeit-Mietverträge, die von der Mietpreisbremse ausgenommen sind, sowie für Indexmietverträge, bei denen die Kaltmiete parallel zu den Verbrauchspreisen steigt.
+Status: veroeffentlicht
+Quellen: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=3505658383874666839 (abgerufen 2026-12-17T07:27:19.802750+01:00)
+===== ENDE NEWSCHECK-AGGREGAT | lauf=6d644fef23f2 =====
