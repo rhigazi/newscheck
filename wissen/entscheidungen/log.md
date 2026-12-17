@@ -16,6 +16,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 
 **Regeln:** Genau ein Eintrag je Entscheidung (kein Sammelabschnitt; Codezäune zählen nicht mit). Der Bestand wird nicht nachträglich umgeschrieben — Korrekturen laufen über eine Revision. Werte dürfen umbrochen werden (Fortsetzungszeilen ohne Feldnamen). Fragment-Links können nach Split/Archiv ins Leere zeigen; stabil bleiben Datum und Kernsatz (QMD).
 
+## 2026-12-17: Handlungsbedarf an die Projektleitung per Telegram mit Projektname und Session
+
+- **Aufgabe:** keine Aufgabe (Projektleitung)
+- **Kontext:** Die Projektleitung möchte eine Telegram-Nachricht, wenn der Master eine Entscheidung braucht oder nichts mehr zu tun ist; die Nachricht soll sofort erkennen lassen, um welches Projekt und welche Session es geht.
+- **Entscheidung:** Bei Handlungsbedarf sendet der Master eine fokussierte Telegram-Nachricht über `python3 tools/telegram_send.py --config /content/config.json --projekt Newscheck --session "<Session>" …`. Jede Nachricht beginnt mit dem Projektnamen `Newscheck` und nennt die betroffene Session (z. B. `A9 – Moli-Browser`) sowie die gewünschte Aktion. Ohne Handlungsbedarf wird nichts gesendet.
+- **Begründung:** Eindeutige Zuordnung von Projekt und Session in der Benachrichtigung; die Regel „Telegram nur bei Handlungsbedarf, einzelne fokussierte Nachricht“ bleibt erhalten.
+- **Auswirkung:** Alle künftigen Telegram-Meldungen des Masters nutzen `--projekt Newscheck` und eine sprechende Session-Angabe. Testnachricht zu A9 (Freigabe fehlt) wurde erfolgreich gesendet.
+
 ## 2026-12-17: Abnahme nur mit echtem Live-Testergebnis; A9 integriert den Moli-Browser und macht Ergebnisse sichtbar
 
 - **Aufgabe:** [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md)
