@@ -1,0 +1,480 @@
+"""Rückwärtsblättern über die Börse-Stuttgart-Nachrichtenübersicht (A9, P10)."""
+
+from __future__ import annotations
+
+import json
+import subprocess
+from dataclasses import dataclass, field
+from datetime import date, datetime, timedelta
+from pathlib import Path
+from typing import Callable, Protocol, runtime_checkable
+
+from bs4 import BeautifulSoup
+
+from aggregator.beschaffung import (
+    AbrufFehler,
+    MoliBrowser,
+    Seitenabruf,
+    uhr_jetzt,
+)
+from aggregator.moli_browser import (
+    MOLI_BIN,
+    STANDARD_PROFIL_DIR,
+    MoliServeTransport,
+)
+from aggregator.quellen.boerse_stuttgart import (
+    UEBERSICHT_URL,
+    ArtikelRoh,
+    LeererInhaltFehler,
+    TagesvorschauEintrag,
+    erkenne_blockade,
+    extrahiere_artikeltext,
+    finde_tagesvorschau,
+)
+
+WEITERE_TEXT = "Weitere Finanznachrichten"
+FILTER_TEXT = "Termine"
+
+_JS_HYDRATION = (
+    "(function(){"
+    "function normalisiere(wert){"
+    "return String(wert||'').replace(/\\s+/g,' ').trim().toLowerCase();"
+    "}"
+    "var bereich=null;"
+    "var kandidaten=document.querySelectorAll('section, div, main');"
+    "for(var i=0;i<kandidaten.length;i++){"
+    "var el=kandidaten[i];"
+    "if(normalisiere(el.textContent).indexOf('finanznachrichten')===-1)continue;"
+    "if(bereich===null||el.textContent.length<bereich.textContent.length){"
+    "bereich=el;"
+    "}"
+    "}"
+    "if(bereich!==null){"
+    "if(bereich.querySelectorAll('[aria-busy=\"true\"]').length>0)return false;"
+    "if(bereich.querySelectorAll('a[href*=\"/nachrichten/detail/\"]').length>0){"
+    "return true;"
+    "}"
+    "}"
+    "if(document.querySelectorAll('[aria-busy=\"true\"]').length>0)return false;"
+    "return document.querySelectorAll('a[href*=\"/nachrichten/detail/\"]').length>0;"
+    "})()"
+)
+
+
+def _js_eintraege_geaendert(alte_signatur: str) -> str:
+    ziel = json.dumps(alte_signatur)
+    return (
+        "(function(){"
+        f"var alt={ziel};"
+        "var teile=[];"
+        "var links=document.querySelectorAll('a[href*=\"/nachrichten/detail/\"]');"
+        "for(var i=0;i<links.length;i++){"
+        "var a=links[i];"
+        "var text=String(a.textContent||'').replace(/\\s+/g,' ').trim();"
+        "teile.push((a.getAttribute('href')||'')+'|'+text);"
+        "}"
+        "return teile.join('\\n')!==alt;"
+        "})()"
+    )
+
+
+def _eintraege_info(html: str) -> tuple[int, str]:
+    soup = BeautifulSoup(html or "", "html.parser")
+    teile: list[str] = []
+    for link in soup.find_all("a", href=True):
+        href = str(link.get("href") or "")
+        if "/nachrichten/detail/" not in href:
+            continue
+        text = " ".join(link.get_text(" ", strip=True).split())
+        teile.append(f"{href}|{text}")
+    return len(teile), "\n".join(teile)
+
+
+@dataclass
+class Blaetterergebnis:
+    """Ergebnis des hydrierten Rückwärtsblätterns samt Belegdaten."""
+
+    status: str
+    artikel_url: str | None = None
+    artikel: ArtikelRoh | None = None
+    eintrag: TagesvorschauEintrag | None = None
+    klicks: int = 0
+    filter_versuch: bool = False
+    uebersicht_html: str = ""
+    klick_protokoll: list[dict] = field(default_factory=list)
+    fehler: str | None = None
+    fehler_code: str | None = None
+    quellen_abrufe: list[dict] = field(default_factory=list)
+
+
+@runtime_checkable
+class PagingBrowser(Protocol):
+    """Browser-Schnittstelle für Hydration, Klicks und Rückwärtsblättern."""
+
+    def lade(self, url: str) -> Seitenabruf:
+        ...
+
+    def html(self) -> str:
+        ...
+
+    def warte_auf(self, js_ausdruck: str, timeout: float) -> bool:
+        ...
+
+    def klicke_text(self, text: str) -> bool:
+        ...
+
+    def screenshot(self) -> bytes:
+        ...
+
+    def schliesse(self) -> None:
+        ...
+
+
+def _standard_fetch(args: list[str]):
+    return subprocess.run(
+        args,
+        stdin=subprocess.DEVNULL,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+    )
+
+
+class MoliPagingBrowser:
+    """Echter Paging-Adapter über `MoliServeTransport` (Layout `mock`)."""
+
+    def __init__(
+        self,
+        profile_dir: Path | str = STANDARD_PROFIL_DIR,
+        moli_bin: Path | str = MOLI_BIN,
+        host: str = "127.0.0.1",
+        port: int | None = None,
+        timeout: float = 30.0,
+        transport: MoliServeTransport | None = None,
+        uhr: Callable[[], datetime] = uhr_jetzt,
+        layout: str = "mock",
+        fetch_runner: Callable[[list[str]], object] | None = None,
+    ) -> None:
+        self.profile_dir = Path(profile_dir)
+        self.moli_bin = Path(moli_bin)
+        self.host = host
+        self.port = port
+        self.timeout = timeout
+        self.layout = layout
+        self._uhr = uhr
+        if transport is None:
+            transport = MoliServeTransport(
+                moli_bin=self.moli_bin,
+                profile_dir=self.profile_dir,
+                host=self.host,
+                port=self.port,
+                timeout=self.timeout,
+                uhr=self._uhr,
+                layout=self.layout,
+            )
+        self.transport = transport
+        self._browser = MoliBrowser(
+            profile_dir=self.profile_dir,
+            moli_bin=self.moli_bin,
+            host=self.host,
+            port=self.port,
+            timeout=self.timeout,
+            transport=self.transport,
+            uhr=self._uhr,
+        )
+        self._fetch_runner = fetch_runner or _standard_fetch
+        self._aktuelle_url: str | None = None
+        self._geschlossen = False
+
+    def lade(self, url: str) -> Seitenabruf:
+        abruf = self._browser.lade(url)
+        self._aktuelle_url = abruf.url or url
+        return abruf
+
+    def html(self) -> str:
+        return self.transport.html_auslesen()
+
+    def warte_auf(self, js_ausdruck: str, timeout: float) -> bool:
+        return self.transport.warte_auf_bedingung(js_ausdruck, timeout=timeout)
+
+    def klicke_text(self, text: str) -> bool:
+        return self.transport.klicke_text(text)
+
+    def screenshot(self) -> bytes:
+        if not self._aktuelle_url:
+            raise AbrufFehler("Kein geladener Seitenstand für den Screenshot")
+        self._browser.schliesse()
+        args = [
+            str(self.moli_bin),
+            "fetch",
+            "--lazy",
+            "-d",
+            "screenshot",
+            "--profile-dir",
+            str(self.profile_dir),
+            self._aktuelle_url,
+        ]
+        try:
+            ergebnis = self._fetch_runner(args)
+        except Exception as exc:
+            raise AbrufFehler(f"moli fetch Screenshot fehlgeschlagen: {exc}") from exc
+        returncode = getattr(ergebnis, "returncode", 0)
+        if returncode:
+            stderr = getattr(ergebnis, "stderr", b"") or b""
+            if isinstance(stderr, bytes):
+                stderr_text = stderr.decode("utf-8", errors="replace")
+            else:
+                stderr_text = str(stderr)
+            raise AbrufFehler(
+                f"moli fetch Screenshot fehlgeschlagen (Exit-Code {returncode})"
+                f": {stderr_text.strip()}"
+            )
+        stdout = getattr(ergebnis, "stdout", b"") or b""
+        return bytes(stdout)
+
+    def schliesse(self) -> None:
+        if self._geschlossen:
+            return
+        self._geschlossen = True
+        try:
+            self._browser.schliesse()
+        except Exception:
+            pass
+
+
+def suche_und_extrahiere(
+    browser: PagingBrowser,
+    bezugsdatum: date,
+    uebersicht_url: str = UEBERSICHT_URL,
+    *,
+    max_klicks: int = 15,
+    timeout_s: float = 60.0,
+    uhr: Callable[[], datetime] = uhr_jetzt,
+) -> Blaetterergebnis:
+    """Blättert die Übersicht rückwärts bis zum TAGESVORSCHAU-Treffer."""
+    deadline = uhr() + timedelta(seconds=timeout_s)
+    ergebnis = Blaetterergebnis(status="fehler")
+    protokoll = ergebnis.klick_protokoll
+    quellen_abrufe = ergebnis.quellen_abrufe
+
+    def restzeit() -> float:
+        return max(0.0, (deadline - uhr()).total_seconds())
+
+    def protokolliere_abruf(abruf: Seitenabruf, fallback_url: str) -> None:
+        quellen_abrufe.append(
+            {
+                "url": abruf.url or fallback_url,
+                "abgerufen_am": abruf.abgerufen_am.isoformat(),
+                "status": abruf.status_code,
+            }
+        )
+
+    def beende(status: str, code: str | None, meldung: str | None) -> Blaetterergebnis:
+        ergebnis.status = status
+        ergebnis.fehler_code = code
+        ergebnis.fehler = meldung
+        return ergebnis
+
+    def warte_hydration() -> bool:
+        rest = restzeit()
+        if rest <= 0:
+            return False
+        if not browser.warte_auf(_JS_HYDRATION, rest):
+            return False
+        aktuelles_html = browser.html()
+        if aktuelles_html:
+            ergebnis.uebersicht_html = aktuelles_html
+        return True
+
+    def filter_versuchen() -> tuple[bool, bool]:
+        if ergebnis.filter_versuch:
+            return False, False
+        if not browser.klicke_text(FILTER_TEXT):
+            protokoll.append(
+                {
+                    "ereignis": "filter",
+                    "text": FILTER_TEXT,
+                    "erfolg": False,
+                    "filter_versuch": False,
+                    "hydration": False,
+                    "eintraege": _eintraege_info(ergebnis.uebersicht_html)[0],
+                }
+            )
+            return False, False
+        ergebnis.filter_versuch = True
+        hydriert = warte_hydration()
+        protokoll.append(
+            {
+                "ereignis": "filter",
+                "text": FILTER_TEXT,
+                "erfolg": True,
+                "filter_versuch": True,
+                "hydration": bool(hydriert),
+                "eintraege": _eintraege_info(ergebnis.uebersicht_html)[0],
+            }
+        )
+        return True, hydriert
+
+    def lade_artikel(treffer: TagesvorschauEintrag) -> Blaetterergebnis:
+        ergebnis.eintrag = treffer
+        ergebnis.artikel_url = treffer.url
+        try:
+            artikel_abruf = browser.lade(treffer.url)
+        except AbrufFehler as exc:
+            return beende(
+                "fehler",
+                "abruf_fehler",
+                f"Abruf des Artikels fehlgeschlagen: {exc}",
+            )
+        protokolliere_abruf(artikel_abruf, treffer.url)
+        blockade_code = erkenne_blockade(artikel_abruf)
+        if blockade_code is not None:
+            return beende(
+                "blockiert",
+                blockade_code,
+                f"Artikel blockiert ({blockade_code})",
+            )
+        try:
+            artikel = extrahiere_artikeltext(
+                artikel_abruf.html, artikel_abruf.url or treffer.url
+            )
+        except LeererInhaltFehler as exc:
+            return beende(
+                "blockiert",
+                "leerer_inhalt",
+                f"Artikelinhalt leer: {exc}",
+            )
+        ergebnis.artikel = artikel
+        return beende("erfolg", None, None)
+
+    try:
+        uebersicht_abruf = browser.lade(uebersicht_url)
+    except AbrufFehler as exc:
+        return beende(
+            "fehler",
+            "abruf_fehler",
+            f"Abruf der Übersicht fehlgeschlagen: {exc}",
+        )
+    protokolliere_abruf(uebersicht_abruf, uebersicht_url)
+    ergebnis.uebersicht_html = uebersicht_abruf.html or ""
+    blockade_code = erkenne_blockade(uebersicht_abruf)
+    if blockade_code is not None:
+        return beende(
+            "blockiert",
+            blockade_code,
+            f"Übersicht blockiert ({blockade_code})",
+        )
+    basis_url = uebersicht_abruf.url or uebersicht_url
+
+    hydriert = warte_hydration()
+    protokoll.append(
+        {
+            "ereignis": "hydration",
+            "erfolg": bool(hydriert),
+            "eintraege": _eintraege_info(ergebnis.uebersicht_html)[0],
+            "zustand": "hydriert" if hydriert else "hydration_timeout",
+        }
+    )
+    if not hydriert:
+        geklickt, filter_hydriert = filter_versuchen()
+        if not geklickt or not filter_hydriert:
+            return beende(
+                "fehler",
+                "hydration_timeout",
+                "Finanznachrichten-Liste nicht hydratisiert (hydration_timeout)",
+            )
+
+    treffer = finde_tagesvorschau(
+        ergebnis.uebersicht_html, basis_url, bezugsdatum
+    )
+    if treffer is not None:
+        return lade_artikel(treffer)
+
+    letzte_anzahl, letzte_signatur = _eintraege_info(ergebnis.uebersicht_html)
+    abbruch_code: str | None = None
+    while treffer is None:
+        if ergebnis.klicks >= max_klicks:
+            abbruch_code = "max_klicks_erreicht"
+            break
+        if restzeit() <= 0:
+            abbruch_code = "timeout"
+            break
+        if not browser.klicke_text(WEITERE_TEXT):
+            protokoll.append(
+                {
+                    "ereignis": "stopp",
+                    "grund": "kein_weiterer_button",
+                    "klicks": ergebnis.klicks,
+                    "eintraege": letzte_anzahl,
+                }
+            )
+            abbruch_code = "kein_weiterer_button"
+            break
+        ergebnis.klicks += 1
+        rest = restzeit()
+        geaendert = (
+            browser.warte_auf(_js_eintraege_geaendert(letzte_signatur), rest)
+            if rest > 0
+            else False
+        )
+        neues_html = browser.html()
+        if neues_html:
+            ergebnis.uebersicht_html = neues_html
+        neue_anzahl, neue_signatur = _eintraege_info(ergebnis.uebersicht_html)
+        if neue_signatur == letzte_signatur:
+            protokoll.append(
+                {
+                    "ereignis": "klick",
+                    "schritt": ergebnis.klicks,
+                    "text": WEITERE_TEXT,
+                    "eintraege_vorher": letzte_anzahl,
+                    "eintraege_nachher": neue_anzahl,
+                    "hydration": bool(geaendert),
+                    "zustand": "keine_neuen_eintraege",
+                }
+            )
+            letzte_anzahl, letzte_signatur = neue_anzahl, neue_signatur
+            abbruch_code = "keine_neuen_eintraege"
+            break
+        protokoll.append(
+            {
+                "ereignis": "klick",
+                "schritt": ergebnis.klicks,
+                "text": WEITERE_TEXT,
+                "eintraege_vorher": letzte_anzahl,
+                "eintraege_nachher": neue_anzahl,
+                "hydration": bool(geaendert),
+                "zustand": "neue_eintraege",
+            }
+        )
+        letzte_anzahl, letzte_signatur = neue_anzahl, neue_signatur
+        treffer = finde_tagesvorschau(
+            ergebnis.uebersicht_html, basis_url, bezugsdatum
+        )
+
+    if treffer is not None:
+        return lade_artikel(treffer)
+
+    if abbruch_code is None:
+        abbruch_code = "kein_weiterer_button"
+    if abbruch_code in ("kein_weiterer_button", "keine_neuen_eintraege"):
+        geklickt, filter_hydriert = filter_versuchen()
+        if geklickt and not filter_hydriert:
+            return beende(
+                "fehler",
+                "hydration_timeout",
+                "Finanznachrichten-Liste nach Filter nicht hydratisiert "
+                "(hydration_timeout)",
+            )
+        if filter_hydriert:
+            treffer = finde_tagesvorschau(
+                ergebnis.uebersicht_html, basis_url, bezugsdatum
+            )
+            if treffer is not None:
+                return lade_artikel(treffer)
+
+    return beende(
+        "nicht_gefunden",
+        abbruch_code,
+        f"Kein TAGESVORSCHAU-Artikel für das Bezugsdatum "
+        f"{bezugsdatum.isoformat()} gefunden ({abbruch_code})",
+    )
