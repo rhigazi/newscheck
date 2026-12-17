@@ -33,6 +33,10 @@ tags: [features, steuerung]
 
 # Umgesetzte Features
 
+- [Risikobewertung für den Handelstag](/features/risikobewertung-handelstag.md) — Bewertung von Tages- und Wochenvorschau mit OKF-Kausalregeln. **Priorität hoch** **Status umgesetzt** (A12 zur Abnahme)
+  - [A12: Risikobewertung aus Tages- und Wochenvorschau für den Handelstag](/aufgaben/a12-risikobewertung-tages-und-wochenvorschau.md)
+- [Morning-Briefing- und PRESSESPIEGEL-Texte im Tagestext](/features/nachrichten-texte.md) — Vollständige Artikeltexte additiv in `donnerstag.txt`. **Priorität hoch** **Status umgesetzt** (A13 zur Abnahme)
+  - [A13: Morning-Briefing- und PRESSESPIEGEL-Artikel automatisch in den Tagestext einfügen](/aufgaben/a13-morning-briefing-in-tagentext.md)
 - [OpenCode-Tageslauf](/features/opencode-tageslauf.md) — Täglicher nicht-interaktiver Gesamtlauf mit CLI, Timeout und Laufbericht. **Priorität hoch** **Status umgesetzt** (A6 zur Abnahme)
   - [A6: Täglichen Gesamtlauf über OpenCode automatisieren](/aufgaben/a6-opencode-tageslauf.md)
   - [A8: Laufnachweis, Fehlerbehandlung und manueller Fallback](/aufgaben/a8-laufnachweis-und-fallback.md) — umgesetzt, zur Abnahme (Phase 9 Abnahme)

@@ -6,9 +6,6 @@ Alle Aufgaben liegen als eigene Dateien in diesem Verzeichnis. Das Format ist in
 
 - [A7: Erweiterbare Quellenarchitektur für zehn weitere Aggregationsaufgaben](/aufgaben/a7-erweiterbare-quellen.md) — offen · Phase 2 Planung · Priorität mittel
 
-- [A12: Risikobewertung aus Tages- und Wochenvorschau für den Handelstag](/aufgaben/a12-risikobewertung-tages-und-wochenvorschau.md) — offen · Phase 2 Planung · Priorität hoch · Fragen an die Projektleitung offen
-- [A13: Morning-Briefing- und PRESSESPIEGEL-Artikel automatisch in den Tagestext einfügen](/aufgaben/a13-morning-briefing-in-tagentext.md) — offen · Phase 2 Planung · Priorität hoch · 5 Fragen an die Projektleitung offen
-
 # Laufende Aufgaben
 
 - [A1: Tagesvorschau auf Börse Stuttgart finden und Artikel extrahieren](/aufgaben/a1-tagesvorschau-erfassen.md) — zur Abnahme · Phase 9 Abnahme · Priorität hoch
@@ -20,6 +17,8 @@ Alle Aufgaben liegen als eigene Dateien in diesem Verzeichnis. Das Format ist in
 - [A4: Informationen tagesgenau in Wochendateien ablegen](/aufgaben/a4-wochendateien-befuellen.md) — zur Abnahme · Phase 9 Abnahme · Priorität hoch
 - [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md) — zur Abnahme · Phase 9 Abnahme · Priorität hoch
 - [A11: Ergebnisse der Vortags-Termine im Internet recherchieren](/aufgaben/a11-ergebnisrecherche-im-internet.md) — zur Abnahme · Phase 9 Abnahme · Priorität hoch
+- [A12: Risikobewertung aus Tages- und Wochenvorschau für den Handelstag](/aufgaben/a12-risikobewertung-tages-und-wochenvorschau.md) — zur Abnahme · Phase 9 Abnahme · Priorität hoch · Live-Probe erfolgreich
+- [A13: Morning-Briefing- und PRESSESPIEGEL-Artikel automatisch in den Tagestext einfügen](/aufgaben/a13-morning-briefing-in-tagentext.md) — zur Abnahme · Phase 9 Abnahme · Priorität hoch · Live-Probe erfolgreich
 
 # Abgeschlossene Aufgaben
 

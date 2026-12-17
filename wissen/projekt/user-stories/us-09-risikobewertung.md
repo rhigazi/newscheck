@@ -2,7 +2,7 @@
 type: User Story
 title: "US-09: Risikobewertung aus Tages- und Wochenvorschau für den Handelstag"
 description: Für den aktuellen Tag und die nächsten Tage aus Tagesvorschau und Wochenvorschau marktrelevante Termine mit Uhrzeit und Marktstimmung bewerten und in die Tagesdatei schreiben.
-story_status: in Umsetzung
+story_status: abgeschlossen
 priority: hoch
 ---
 

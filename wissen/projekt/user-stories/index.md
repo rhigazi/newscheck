@@ -5,8 +5,6 @@ Vom Projektmanager aus den Anforderungen abgeleitet. Je Story eine Datei (`type:
 # Offene User Stories
 
 - [US-07: Erweiterbare Quellenarchitektur für zehn weitere Aggregationsaufgaben](/projekt/user-stories/us-07-erweiterbare-quellen.md) — Priorität mittel · offen (A7 offen)
-- [US-09: Risikobewertung aus Tages- und Wochenvorschau für den Handelstag](/projekt/user-stories/us-09-risikobewertung.md) — Priorität hoch · in Umsetzung (A12)
-
 # Umgesetzte User Stories
 
 - [US-01: Tagesvorschau auf Börse Stuttgart finden und Artikel extrahieren](/projekt/user-stories/us-01-tagesvorschau-erfassen.md) — abgeschlossen (A1)
@@ -16,4 +14,5 @@ Vom Projektmanager aus den Anforderungen abgeleitet. Je Story eine Datei (`type:
 - [US-05: Agentischer Browser-Worker mit menschenähnlicher Navigation](/projekt/user-stories/us-05-agentischer-browser-worker.md) — abgeschlossen (A5, A9)
 - [US-06: Täglichen Gesamtlauf über OpenCode automatisieren](/projekt/user-stories/us-06-opencode-tageslauf.md) — abgeschlossen (A6)
 - [US-08: Laufnachweis, Fehlerbehandlung und manueller Fallback](/projekt/user-stories/us-08-laufnachweis-und-fallback.md) — abgeschlossen (A8)
+- [US-09: Risikobewertung aus Tages- und Wochenvorschau für den Handelstag](/projekt/user-stories/us-09-risikobewertung.md) — abgeschlossen (A12)
 - [US-10: Morning-Briefing- und PRESSESPIEGEL-Artikel automatisch in den Tagestext einfügen](/projekt/user-stories/us-10-morning-briefing-und-pressespiegel.md) — abgeschlossen (A13)
