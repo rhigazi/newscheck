@@ -8,7 +8,7 @@ priority: hoch
 assigned_to: coder
 user_story: /projekt/user-stories/us-03-ergebnisse-recherchieren.md
 owner: ai
-freigabe: false
+freigabe: true
 ---
 
 # Ziel

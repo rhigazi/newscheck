@@ -56,6 +56,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 - **Begründung:** Alle vier Punkte sind fachlich tragfähig, reversibel und halten den Live-Nachweis für die Projektleitung prüfbar; Q1 bewahrt die S1-Belege, Q4 verhindert stille Erfolgsmeldungen ohne Beleg.
 - **Auswirkung:** Umsetzung P1–P5 startet; die Planung bleibt in der A9-Aufgabe dokumentiert, S1/S2 werden durch den `tester` ausgeführt.
 
+## 2026-12-17: A12 und A13 von der Projektleitung freigegeben
+
+- **Aufgaben:** [A12: Risikobewertung aus Tages- und Wochenvorschau](/aufgaben/a12-risikobewertung-tages-und-wochenvorschau.md), [A13: Morning-Briefing- und PRESSESPIEGEL-Artikel automatisch in den Tagestext einfügen](/aufgaben/a13-morning-briefing-in-tagentext.md)
+- **Kontext:** Die Projektleitung hat mitgeteilt: „A2 und A13 sind angelegt und freigegeben siehe Sessions". In den Aufgaben-Dateien steht jetzt exakt `freigabe: true` (A13 bereits committet, A12 im Arbeitsbaum und hier nachgezogen). Keine Wellen-Zuordnung vorhanden, daher genügt die Aufgaben-Freigabe (UND-Regel erfüllt). A2 selbst ist bereits abgeschlossen und `zur Abnahme` – die Formulierung bezog sich auf A12.
+- **Entscheidung:** Freigaben committen und die **Planung beider Aufgaben parallel** an je einen `planner`-Subagenten (Hy4 flash) vergeben. A12: fünf offene Fragen (Q1–Q5) – Umsetzung nach den dokumentierten Default-Annahmen, solange keine anderen Antworten kommen. A13: Q1–Q4 beantwortet, Q5 offen – Default „beide PRESSESPIEGEL-Varianten chronologisch übernehmen". Nach den Plänen erfolgt die Umsetzung durch `coder`, Review und Tests wie gewohnt.
+- **Begründung:** Das Freigabe-Gate ist erfüllt; nach dem TDD-Prinzip stehen Testfälle und Akzeptanzkriterien vor der Implementierung. Die Aufgaben sind fachlich unabhängig und können parallel geplant werden.
+- **Auswirkung:** Kein Produktivcode durch den Master. A11 bleibt zur Abnahme, A7 offen. Die Default-Annahmen sind verbindlich, bis die Projektleitung anderes vorgibt.
+
 ## 2026-12-17: A13 – Projektleitung beantwortet Q1–Q4 (keine Links, aktueller Tag)
 
 - **Aufgabe:** [A13: Morning-Briefing- und PRESSESPIEGEL-Artikel automatisch in den Tagestext einfügen](/aufgaben/a13-morning-briefing-in-tagentext.md)
