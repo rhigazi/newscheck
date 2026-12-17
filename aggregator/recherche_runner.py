@@ -2,18 +2,19 @@
 
 from __future__ import annotations
 
+import functools
 import json
 import re
 import subprocess
-import urllib.request
 from collections.abc import Callable, Iterable, Mapping, Sequence
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, replace
 from datetime import datetime
 from pathlib import Path
 from typing import Protocol
 from urllib.parse import urlsplit
 
-from aggregator.beschaffung import uhr_jetzt
+from aggregator.beschaffung import MoliBrowser, uhr_jetzt
+from aggregator.moli_browser import MOLI_BIN, STANDARD_PROFIL_DIR
 from aggregator.quellen.boerse_stuttgart import (
     LeererInhaltFehler,
     extrahiere_artikeltext,
@@ -45,6 +46,13 @@ class AgentenErgebnis:
 
     erfolg: bool
     fehler: str | None = None
+
+
+@dataclass(frozen=True)
+class RechercheLaufMitWarnung(RechercheLaufErgebnis):
+    """Laufbericht mit nicht-fatalen Hinweisen (z. B. Agenten-Exit-Code)."""
+
+    warnungen: tuple[str, ...] = ()
 
 
 class AgentRunner(Protocol):
@@ -91,8 +99,10 @@ def _baue_prompt(bezug: str, anzahl: int) -> str:
         f"site:boerse-stuttgart.de und dem Vortagsdatum; erst bei keinem Treffer "
         "allgemein im Internet (z. B. dpa-AFX, Finanzportale). Zahlen und deren "
         "Interpretation stammen ausschließlich aus den gefundenen Nachrichten. "
-        "Schreibe das Ergebnis als JSON-Array mit einem Objekt je "
-        f"Termin nach daten/laeufe/{bezug}/{ERGEBNISSE_DATEINAME}. Jeder Eintrag "
+        "Schreibe die Ergebnisdatei früh und vollständig: Sobald zu allen "
+        "Terminen Einträge mit echten Quellen vorliegen, schreibe das JSON-Array "
+        f"nach daten/laeufe/{bezug}/{ERGEBNISSE_DATEINAME} und beende danach; "
+        "keine weitere Suche und kein endloser Weiter-Such-Loop. Jeder Eintrag "
         "enthält termin_id, status, ergebnis, quellen (URL-Liste), hinweis und "
         "konfidenz. Bei keinem Fund: status 'nicht_gefunden', leeres ergebnis, "
         "keine Quelle und ein hinweis mit dem verwendeten Suchbegriff. "
@@ -166,8 +176,8 @@ def _alle_nicht_gefunden(
     termin_ids: Sequence[str],
     hinweis: str,
     uhr: Callable[[], datetime],
-) -> RechercheLaufErgebnis:
-    return RechercheLaufErgebnis(
+) -> RechercheLaufMitWarnung:
+    return RechercheLaufMitWarnung(
         ergebnisse=tuple(_nicht_gefunden(tid, hinweis, uhr) for tid in termin_ids)
     )
 
@@ -250,14 +260,45 @@ def _lade_eintraege(root: Path, bezug: str) -> list[Mapping]:
     return [eintrag for eintrag in daten if isinstance(eintrag, Mapping)]
 
 
-def _standard_artikel_lader(url: str) -> str | None:
+def _ist_frische_ergebnisdatei(
+    ergebnisse_pfad: Path, auftrag_pfad: Path
+) -> bool:
+    """Die Ergebnisdatei muss nach dem geschriebenen Auftrag entstanden sein."""
+
     try:
-        with urllib.request.urlopen(
-            url, timeout=ARTIKEL_TIMEOUT_SEKUNDEN
-        ) as antwort:
-            return antwort.read().decode("utf-8", errors="replace")
+        return ergebnisse_pfad.stat().st_mtime_ns >= auftrag_pfad.stat().st_mtime_ns
+    except OSError:
+        return False
+
+
+def _standard_artikel_lader(
+    url: str,
+    *,
+    projekt_root: Path | None = None,
+    browser_fabrik: Callable[..., object] = MoliBrowser,
+) -> str | None:
+    """Holt den Artikeltext über die vorhandene Moli-Browser-Anbindung.
+
+    Es gibt bewusst keinen HTTP-Fallback: boerse-stuttgart.de liefert auf
+    direkte urllib-Anfragen HTTP 403, der hydratisierte Browser hingegen die
+    echte Seite.
+    """
+
+    root = Path(projekt_root) if projekt_root is not None else Path.cwd()
+    browser = browser_fabrik(
+        profile_dir=root / STANDARD_PROFIL_DIR,
+        moli_bin=MOLI_BIN,
+        timeout=ARTIKEL_TIMEOUT_SEKUNDEN,
+    )
+    try:
+        return browser.lade(url).html
     except Exception:
         return None
+    finally:
+        try:
+            browser.schliesse()
+        except Exception:
+            pass
 
 
 def _ergebnis_aus_artikel(text: object) -> str:
@@ -325,7 +366,8 @@ def _kombiniere(
     *,
     agent_ergebnisse: Mapping[str, RechercheErgebnis] | None = None,
     hinweis: str | None = None,
-) -> RechercheLaufErgebnis:
+    warnungen: tuple[str, ...] = (),
+) -> RechercheLaufMitWarnung:
     """Führt Stufe 1 und 2 in der ursprünglichen Terminreihenfolge zusammen."""
 
     agent_ergebnisse = agent_ergebnisse or {}
@@ -339,7 +381,9 @@ def _kombiniere(
             ergebnisse.append(
                 _nicht_gefunden(termin_id, hinweis or "Kein Ergebnis", uhr)
             )
-    return RechercheLaufErgebnis(ergebnisse=tuple(ergebnisse))
+    return RechercheLaufMitWarnung(
+        ergebnisse=tuple(ergebnisse), warnungen=warnungen
+    )
 
 
 def recherchiere_gebuendelt(
@@ -384,7 +428,11 @@ def recherchiere_gebuendelt(
             "unbekannt",
         )
 
-    lader = artikel_lader if artikel_lader is not None else _standard_artikel_lader
+    lader = (
+        artikel_lader
+        if artikel_lader is not None
+        else functools.partial(_standard_artikel_lader, projekt_root=root)
+    )
     try:
         lokale = _lokale_ergebnisse(auftraege, root, bezug_text, lader, uhr)
     except Exception:
@@ -429,25 +477,30 @@ def recherchiere_gebuendelt(
         )
 
     runner = agent_runner if agent_runner is not None else _subprocess_agent_runner
+    agenten_fehler: str | None = None
     try:
         agenten_ergebnis = runner(
             befehl, cwd=root, timeout_sekunden=timeout_sekunden
         )
     except Exception as exc:
-        return _kombiniere(
-            termin_ids,
-            lokale,
-            uhr,
-            hinweis=f"Agentenfehler: {type(exc).__name__}: {exc}",
-        )
-    if isinstance(agenten_ergebnis, AgentenErgebnis) and not agenten_ergebnis.erfolg:
-        return _kombiniere(
-            termin_ids,
-            lokale,
-            uhr,
-            hinweis=agenten_ergebnis.fehler or "Agentendurchlauf fehlgeschlagen",
-        )
+        agenten_fehler = f"Agentenfehler: {type(exc).__name__}: {exc}"
+    else:
+        if (
+            isinstance(agenten_ergebnis, AgentenErgebnis)
+            and not agenten_ergebnis.erfolg
+        ):
+            agenten_fehler = (
+                agenten_ergebnis.fehler or "Agentendurchlauf fehlgeschlagen"
+            )
+    warnungen: tuple[str, ...] = (
+        (f"Hinweis zum Agentendurchlauf: {agenten_fehler}",)
+        if agenten_fehler
+        else ()
+    )
 
+    # Ein Agenten-Exit-Code ist nicht fatal, wenn er die Ergebnisdatei frisch
+    # und vollständig geschrieben hat. Nur dann werden seine Ergebnisse
+    # übernommen; sonst bleibt der Lauf fail-closed.
     try:
         rohdaten = json.loads(ergebnisse_pfad.read_text(encoding="utf-8"))
     except (OSError, ValueError, TypeError) as exc:
@@ -455,14 +508,37 @@ def recherchiere_gebuendelt(
             termin_ids,
             lokale,
             uhr,
-            hinweis=f"Ergebnisdatei nicht lesbar: {exc}",
+            hinweis=agenten_fehler or f"Ergebnisdatei nicht lesbar: {exc}",
+            warnungen=warnungen,
         )
     if not isinstance(rohdaten, list):
         return _kombiniere(
             termin_ids,
             lokale,
             uhr,
-            hinweis="Ergebnisdatei enthält kein JSON-Array",
+            hinweis=agenten_fehler or "Ergebnisdatei enthält kein JSON-Array",
+            warnungen=warnungen,
+        )
+    if not _ist_frische_ergebnisdatei(ergebnisse_pfad, auftrag_pfad):
+        return _kombiniere(
+            termin_ids,
+            lokale,
+            uhr,
+            hinweis=agenten_fehler or "Ergebnisdatei ist nicht aktuell",
+            warnungen=warnungen,
+        )
+    if not any(
+        isinstance(roh, Mapping)
+        and isinstance(roh.get("termin_id"), str)
+        and roh.get("termin_id").strip()
+        for roh in rohdaten
+    ):
+        return _kombiniere(
+            termin_ids,
+            lokale,
+            uhr,
+            hinweis=agenten_fehler or "Ergebnisdatei enthält keine Einträge",
+            warnungen=warnungen,
         )
 
     eintraege: dict[str, object] = {}
@@ -484,6 +560,21 @@ def recherchiere_gebuendelt(
             agent_ergebnisse[termin_id] = normalisiere_rechercheergebnis(
                 termin_id, _bereite_eintrag_vor(roh), uhr=uhr
             )
+    if warnungen:
+        agent_ergebnisse = {
+            termin_id: replace(
+                ergebnis,
+                hinweis=(
+                    (f"{ergebnis.hinweis}; " if ergebnis.hinweis else "")
+                    + warnungen[0]
+                ),
+            )
+            for termin_id, ergebnis in agent_ergebnisse.items()
+        }
     return _kombiniere(
-        termin_ids, lokale, uhr, agent_ergebnisse=agent_ergebnisse
+        termin_ids,
+        lokale,
+        uhr,
+        agent_ergebnisse=agent_ergebnisse,
+        warnungen=warnungen,
     )

@@ -3,8 +3,12 @@
 from __future__ import annotations
 
 import json
+import os
 import subprocess
+import time
+import urllib.request
 from pathlib import Path
+from types import SimpleNamespace
 
 import pytest
 import yaml
@@ -12,6 +16,7 @@ import yaml
 from aggregator.recherche import RechercheAuftrag
 from aggregator.recherche_runner import (
     AgentenErgebnis,
+    _standard_artikel_lader,
     recherchiere_gebuendelt,
 )
 
@@ -40,9 +45,13 @@ def _auftrag(termin_id: str, bezugsdatum: str = BEZUG) -> RechercheAuftrag:
 class FakeAgentRunner:
     """Schreibt eine vorbereitete Ergebnisdatei, ohne Netz aufzurufen."""
 
-    def __init__(self, antwort=None, *, fehler=None):
+    def __init__(
+        self, antwort=None, *, fehler=None, rueckgabe=None, mtime_delta=2.0
+    ):
         self.antwort = antwort
         self.fehler = fehler
+        self.rueckgabe = rueckgabe
+        self.mtime_delta = mtime_delta
         self.aufrufe: list[dict] = []
 
     def __call__(self, befehl, *, cwd, timeout_sekunden):
@@ -56,7 +65,7 @@ class FakeAgentRunner:
         if self.fehler is not None:
             raise self.fehler
         if self.antwort is None:
-            return None
+            return self.rueckgabe
         ziel = (
             Path(befehl[befehl.index("--file") + 1]).parent
             / "recherche_ergebnisse.json"
@@ -67,7 +76,9 @@ class FakeAgentRunner:
             ziel.write_text(
                 json.dumps(self.antwort, ensure_ascii=False), encoding="utf-8"
             )
-        return None
+        zeit = time.time() + self.mtime_delta
+        os.utime(ziel, (zeit, zeit))
+        return self.rueckgabe
 
 
 def test_r1_gebuendelt_gefunden_und_nicht_gefunden(tmp_path):
@@ -270,6 +281,8 @@ def test_r7_agentendatei_rechercheur_fail_closed():
     assert "dpa-AFX" in body
     assert "Börse Stuttgart" in body
     assert "Nie Zahlen erfinden" in body
+    assert "früh und vollständig" in body
+    assert "keine weitere Suche" in body
 
 
 EINTRAG_URL = (
@@ -427,3 +440,95 @@ def test_r11_lokaler_treffer_ohne_quelle_wird_nicht_uebernommen(tmp_path):
     assert [q.url for q in lauf.ergebnisse[0].quellen] == [
         "https://www.destatis.de/presse/2026"
     ]
+
+
+EXIT1_ANTWORT = [
+    {
+        "termin_id": "t1",
+        "status": "gefunden",
+        "ergebnis": "Unitedhealth meldet Umsatz von 111,6 Milliarden Dollar",
+        "quellen": [
+            "https://www.boerse-stuttgart.de/de-de/nachrichten/detail/uhg"
+        ],
+    }
+]
+
+
+def test_r12_exit1_mit_frischer_datei_uebernimmt_ergebnisse(tmp_path):
+    agent = FakeAgentRunner(
+        EXIT1_ANTWORT,
+        rueckgabe=AgentenErgebnis(False, "Agentenfehler (exit 1)"),
+    )
+
+    lauf = recherchiere_gebuendelt(
+        [_auftrag("t1")],
+        projekt_root=tmp_path,
+        agent_runner=agent,
+    )
+
+    assert len(agent.aufrufe) == 1
+    assert lauf.recherchiert == 1
+    assert lauf.nicht_gefunden == 0
+    assert lauf.ergebnisse[0].status == "veroeffentlicht"
+    assert lauf.ergebnisse[0].ergebnis == (
+        "Unitedhealth meldet Umsatz von 111,6 Milliarden Dollar"
+    )
+    assert [q.url for q in lauf.ergebnisse[0].quellen] == [
+        "https://www.boerse-stuttgart.de/de-de/nachrichten/detail/uhg"
+    ]
+    assert lauf.warnungen
+    assert "exit 1" in lauf.warnungen[0]
+
+
+@pytest.mark.parametrize("antwort,mtime_delta", [(None, 2.0), (EXIT1_ANTWORT, -100.0)])
+def test_r13_exit1_ohne_frische_datei_bleibt_fail_closed(
+    tmp_path, antwort, mtime_delta
+):
+    agent = FakeAgentRunner(
+        antwort,
+        rueckgabe=AgentenErgebnis(False, "Agentenfehler (exit 1)"),
+        mtime_delta=mtime_delta,
+    )
+
+    lauf = recherchiere_gebuendelt(
+        [_auftrag("t1")],
+        projekt_root=tmp_path,
+        agent_runner=agent,
+    )
+
+    assert lauf.recherchiert == 0
+    assert lauf.nicht_gefunden == 1
+    assert lauf.ergebnisse[0].status == "nicht_gefunden"
+    assert lauf.ergebnisse[0].quellen == ()
+    assert lauf.ergebnisse[0].hinweis
+    assert lauf.warnungen
+
+
+def test_r14_standard_artikel_lader_nutzt_moli_nicht_urllib(
+    tmp_path, monkeypatch
+):
+    def verbotener_aufruf(*args, **kwargs):
+        raise AssertionError("urllib darf nicht für Artikel verwendet werden")
+
+    monkeypatch.setattr(urllib.request, "urlopen", verbotener_aufruf)
+
+    class FakeMoli:
+        def __init__(self, **kwargs):
+            self.kwargs = kwargs
+
+        def lade(self, url):
+            return SimpleNamespace(
+                url=url,
+                html="<html><body><article><p>Moli-Artikeltext</p></article></body></html>",
+            )
+
+        def schliesse(self):
+            pass
+
+    html = _standard_artikel_lader(
+        "https://www.boerse-stuttgart.de/de-de/nachrichten/detail/x",
+        projekt_root=tmp_path,
+        browser_fabrik=FakeMoli,
+    )
+
+    assert html and "Moli-Artikeltext" in html
