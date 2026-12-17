@@ -37,7 +37,7 @@ Beide Quellen – Tagesvorschau **und** Wochenvorschau – sollen **zusätzlich 
 
 # Kontext
 
-Im Projekt existiert bereits eine Wochenvorschau-Sektion in mehreren Wochendateien (`# WOCHENVORSCHAU: Termine bis … 2026`) und als `termine.md` (KW 46). In `donnerstag.txt` fehlt sie bisher; die Datei enthält nur `[TERMINE UNTERNEHMEN]`, `[TERMINE KONJUNKTUR]`, `[SONSTIGE TERMINE]` (160 Zeilen, lauf `3f884050eba6`). Die Wochenvorschau wird als eigenständige Quelle des Börse-Stuttgart-Auftritts behandelt, analog zur Tagesvorschau aus A1/A9. Das Zeitmodell bleibt: Vortag liefert Termine, Auswertung und Schreiben am Folgetag (17.12. → `donnerstag.txt`).
+Im Projekt existiert bereits eine Wochenvorschau-Sektion in mehreren Wochendateien (`# WOCHENVORSCHAU: Termine bis … 2026`) und als `termine.md` (KW 46). In `donnerstag.txt` fehlt sie bisher; die Datei enthält fünf A9/A11-Laufblöcke (804 Zeilen), aktueller letzter Block `fb015b8f7f58` (25 `veroeffentlicht`, 6 `nicht_gefunden`). Der Append erfolgt am tatsächlichen Dateiende. Die Wochenvorschau wird als eigenständige Quelle des Börse-Stuttgart-Auftritts behandelt, analog zur Tagesvorschau aus A1/A9. Das Zeitmodell bleibt: Vortag liefert Termine, Auswertung und Schreiben am Folgetag (17.12. → `donnerstag.txt`).
 
 Für die Stimmungsbewertung liegen bereits verhaltensökonomische Kausalregeln vor (`okf-regeln/pre-event-paralyse`, `zinsangst-good-news-bad-news`, `idiosynkratischer-schock-rotation`, `synthese-verhaltensregeln`) sowie `erwartung.md`. Bei Regel-/Expectation-Arbeit ist der Skill `market-causal-patterns` maßgeblich. Zusätzlich stehen 250 echte Börse-Stuttgart-Nachrichten des Vortags (`daten/roh/2026-12-16/nachrichten_eintraege.json`) als Stimmungsbasis bereit.
 
@@ -63,4 +63,4 @@ Keine Änderung an A9-/A11-Läufen, `aggregator/parser.py` (nur additiv), `e2e_l
 
 # Ergebnisse
 
-*Noch keine.*
+- **2026-12-17 (Master):** Aufgabe angenommen (`06a9f89`), freigegeben (log `85d5d3d`). Der `planner` hat einen TDD-Plan geliefert: **A12.1** Fixtures/Datenvertrag → **A12.2** Wochenvorschau-Extraktor ∥ **A12.3** Beschaffung/Quervergleich → **A12.4** regelbasierte Bewertung ∥ **A12.5** additiver Writer → **A12.6** eigener Runner + Live-Probe → **A12.7** Verifikation → **A12.8** Dokumentation durch `documenter`. Zentraler Fund: `daten/roh/2026-12-16/nachrichten_eintraege.json` enthält die echte Nachricht `WOCHENVORSCHAU: Termine bis 30. Dezember 2026` (ID `6253425828455213106`) – Q3 damit ohne neues Tool erfüllbar. `parser.py` und `e2e_lauf.py` bleiben unverändert; eigenes Modul `aggregator/risikobewertung_lauf.py`. Q1–Q5 laufen nach dokumentierten Defaults. Aktueller letzter Block von `donnerstag.txt`: `fb015b8f7f58` (804 Zeilen). Umsetzung an `coder` vergeben.
