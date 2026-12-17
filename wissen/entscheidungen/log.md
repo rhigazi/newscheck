@@ -16,6 +16,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 
 **Regeln:** Genau ein Eintrag je Entscheidung (kein Sammelabschnitt; Codezäune zählen nicht mit). Der Bestand wird nicht nachträglich umgeschrieben — Korrekturen laufen über eine Revision. Werte dürfen umbrochen werden (Fortsetzungszeilen ohne Feldnamen). Fragment-Links können nach Split/Archiv ins Leere zeigen; stabil bleiben Datum und Kernsatz (QMD).
 
+## 2026-12-17: Rohdaten nach Absturz per Moli neu beschafft statt Fixtures zu übernehmen
+
+- **Aufgabe:** [A12: Risikobewertung aus Tages- und Wochenvorschau](/aufgaben/a12-risikobewertung-tages-und-wochenvorschau.md) und [A13: Morning-Briefing- und PRESSESPIEGEL-Artikel](/aufgaben/a13-morning-briefing-in-tagentext.md)
+- **Kontext:** Der Absturz löschte die gitignorierten echten Belege `daten/roh/2026-12-16/nachrichten_eintraege.json` und `daten/roh/2026-12-17/nachrichten_eintraege.json`. Die A12-Fixture bildet die WOCHENVORSCHAU-Nachricht nur nach; die Entscheidung vom 17.12. verlangt für die Abnahme ein echtes Live-Testergebnis.
+- **Entscheidung:** Der `news-browser` beschafft beide Dateien über `python3 -m aggregator.recherche_lauf` im echten Moli-Standardmodus neu (16.12.: 262 Einträge, 26 Klicks; 17.12.: 70 Einträge, 7 Klicks), inklusive Belege und Laufberichte unter `daten/roh/**` und `daten/laeufe/**`. Fixtures bleiben nur für TDD; Live-Proben laufen gegen die echten Dateien.
+- **Begründung:** Nur echte Quellen erfüllen die Abnahmebedingung und das Gebot „keine erfundenen Fakten"; der Moli-Lauf liefert nachvollziehbare Belege ohne HTTP-Fallback und ohne Umgehung einer Blockade.
+- **Auswirkung:** Live-Proben A13 (17.12.) und A12 (16.12.) können nach den Review-Fixes sequentiell gegen die echten JSON-Dateien laufen; `donnerstag.txt` wird dabei nur additiv vom Master/tester beschrieben.
+
 ## 2026-12-17: Nach Absturz A12/A13 parallel neu beauftragt; Dateibereiche getrennt
 
 - **Aufgabe:** [A12: Risikobewertung aus Tages- und Wochenvorschau](/aufgaben/a12-risikobewertung-tages-und-wochenvorschau.md) und [A13: Morning-Briefing- und PRESSESPIEGEL-Artikel](/aufgaben/a13-morning-briefing-in-tagentext.md)
