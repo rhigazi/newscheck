@@ -56,6 +56,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 - **Begründung:** Alle vier Punkte sind fachlich tragfähig, reversibel und halten den Live-Nachweis für die Projektleitung prüfbar; Q1 bewahrt die S1-Belege, Q4 verhindert stille Erfolgsmeldungen ohne Beleg.
 - **Auswirkung:** Umsetzung P1–P5 startet; die Planung bleibt in der A9-Aufgabe dokumentiert, S1/S2 werden durch den `tester` ausgeführt.
 
+## 2026-12-17: A11 Vollauf erfolgreich – 27 von 31 Terminen recherchiert
+
+- **Aufgabe:** [A11: Ergebnisse der Vortags-Termine im Internet recherchieren](/aufgaben/a11-ergebnisrecherche-im-internet.md)
+- **Kontext:** Nach der erfolgreichen 3-Termin-Probe wurde der vollständige Lauf `e2e_lauf --datum 2026-12-16 --mit-recherche` als Master-Verifikation gefahren: Exit 0, `status=erfolg`, 31 Termine, `recherchiert=27`, `nicht_gefunden=4`, `termin_datum=2026-12-17`. In `donnerstag.txt` (Lauf `6d644fef23f2`) stehen 27 Einträge mit `Status: veroeffentlicht`, Ergebnis + echter Quelle; 4 mit `Status: nicht_gefunden`, leerem Ergebnis und `Quellen: -`. Der A9-Archivblock `3f884050eba6` blieb erhalten.
+- **Entscheidung:** A11 wird nach dem noch laufenden Code-Review (Tagesplan-Schritt 52) zur Abnahme gebracht. Der Review dient der Absicherung von Fail-closed, Quellenpflicht und Default-Verhalten; bei kritischen Befunden gibt es Rücklauf an den `coder`, sonst Abnahme durch die Projektleitung.
+- **Begründung:** Die fachliche Funktionalität ist an echten Daten nachgewiesen; die Abnahme ist ein Menschen-Recht und folgt dem dokumentierten Review. Keine Änderung durch den Master am Produktivcode.
+- **Auswirkung:** `donnerstag.txt` enthält jetzt zwei Laufblöcke (Archiv A9 + Ergebnis A11). Für die nächste Aufgabe A12 ist genau diese Datei das Ziel für Tages-/Wochenvorschau und Risikobewertung.
+
 ## 2026-12-17: A12 angenommen – Risikobewertung aus Tages- und Wochenvorschau
 
 - **Aufgabe:** [A12: Risikobewertung aus Tages- und Wochenvorschau für den Handelstag](/aufgaben/a12-risikobewertung-tages-und-wochenvorschau.md)
