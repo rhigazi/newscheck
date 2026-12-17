@@ -472,3 +472,293 @@ def test_t32_blockade_des_artikels_nach_erfolgreicher_uebersicht(tmp_path):
     assert transport.beendet == 1
     daten = json.loads((tmp_path / LAUFBERICHT).read_text(encoding="utf-8"))
     assert daten["status"] == "blockiert"
+
+
+class _FakeTransportCdp:
+    def __init__(self, antworten: list | None = None) -> None:
+        self.antworten = deque(antworten or [])
+        self.befehle: list[tuple[str, dict, float | None]] = []
+        self.geschlossen = False
+
+    def befehl(self, methode: str, params: dict | None = None, timeout=None):
+        parameter = dict(params or {})
+        self.befehle.append((methode, parameter, timeout))
+        if not self.antworten:
+            return {}
+        antwort = self.antworten.popleft()
+        if callable(antwort):
+            antwort = antwort(methode, parameter, timeout)
+        if isinstance(antwort, Exception):
+            raise antwort
+        return antwort
+
+    def schliessen(self) -> None:
+        self.geschlossen = True
+
+
+def _transport_mit_cdp(
+    cdp: _FakeTransportCdp,
+    *,
+    uhr=FIXE_UHR,
+    poll_intervall: float = 0.0,
+    timeout: float = 5.0,
+) -> MoliServeTransport:
+    transport = MoliServeTransport(
+        moli_bin=MOLI_BIN,
+        profile_dir=STANDARD_PROFIL_DIR,
+        timeout=timeout,
+        uhr=uhr,
+        poll_intervall=poll_intervall,
+    )
+    transport._cdp = cdp
+    transport._gestartet = True
+    return transport
+
+
+def _starte_transport_mit_layout(tmp_path: Path, layout: str | None) -> list[str]:
+    profil = tmp_path / f"profil-{layout or 'default'}"
+    prozess = _FakeProzess()
+    gestartete_prozesse: list[list[str]] = []
+    ws = _FakeWebSocket()
+
+    def fake_http_get(url: str, timeout: float) -> bytes:
+        if url.endswith("/status"):
+            return json.dumps(
+                {"value": {"ready": True, "message": ""}}
+            ).encode("utf-8")
+        if url.endswith("/json/list"):
+            return json.dumps(
+                [
+                    {
+                        "type": "page",
+                        "url": "about:blank",
+                        "webSocketDebuggerUrl": (
+                            "ws://127.0.0.1:9540/devtools/page/abc"
+                        ),
+                    }
+                ]
+            ).encode("utf-8")
+        raise AssertionError(f"Unerwarteter HTTP-Aufruf: {url}")
+
+    def fake_prozess_start(args: list[str]):
+        gestartete_prozesse.append(args)
+        return prozess
+
+    optionen = {} if layout is None else {"layout": layout}
+    transport = MoliServeTransport(
+        moli_bin=MOLI_BIN,
+        profile_dir=profil,
+        host="127.0.0.1",
+        port=9540,
+        timeout=5.0,
+        prozess_start=fake_prozess_start,
+        ws_connect=lambda url, timeout: ws,
+        http_get=fake_http_get,
+        uhr=FIXE_UHR,
+        poll_intervall=0,
+        **optionen,
+    )
+    transport.starte()
+    transport.beende()
+    return gestartete_prozesse[0]
+
+
+def test_t70_moli_serve_transport_layout_option(tmp_path):
+    realtime_argv = _starte_transport_mit_layout(tmp_path, "realtime")
+    assert realtime_argv[:3] == [str(MOLI_BIN), "serve", "--realtime"]
+    assert "--lazy" not in realtime_argv
+    for flag in ("--host", "--port", "--profile-dir"):
+        assert flag in realtime_argv
+
+    default_argv = _starte_transport_mit_layout(tmp_path, None)
+    assert default_argv[:3] == [str(MOLI_BIN), "serve", "--lazy"]
+    assert "--realtime" not in default_argv
+
+    mock_argv = _starte_transport_mit_layout(tmp_path, "mock")
+    assert mock_argv[:2] == [str(MOLI_BIN), "serve"]
+    assert "--lazy" not in mock_argv
+    assert "--realtime" not in mock_argv
+    for flag in ("--host", "--port", "--profile-dir"):
+        assert flag in mock_argv
+
+    gestartet: list[list[str]] = []
+    with pytest.raises((ValueError, AbrufFehler)):
+        transport = MoliServeTransport(
+            moli_bin=MOLI_BIN,
+            profile_dir=tmp_path / "ungueltig",
+            layout="x",
+            prozess_start=lambda args: gestartet.append(args),
+            http_get=lambda url, timeout: pytest.fail(
+                "HTTP darf bei ungültigem Layout nicht laufen"
+            ),
+            ws_connect=lambda url, timeout: pytest.fail(
+                "WebSocket darf bei ungültigem Layout nicht laufen"
+            ),
+            uhr=FIXE_UHR,
+        )
+        transport.starte()
+    assert gestartet == []
+
+
+def test_t71_js_auswerten_und_html_auslesen():
+    cdp = _FakeTransportCdp(
+        [
+            {"result": {"value": "ok"}},
+            {"result": {"value": 42}},
+            {"result": {"value": "<html><body>neu</body></html>"}},
+            {"exceptionDetails": {"text": "ReferenceError: kaputt"}},
+            RuntimeError("cdp weg"),
+        ]
+    )
+    transport = _transport_mit_cdp(cdp, timeout=5.0)
+
+    assert transport.js_auswerten("document.title") == "ok"
+    assert transport.js_auswerten("Promise.resolve(42)", timeout=2.5) == 42
+    assert transport.html_auslesen() == "<html><body>neu</body></html>"
+
+    with pytest.raises(AbrufFehler):
+        transport.js_auswerten("kaputt()")
+    with pytest.raises(AbrufFehler):
+        transport.js_auswerten("weg()")
+
+    auswertungen = [
+        (params, timeout)
+        for methode, params, timeout in cdp.befehle
+        if methode == "Runtime.evaluate"
+    ]
+    assert len(auswertungen) == 5
+    assert all(
+        params.get("returnByValue") is True for params, _timeout in auswertungen
+    )
+    assert all(
+        params.get("awaitPromise") is True for params, _timeout in auswertungen
+    )
+    assert auswertungen[0][0]["expression"] == "document.title"
+    assert auswertungen[0][1] == 5.0
+    assert auswertungen[1][0]["expression"] == "Promise.resolve(42)"
+    assert auswertungen[1][1] == 2.5
+    assert "document.documentElement.outerHTML" in auswertungen[2][0][
+        "expression"
+    ]
+
+
+def test_t72_warte_auf_bedingung_pollt_mit_timeout(monkeypatch):
+    bedingung = "document.body && document.body.dataset.bereit === '1'"
+    cdp_erfolg = _FakeTransportCdp(
+        [
+            {"result": {"value": False}},
+            {"result": {"value": False}},
+            {"result": {"value": True}},
+        ]
+    )
+    transport_erfolg = _transport_mit_cdp(
+        cdp_erfolg, uhr=FIXE_UHR, timeout=5.0
+    )
+
+    assert (
+        transport_erfolg.warte_auf_bedingung(
+            bedingung, timeout=5.0, poll_intervall=0
+        )
+        is True
+    )
+    auswertungen = [
+        params
+        for methode, params, _timeout in cdp_erfolg.befehle
+        if methode == "Runtime.evaluate"
+    ]
+    assert len(auswertungen) == 3
+    assert all(params["expression"] == bedingung for params in auswertungen)
+
+    schlaf_aufrufe: list[float] = []
+    monkeypatch.setattr(
+        "aggregator.moli_browser.time.sleep",
+        lambda sekunden: schlaf_aufrufe.append(sekunden),
+    )
+    uhr = _SteigendeUhr(schritt_sekunden=0.25)
+    cdp_timeout = _FakeTransportCdp(
+        [{"result": {"value": False}} for _ in range(50)]
+    )
+    transport_timeout = _transport_mit_cdp(
+        cdp_timeout, uhr=uhr, timeout=1.0
+    )
+
+    assert (
+        transport_timeout.warte_auf_bedingung(
+            bedingung, timeout=1.0, poll_intervall=0.2
+        )
+        is False
+    )
+    assert 1 <= len(cdp_timeout.befehle) <= 10
+    assert len(schlaf_aufrufe) <= 10
+    assert all(0 < sekunden <= 0.2 for sekunden in schlaf_aufrufe)
+
+    cdp_fehler = _FakeTransportCdp([RuntimeError("cdp weg")])
+    transport_fehler = _transport_mit_cdp(cdp_fehler, uhr=FIXE_UHR)
+    with pytest.raises(AbrufFehler):
+        transport_fehler.warte_auf_bedingung(
+            bedingung, timeout=1.0, poll_intervall=0
+        )
+
+
+def test_t73_klicke_text_klickt_sichtbaren_aktiven_button_per_maus():
+    rechteck = {"x": 10.0, "y": 20.0, "breite": 100.0, "hoehe": 40.0}
+    cdp = _FakeTransportCdp([{"result": {"value": rechteck}}])
+    transport = _transport_mit_cdp(cdp, timeout=5.0)
+
+    assert transport.klicke_text("  Weitere Finanznachrichten  ") is True
+
+    methoden = [methode for methode, _params, _timeout in cdp.befehle]
+    assert methoden == [
+        "Runtime.evaluate",
+        "Input.dispatchMouseEvent",
+        "Input.dispatchMouseEvent",
+    ]
+    ausdruck = cdp.befehle[0][1]["expression"]
+    assert "getBoundingClientRect" in ausdruck
+    assert "disabled" in ausdruck
+    assert "aria-disabled" in ausdruck
+    assert "display" in ausdruck
+    assert "visibility" in ausdruck
+    assert ".click(" not in ausdruck
+    assert json.dumps("weitere finanznachrichten") in ausdruck
+
+    maus_befehle = [
+        params
+        for methode, params, _timeout in cdp.befehle
+        if methode == "Input.dispatchMouseEvent"
+    ]
+    assert [befehl["type"] for befehl in maus_befehle] == [
+        "mousePressed",
+        "mouseReleased",
+    ]
+    for befehl in maus_befehle:
+        assert befehl["x"] == 60.0
+        assert befehl["y"] == 40.0
+        assert befehl["button"] == "left"
+        assert befehl["clickCount"] == 1
+
+
+@pytest.mark.parametrize(
+    "antwort",
+    [
+        None,
+        {"x": 10.0, "y": 20.0, "breite": 0.0, "hoehe": 0.0},
+        {"x": 10.0, "y": 20.0, "breite": 100.0, "hoehe": 0.0},
+    ],
+    ids=["fehlend_deaktiviert_unsichtbar", "groesse_0x0", "hoehe_0"],
+)
+def test_t73_klicke_text_ohne_klick_bei_fehlend_deaktiviert_unsichtbar(
+    antwort,
+):
+    cdp = _FakeTransportCdp([{"result": {"value": antwort}}])
+    transport = _transport_mit_cdp(cdp)
+
+    assert transport.klicke_text("Weitere Finanznachrichten") is False
+
+    methoden = [methode for methode, _params, _timeout in cdp.befehle]
+    assert methoden == ["Runtime.evaluate"]
+    ausdruck = cdp.befehle[0][1]["expression"]
+    assert "disabled" in ausdruck
+    assert "aria-disabled" in ausdruck
+    assert "display" in ausdruck
+    assert "visibility" in ausdruck

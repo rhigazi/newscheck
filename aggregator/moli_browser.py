@@ -16,6 +16,7 @@ import websocket
 
 MOLI_BIN = Path("/root/.local/bin/moli")
 STANDARD_PROFIL_DIR = Path(".browser-profile")
+LAYOUT_OPTIONEN = ("lazy", "realtime", "mock")
 
 
 def _abruffehler_klasse():
@@ -192,7 +193,13 @@ class MoliServeTransport:
         http_get: Callable[[str, float], bytes] | None = None,
         uhr: Callable[[], datetime] | None = None,
         poll_intervall: float = 0.1,
+        layout: str = "lazy",
     ) -> None:
+        if layout not in LAYOUT_OPTIONEN:
+            raise ValueError(
+                f"Ungültiges Layout {layout!r} für moli serve "
+                f"(erlaubt: {', '.join(LAYOUT_OPTIONEN)})"
+            )
         if uhr is None:
             from aggregator.beschaffung import uhr_jetzt
 
@@ -202,6 +209,7 @@ class MoliServeTransport:
         self.host = host
         self.port = port
         self.timeout = timeout
+        self.layout = layout
         self._prozess_start = prozess_start or _standard_prozess_start
         self._ws_connect = ws_connect or _standard_ws_connect
         self._http_get = http_get or _standard_http_get
@@ -233,17 +241,21 @@ class MoliServeTransport:
     def _starte_prozess(self) -> None:
         if self.port is None:
             self.port = _freier_port(self.host)
-        args = [
-            str(self.moli_bin),
-            "serve",
-            "--lazy",
-            "--host",
-            self.host,
-            "--port",
-            str(self.port),
-            "--profile-dir",
-            str(self.profile_dir),
-        ]
+        args = [str(self.moli_bin), "serve"]
+        if self.layout == "lazy":
+            args.append("--lazy")
+        elif self.layout == "realtime":
+            args.append("--realtime")
+        args.extend(
+            [
+                "--host",
+                self.host,
+                "--port",
+                str(self.port),
+                "--profile-dir",
+                str(self.profile_dir),
+            ]
+        )
         self._prozess = self._prozess_start(args)
 
     def _prozess_laueft(self) -> bool:
@@ -428,6 +440,156 @@ class MoliServeTransport:
             raise AbrufFehler(
                 f"Navigation zu {url} fehlgeschlagen: {exc}"
             ) from exc
+
+    def js_auswerten(
+        self, ausdruck: str, timeout: float | None = None
+    ) -> object:
+        AbrufFehler = _abruffehler_klasse()
+        cdp = self._cdp_verbindung()
+        befehl_timeout = self.timeout if timeout is None else timeout
+        try:
+            antwort = cdp.befehl(
+                "Runtime.evaluate",
+                {
+                    "expression": ausdruck,
+                    "returnByValue": True,
+                    "awaitPromise": True,
+                },
+                timeout=befehl_timeout,
+            )
+        except AbrufFehler:
+            raise
+        except Exception as exc:
+            raise AbrufFehler(
+                f"JavaScript-Auswertung fehlgeschlagen: {exc}"
+            ) from exc
+        if "exceptionDetails" in antwort:
+            raise AbrufFehler(
+                "JavaScript-Auswertung meldete einen Fehler: "
+                f"{antwort['exceptionDetails']}"
+            )
+        ergebnis = antwort.get("result", {})
+        if not isinstance(ergebnis, dict):
+            return None
+        return ergebnis.get("value")
+
+    def html_auslesen(self) -> str:
+        wert = self.js_auswerten("document.documentElement.outerHTML")
+        if wert is None:
+            return ""
+        return str(wert)
+
+    def warte_auf_bedingung(
+        self,
+        ausdruck: str,
+        timeout: float | None = None,
+        poll_intervall: float | None = None,
+    ) -> bool:
+        gesamt_timeout = self.timeout if timeout is None else timeout
+        intervall = (
+            self._poll_intervall if poll_intervall is None else poll_intervall
+        )
+        deadline = self._uhr() + timedelta(seconds=gesamt_timeout)
+        while True:
+            rest = (deadline - self._uhr()).total_seconds()
+            if rest <= 0:
+                return False
+            if self.js_auswerten(ausdruck, timeout=rest):
+                return True
+            rest = (deadline - self._uhr()).total_seconds()
+            if rest <= 0:
+                return False
+            if intervall > 0:
+                time.sleep(min(intervall, rest))
+
+    @staticmethod
+    def _normalisiere_text(text: str) -> str:
+        return " ".join(str(text or "").split()).lower()
+
+    def klicke_text(
+        self, text: str, timeout: float | None = None
+    ) -> bool:
+        AbrufFehler = _abruffehler_klasse()
+        ziel = json.dumps(self._normalisiere_text(text))
+        ausdruck = (
+            "(function(){"
+            f"var ziel={ziel};"
+            "function normalisiere(wert){"
+            "return String(wert==null?'':wert)"
+            ".replace(/\\s+/g,' ').trim().toLowerCase();"
+            "}"
+            "var kandidaten=document.querySelectorAll("
+            "'button, a, [role=\"button\"], [role=\"link\"], "
+            "input[type=\"button\"], input[type=\"submit\"]');"
+            "for(var i=0;i<kandidaten.length;i++){"
+            "var el=kandidaten[i];"
+            "var text=normalisiere("
+            "el.innerText!==undefined?el.innerText:el.textContent);"
+            "if(text!==ziel)continue;"
+            "if(el.disabled===true"
+            "||el.getAttribute('aria-disabled')==='true')continue;"
+            "if(el.hidden===true)continue;"
+            "var style=window.getComputedStyle"
+            "?window.getComputedStyle(el):null;"
+            "if(style&&(style.display==='none'"
+            "||style.visibility==='hidden'"
+            "||style.visibility==='collapse'))continue;"
+            "var rect=el.getBoundingClientRect();"
+            "if(!rect||rect.width<=0||rect.height<=0)continue;"
+            "return {x:rect.left,y:rect.top,"
+            "breite:rect.width,hoehe:rect.height};"
+            "}"
+            "return null;"
+            "})()"
+        )
+        wert = self.js_auswerten(ausdruck, timeout=timeout)
+        if not isinstance(wert, dict):
+            return False
+        try:
+            x = float(wert["x"])
+            y = float(wert["y"])
+            breite = float(wert["breite"])
+            hoehe = float(wert["hoehe"])
+        except (KeyError, TypeError, ValueError):
+            return False
+        if breite <= 0 or hoehe <= 0:
+            return False
+        mitte_x = x + breite / 2.0
+        mitte_y = y + hoehe / 2.0
+        cdp = self._cdp_verbindung()
+        befehl_timeout = self.timeout if timeout is None else timeout
+        try:
+            cdp.befehl(
+                "Input.dispatchMouseEvent",
+                {
+                    "type": "mousePressed",
+                    "x": mitte_x,
+                    "y": mitte_y,
+                    "button": "left",
+                    "buttons": 1,
+                    "clickCount": 1,
+                },
+                timeout=befehl_timeout,
+            )
+            cdp.befehl(
+                "Input.dispatchMouseEvent",
+                {
+                    "type": "mouseReleased",
+                    "x": mitte_x,
+                    "y": mitte_y,
+                    "button": "left",
+                    "buttons": 0,
+                    "clickCount": 1,
+                },
+                timeout=befehl_timeout,
+            )
+        except AbrufFehler:
+            raise
+        except Exception as exc:
+            raise AbrufFehler(
+                f"Text-Klick auf {text!r} fehlgeschlagen: {exc}"
+            ) from exc
+        return True
 
     def screenshot(self) -> bytes:
         AbrufFehler = _abruffehler_klasse()
