@@ -23,6 +23,13 @@ from aggregator.quellen.boerse_stuttgart import (
 )
 
 
+PNG_SIGNATUR = b"\x89PNG\r\n\x1a\n"
+
+
+def _ist_gueltiges_png(inhalt: bytes) -> bool:
+    return bool(inhalt) and inhalt.startswith(PNG_SIGNATUR)
+
+
 @dataclass
 class ErfassungsErgebnis:
     status: str
@@ -64,6 +71,7 @@ def erfasse_tagesvorschau(
     uhr: Callable[[], datetime] = uhr_jetzt,
     quelle: str = "boerse-stuttgart",
     lauf_id: str | None = None,
+    uebersicht_url: str = UEBERSICHT_URL,
 ) -> ErfassungsErgebnis:
     """Erfasst die Tagesvorschau für ein Bezugsdatum und schreibt Belege/Bericht."""
 
@@ -120,7 +128,9 @@ def erfasse_tagesvorschau(
         belege[key] = pfad
         bericht.belege.append(_relativ(pfad, projekt_root))
 
-    def screenshot_sichern(key: str, dateiname: str) -> None:
+    def screenshot_sichern(
+        key: str, dateiname: str, *, strikt: bool = False
+    ) -> bool:
         pfad = roh_dir / dateiname
         try:
             png = browser.screenshot()
@@ -129,18 +139,28 @@ def erfasse_tagesvorschau(
             bericht.fehler = (
                 f"{bericht.fehler}; {hinweis}" if bericht.fehler else hinweis
             )
-            return
+            if strikt:
+                bericht.fehler_code = "screenshot_fehler"
+            return False
+        if strikt and not _ist_gueltiges_png(png):
+            hinweis = "Screenshot ungültig (keine gültigen PNG-Bytes)"
+            bericht.fehler = (
+                f"{bericht.fehler}; {hinweis}" if bericht.fehler else hinweis
+            )
+            bericht.fehler_code = "screenshot_fehler"
+            return False
         beleg_schreiben(key, pfad, png)
+        return True
 
     try:
         try:
-            uebersicht_abruf = browser.lade(UEBERSICHT_URL)
+            uebersicht_abruf = browser.lade(uebersicht_url)
         except AbrufFehler as exc:
             bericht.fehler_code = "abruf_fehler"
             bericht.fehler = f"Abruf der Übersicht fehlgeschlagen: {exc}"
             return abschluss("fehler")
 
-        protokolliere(uebersicht_abruf, UEBERSICHT_URL)
+        protokolliere(uebersicht_abruf, uebersicht_url)
         beleg_schreiben(
             "uebersicht",
             roh_dir / "uebersicht.html",
@@ -154,7 +174,7 @@ def erfasse_tagesvorschau(
             screenshot_sichern("blockade_uebersicht", "blockade_uebersicht.png")
             return abschluss("blockiert")
 
-        basis_url = uebersicht_abruf.url or UEBERSICHT_URL
+        basis_url = uebersicht_abruf.url or uebersicht_url
         eintrag = finde_tagesvorschau(
             uebersicht_abruf.html, basis_url, bezugsdatum
         )
@@ -202,6 +222,10 @@ def erfasse_tagesvorschau(
             roh_dir / "artikel.txt",
             artikel.text.encode("utf-8"),
         )
+        if not screenshot_sichern(
+            "artikel_screenshot", "artikel.png", strikt=True
+        ):
+            return abschluss("fehler")
         bericht.fehler_code = None
         bericht.fehler = None
         return abschluss("erfolg")

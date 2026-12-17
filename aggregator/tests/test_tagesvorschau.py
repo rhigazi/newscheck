@@ -6,6 +6,8 @@ from pathlib import Path
 from urllib.parse import urljoin
 from zoneinfo import ZoneInfo
 
+import pytest
+
 from aggregator.beschaffung import AbrufFehler, FixtureBrowser, Seitenabruf
 from aggregator.quellen.boerse_stuttgart import UEBERSICHT_URL, LeererInhaltFehler
 from aggregator.tagesvorschau import erfasse_tagesvorschau
@@ -41,10 +43,11 @@ def _browser(
     screenshot_bytes: bytes | None = None,
     lade_fehler: Exception | dict[str, Exception] | None = None,
     screenshot_fehler: Exception | None = None,
+    uebersicht_url: str = UEBERSICHT_URL,
 ) -> FixtureBrowser:
     seiten = {
-        UEBERSICHT_URL: _abruf(
-            UEBERSICHT_URL, uebersicht_html, status_code=uebersicht_status
+        uebersicht_url: _abruf(
+            uebersicht_url, uebersicht_html, status_code=uebersicht_status
         )
     }
     if artikel_html is not None:
@@ -62,7 +65,10 @@ def _browser(
 def test_t13_erfolgspfad_schreibt_belege_und_artikeltext(tmp_path):
     uebersicht_html = _lies("uebersicht.html")
     artikel_html = _lies("artikel_tagesvorschau.html")
-    browser = _browser(uebersicht_html, artikel_html)
+    screenshot_bytes = (FIXTURES / "screenshot_blockade.png").read_bytes()
+    browser = _browser(
+        uebersicht_html, artikel_html, screenshot_bytes=screenshot_bytes
+    )
 
     ergebnis = erfasse_tagesvorschau(
         browser, BEZUGSDATUM, tmp_path, uhr=FIXE_UHR
@@ -75,9 +81,11 @@ def test_t13_erfolgspfad_schreibt_belege_und_artikeltext(tmp_path):
     assert (tmp_path / ROH / "artikel.html").read_bytes() == artikel_html.encode("utf-8")
     artikel_text = (tmp_path / ROH / "artikel.txt").read_text(encoding="utf-8")
     assert artikel_text == ergebnis.artikel.text
+    assert (tmp_path / ROH / "artikel.png").read_bytes() == screenshot_bytes
     assert ergebnis.belege["uebersicht"] == tmp_path / ROH / "uebersicht.html"
     assert ergebnis.belege["artikel"] == tmp_path / ROH / "artikel.html"
     assert ergebnis.belege["artikel_text"] == tmp_path / ROH / "artikel.txt"
+    assert ergebnis.belege["artikel_screenshot"] == tmp_path / ROH / "artikel.png"
     assert browser.geschlossen is True
 
 
@@ -104,6 +112,7 @@ def test_t14_laufbericht_bei_erfolg_enthaelt_url_zeitpunkt_und_belegpfade(tmp_pa
         "daten/roh/2026-12-16/uebersicht.html",
         "daten/roh/2026-12-16/artikel.html",
         "daten/roh/2026-12-16/artikel.txt",
+        "daten/roh/2026-12-16/artikel.png",
     }
     assert daten["lauf_id"]
     assert daten["fehler"] is None
@@ -321,3 +330,128 @@ def test_t19_screenshot_fehler_bei_blockade_stuerzt_nicht_ab(tmp_path):
     assert daten["status"] == "blockiert"
     assert daten["fehler_code"] == "http_403"
     assert browser.geschlossen is True
+
+
+def test_t27_erfolgspfad_schreibt_artikelscreenshot_als_beleg(tmp_path):
+    screenshot_bytes = (FIXTURES / "screenshot_blockade.png").read_bytes()
+    browser = _browser(
+        _lies("uebersicht.html"),
+        _lies("artikel_tagesvorschau.html"),
+        screenshot_bytes=screenshot_bytes,
+    )
+
+    ergebnis = erfasse_tagesvorschau(
+        browser, BEZUGSDATUM, tmp_path, uhr=FIXE_UHR
+    )
+
+    assert ergebnis.status == "erfolg"
+    roh = tmp_path / ROH
+    assert (roh / "artikel.png").read_bytes() == screenshot_bytes
+    assert ergebnis.belege["artikel_screenshot"] == roh / "artikel.png"
+    daten = json.loads((tmp_path / LAUFBERICHT).read_text(encoding="utf-8"))
+    assert len(daten["belege"]) == 4
+    assert set(daten["belege"]) == {
+        "daten/roh/2026-12-16/uebersicht.html",
+        "daten/roh/2026-12-16/artikel.html",
+        "daten/roh/2026-12-16/artikel.txt",
+        "daten/roh/2026-12-16/artikel.png",
+    }
+    assert browser.geschlossen is True
+
+
+def test_t33_screenshot_fehler_im_erfolgspfad_gilt_nicht_als_erfolg(tmp_path):
+    browser = _browser(
+        _lies("uebersicht.html"),
+        _lies("artikel_tagesvorschau.html"),
+        screenshot_fehler=AbrufFehler("Screenshot nicht möglich"),
+    )
+
+    ergebnis = erfasse_tagesvorschau(
+        browser, BEZUGSDATUM, tmp_path, uhr=FIXE_UHR
+    )
+
+    assert ergebnis.status == "fehler"
+    assert ergebnis.bericht.status == "fehler"
+    assert ergebnis.bericht.fehler_code == "screenshot_fehler"
+    assert "Screenshot" in ergebnis.bericht.fehler
+    roh = tmp_path / ROH
+    assert (roh / "uebersicht.html").is_file()
+    assert (roh / "artikel.html").is_file()
+    assert (roh / "artikel.txt").is_file()
+    assert not (roh / "artikel.png").exists()
+    assert "artikel_screenshot" not in ergebnis.belege
+    daten = json.loads((tmp_path / LAUFBERICHT).read_text(encoding="utf-8"))
+    assert daten["status"] == "fehler"
+    assert daten["fehler_code"] == "screenshot_fehler"
+    assert "Screenshot" in daten["fehler"]
+    assert set(daten["belege"]) == {
+        "daten/roh/2026-12-16/uebersicht.html",
+        "daten/roh/2026-12-16/artikel.html",
+        "daten/roh/2026-12-16/artikel.txt",
+    }
+    assert browser.geschlossen is True
+
+
+@pytest.mark.parametrize(
+    "screenshot_bytes",
+    [b"", b"kein gueltiges png"],
+    ids=["leer", "ungueltig"],
+)
+def test_t33b_ungueltige_screenshot_bytes_im_erfolgspfad_gelten_nicht_als_erfolg(
+    tmp_path, screenshot_bytes
+):
+    browser = _browser(
+        _lies("uebersicht.html"),
+        _lies("artikel_tagesvorschau.html"),
+        screenshot_bytes=screenshot_bytes,
+    )
+
+    ergebnis = erfasse_tagesvorschau(
+        browser, BEZUGSDATUM, tmp_path, uhr=FIXE_UHR
+    )
+
+    assert ergebnis.status == "fehler"
+    assert ergebnis.bericht.status == "fehler"
+    assert ergebnis.bericht.fehler_code == "screenshot_fehler"
+    assert "Screenshot" in ergebnis.bericht.fehler
+    roh = tmp_path / ROH
+    assert (roh / "uebersicht.html").is_file()
+    assert (roh / "artikel.html").is_file()
+    assert (roh / "artikel.txt").is_file()
+    assert not (roh / "artikel.png").exists()
+    assert set(ergebnis.belege) == {"uebersicht", "artikel", "artikel_text"}
+    daten = json.loads((tmp_path / LAUFBERICHT).read_text(encoding="utf-8"))
+    assert daten["status"] == "fehler"
+    assert daten["fehler_code"] == "screenshot_fehler"
+    assert "Screenshot" in daten["fehler"]
+    assert set(daten["belege"]) == {
+        "daten/roh/2026-12-16/uebersicht.html",
+        "daten/roh/2026-12-16/artikel.html",
+        "daten/roh/2026-12-16/artikel.txt",
+    }
+    assert browser.geschlossen is True
+
+
+def test_uebersicht_url_override_wird_fuer_uebersichtsabruf_genutzt(tmp_path):
+    custom_url = urljoin(
+        UEBERSICHT_URL, "/de-de/nachrichten/uebersicht-test/"
+    )
+    browser = _browser(
+        _lies("uebersicht.html"),
+        _lies("artikel_tagesvorschau.html"),
+        uebersicht_url=custom_url,
+    )
+
+    ergebnis = erfasse_tagesvorschau(
+        browser,
+        BEZUGSDATUM,
+        tmp_path,
+        uhr=FIXE_UHR,
+        uebersicht_url=custom_url,
+    )
+
+    assert ergebnis.status == "erfolg"
+    assert browser.geladene_urls[0] == custom_url
+    daten = json.loads((tmp_path / LAUFBERICHT).read_text(encoding="utf-8"))
+    assert daten["quellen_abrufe"][0]["url"] == custom_url
+    assert daten["artikel_url"] == ARTIKEL_URL

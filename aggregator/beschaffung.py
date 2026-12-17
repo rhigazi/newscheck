@@ -1,16 +1,20 @@
-"""Schmale Browser-Schnittstelle für die Beschaffung (A1).
-
-Die echte Moli-Anbindung folgt in A5/A6; A1 liefert nur das Protocol, einen
-deterministischen Fixture-Adapter und einen abgegrenzten Live-Stub.
-"""
+"""Schmale Browser-Schnittstelle für die Beschaffung (A1)."""
 
 from __future__ import annotations
 
 import base64
 from dataclasses import dataclass
 from datetime import datetime
-from typing import Protocol, runtime_checkable
+from pathlib import Path
+from typing import Callable, Protocol, runtime_checkable
 from zoneinfo import ZoneInfo
+
+from aggregator.moli_browser import (
+    MOLI_BIN,
+    STANDARD_PROFIL_DIR,
+    MoliServeTransport,
+    MoliTransport,
+)
 
 BERLIN = ZoneInfo("Europe/Berlin")
 
@@ -88,20 +92,95 @@ class FixtureBrowser:
         self.geschlossen = True
 
 
-class MoliBrowser:
-    """Abgegrenzter Live-Stub; der echte Moli-Adapter wird in A5/A6 verdrahtet."""
-
-    def lade(self, url: str) -> Seitenabruf:
-        raise NotImplementedError("Moli-Adapter wird in A5/A6 verdrahtet")
-
-    def screenshot(self) -> bytes:
-        raise NotImplementedError("Moli-Adapter wird in A5/A6 verdrahtet")
-
-    def schliesse(self) -> None:
-        return None
-
-
 def uhr_jetzt() -> datetime:
     """Aktuelle Zeit in Europe/Berlin als injizierbare Default-Uhr."""
 
     return datetime.now(BERLIN)
+
+
+class MoliBrowser:
+    """Echter Moli-Browser-Adapter über `moli serve` und CDP."""
+
+    def __init__(
+        self,
+        profile_dir: Path | str = STANDARD_PROFIL_DIR,
+        moli_bin: Path | str = MOLI_BIN,
+        host: str = "127.0.0.1",
+        port: int | None = None,
+        timeout: float = 30.0,
+        transport: MoliTransport | None = None,
+        uhr: Callable[[], datetime] = uhr_jetzt,
+    ) -> None:
+        self.profile_dir = Path(profile_dir)
+        self.moli_bin = Path(moli_bin)
+        self.host = host
+        self.port = port
+        self.timeout = timeout
+        self._uhr = uhr
+        self._gestartet = False
+        self._geschlossen = False
+        if transport is None:
+            transport = MoliServeTransport(
+                moli_bin=self.moli_bin,
+                profile_dir=self.profile_dir,
+                host=self.host,
+                port=self.port,
+                timeout=self.timeout,
+                uhr=self._uhr,
+            )
+        self.transport = transport
+
+    def _starte(self) -> None:
+        if self._geschlossen:
+            raise AbrufFehler("MoliBrowser wurde bereits geschlossen")
+        if self._gestartet:
+            return
+        try:
+            self.transport.starte()
+        except AbrufFehler:
+            raise
+        except Exception as exc:
+            raise AbrufFehler(
+                f"moli serve konnte über {self.moli_bin} nicht gestartet werden: {exc}"
+            ) from exc
+        self._gestartet = True
+
+    def lade(self, url: str) -> Seitenabruf:
+        try:
+            self._starte()
+            finale_url, html, status_code = self.transport.navigiere(url)
+        except AbrufFehler as exc:
+            if url in str(exc):
+                raise
+            raise AbrufFehler(
+                f"Navigation zu {url} fehlgeschlagen: {exc}"
+            ) from exc
+        except Exception as exc:
+            raise AbrufFehler(
+                f"Navigation zu {url} fehlgeschlagen: {exc}"
+            ) from exc
+        return Seitenabruf(
+            url=finale_url or url,
+            html=html,
+            status_code=status_code,
+            abgerufen_am=self._uhr(),
+        )
+
+    def screenshot(self) -> bytes:
+        try:
+            self._starte()
+            return self.transport.screenshot()
+        except AbrufFehler:
+            raise
+        except Exception as exc:
+            raise AbrufFehler(f"Screenshot fehlgeschlagen: {exc}") from exc
+
+    def schliesse(self) -> None:
+        if self._geschlossen:
+            return
+        self._geschlossen = True
+        self._gestartet = False
+        try:
+            self.transport.beende()
+        except Exception:
+            pass

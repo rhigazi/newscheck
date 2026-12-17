@@ -26,6 +26,7 @@ Die Ebenen kommunizieren über ein definiertes JSON-Ergebnis und Datei-Belege. D
 | Quellen-Registry | `aggregator/quellen/registry.py` | lädt aktivierte Quellen-Adapter; erste Quelle `boerse-stuttgart` |
 | Quellen-Adapter | `aggregator/quellen/boerse_stuttgart.py` | Prompt/Extraktionsauftrag für TAGESVORSCHAU, Normalisierung der Termine, Quellen-Metadaten |
 | Browser-Helfer | `aggregator/browser.py` + `moli serve` | menschenähnliche Navigationsprimitive über CDP/WebDriver (Scrollen, Maus, Klick, Warten), persistente Profile, Screenshots |
+| Live-Einstieg | `aggregator/live_lauf.py` | `python3 -m aggregator.live_lauf`: startet `moli serve` über `MoliBrowser`, führt die Tagesvorschau-Erfassung aus, legt Belege/Laufbericht unter `daten/` ab und bildet den Status auf Exit-Codes ab |
 | Parser/Normalizer | `aggregator/parser.py` | zerlegt Artikeltext in Termine, erkennt Kategorien, Uhrzeiten, Länder, mehrzeilige Einträge |
 | Recherche-Orchestrierung | im Agenten + `aggregator/recherche.py` | je Termin Ergebnis recherchieren, Status/Quelle normalisieren |
 | Writer | `aggregator/writer.py` | tagesgenaue, idempotente Ausgabe in `montag.txt` … `samstag.txt` |
@@ -37,8 +38,8 @@ Die Ebenen kommunizieren über ein definiertes JSON-Ergebnis und Datei-Belege. D
 1. `python3 -m aggregator run [--datum YYYY-MM-DD] [--quelle boerse-stuttgart]` startet den Lauf (Standard-Datum: Vortag in Europe/Berlin).
 2. Laufverzeichnis `daten/laeufe/<datum>/` anlegen, Lock setzen, Alt-Lauf idempotent prüfen.
 3. Orchestrator ruft den OpenCode-Agenten `news-browser` mit dem Quellenauftrag auf.
-4. Agent startet bzw. nutzt `moli serve` mit persistentem Browserprofil, öffnet die Übersichtsseite, sucht den passenden `TAGESVORSCHAU:`-Artikel, folgt dem Link, liest den Artikel und speichert Belege (Screenshot, Roh-HTML/Markdown) unter `daten/roh/<datum>/`.
-5. Agent recherchiert jeden Termin über Websuche und gezielte Quellenbesuche (bei Bedarf denselben Browser-Worker) und liefert strukturiertes JSON.
+4. (A9-Stand) Agent bzw. Lauf führt die Tagesvorschau-Erfassung über den Live-Einstieg `python3 -m aggregator.live_lauf` aus; der Einstieg startet `moli serve --lazy` mit persistentem Browserprofil, öffnet die Übersichtsseite, sucht den passenden `TAGESVORSCHAU:`-Artikel, folgt dem Link, liest den Artikel und speichert Belege (Screenshot, Roh-HTML/Markdown) unter `daten/roh/<datum>/`.
+5. (geplant A5/A6, noch nicht Teil des A9-Stands) Agent recherchiert jeden Termin über Websuche und gezielte Quellenbesuche (bei Bedarf denselben Browser-Worker) und liefert strukturiertes JSON. Diese Recherchestufe setzt voraus, dass die Agentenrechte separat und additiv um `webfetch`/`websearch` erweitert werden; im A9-Stand sind beide gesperrt.
 6. Orchestrator validiert das JSON, normalisiert Termine, prüft Pflichtfelder und Quellen.
 7. Writer hängt je Kalendertag einen eindeutig markierten Block an die passende Wochendatei an; bereits vorhandene Laufmarker werden übersprungen.
 8. Laufbericht `daten/laeufe/<datum>/lauf.json` schreiben (Status, Terminanzahl, Treffer, Blockaden, Session-ID, Dauer, Belegpfade); Exit-Code setzen.
@@ -67,20 +68,31 @@ opencode run --standalone --agent news-browser --format json --auto \
 - Der Runner setzt einen harten Timeout (Default 20 Minuten) und beendet bei Überschreitung den Prozess; Wiederholung mit `--session <ID>` ist vorgesehen.
 - Für spätere Steuerung über Web/API steht `opencode serve` mit HTTP-API bzw. `opencode api` bereit; im MVP genügt `opencode run`.
 
-**Rechte des Agenten `news-browser` (fail-closed):**
-- erlaubt: `read`, `glob`, `grep`, `webfetch`, `websearch`, Browser-/Recherche-Shellbefehle (z. B. `moli *`, `python3 -m aggregator.browser *`)
-- Schreiben nur in `daten/roh/**` und `daten/laeufe/**`; keine Änderungen an Code, `wissen/`, Wochendateien oder Git
-- keine Subagenten, keine Git-Befehle, keine Netzwerkbefehle außerhalb des Browser-Helfers und der erlaubten Web-Tools
+**Rechte des Agenten `news-browser` (fail-closed, Stand A9):**
+- Schreiben nur in `daten/roh/**` und `daten/laeufe/**`; Schreiben auf `**` (u. a. Code, `wissen/`, Wochendateien, `.git/**`) ist gesperrt.
+- Shell nur für `/root/.local/bin/moli *` und `python3 -m aggregator.live_lauf *` erlaubt; jeder andere Shell-Befehl ist gesperrt, insbesondere `git *` und `rm *`.
+- `webfetch` und `websearch` sind gesperrt; Subagenten sind gesperrt.
+- Kein Rückfall auf HTTP/`curl`; ist Moli oder der Live-Einstieg nicht nutzbar, bricht der Agent mit klarer Meldung ab.
+- **Geplante Erweiterung A5/A6 (nicht Teil von A9):** Die für A5/A6 benötigten Rechte — `python3 -m aggregator.browser *` für die Navigationsausbaustufe und ggf. `webfetch`/`websearch` für die Terminrecherche — werden erst additiv und in einer eigenen, separaten Änderung an `.opencode/agents/news-browser.md` ergänzt.
 
 ## Agentischer Browser-Worker (Moli)
 
-- **Engine:** `moli serve` (CDP/WebDriver/BiDi) mit eigenem Port; persistentes Profil unter `.browser-profile/` (gitignored), damit Cookies/Consent-Sitzungen erhalten bleiben.
+- **Engine:** `moli serve --lazy` (CDP/WebDriver/BiDi) mit eigenem Port auf `127.0.0.1`; Standard-Binary `/root/.local/bin/moli`. `--lazy` ist erforderlich, damit `Page.captureScreenshot` funktioniert (ohne Layout meldet Moli „unsupported operation“). `MoliBrowser` in `aggregator/beschaffung.py` nutzt den Transport/CDP-Client `MoliServeTransport` in `aggregator/moli_browser.py`, um den Prozess zu starten, per `/status` auf Bereitschaft zu warten und ihn per CDP-WebSocket zu steuern (`Page.navigate`, `Page.loadEventFired`, `Network.responseReceived` für den HTTP-Status, `Runtime.evaluate` für das HTML, `Page.captureScreenshot` für Screenshots). Persistentes Profil unter `.browser-profile/` (gitignored), damit Cookies/Consent-Sitzungen erhalten bleiben; `--profil` überschreibt es.
 - **Menschenähnliche Navigation:** Seitenaufbau abwarten, lesen, schrittweise scrollen (kleine Inkremente mit unregelmäßigen Pausen), echte Mausbewegungen/Hover vor Klicks, Klicks auf sichtbare Ziele statt direkter URL-Sprünge, gelegentliche Rückwärtsbewegung, keine parallelen Abrufe derselben Quelle.
 - **Zeitverhalten:** randomisierte Wartezeiten zwischen Aktionen (Größenordnung 0,4–1,5 s, Lesepausen 2–5 s), konfigurierbar und mit Obergrenze, damit ein Tageslauf endlich bleibt.
 - **Session-Hygiene:** Ein Lauf nutzt eine Browser-Session; bei Blockade wird sauber beendet und gemeldet.
 - **Blockade-Erkennung:** HTTP 403/429/503, Cloudflare-/Captcha-Marker, leere Hauptinhalte oder fehlende erwartete Seitenelemente → Status `blockiert` mit Beleg-Screenshot; kein Umgehungs-Loop.
-- **Belege:** Screenshot(s), extrahierter Artikeltext und Quell-URL mit Abrufzeitpunkt unter `daten/roh/<datum>/`.
+- **Belege:** `daten/roh/<datum>/uebersicht.html`, `artikel.html`, `artikel.txt` und `artikel.png` (Erfolgs-Screenshot der Artikelseite; Pflicht im Erfolgspfad) unter `daten/roh/<datum>/`; bei Blockade `blockade_uebersicht.png` bzw. `blockade_artikel.png`. Quell-URL und Abrufzeitpunkt stehen im Laufbericht. Fehlt `artikel.png` bzw. schlägt der Screenshot fehl, gilt der Lauf als `fehler` mit `fehler_code: "screenshot_fehler"`.
 - **Fallback:** Wenn `moli serve` nicht startet oder keine Navigation möglich ist, bricht der Lauf mit klarer Meldung ab; kein Rückfall auf rohes `curl`/`requests` gegen blockierende Seiten.
+
+## Live-Einstieg und Live-Prüfung
+
+- **Modul:** `aggregator/live_lauf.py`, Aufruf `python3 -m aggregator.live_lauf [--datum YYYY-MM-DD] [--profil PFAD] [--uebersicht-url URL] [--port N] [--moli-bin PFAD]`.
+- **Ablauf:** startet `moli serve --lazy` selbst über `MoliBrowser` (`aggregator/beschaffung.py`; Transport/CDP-Client in `aggregator/moli_browser.py`) und ruft `erfasse_tagesvorschau` (`aggregator/tagesvorschau.py`) auf; keine manuellen Zwischenschritte. Standard-Bezugsdatum ist der Vortag in `Europe/Berlin` (`bezugsdatum_standard`); `--datum` überschreibt es, `--uebersicht-url` die Übersichtsseite (Standard: Börse-Stuttgart-Übersicht).
+- **Ablageorte:** Belege unter `daten/roh/<datum>/` und Laufbericht `daten/laeufe/<datum>/lauf.json`. Im Erfolgsfall sind `uebersicht.html`, `artikel.html`, `artikel.txt` und `artikel.png` vorhanden; der Laufbericht listet die Belegpfade unter `belege` sowie `status`, `artikel_url`, `bezugsdatum`, `abgerufen_am`, `fehler_code` und `quellen_abrufe`. Bei Blockade entstehen `blockade_uebersicht.png` bzw. `blockade_artikel.png`; `artikel.txt` bleibt aus.
+- **Exit-Codes:** `0` = `erfolg`; `1` = `nicht_gefunden` oder `fehler` (mit `lauf.json`); `2` = Aufruffehler (ungültiges Datum/Argument, Meldung auf stderr, keine Dateien); `3` = `blockiert`.
+- **Gitignore:** `daten/roh/`, `daten/laeufe/` und `.browser-profile/` sind gitignored; Belege werden bis zur Abnahme aufbewahrt.
+- **Live-Prüfmuster:** Pflichten je `tester`-Szenario, S1/S2-Vorlagen und Blockade-Nachweis stehen in [Live-Prüfmuster](/projekt/live-pruefung.md).
 
 ## Quellen-Adapter & Erweiterbarkeit
 
@@ -100,6 +112,7 @@ opencode run --standalone --agent news-browser --format json --auto \
 
 - **Build:** kein Build-Schritt (Python).
 - **Tageslauf:** `python3 -m aggregator run --datum 2026-12-16 --quelle boerse-stuttgart`
+- **Live-Einstieg (A9):** `python3 -m aggregator.live_lauf --datum 2026-12-16` (startet `moli serve` selbst; Belege unter `daten/roh/<datum>/`, Laufbericht `daten/laeufe/<datum>/lauf.json`)
 - **Trockenlauf/Plan:** `python3 -m aggregator run --dry-run`
 - **Tests:** `python3 -m pytest aggregator/tests/ -q`
 - **Bestehende Tests:** `python3 -m pytest tools/tests/ -q` (dürfen nicht regressieren)
@@ -135,10 +148,10 @@ opencode run --standalone --agent news-browser --format json --auto \
 - Laufbericht-Zähler: `recherchiert` = Anzahl Termine mit Status ≠ `nicht_gefunden`; `nicht_gefunden` = Anzahl Termine mit Status `nicht_gefunden`.
 - Default-Annahmen Q1–Q5 sind umgesetzt und bleiben offen zur Antwort der Projektleitung (siehe [A3](/aufgaben/a3-ergebnisse-recherchieren.md)).
 
-
 **Laufbericht (`daten/laeufe/<datum>/lauf.json`):**
 - `lauf_id`, `datum`, `quelle`, `status` (`erfolg` | `teilweise` | `blockiert` | `fehler` | `nicht_gefunden`; `nicht_gefunden` gilt, wenn kein passender Quellenartikel für das Bezugsdatum existiert)
 - `session_id` (OpenCode), `dauer_sekunden`, `artikel_url`, `terminanzahl`, `recherchiert`, `nicht_gefunden`, `schreibziele`, `fehler`, `belege`
+- Im Live-Einstieg (`aggregator/live_lauf.py`) enthält der Laufbericht `lauf_id`, `datum`, `quelle`, `status`, `artikel_url`, `abgerufen_am`, `bezugsdatum`, `belege`, `fehler`, `fehler_code` und `quellen_abrufe`; `belege` listet die Pfade der erzeugten Rohbelege inkl. `artikel.png` (Erfolg) bzw. `blockade_*.png` (Blockade).
 
 # Ausgabeformat der Wochendateien
 
@@ -168,9 +181,10 @@ Quellen: https://... (abgerufen 2026-12-16T18:00:00+01:00)
 # Schnittstellen
 
 - **CLI:** `python3 -m aggregator run [--datum YYYY-MM-DD] [--quelle ID] [--dry-run] [--force]`
+- **Live-Einstieg:** `python3 -m aggregator.live_lauf [--datum YYYY-MM-DD] [--profil PFAD] [--uebersicht-url URL] [--port N] [--moli-bin PFAD]`; Belege `daten/roh/<datum>/uebersicht.html`, `artikel.html`, `artikel.txt`, `artikel.png` (Erfolg; Pflicht) bzw. `blockade_uebersicht.png`/`blockade_artikel.png`, Laufbericht `daten/laeufe/<datum>/lauf.json`.
 - **OpenCode-Auftrag:** JSON-Datei mit Quelle, Bezugsdatum, Zielstruktur, Ausgabepfad für Agenten-Ergebnis; Antwort des Agenten als JSON.
 - **Dateien:** Wochendateien, `daten/roh/<datum>/`, `daten/laeufe/<datum>/lauf.json`.
-- **Ausgabe-Exit-Codes:** `0` Erfolg, `1` Teil-/Fehler mit Bericht, `2` Aufruffehler, `3` Quelle blockiert. (Detail beim Planner festzulegen.)
+- **Ausgabe-Exit-Codes:** `0` = `erfolg`, `1` = `nicht_gefunden` oder `fehler` (mit Laufbericht), `2` = Aufruffehler (keine Dateien), `3` = `blockiert`. Live-Prüfmuster: [live-pruefung.md](/projekt/live-pruefung.md).
 
 # Nicht-funktionale Anforderungen
 
@@ -185,5 +199,5 @@ Quellen: https://... (abgerufen 2026-12-16T18:00:00+01:00)
 
 - **Unit-Tests:** Parser mit dem Beispieltext aus der Anforderung (drei Kategorien, mehrzeilige Termine, Termine ohne Uhrzeit), Datums-Mapping inkl. Sonntag→`samstag.txt`, Writer-Idempotenz/Locking, Schema-Validierung, Quellen-Registry.
 - **Runner-Tests:** Mock von `opencode`-Subprozess mit JSON-Events; Timeout- und Fehlerpfade.
-- **Browser-Tests:** Moli-Szenarien gegen die Live-Seite durch `tester` (Navigation, Blockade-Erkennung, Beleg-Screenshots), nicht in Unit-Suiten.
+- **Browser-Tests:** Moli-Szenarien gegen die Live-Seite durch `tester` (Navigation, Blockade-Erkennung, Beleg-Screenshots inkl. `artikel.png`), nicht in Unit-Suiten; Nachweispflichten und S1/S2-Vorlagen siehe [Live-Prüfmuster](/projekt/live-pruefung.md).
 - **Regression:** bestehende `tools/`- und App-Tests bleiben grün.

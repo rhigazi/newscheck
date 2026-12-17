@@ -26,6 +26,7 @@ wissen/aufgaben/.sperren/
 tools/qmd-repo/
 
 # Aggregator-Laufzeitdaten
+.browser-profile/
 daten/roh/
 daten/laeufe/
 daten/archiv/
