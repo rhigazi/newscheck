@@ -56,6 +56,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 - **Begründung:** Alle vier Punkte sind fachlich tragfähig, reversibel und halten den Live-Nachweis für die Projektleitung prüfbar; Q1 bewahrt die S1-Belege, Q4 verhindert stille Erfolgsmeldungen ohne Beleg.
 - **Auswirkung:** Umsetzung P1–P5 startet; die Planung bleibt in der A9-Aufgabe dokumentiert, S1/S2 werden durch den `tester` ausgeführt.
 
+## 2026-12-17: P15 mit echten Screenshots und Bot-Detection-Prüfung dokumentieren
+
+- **Aufgabe:** [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md)
+- **Kontext:** Der Nutzer hat das Ergebnis im Chat gesehen, kann aber nicht nachvollziehen, was die KI konkret auf der Seite sieht und warum die Liste nicht gefunden wird. Er äußerte die Hypothese, der Anbieter könne eine KI erkennen und den Zugriff automatisiert verhindern. Im laufenden P15-Test (Hy4 flash) läuft nach dem Klick-Fix `5859f7f` der dritte Live-Lauf; bereits vorhanden sind echte Screenshot-Belege unter `daten/roh/<datum>/` (z. B. `blockade_uebersicht.png`).
+- **Entscheidung:** A9 sichert im echten Live-Lauf an jedem entscheidenden Schritt Screenshots: Finanznachrichten-Liste nach der Hydration, jeden Rückwärtsblätter-Schritt, den gefundenen `TAGESVORSCHAU:`-Artikel und jede Blockade-/Captcha-Seite. Ablegeort ist `daten/roh/<datum>/`. Pro Schritt werden zusätzlich Seitentitel, URL und ein kurzer sichtbarer Textauszug in einem Beleg-JSON festgehalten, um eine Bot-/KI-Erkennung oder Sperrseite zu diagnostizieren. Die genauen Pfade und die Bot-Detection-Feststellung gehören in A9-# Ergebnisse und in die Statusmeldung an den Master. Die Screenshots müssen echt aus dem Moli-Browser stammen (`browser.screenshot()` / `moli fetch --lazy`), keine Mocks oder Fixtures; ein Screenshot-Fehler bleibt als Beleg/`fehler_code` dokumentiert und maskiert den Lauf nicht.
+- **Begründung:** Der Nutzer soll sich die Bilder direkt ansehen können, um die Kausalkette „Liste nicht gefunden" gegen „Anbieter blockiert automatisierten Zugriff" zu prüfen; die Screenshot-Infrastruktur ist in `aggregator/tagesvorschau.py` und `aggregator/recherche_browser.py` bereits vorhanden, es braucht keine neue Abhängigkeit.
+- **Auswirkung:** A9-Session wurde per Postfach und nativem Anstoß beauftragt. Das eigentliche P15-Ziel (Artikel finden, Belege, `lauf.json: erfolg`, Schreiben in die Wochendatei) bleibt unverändert. Keine Änderung an A5/A6-Dateien.
+
 ## 2026-12-17: Review-Befund K2 in A9 ohne A6-Änderung lösen
 
 - **Aufgabe:** [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md)
