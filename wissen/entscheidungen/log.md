@@ -56,6 +56,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 - **Begründung:** Alle vier Punkte sind fachlich tragfähig, reversibel und halten den Live-Nachweis für die Projektleitung prüfbar; Q1 bewahrt die S1-Belege, Q4 verhindert stille Erfolgsmeldungen ohne Beleg.
 - **Auswirkung:** Umsetzung P1–P5 startet; die Planung bleibt in der A9-Aufgabe dokumentiert, S1/S2 werden durch den `tester` ausgeführt.
 
+## 2026-12-17: A9-OpenCode-Umsetzung und Live-Lauf auf Hy4 flash
+
+- **Aufgabe:** [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md)
+- **Kontext:** Die Projektleitung hat general alle Subagenten auf Hy4 flash umgestellt und nun explizit verlangt, dass auch die OpenCode-Umsetzung und der echte Live-Lauf von A9 mit Hy4 flash erfolgen. `news-browser.md` und `opencode.jsonc` sind bereits auf `opencode-go/hy4-flash`; `opencode run` unterstützt zusätzlich `--model`.
+- **Entscheidung:** Für A9 werden alle neu gestarteten Subagenten (planner, coder, tester, reviewer, documenter, news-browser) ohne Modell-Override auf `opencode-go/hy4-flash` ausgeführt. Der echte Live-Lauf erfolgt über `opencode run --standalone --agent news-browser --format json --auto --model opencode-go/hy4-flash …`. Falls der gemeinsame Runner in `aggregator/opencode_runner.py` dafür eine explizite Modell-Übergabe braucht, ist das mit A6 abzustimmen; A9 ändert A6-Dateien nicht eigenmächtig. Kein DeepSeek V4.1 Flash mehr in A9.
+- **Begründung:** Einheitliches Modell für die KI-Ausführung nach ausdrücklichem Wunsch der Projektleitung; der Live-Nachweis soll mit demselben Modell erbracht werden, das auch die Umsetzung trägt.
+- **Auswirkung:** A9-Session wurde per Postfach und nativem Anstoß angewiesen, den Live-Lauf mit `--model opencode-go/hy4-flash` zu starten und alle Subagenten ohne Override auf Hy4 flash laufen zu lassen. Tagesplan-Schritt 40 nennt das Modell.
+
 ## 2026-12-17: Alle Subagenten laufen ab jetzt auf Hy4 flash
 
 - **Aufgabe:** keine Aufgabe (Projektleitung)
