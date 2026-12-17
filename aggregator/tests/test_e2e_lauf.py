@@ -12,7 +12,9 @@ from zoneinfo import ZoneInfo
 import pytest
 
 from aggregator.e2e_lauf import (
+    STANDARD_MODELL,
     KeinErgebnisRunner,
+    _baue_prozess_start_mit_modell,
     fuehre_e2e_aus,
     haupt,
 )
@@ -557,3 +559,90 @@ def test_t87_mit_agent_nutzt_opencode_vertrag_und_protokolliert(tmp_path):
     e2e = _e2e_daten(ausnahme_root)
     assert e2e["status"] == "fehler"
     assert e2e["fehler_code"]
+
+
+class _FakeProzess:
+    """Minimaler Prozess-Ersatz für run_opencode (kein echter OpenCode)."""
+
+    returncode = 0
+
+    def communicate(self, timeout=None):
+        return "", ""
+
+    def terminate(self):
+        pass
+
+    def kill(self):
+        pass
+
+
+def test_k2_prozess_start_wrapper_setzt_modell_genau_einmal(tmp_path):
+    befehl = baue_opencode_befehl(DATUM, tmp_path / "auftrag.json", "Prompt")
+    aufrufe: list = []
+    def fake_popen(argv, **kwargs):
+        aufrufe.append((list(argv), kwargs))
+        return _FakeProzess()
+    wrapper = _baue_prozess_start_mit_modell(
+        STANDARD_MODELL, popen=fake_popen
+    )
+    kwargs = {"text": True, "encoding": "utf-8", "cwd": tmp_path}
+    wrapper(befehl, **kwargs)
+    assert len(aufrufe) == 1
+    argv, empfangene_kwargs = aufrufe[0]
+    assert empfangene_kwargs == kwargs
+    assert argv.count("--model") == 1
+    assert argv.count(STANDARD_MODELL) == 1
+    modell_index = argv.index("--model")
+    assert argv[modell_index + 1] == STANDARD_MODELL
+    assert modell_index < argv.index("--agent")
+    assert argv == [*befehl[:3], "--model", STANDARD_MODELL, *befehl[3:]]
+    # Idempotent: ein bereits vorhandenes --model wird nicht verdoppelt.
+    wrapper(argv, **kwargs)
+    assert aufrufe[1][0] == argv
+    assert aufrufe[1][0].count("--model") == 1
+
+
+def test_k2_default_agent_runner_liefert_modell_im_echten_argv(
+    tmp_path, monkeypatch
+):
+    _schreibe_beschaffung(tmp_path)
+    aufrufe: list[list[str]] = []
+    def fake_popen(argv, **kwargs):
+        aufrufe.append(list(argv))
+        return _FakeProzess()
+    original = _baue_prozess_start_mit_modell
+    def baue_mit_fake(modell, popen=None):
+        return original(modell, popen=fake_popen)
+    monkeypatch.setattr(
+        "aggregator.e2e_lauf._baue_prozess_start_mit_modell", baue_mit_fake
+    )
+    exit_code, ausgabe, fehler_ausgabe = _haupt(
+        tmp_path, ["--datum", DATUM, "--mit-agent"]
+    )
+    assert exit_code == 0, fehler_ausgabe
+    assert fehler_ausgabe == ""
+    assert len(aufrufe) == 1
+    argv = aufrufe[0]
+    assert argv.count("--model") == 1
+    assert argv.count(STANDARD_MODELL) == 1
+    assert argv[:5] == [
+        "opencode",
+        "run",
+        "--standalone",
+        "--model",
+        STANDARD_MODELL,
+    ]
+    assert argv[argv.index("--agent") + 1] == "news-browser"
+    assert argv[argv.index("--format") + 1] == "json"
+    assert "--auto" in argv
+    assert (tmp_path / "daten" / "laeufe" / DATUM / "auftrag.json").is_file()
+    # CLI-Override --model wird bis in den echten argv durchgereicht.
+    custom_root = tmp_path / "custom"
+    _schreibe_beschaffung(custom_root)
+    exit_code, _, _ = _haupt(
+        custom_root,
+        ["--datum", DATUM, "--mit-agent", "--model", "opencode-go/test"],
+    )
+    assert exit_code == 0
+    assert len(aufrufe) == 2
+    assert aufrufe[1][aufrufe[1].index("--model") + 1] == "opencode-go/test"

@@ -3,9 +3,11 @@
 from __future__ import annotations
 
 import argparse
+import functools
 import json
 import os
 import re
+import subprocess
 import sys
 import tempfile
 import uuid
@@ -30,6 +32,7 @@ from aggregator.writer import SchreibFehler, schreibe_wochendateien
 
 STANDARD_QUELLE = "boerse-stuttgart"
 STANDARD_AGENT = "news-browser"
+STANDARD_MODELL = "opencode-go/hy4-flash"
 KEIN_ERGEBNIS_HINWEIS = "Keine Ergebnisrecherche im A9-Browser-Live-Nachweis"
 _DATUM_MUSTER = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 _ORIGINAL_RUN_OPENCODE = run_opencode
@@ -42,6 +45,42 @@ _STATUS_EXIT_CODES = {
     "erfolg": EXIT_ERFOLG,
     "blockiert": EXIT_BLOCKIERT,
 }
+
+
+def _baue_prozess_start_mit_modell(modell: str, popen=None) -> Callable:
+    """prozess_start-Wrapper: fügt --model <modell> genau einmal in argv ein.
+
+    Der Wrapper wird an opencode_runner.run_opencode übergeben; die
+    Prozesslogik bleibt dort (A6). Die Reihenfolge der übrigen Argumente
+    bleibt unverändert.
+    """
+
+    def prozess_start(befehl, **kwargs):
+        argv = list(befehl)
+        if not any(
+            arg == "--model" or arg.startswith("--model=") for arg in argv
+        ):
+            einfg_index = next(
+                (
+                    i
+                    for i, arg in enumerate(argv)
+                    if arg in ("--agent", "--format")
+                ),
+                None,
+            )
+            if einfg_index is None:
+                einfg_index = next(
+                    (
+                        i + 1
+                        for i, arg in enumerate(argv)
+                        if arg == "--standalone"
+                    ),
+                    len(argv),
+                )
+            argv[einfg_index:einfg_index] = ["--model", modell]
+        return (popen if popen is not None else subprocess.Popen)(argv, **kwargs)
+
+    return prozess_start
 
 
 class KeinErgebnisRunner:
@@ -154,6 +193,12 @@ def _erstelle_parser() -> argparse.ArgumentParser:
         help=f"Quellen-ID (Default: {STANDARD_QUELLE})",
     )
     parser.add_argument(
+        "--model",
+        default=STANDARD_MODELL,
+        metavar="ID",
+        help=f"OpenCode-Modell (Default: {STANDARD_MODELL})",
+    )
+    parser.add_argument(
         "--mit-agent",
         dest="mit_agent",
         action="store_true",
@@ -245,6 +290,7 @@ def fuehre_e2e_aus(
     agent_runner=None,
     uhr: Callable[[], datetime] = uhr_jetzt,
     opencode_bin: str = "opencode",
+    modell: str = STANDARD_MODELL,
 ) -> E2ELaufErgebnis:
     """Liest die Beschaffungsbelege und führt A2 → A3 → A4 aus."""
 
@@ -333,6 +379,15 @@ def fuehre_e2e_aus(
             fehler_code=fehler_code,
         )
 
+    if agent_runner is not None and (
+        agent_runner is opencode_runner.run_opencode
+        or agent_runner is _ORIGINAL_RUN_OPENCODE
+    ):
+        # Default-Runner: --model via prozess_start, A6 bleibt unverändert.
+        agent_runner = functools.partial(
+            agent_runner,
+            prozess_start=_baue_prozess_start_mit_modell(modell),
+        )
     if agent_runner is not None:
         belegpfad_rel = _relativ(artikel_pfad, root)
         prompt = (
@@ -680,6 +735,7 @@ def haupt(
             runner=runner,
             agent_runner=agent_effektiv,
             uhr=uhr,
+            modell=args.model,
         )
     except ValueError as exc:
         print(f"Fehler: {exc}", file=fehler_ausgabe)
