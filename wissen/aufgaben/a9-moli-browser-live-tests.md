@@ -3,9 +3,9 @@ type: Task
 title: 'A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen'
 description: Echte Moli-Browser-Anbindung und ausführbarer Live-Lauf, der für A1
   und künftige Aufgaben ein prüfbares Ergebnis mit Belegen erzeugt.
-task_status: im Test
-phase: 6 Test
-aktuell: "tester: finaler P15-Live-E2E Hy4 (16.12.-Artikel, donnerstag.txt, Screenshots)"
+task_status: zur Abnahme
+phase: 9 Abnahme
+aktuell: ""
 priority: hoch
 assigned_to: coder
 user_story: /projekt/user-stories/us-05-agentischer-browser-worker.md

@@ -18,16 +18,16 @@ tags: [features, steuerung]
 
 # Offene Features
 
-- [Tagesvorschau-Aggregation](/features/tagesvorschau-aggregation.md) — Börse-Stuttgart-TAGESVORSCHAU finden, Termine zerlegen, Ergebnisse recherchieren, Wochendateien befüllen. **Priorität hoch** **Status in Umsetzung** (A1, A2, A3 und A4 zur Abnahme)
+- [Tagesvorschau-Aggregation](/features/tagesvorschau-aggregation.md) — Börse-Stuttgart-TAGESVORSCHAU finden, Termine zerlegen, Ergebnisse recherchieren, Wochendateien befüllen. **Priorität hoch** **Status in Umsetzung** (A1, A2, A3, A4 und A9 zur Abnahme)
   - [A1: Tagesvorschau auf Börse Stuttgart finden und Artikel extrahieren](/aufgaben/a1-tagesvorschau-erfassen.md)
   - [A2: Termine aus der Tagesvorschau strukturiert zerlegen](/aufgaben/a2-termine-strukturieren.md)
   - [A3: Ergebnis je Termin im Internet recherchieren](/aufgaben/a3-ergebnisse-recherchieren.md)
   - [A4: Informationen tagesgenau in Wochendateien ablegen](/aufgaben/a4-wochendateien-befuellen.md)
-  - [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md)
-- [Agentischer Browser-Worker](/features/agentischer-browser-worker.md) — Menschenähnliche Moli-Navigation über OpenCode mit Blockade- und Beleg-Erkennung. **Priorität hoch** **Status in Umsetzung** (A5 und A8 zur Abnahme, A9 offen)
+  - [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md) — umgesetzt, zur Abnahme (Phase 9 Abnahme)
+- [Agentischer Browser-Worker](/features/agentischer-browser-worker.md) — Menschenähnliche Moli-Navigation über OpenCode mit Blockade- und Beleg-Erkennung. **Priorität hoch** **Status in Umsetzung** (A5, A8 und A9 zur Abnahme)
   - [A5: Agentischer Browser-Worker mit menschenähnlicher Navigation](/aufgaben/a5-agentischer-browser-worker.md) — umgesetzt, zur Abnahme (Phase 9 Abnahme)
   - [A8: Laufnachweis, Fehlerbehandlung und manueller Fallback](/aufgaben/a8-laufnachweis-und-fallback.md) — umgesetzt, zur Abnahme (Phase 9 Abnahme)
-  - [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md)
+  - [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md) — umgesetzt, zur Abnahme (Phase 9 Abnahme)
 - [Erweiterbare Informationsquellen](/features/erweiterbare-quellen.md) — Quellen-Registry und gemeinsames Modell für zehn weitere Aggregationsaufgaben. **Priorität mittel** **Status offen**
   - [A7: Erweiterbare Quellenarchitektur für zehn weitere Aggregationsaufgaben](/aufgaben/a7-erweiterbare-quellen.md)
 
