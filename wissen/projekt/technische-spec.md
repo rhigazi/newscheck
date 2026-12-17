@@ -110,8 +110,8 @@ opencode run --standalone --agent news-browser --format json --auto \
 
 ## Beschaffungseinstieg `recherche_lauf` (Option c)
 
-- **CLI:** `python3 -m aggregator.recherche_lauf [--datum YYYY-MM-DD] [--profil PFAD] [--uebersicht-url URL] [--port N] [--moli-bin PFAD] [--max-klicks N] [--layout lazy|realtime|mock] [--timeout S]`.
-- **Optionen/Defaults:** `--datum` = Vortag in `Europe/Berlin` (`bezugsdatum_standard`), `--profil` = `.browser-profile/`, `--uebersicht-url` = Börse-Stuttgart-Übersicht, `--port` = freier Port, `--moli-bin` = `/root/.local/bin/moli`, `--max-klicks` = `15`, `--layout` = `mock` (Hydration; `MoliServeTransport` selbst bleibt Default `lazy`), `--timeout` = `60.0` s. Ungültige Argumente → Exit `2` (stderr, keine Dateien).
+- **CLI:** `python3 -m aggregator.recherche_lauf [--datum YYYY-MM-DD] [--profil PFAD] [--uebersicht-url URL] [--port N] [--moli-bin PFAD] [--max-klicks N] [--timeout S]`.
+- **Optionen/Defaults:** `--datum` = Vortag in `Europe/Berlin` (`bezugsdatum_standard`), `--profil` = `.browser-profile/`, `--uebersicht-url` = Börse-Stuttgart-Übersicht, `--port` = freier Port, `--moli-bin` = `/root/.local/bin/moli`, `--max-klicks` = `15`, `--timeout` = `60.0` s. Ungültige Argumente → Exit `2` (stderr, keine Dateien).
 - **Ablageorte:** `daten/roh/<datum>/uebersicht.html`, `uebersicht_klicks.json`, `artikel.html`, `artikel.txt`, `artikel.png` (Erfolg) bzw. `blockade_uebersicht.png`/`blockade_artikel.png` (Blockade); `daten/laeufe/<datum>/lauf.json` im bestehenden `Laufbericht`-Format. Stdout nennt `status`, `artikel_url`, `klicks`, `laufbericht`, `beleg_*`, ggf. `fehler_code`/`fehler`.
 - **Exit-Codes:** `0` = erfolg, `3` = blockiert, `1` = `nicht_gefunden`/`fehler` (inkl. `hydration_timeout`, `screenshot_fehler`), `2` = Aufruffehler. `aggregator/live_lauf.py` bleibt für den Ein-Seiten-Pfad und T28–T30 unverändert.
 
@@ -226,7 +226,7 @@ Quellen: https://... (abgerufen 2026-12-16T18:00:00+01:00)
 
 - **CLI:** `python3 -m aggregator run [--datum YYYY-MM-DD] [--quelle ID] [--dry-run] [--force]`
 - **Live-Einstieg:** `python3 -m aggregator.live_lauf [--datum YYYY-MM-DD] [--profil PFAD] [--uebersicht-url URL] [--port N] [--moli-bin PFAD]`; Belege `daten/roh/<datum>/uebersicht.html`, `artikel.html`, `artikel.txt`, `artikel.png` (Erfolg; Pflicht) bzw. `blockade_uebersicht.png`/`blockade_artikel.png`, Laufbericht `daten/laeufe/<datum>/lauf.json`.
-- **Beschaffung:** `python3 -m aggregator.recherche_lauf [--datum YYYY-MM-DD] [--profil PFAD] [--uebersicht-url URL] [--port N] [--moli-bin PFAD] [--max-klicks N] [--layout lazy|realtime|mock] [--timeout S]`; Belege `daten/roh/<datum>/{uebersicht.html,uebersicht_klicks.json,artikel.html,artikel.txt,artikel.png}` (bei Blockade `blockade_*.png`), `daten/laeufe/<datum>/lauf.json`, Exit `0/1/2/3`, Stdout inkl. `klicks=…`.
+- **Beschaffung:** `python3 -m aggregator.recherche_lauf [--datum YYYY-MM-DD] [--profil PFAD] [--uebersicht-url URL] [--port N] [--moli-bin PFAD] [--max-klicks N] [--timeout S]`; Belege `daten/roh/<datum>/{uebersicht.html,uebersicht_klicks.json,artikel.html,artikel.txt,artikel.png}` (bei Blockade `blockade_*.png`), `daten/laeufe/<datum>/lauf.json`, Exit `0/1/2/3`, Stdout inkl. `klicks=…`.
 - **Live-E2E:** `python3 -m aggregator.e2e_lauf [--datum YYYY-MM-DD] [--termin-datum YYYY-MM-DD] [--quelle ID] [--mit-agent]`; `daten/laeufe/<datum>/e2e.json`, Wochendatei `montag.txt` … `samstag.txt`, Archiv `daten/archiv/wochendateien/<lauf_id>/`, optional `auftrag.json`/`opencode_events.jsonl`/`agent_antwort.txt`.
 - **OpenCode-Auftrag:** JSON-Datei mit Quelle, Bezugsdatum, Zielstruktur, Ausgabepfad für Agenten-Ergebnis; Antwort des Agenten als JSON.
 - **Dateien:** Wochendateien, `daten/roh/<datum>/`, `daten/laeufe/<datum>/lauf.json`.

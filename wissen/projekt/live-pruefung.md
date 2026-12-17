@@ -32,11 +32,11 @@ Der Beschaffungs- und Browser-Einstieg für den erweiterten Live-Nachweis:
 ```bash
 python3 -m aggregator.recherche_lauf [--datum YYYY-MM-DD] [--profil PFAD] \
   [--uebersicht-url URL] [--port N] [--moli-bin PFAD] \
-  [--max-klicks N] [--layout lazy|realtime|mock] [--timeout S]
+  [--max-klicks N] [--timeout S]
 ```
 
 - **Start:** `MoliPagingBrowser` (`aggregator/recherche_browser.py`) startet `moli serve` über `MoliServeTransport` mit persistentem Profil und führt die hydratisierte Suche samt Rückwärtsblättern ohne manuelle Zwischenschritte aus.
-- **Optionen:** `--datum` setzt das Bezugsdatum (`YYYY-MM-DD`; Standard Vortag in `Europe/Berlin`), `--profil` das Moli-Profil (Standard `.browser-profile/`), `--uebersicht-url` die Übersichtsseite (Standard Börse-Stuttgart), `--port` den Moli-Port (Standard freier Port), `--moli-bin` den Moli-Pfad (Standard `/root/.local/bin/moli`), `--max-klicks` die maximale Klickzahl (Standard `15`), `--layout` `lazy|realtime|mock` (Standard `mock` für die Hydration; `MoliServeTransport` selbst bleibt Default `lazy`), `--timeout` das Gesamt-Timeout in Sekunden (Standard `60`).
+- **Optionen:** `--datum` setzt das Bezugsdatum (`YYYY-MM-DD`; Standard Vortag in `Europe/Berlin`), `--profil` das Moli-Profil (Standard `.browser-profile/`), `--uebersicht-url` die Übersichtsseite (Standard Börse-Stuttgart), `--port` den Moli-Port (Standard freier Port), `--moli-bin` den Moli-Pfad (Standard `/root/.local/bin/moli`), `--max-klicks` die maximale Klickzahl (Standard `15`), `--timeout` das Gesamt-Timeout in Sekunden (Standard `60`).
 - **Default-Datum:** Vortag in `Europe/Berlin` (`bezugsdatum_standard`); ein explizites `--datum` wird unverändert verwendet; ungültige Argumente brechen mit Exit-Code `2` ab (Meldung auf stderr, keine Dateien).
 - **Ausgabe auf Stdout:** `status=…`, `artikel_url=…`, `klicks=…`, `laufbericht=…`, je Beleg `beleg_<schlüssel>=…` sowie bei Bedarf `fehler_code=…` und `fehler=…`.
 - **Exit-Codes:** wie in der Tabelle unten (`0`/`1`/`2`/`3`).
