@@ -56,6 +56,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 - **Begründung:** Alle vier Punkte sind fachlich tragfähig, reversibel und halten den Live-Nachweis für die Projektleitung prüfbar; Q1 bewahrt die S1-Belege, Q4 verhindert stille Erfolgsmeldungen ohne Beleg.
 - **Auswirkung:** Umsetzung P1–P5 startet; die Planung bleibt in der A9-Aufgabe dokumentiert, S1/S2 werden durch den `tester` ausgeführt.
 
+## 2026-12-17: A11 – gebündelte Internet-Recherche der Termine mit Quellenpflicht
+
+- **Aufgabe:** [A11: Ergebnisse der Vortags-Termine im Internet recherchieren](/aufgaben/a11-ergebnisrecherche-im-internet.md)
+- **Kontext:** Die Termine der Vorschau vom Vortag sollen im Internet recherchiert werden, um das Ergebnis (Zahlen + Interpretation aus Nachrichten) zu verstehen und in die Tagesdatei des Folgetags zu schreiben. A3 stellt das Datenmodell und die Normalisierung bereit, A4 schreibt `Ergebnis/Status/Quellen` bereits; es fehlt aber ein echter Runner – `e2e_lauf.py` nutzt `KeinErgebnisRunner()`, daher waren beim letzten Lauf alle 32 Ergebnisfelder leer. Die Projektleitung hat der Empfehlung zugestimmt: gebündelter Agentendurchlauf (ein `auftrag.json` mit allen Terminen), Hy4 flash, Quellenpflicht, Fail-closed, später ausbaubar.
+- **Entscheidung:** Neue Aufgabe **A11** (A10 bleibt verworfen und wird nicht wiederverwendet) mit `freigabe: true` aufgrund der ausdrücklichen Zustimmung. Umsetzung: neuer `RechercheRunner` plus neuer Agent `rechercheur` (`websearch`/`webfetch` erlaubt, Schreiben nur `daten/laeufe/**`), der Ergebnisse als `recherche_ergebnisse.json` ablegt; A3 normalisiert, A4 schreibt in `donnerstag.txt`. Jeder „gefunden"-Eintrag braucht mindestens eine echte URL; ohne Fund → `nicht_gefunden` mit Hinweis, niemals erfundene Zahlen. Erst 3 Termine live validieren, dann alle 29. Verdrahtung in `e2e_lauf.py` erst nach dem A9-Finallauf, um Dateikonflikte zu vermeiden.
+- **Begründung:** Gebündelt ist effizienter als 29 Einzelsuchen und nutzt die vorhandene opencode-Infrastruktur; die Quellenpflicht und Fail-closed-Regel sichern die Projektregel „keine erfundenen Fakten". Ein eigener Agent hält die Rechte fail-closed und berührt A5/A6-Dateien nicht.
+- **Auswirkung:** Neu: `wissen/aufgaben/a11-ergebnisrecherche-im-internet.md`; angepasst: `wissen/aufgaben/index.md`. Keine sofortige Änderung an `aggregator/e2e_lauf.py` (A9 läuft). Keine neuen Abhängigkeiten.
+
 ## 2026-12-17: Zieltag ist der Folgetag (Donnerstag), nicht der Artikeltag
 
 - **Aufgabe:** [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md)
