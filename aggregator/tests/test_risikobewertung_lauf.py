@@ -418,9 +418,10 @@ def test_a12_02_a11_block_wird_nur_lesend_als_tagesvorschau_genommen():
         bestand, bezugsdatum=BEZUGSDATUM
     )
 
-    assert len(termine) == 3  # nur der aktuelle (letzte) Block
+    assert len(termine) == 4  # alle Blöcke, nach Termin-ID dedupliziert
     assert all(isinstance(t, Termin) for t in termine)
     assert {t.subjekt for t in termine} == {
+        "Alter Termin aus Vorlauf",
         "Thyssenkrupp Nucera",
         "Verbraucherpreise 11/26",
         "Handelsbilanz 11/26",
@@ -428,23 +429,58 @@ def test_a12_02_a11_block_wird_nur_lesend_als_tagesvorschau_genommen():
     assert len([t for t in termine if t.quelle_url]) == 2
     assert bestand.read_bytes() == vorher  # keine einzige Byte-Änderung
 
-    alle = lies_tagesvorschau_aus_zieldatei(
-        bestand, bezugsdatum=BEZUGSDATUM, nur_letzter_block=False
-    )
-    assert len(alle) == 4  # inkl. des Vorlaufs
-
 
 def test_a12_02_a11_termine_sind_bewertbar_ohne_beleg_bleiben_nicht_gefunden():
     termine = lies_tagesvorschau_aus_zieldatei(
         FIXTURES / "donnerstag_bestand.txt", bezugsdatum=BEZUGSDATUM
     )
     bewertungen = bewerte_termine(termine)
-    assert len(bewertungen) == 3
-    assert [b.status for b in bewertungen].count("nicht_gefunden") == 1
+    assert len(bewertungen) == 4
+    assert [b.status for b in bewertungen].count("nicht_gefunden") == 2
     preise = [b for b in bewertungen if b.titel == "Verbraucherpreise 11/26"]
     assert preise[0].status == "veroeffentlicht"
     assert preise[0].regel == "okf-regeln/regel-zinsangst-good-news-bad-news"
     assert "donnerstag" in preise[0].quelle
+
+
+def test_a12_02_recherchierte_variante_gewinnt_gegen_unrecherchiertes_duplikat(
+    tmp_path,
+):
+    """Ein jüngerer leerer Block darf keine echten A11-Belege verdrängen."""
+
+    aelter = (
+        "===== NEWSCHECK-AGGREGAT | 2026-12-17 | boerse-stuttgart | lauf=aelter =====\n"
+        "[TERMINE KONJUNKTUR]\n"
+        "Termin: 14:30 | USA | Verbraucherpreise 11/26\n"
+        "Beschreibung: Verbraucherpreise 11/26\n"
+        "Ergebnis: Echte Meldung.\n"
+        "Status: veroeffentlicht\n"
+        "Quellen: https://www.reuters.com/world/uk/uk-inflation-2026-12-16 "
+        "(abgerufen 2026-12-17T08:00:00+01:00)\n"
+        "===== ENDE NEWSCHECK-AGGREGAT | lauf=aelter ====="
+    )
+    neuer = (
+        "===== NEWSCHECK-AGGREGAT | 2026-12-17 | boerse-stuttgart | lauf=neuer =====\n"
+        "[TERMINE KONJUNKTUR]\n"
+        "Termin: 14:30 | USA | Verbraucherpreise 11/26\n"
+        "Beschreibung: Verbraucherpreise 11/26\n"
+        "Ergebnis:\n"
+        "Status: nicht_gefunden\n"
+        "Quellen: -\n"
+        "===== ENDE NEWSCHECK-AGGREGAT | lauf=neuer ====="
+    )
+    ziel = tmp_path / "donnerstag.txt"
+    for bloecke in ((aelter, neuer), (neuer, aelter)):
+        ziel.write_text("\n\n".join(bloecke) + "\n", encoding="utf-8")
+        termine = lies_tagesvorschau_aus_zieldatei(
+            ziel, bezugsdatum=BEZUGSDATUM
+        )
+        assert len(termine) == 1  # kein Duplikat
+        assert (termine[0].quelle_url or "").startswith(
+            "https://www.reuters.com/"
+        )
+        assert "#lauf=aelter" in (termine[0].rohdaten_pfad or "")
+        assert bewerte_eintrag(termine[0]).status == "veroeffentlicht"
 
 
 def test_a12_06_runner_nimmt_a11_tagesvorschau_zusaetzlich_auf(tmp_path):
@@ -458,8 +494,8 @@ def test_a12_06_runner_nimmt_a11_tagesvorschau_zusaetzlich_auf(tmp_path):
         lauf_id="a12runnerA11",
     )
     assert ergebnis.status == "erfolg"
-    assert len(ergebnis.tages_termine) == 3
-    assert len(ergebnis.bewertungen) == len(ergebnis.termine) + 3
+    assert len(ergebnis.tages_termine) == 4
+    assert len(ergebnis.bewertungen) == len(ergebnis.termine) + 4
     assert "# TAGESVORSCHAU" in ergebnis.bericht
     assert ergebnis.schreib_ergebnis is None
     assert bestand.read_bytes() == vorher

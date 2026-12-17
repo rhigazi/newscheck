@@ -20,7 +20,7 @@ Für den aktuellen Handelstag und die Folgetage werden Termine aus der A11-Tages
 
 # Umsetzungsstand
 
-- [A12: Risikobewertung aus Tages- und Wochenvorschau](/aufgaben/a12-risikobewertung-tages-und-wochenvorschau.md) — umgesetzt, zur Abnahme (Phase 9 Abnahme): `aggregator/risikobewertung_lauf.py` mit Runner, Writer und Lock; 32 fokussierte und 76 Nachbartests grün. Live-Probe gegen echte Rohdaten (115 Wochenvorschau- + 31 Tages-Termine, 146 Bewertungen), Bestandsinhalt byte-identisch, Idempotenz pro `lauf_id` verifiziert.
+- [A12: Risikobewertung aus Tages- und Wochenvorschau](/aufgaben/a12-risikobewertung-tages-und-wochenvorschau.md) — umgesetzt, zur Abnahme (Phase 9 Abnahme): `aggregator/risikobewertung_lauf.py` mit Runner, Writer und Lock; 32 fokussierte und 76 Nachbartests grün. Live-Probe gegen echte Rohdaten (115 Wochenvorschau- + 30 A11-Termine, 145 Bewertungen, alle mit echtem Beleg), Bestandsinhalt byte-identisch, Idempotenz pro `lauf_id` verifiziert, 441/441 Tests grün.
 
 # User Stories
 

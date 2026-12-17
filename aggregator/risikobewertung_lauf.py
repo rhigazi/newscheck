@@ -632,10 +632,10 @@ def _parse_a11_block(
     quelle: str,
     rohdaten_pfad: str,
     lauf_id: str,
-) -> list[ParserTermin]:
-    """Wandelt die Terminzeilen eines A11-Blocks in ``parser.Termin`` um."""
+) -> list[tuple[ParserTermin, str]]:
+    """Wandelt die Terminzeilen eines A11-Blocks in ``(Termin, Status)`` um."""
 
-    termine: list[ParserTermin] = []
+    termine: list[tuple[ParserTermin, str]] = []
     kategorie = ""
     aktuell: dict[str, Any] | None = None
 
@@ -649,27 +649,30 @@ def _parse_a11_block(
         subjekt = aktuell["subjekt"]
         urls = aktuell["quellen"]
         termine.append(
-            ParserTermin(
-                termin_id=_parser_termin_id(
-                    quelle,
-                    datum_text,
-                    kategorie,
-                    aktuell["uhrzeit"],
-                    subjekt,
-                    beschreibung,
+            (
+                ParserTermin(
+                    termin_id=_parser_termin_id(
+                        quelle,
+                        datum_text,
+                        kategorie,
+                        aktuell["uhrzeit"],
+                        subjekt,
+                        beschreibung,
+                    ),
+                    quelle=quelle,
+                    bezugsdatum=bezugsdatum,
+                    termin_datum=datum_text,
+                    kategorie=kategorie,
+                    uhrzeit=aktuell["uhrzeit"],
+                    land=aktuell["land"],
+                    subjekt=subjekt,
+                    beschreibung=beschreibung,
+                    quelle_url=urls[0] if urls else None,
+                    rohdaten_pfad=(
+                        f"{rohdaten_pfad}#lauf={lauf_id}" if urls else None
+                    ),
                 ),
-                quelle=quelle,
-                bezugsdatum=bezugsdatum,
-                termin_datum=datum_text,
-                kategorie=kategorie,
-                uhrzeit=aktuell["uhrzeit"],
-                land=aktuell["land"],
-                subjekt=subjekt,
-                beschreibung=beschreibung,
-                quelle_url=urls[0] if urls else None,
-                rohdaten_pfad=(
-                    f"{rohdaten_pfad}#lauf={lauf_id}" if urls else None
-                ),
+                aktuell["status"] or "nicht_gefunden",
             )
         )
         aktuell = None
@@ -690,6 +693,7 @@ def _parse_a11_block(
                 "beschreibung": "",
                 "quellen": [],
                 "fortsetzungen": [],
+                "status": "",
             }
             continue
         if aktuell is None:
@@ -698,7 +702,9 @@ def _parse_a11_block(
             aktuell["beschreibung"] = zeile[len("Beschreibung: ") :].strip()
         elif zeile.startswith("Quellen: "):
             aktuell["quellen"].extend(_URL.findall(zeile))
-        elif zeile.startswith(("Ergebnis:", "Status:")):
+        elif zeile.startswith("Status: "):
+            aktuell["status"] = zeile[len("Status: ") :].strip()
+        elif zeile.startswith("Ergebnis:"):
             continue
         elif zeile:
             aktuell["fortsetzungen"].append(zeile)
@@ -707,31 +713,36 @@ def _parse_a11_block(
     return termine
 
 
-def lies_tagesvorschau_aus_zieldatei(
-    pfad: Path,
-    *,
-    bezugsdatum: date,
-    nur_letzter_block: bool = True,
-) -> list[ParserTermin]:
-    """Liest die vorhandenen A11-Termine der Zieldatei — strikt nur lesend.
+def _a11_wertigkeit(kandidat: tuple[ParserTermin, str]) -> int:
+    """Rangiert Varianten desselben Termins nach Beleg und A11-Status."""
 
-    Standardmäßig wird nur der aktuelle (letzte) NEWSCHECK-AGGREGAT-Block
-    übernommen, damit frühere Läufe nicht mehrfach in die Bewertung eingehen.
+    termin, status = kandidat
+    beleg = bool(termin.quelle_url or termin.rohdaten_pfad)
+    if beleg and status == "veroeffentlicht":
+        return 2
+    if beleg or status == "veroeffentlicht":
+        return 1
+    return 0
+
+
+def lies_tagesvorschau_aus_zieldatei(
+    pfad: Path, *, bezugsdatum: date
+) -> list[ParserTermin]:
+    """Liest die A11-Termine der Zieldatei — strikt nur lesend.
+
+    Es werden alle ``NEWSCHECK-AGGREGAT``-Blöcke berücksichtigt, pro
+    Termin-ID dedupliziert und die Variante mit echtem Beleg bzw.
+    ``Status: veroeffentlicht`` behalten. Ein jüngerer, unrecherchierter
+    Block verdrängt damit keine ältere Fassung mit echten Quellen.
     """
 
     ziel = Path(pfad)
     if not ziel.is_file():
         return []
     zeilen = ziel.read_text(encoding="utf-8").splitlines()
-    starts = [i for i, zeile in enumerate(zeilen) if _A11_KOPF.match(zeile)]
-    if not starts:
-        return []
-    if nur_letzter_block:
-        starts = starts[-1:]
-
-    termine: list[ParserTermin] = []
-    for start in starts:
-        kopf = _A11_KOPF.match(zeilen[start])
+    kandidaten: dict[str, tuple[ParserTermin, str]] = {}
+    for start, zeile in enumerate(zeilen):
+        kopf = _A11_KOPF.match(zeile)
         if kopf is None:
             continue
         ende = next(
@@ -742,17 +753,24 @@ def lies_tagesvorschau_aus_zieldatei(
             ),
             len(zeilen),
         )
-        termine.extend(
-            _parse_a11_block(
-                zeilen[start + 1 : ende],
-                datum_text=kopf.group("datum"),
-                bezugsdatum=bezugsdatum.isoformat(),
-                quelle=kopf.group("quelle").strip(),
-                rohdaten_pfad=ziel.as_posix(),
-                lauf_id=kopf.group("lauf").strip(),
-            )
-        )
-    return termine
+        for termin, status in _parse_a11_block(
+            zeilen[start + 1 : ende],
+            datum_text=kopf.group("datum"),
+            bezugsdatum=bezugsdatum.isoformat(),
+            quelle=kopf.group("quelle").strip(),
+            rohdaten_pfad=ziel.as_posix(),
+            lauf_id=kopf.group("lauf").strip(),
+        ):
+            bisher = kandidaten.get(termin.termin_id)
+            if bisher is None or _a11_wertigkeit(
+                (termin, status)
+            ) > _a11_wertigkeit(bisher):
+                kandidaten[termin.termin_id] = (termin, status)
+
+    return sorted(
+        (termin for termin, _ in kandidaten.values()),
+        key=lambda t: (t.termin_datum, t.uhrzeit or "", t.subjekt),
+    )
 
 
 def lade_erwartung(
