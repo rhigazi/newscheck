@@ -404,3 +404,92 @@ def schreibe_wochendateien(
     return SchreibErgebnis(
         tuple(geschrieben), tuple(uebersprungen), tuple(archiviert)
     )
+
+
+NACHRICHTEN_ABSCHNITT = "# MORNING BRIEFING"
+_NACHRICHTEN_MARKER = "<!-- NEWSCHECK-NACHRICHTENTEXTE lauf="
+
+
+def _enthaelt_nachrichtentexte(inhalt: str, lauf_id: str) -> bool:
+    return f"{_NACHRICHTEN_MARKER}{lauf_id} -->" in inhalt
+
+
+def formatiere_nachrichtentexte(
+    eintraege: Sequence[object],
+    *,
+    datum: date | datetime | str,
+    lauf_id: str,
+) -> str:
+    """Formatiert den additiven Abschnitt — ausschließlich Text, keine URLs."""
+
+    eintraege_liste = list(eintraege)
+    if not eintraege_liste:
+        return ""
+    if _zu_datum(datum) is None:
+        raise ValueError("datum ist nicht als Datum lesbar")
+    lauf = _validiere_lauf_id(lauf_id)
+
+    zeilen = [
+        NACHRICHTEN_ABSCHNITT,
+        "",
+        f"{_NACHRICHTEN_MARKER}{lauf} -->",
+        "",
+    ]
+    for eintrag in eintraege_liste:
+        uhrzeit = _normalisiere_text(_feld(eintrag, "uhrzeit")) or "-"
+        titel = _normalisiere_text(_feld(eintrag, "titel")) or "-"
+        titel = re.sub(r"^\d{2}:\d{2}\s+", "", titel)
+        zeilen.append(f"## {uhrzeit} {titel}")
+        zeilen.append("")
+        status = _normalisiere_text(_feld(eintrag, "status")) or "nicht_gefunden"
+        if status == "gefunden":
+            text = _normalisiere_text(_feld(eintrag, "text"))
+            zeilen.append(text or "nicht_gefunden: leerer Artikeltext")
+        else:
+            hinweis = _normalisiere_text(_feld(eintrag, "hinweis")) or "kein Hinweis"
+            zeilen.append(f"nicht_gefunden: {hinweis}")
+        zeilen.append("")
+    return "\n".join(zeilen).rstrip() + "\n"
+
+
+def schreibe_nachrichtentexte(
+    eintraege: Sequence[object],
+    *,
+    datum: date | datetime | str,
+    ziel: str | Path,
+    lauf_id: str,
+    projekt_root: Path = Path("."),
+) -> SchreibErgebnis:
+    """Hängt den Abschnitt additiv an die Tagesdatei; bestehendes bleibt erhalten."""
+
+    eintraege_liste = list(eintraege)
+    if not eintraege_liste:
+        return SchreibErgebnis()
+    lauf = _validiere_lauf_id(lauf_id)
+    ziel_pfad = Path(ziel)
+    root = Path(projekt_root)
+    block = formatiere_nachrichtentexte(eintraege_liste, datum=datum, lauf_id=lauf)
+
+    try:
+        with _datei_locks([ziel_pfad], root):
+            alt_bytes = ziel_pfad.read_bytes() if ziel_pfad.exists() else b""
+            try:
+                alt_text = alt_bytes.decode("utf-8")
+            except UnicodeDecodeError as exc:
+                raise SchreibFehler(f"Ziel {ziel_pfad} ist nicht UTF-8-dekodierbar") from exc
+
+            if _enthaelt_nachrichtentexte(alt_text, lauf):
+                return SchreibErgebnis(uebersprungen=(ziel_pfad,))
+
+            if alt_text.strip():
+                basis = alt_text if alt_text.endswith("\n") else alt_text + "\n"
+                neuer_inhalt = basis + "\n" + block
+            else:
+                neuer_inhalt = block
+            _schreibe_bytes_atomar(ziel_pfad, neuer_inhalt.encode("utf-8"))
+    except SchreibFehler:
+        raise
+    except Exception as exc:
+        raise SchreibFehler("Nachrichtentexte konnten nicht geschrieben werden") from exc
+
+    return SchreibErgebnis(geschrieben=(ziel_pfad,))

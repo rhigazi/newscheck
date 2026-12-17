@@ -28,8 +28,14 @@ from aggregator.recherche import (
     RechercheAuftrag,
     recherchiere_termine,
 )
+from aggregator.nachrichten_texte import sammle_nachrichtentexte
 from aggregator.recherche_runner import recherchiere_gebuendelt
-from aggregator.writer import SchreibFehler, schreibe_wochendateien
+from aggregator.writer import (
+    SchreibFehler,
+    schreibe_nachrichtentexte,
+    schreibe_wochendateien,
+    wochendatei_fuer,
+)
 
 STANDARD_QUELLE = "boerse-stuttgart"
 STANDARD_AGENT = "news-browser"
@@ -216,6 +222,15 @@ def _erstelle_parser() -> argparse.ArgumentParser:
         help=(
             "Recherchiert die Termine gebündelt mit dem Agenten rechercheur "
             "(Default: KeinErgebnisRunner, also keine Ergebnisrecherche)"
+        ),
+    )
+    parser.add_argument(
+        "--mit-nachrichtentexten",
+        dest="mit_nachrichtentexten",
+        action="store_true",
+        help=(
+            "Ergänzt die Tagesdatei additiv um vollständige Morning-Briefing- und "
+            "PRESSESPIEGEL-Artikeltexte (opt-in, Default unverändert)"
         ),
     )
     return parser
@@ -789,6 +804,22 @@ def haupt(
             uhr=uhr,
             modell=args.model,
         )
+        if args.mit_nachrichtentexten:
+            ziel_datum = bezug + timedelta(days=1)
+            if args.termin_datum is not None and ergebnis.termin_datum:
+                effektiv = _optional_datum(ergebnis.termin_datum, "termin_datum")
+                if effektiv is not None:
+                    ziel_datum = effektiv
+            eintraege = sammle_nachrichtentexte(
+                root, ziel_datum.isoformat(), projekt_root=root
+            )
+            schreibe_nachrichtentexte(
+                eintraege,
+                datum=ziel_datum,
+                ziel=root / wochendatei_fuer(ziel_datum, bezug),
+                lauf_id=ergebnis.lauf_id,
+                projekt_root=root,
+            )
     except ValueError as exc:
         print(f"Fehler: {exc}", file=fehler_ausgabe)
         return EXIT_AUFRUFFEHLER

@@ -1,0 +1,31 @@
+Altbestand aus früheren Läufen
+
+===== NEWSCHECK-AGGREGAT | 2026-12-17 | boerse-stuttgart | lauf=1d7ea5353adf =====
+[SONSTIGE TERMINE]
+Termin: 11:00 | DEU | Alter Termin aus Vorlauf
+Beschreibung: Alter Termin aus Vorlauf
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+===== ENDE NEWSCHECK-AGGREGAT | lauf=1d7ea5353adf =====
+
+===== NEWSCHECK-AGGREGAT | 2026-12-17 | boerse-stuttgart | lauf=fb015b8f7f58 =====
+[TERMINE UNTERNEHMEN]
+Termin: 07:00 | DEU | Thyssenkrupp Nucera
+Beschreibung: Thyssenkrupp Nucera, Jahreszahlen (endgültig)
+Ergebnis: Jahreszahlen bestätigt.
+Status: veroeffentlicht
+Quellen: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=494520184603301274 (abgerufen 2026-12-17T08:32:18+01:00)
+
+[TERMINE KONJUNKTUR]
+Termin: 14:30 | USA | Verbraucherpreise 11/26
+Beschreibung: Verbraucherpreise 11/26
+Ergebnis: US-Verbraucherpreise über Erwartung.
+Status: veroeffentlicht
+Quellen: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=2050066292215185600 (abgerufen 2026-12-17T08:32:21+01:00)
+Termin: 00:50 | JPN | Handelsbilanz 11/26
+Beschreibung: Handelsbilanz 11/26
+Ergebnis:
+Status: nicht_gefunden
+Quellen: -
+===== ENDE NEWSCHECK-AGGREGAT | lauf=fb015b8f7f58 =====
