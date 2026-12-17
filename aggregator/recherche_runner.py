@@ -4,11 +4,12 @@ from __future__ import annotations
 
 import functools
 import json
+import os
 import re
 import subprocess
 from collections.abc import Callable, Iterable, Mapping, Sequence
 from dataclasses import asdict, dataclass, replace
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
 from typing import Protocol
 from urllib.parse import urlsplit
@@ -17,6 +18,7 @@ from aggregator.beschaffung import MoliBrowser, uhr_jetzt
 from aggregator.moli_browser import MOLI_BIN, STANDARD_PROFIL_DIR
 from aggregator.quellen.boerse_stuttgart import (
     LeererInhaltFehler,
+    erkenne_blockade,
     extrahiere_artikeltext,
 )
 from aggregator.recherche import (
@@ -33,6 +35,7 @@ STANDARD_TIMEOUT_SEKUNDEN = 1200.0
 AUFTRAG_DATEINAME = "recherche_auftrag.json"
 ERGEBNISSE_DATEINAME = "recherche_ergebnisse.json"
 EINTRAEGE_DATEINAME = "nachrichten_eintraege.json"
+WARNUNGEN_DATEINAME = "recherche_warnungen.json"
 ARTIKEL_TIMEOUT_SEKUNDEN = 15.0
 
 # Der Agent meldet „gefunden"; A3 kennt diesen Status nicht und erwartet einen
@@ -97,10 +100,17 @@ def _baue_prompt(bezug: str, anzahl: int) -> str:
         f"Lies den angehängten Rechercheauftrag (Bezug {bezug}, {anzahl} Termine) "
         "und recherchiere zu JEDEM Termin das Ergebnis. Suche zuerst mit "
         f"site:boerse-stuttgart.de und dem Vortagsdatum; erst bei keinem Treffer "
-        "allgemein im Internet (z. B. dpa-AFX, Finanzportale). Zahlen und deren "
-        "Interpretation stammen ausschließlich aus den gefundenen Nachrichten. "
-        "Schreibe die Ergebnisdatei früh und vollständig: Sobald zu allen "
-        "Terminen Einträge mit echten Quellen vorliegen, schreibe das JSON-Array "
+        "allgemein im Internet (z. B. dpa-AFX, Finanzportale). Lies den gesamten "
+        "Artikel, nicht nur die Schlagzeile, und nenne die konkreten "
+        "veröffentlichten Zahlen mit Einheit und Vergleich "
+        "(Prognose/Vormonat/Vorjahr): Indexwerte, Inflationsrate, Umsatz, "
+        "Gewinn, EPS, Marge oder Prognosen; keine generischen Stimmungsurteile "
+        "ohne Zahlen. Enthält der Artikel keine belastbaren Zahlen, gilt "
+        "nicht_gefunden mit Hinweis. Zahlen und Interpretation stammen "
+        "ausschließlich aus den gefundenen Nachrichten. "
+        "Schreibe die Ergebnisdatei früh und vollständig: Sobald zu jedem "
+        "Termin ein Eintrag vorliegt – gefunden mit Quelle oder nicht_gefunden "
+        "ohne Quelle –, schreibe das JSON-Array "
         f"nach daten/laeufe/{bezug}/{ERGEBNISSE_DATEINAME} und beende danach; "
         "keine weitere Suche und kein endloser Weiter-Such-Loop. Jeder Eintrag "
         "enthält termin_id, status, ergebnis, quellen (URL-Liste), hinweis und "
@@ -209,6 +219,17 @@ _STOPWORTER = frozenset(
 )
 _TOKEN_MUSTER = re.compile(r"[^a-z0-9äöüß]+")
 _SATZ_MUSTER = re.compile(r"(?<=[.!?])\s+")
+_ZAHL_TOKEN_MUSTER = re.compile(r"[+-]?\d[\d.,]*")
+_EINHEITEN = (
+    "prozent", "%", "euro", "eur", "dollar", "$", "mrd", "mio",
+    "milliard", "million", "punkte", "pkt", "basispunkte", "bps",
+    "cent", "ct", "indexpunkte",
+)
+_BEZUGS_GROESSEN = (
+    "umsatz", "gewinn", "marge", "eps", "dividende", "index", "rate",
+    "inflation", "prognose", "vormonat", "vorjahr", "vorwoche",
+    "erwartet", "schätzung", "vergleich", "jahreszahlen", "quartalszahlen",
+)
 
 
 def _tokens(text: object) -> set[str]:
@@ -260,13 +281,35 @@ def _lade_eintraege(root: Path, bezug: str) -> list[Mapping]:
     return [eintrag for eintrag in daten if isinstance(eintrag, Mapping)]
 
 
+def _schreibe_warnungen(
+    lauf_dir: Path, bezug: str, warnungen: tuple[str, ...]
+) -> None:
+    """Persistiert nicht-fatale Agentenhinweise als runnerseitigen Bericht."""
+
+    if not warnungen:
+        return
+    inhalt = (
+        json.dumps(
+            {"bezug": bezug, "warnungen": list(warnungen)},
+            ensure_ascii=False,
+            indent=2,
+        )
+        + "\n"
+    )
+    try:
+        lauf_dir.mkdir(parents=True, exist_ok=True)
+        (lauf_dir / WARNUNGEN_DATEINAME).write_text(inhalt, encoding="utf-8")
+    except OSError:
+        pass
+
+
 def _ist_frische_ergebnisdatei(
     ergebnisse_pfad: Path, auftrag_pfad: Path
 ) -> bool:
     """Die Ergebnisdatei muss nach dem geschriebenen Auftrag entstanden sein."""
 
     try:
-        return ergebnisse_pfad.stat().st_mtime_ns >= auftrag_pfad.stat().st_mtime_ns
+        return ergebnisse_pfad.stat().st_mtime_ns > auftrag_pfad.stat().st_mtime_ns
     except OSError:
         return False
 
@@ -291,7 +334,12 @@ def _standard_artikel_lader(
         timeout=ARTIKEL_TIMEOUT_SEKUNDEN,
     )
     try:
-        return browser.lade(url).html
+        abruf = browser.lade(url)
+        if not (200 <= abruf.status_code < 300):
+            return None
+        if erkenne_blockade(abruf) is not None:
+            return None
+        return abruf.html
     except Exception:
         return None
     finally:
@@ -301,20 +349,46 @@ def _standard_artikel_lader(
             pass
 
 
+def _hat_konkrete_zahl(satz: str) -> bool:
+    """Erkennt eine Kennzahl mit Einheit oder Bezugsgröße, kein Jahresdatum."""
+
+    hat_zahl = False
+    for token in _ZAHL_TOKEN_MUSTER.findall(satz):
+        ziffern = re.sub(r"\D", "", token)
+        if not ziffern:
+            continue
+        if len(ziffern) == 4 and 1900 <= int(ziffern) <= 2100:
+            continue
+        hat_zahl = True
+        break
+    if not hat_zahl:
+        return False
+    text = satz.casefold()
+    return any(einheit in text for einheit in _EINHEITEN) or any(
+        bezug in text for bezug in _BEZUGS_GROESSEN
+    )
+
+
 def _ergebnis_aus_artikel(text: object) -> str:
-    """Übernimmt Zahlen und Interpretation aus dem Artikeltext (ohne Zusatz)."""
+    """Wertet den gesamten Artikel aus und liefert Sätze mit konkreten Zahlen.
+
+    Reine Headlines, Stimmungsurteile und Artikel ohne belastbare Kennzahl
+    liefern einen leeren Text; der Termin wird dann als nicht_gefunden
+    geführt. Es gibt keine Kürzung auf eine feste Zeichenzahl.
+    """
 
     normalisiert = " ".join(str(text or "").split())
     if not normalisiert:
         return ""
-    auswahl: list[str] = []
-    laenge = 0
-    for satz in _SATZ_MUSTER.split(normalisiert):
-        if auswahl and laenge + len(satz) > 600:
-            break
-        auswahl.append(satz)
-        laenge += len(satz)
-    return " ".join(auswahl)
+    saetze = [satz.strip() for satz in _SATZ_MUSTER.split(normalisiert) if satz.strip()]
+    treffer = {index for index, satz in enumerate(saetze) if _hat_konkrete_zahl(satz)}
+    if not treffer:
+        return ""
+    auswahl = set(treffer)
+    for index in treffer:
+        if index > 0:
+            auswahl.add(index - 1)
+    return " ".join(satz for index, satz in enumerate(saetze) if index in auswahl)
 
 
 def _lokale_ergebnisse(
@@ -327,6 +401,10 @@ def _lokale_ergebnisse(
     """Stufe 1: Treffer aus den lokal gesammelten Börse-Stuttgart-Einträgen."""
 
     eintraege = _lade_eintraege(root, bezug)
+    try:
+        bezug_datum = date.fromisoformat(bezug)
+    except ValueError:
+        bezug_datum = None
     gefunden: dict[str, RechercheErgebnis] = {}
     for auftrag in auftraege:
         for eintrag in eintraege:
@@ -340,11 +418,30 @@ def _lokale_ergebnisse(
                 if not html:
                     continue
                 artikel = extrahiere_artikeltext(html, url)
+                veroeffentlicht = artikel.veroeffentlicht_am
+                if (
+                    bezug_datum is not None
+                    and veroeffentlicht is not None
+                    and veroeffentlicht.date() != bezug_datum
+                ):
+                    continue
                 ergebnis_text = _ergebnis_aus_artikel(artikel.text)
             except (LeererInhaltFehler, OSError, ValueError, TypeError):
                 continue
             if not ergebnis_text:
-                continue
+                gefunden[auftrag.termin_id] = normalisiere_rechercheergebnis(
+                    auftrag.termin_id,
+                    {
+                        "status": "nicht_gefunden",
+                        "hinweis": (
+                            "Keine belastbaren Zahlen im Treffer "
+                            f"'{str(eintrag.get('titel') or '').strip()}' "
+                            f"für Suchbegriff '{auftrag.subjekt}'"
+                        ),
+                    },
+                    uhr=uhr,
+                )
+                break
             roh = {
                 "termin_id": auftrag.termin_id,
                 "status": "veroeffentlicht",
@@ -427,6 +524,11 @@ def recherchiere_gebuendelt(
             ),
             "unbekannt",
         )
+    lauf_dir = (
+        Path(ziel_verzeichnis)
+        if ziel_verzeichnis is not None
+        else root / "daten" / "laeufe" / bezug_text
+    )
 
     lader = (
         artikel_lader
@@ -443,11 +545,6 @@ def recherchiere_gebuendelt(
     if not verbleibende:
         return _kombiniere(termin_ids, lokale, uhr)
 
-    lauf_dir = (
-        Path(ziel_verzeichnis)
-        if ziel_verzeichnis is not None
-        else root / "daten" / "laeufe" / bezug_text
-    )
     auftrag_pfad = lauf_dir / AUFTRAG_DATEINAME
     ergebnisse_pfad = lauf_dir / ERGEBNISSE_DATEINAME
     auftrag_daten = {
@@ -468,6 +565,14 @@ def recherchiere_gebuendelt(
             json.dumps(auftrag_daten, ensure_ascii=False, indent=2) + "\n",
             encoding="utf-8",
         )
+        # Dateisysteme haben oft nur Millisekunden-Auflösung: ohne diesen
+        # Versatz wäre eine unmittelbar danach geschriebene Ergebnisdatei
+        # nicht strikt neuer als der Auftrag und würde fälschlich verworfen.
+        try:
+            zeit = auftrag_pfad.stat().st_mtime_ns - 1_000_000_000
+            os.utime(auftrag_pfad, ns=(zeit, zeit))
+        except OSError:
+            pass
     except OSError as exc:
         return _kombiniere(
             termin_ids,
@@ -498,12 +603,16 @@ def recherchiere_gebuendelt(
         else ()
     )
 
+    def warnungen_sichern() -> None:
+        _schreibe_warnungen(lauf_dir, bezug_text, warnungen)
+
     # Ein Agenten-Exit-Code ist nicht fatal, wenn er die Ergebnisdatei frisch
     # und vollständig geschrieben hat. Nur dann werden seine Ergebnisse
     # übernommen; sonst bleibt der Lauf fail-closed.
     try:
         rohdaten = json.loads(ergebnisse_pfad.read_text(encoding="utf-8"))
     except (OSError, ValueError, TypeError) as exc:
+        warnungen_sichern()
         return _kombiniere(
             termin_ids,
             lokale,
@@ -512,6 +621,7 @@ def recherchiere_gebuendelt(
             warnungen=warnungen,
         )
     if not isinstance(rohdaten, list):
+        warnungen_sichern()
         return _kombiniere(
             termin_ids,
             lokale,
@@ -520,6 +630,7 @@ def recherchiere_gebuendelt(
             warnungen=warnungen,
         )
     if not _ist_frische_ergebnisdatei(ergebnisse_pfad, auftrag_pfad):
+        warnungen_sichern()
         return _kombiniere(
             termin_ids,
             lokale,
@@ -533,6 +644,7 @@ def recherchiere_gebuendelt(
         and roh.get("termin_id").strip()
         for roh in rohdaten
     ):
+        warnungen_sichern()
         return _kombiniere(
             termin_ids,
             lokale,
@@ -571,6 +683,7 @@ def recherchiere_gebuendelt(
             )
             for termin_id, ergebnis in agent_ergebnisse.items()
         }
+    warnungen_sichern()
     return _kombiniere(
         termin_ids,
         lokale,

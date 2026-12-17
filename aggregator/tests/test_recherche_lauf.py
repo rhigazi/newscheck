@@ -248,6 +248,7 @@ def test_t79_erfolg_belege_klickprotokoll_und_laufbericht(tmp_path):
     assert set(daten["belege"]) == {
         "daten/roh/2026-12-16/uebersicht.html",
         "daten/roh/2026-12-16/uebersicht_klicks.json",
+        "daten/roh/2026-12-16/nachrichten_eintraege.json",
         "daten/roh/2026-12-16/artikel.html",
         "daten/roh/2026-12-16/artikel.txt",
         "daten/roh/2026-12-16/artikel.png",

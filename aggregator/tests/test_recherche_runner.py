@@ -46,12 +46,19 @@ class FakeAgentRunner:
     """Schreibt eine vorbereitete Ergebnisdatei, ohne Netz aufzurufen."""
 
     def __init__(
-        self, antwort=None, *, fehler=None, rueckgabe=None, mtime_delta=2.0
+        self,
+        antwort=None,
+        *,
+        fehler=None,
+        rueckgabe=None,
+        mtime_delta=2.0,
+        fehler_nach_schreiben=None,
     ):
         self.antwort = antwort
         self.fehler = fehler
         self.rueckgabe = rueckgabe
         self.mtime_delta = mtime_delta
+        self.fehler_nach_schreiben = fehler_nach_schreiben
         self.aufrufe: list[dict] = []
 
     def __call__(self, befehl, *, cwd, timeout_sekunden):
@@ -78,6 +85,8 @@ class FakeAgentRunner:
             )
         zeit = time.time() + self.mtime_delta
         os.utime(ziel, (zeit, zeit))
+        if self.fehler_nach_schreiben is not None:
+            raise self.fehler_nach_schreiben
         return self.rueckgabe
 
 
@@ -282,7 +291,11 @@ def test_r7_agentendatei_rechercheur_fail_closed():
     assert "Börse Stuttgart" in body
     assert "Nie Zahlen erfinden" in body
     assert "früh und vollständig" in body
+    assert "`nicht_gefunden` ohne Quelle" in body
     assert "keine weitere Suche" in body
+    assert "gesamten Artikel" in body
+    assert "Vormonat/Vorjahr" in body
+    assert "Keine generischen Stimmungsurteile" in body
 
 
 EINTRAG_URL = (
@@ -520,6 +533,8 @@ def test_r14_standard_artikel_lader_nutzt_moli_nicht_urllib(
             return SimpleNamespace(
                 url=url,
                 html="<html><body><article><p>Moli-Artikeltext</p></article></body></html>",
+                status_code=200,
+                abgerufen_am=None,
             )
 
         def schliesse(self):
@@ -532,3 +547,229 @@ def test_r14_standard_artikel_lader_nutzt_moli_nicht_urllib(
     )
 
     assert html and "Moli-Artikeltext" in html
+
+
+@pytest.mark.parametrize(
+    "fehler",
+    [
+        subprocess.TimeoutExpired(cmd="opencode", timeout=1),
+        RuntimeError("Agent runner kaputt"),
+    ],
+)
+def test_r15_exception_nach_schreiben_mit_frischer_datei(tmp_path, fehler):
+    agent = FakeAgentRunner(EXIT1_ANTWORT, fehler_nach_schreiben=fehler)
+
+    lauf = recherchiere_gebuendelt(
+        [_auftrag("t1")],
+        projekt_root=tmp_path,
+        agent_runner=agent,
+    )
+
+    assert lauf.recherchiert == 1
+    assert lauf.ergebnisse[0].ergebnis == EXIT1_ANTWORT[0]["ergebnis"]
+    assert lauf.warnungen
+    assert "Agentenfehler" in lauf.warnungen[0]
+
+
+def test_r16_ungueltiges_json_mit_exit1_fail_closed(tmp_path):
+    agent = FakeAgentRunner(
+        "{kein json",
+        rueckgabe=AgentenErgebnis(False, "Agentenfehler (exit 1)"),
+    )
+
+    lauf = recherchiere_gebuendelt(
+        [_auftrag("t1")],
+        projekt_root=tmp_path,
+        agent_runner=agent,
+    )
+
+    assert lauf.recherchiert == 0
+    assert lauf.nicht_gefunden == 1
+    assert lauf.ergebnisse[0].status == "nicht_gefunden"
+    assert lauf.ergebnisse[0].quellen == ()
+    assert lauf.warnungen
+
+
+@pytest.mark.parametrize(
+    "status_code,html,erwartet",
+    [
+        (
+            403,
+            "<html><body><article><p>Zahlen</p></article></body></html>",
+            None,
+        ),
+        (
+            200,
+            "<html><head><title>Just a moment...</title></head>"
+            "<body><article><p>Zahlen</p></article></body></html>",
+            None,
+        ),
+        (
+            200,
+            "<html><body><article><p>Guter Artikeltext</p></article></body></html>",
+            "Guter Artikeltext",
+        ),
+    ],
+)
+def test_r17_lader_erkennt_blockade_und_nicht_2xx(
+    tmp_path, status_code, html, erwartet
+):
+    class FakeMoli:
+        def __init__(self, **kwargs):
+            pass
+
+        def lade(self, url):
+            return SimpleNamespace(
+                url=url,
+                html=html,
+                status_code=status_code,
+                abgerufen_am=None,
+            )
+
+        def schliesse(self):
+            pass
+
+    geladen = _standard_artikel_lader(
+        "https://www.boerse-stuttgart.de/de-de/nachrichten/detail/x",
+        projekt_root=tmp_path,
+        browser_fabrik=FakeMoli,
+    )
+
+    if erwartet is None:
+        assert geladen is None
+    else:
+        assert geladen and erwartet in geladen
+
+
+@pytest.mark.parametrize(
+    "datum,erwartet_lokal",
+    [("2026-12-16", True), ("2026-12-17", False)],
+)
+def test_r18_datums_plausibilisierung_im_lokalen_match(
+    tmp_path, datum, erwartet_lokal
+):
+    html = (
+        f'<article><time datetime="{datum}T08:00:00">{datum}</time>'
+        "<h1>Verbraucherpreise</h1>"
+        "<p>Die Verbraucherpreise stiegen um 3,2 Prozent.</p></article>"
+    )
+    _schreibe_eintraege(
+        tmp_path,
+        [{"titel": "Verbraucherpreise steigen im Dezember", "url": EINTRAG_URL}],
+    )
+    agent = FakeAgentRunner(
+        [
+            {
+                "termin_id": "t1",
+                "status": "gefunden",
+                "ergebnis": "Extern recherchiert",
+                "quellen": ["https://www.destatis.de/presse/2026"],
+            }
+        ]
+    )
+
+    lauf = recherchiere_gebuendelt(
+        [_auftrag("t1")],
+        projekt_root=tmp_path,
+        agent_runner=agent,
+        artikel_lader=_artikel_lader(html),
+    )
+
+    if erwartet_lokal:
+        assert agent.aufrufe == []
+        assert "3,2 Prozent" in lauf.ergebnisse[0].ergebnis
+    else:
+        assert len(agent.aufrufe) == 1
+        assert lauf.ergebnisse[0].ergebnis == "Extern recherchiert"
+
+
+def test_r19_warnungen_nur_bei_bedarf_persistiert(tmp_path):
+    agent = FakeAgentRunner(
+        EXIT1_ANTWORT,
+        rueckgabe=AgentenErgebnis(False, "Agentenfehler (exit 1)"),
+    )
+    recherchiere_gebuendelt(
+        [_auftrag("t1")], projekt_root=tmp_path, agent_runner=agent
+    )
+
+    pfad = tmp_path / "daten" / "laeufe" / BEZUG / "recherche_warnungen.json"
+    assert pfad.is_file()
+    daten = json.loads(pfad.read_text(encoding="utf-8"))
+    assert daten["bezug"] == BEZUG
+    assert daten["warnungen"]
+    assert "exit 1" in daten["warnungen"][0]
+
+    erfolg_root = tmp_path / "erfolg"
+    recherchiere_gebuendelt(
+        [_auftrag("t1")],
+        projekt_root=erfolg_root,
+        agent_runner=FakeAgentRunner(EXIT1_ANTWORT),
+    )
+    assert not (
+        erfolg_root
+        / "daten"
+        / "laeufe"
+        / BEZUG
+        / "recherche_warnungen.json"
+    ).exists()
+
+
+def test_r20_zahl_im_dritten_absatz_jenseits_600_zeichen(tmp_path):
+    text = (
+        "Die Gesellschaft hat am Mittwoch ihre Zahlen für das vergangene "
+        "Geschäftsjahr vorgelegt und die Entwicklung ausführlich erläutert. " * 12
+        + "Der Umsatz stieg im Geschäftsjahr um 12,4 Prozent auf 1,8 Milliarden Euro. "
+        + "Die operative Marge erreichte 8,2 Prozent."
+    )
+    assert len(text) > 600
+    _schreibe_eintraege(
+        tmp_path,
+        [{"titel": "Verbraucherpreise steigen im Dezember", "url": EINTRAG_URL}],
+    )
+    agent = FakeAgentRunner([])
+
+    lauf = recherchiere_gebuendelt(
+        [_auftrag("t1")],
+        projekt_root=tmp_path,
+        agent_runner=agent,
+        artikel_lader=_artikel_lader(text),
+    )
+
+    assert agent.aufrufe == []
+    assert lauf.recherchiert == 1
+    ergebnis = lauf.ergebnisse[0].ergebnis
+    assert "12,4 Prozent" in ergebnis
+    assert "1,8 Milliarden Euro" in ergebnis
+    assert "8,2 Prozent" in ergebnis
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "Das Unternehmen meldet einen positiven Trend. Die Nachfrage hat "
+        "deutlich angezogen und die Produktion läuft auf Hochtouren.",
+        "Verbraucherpreise steigen kräftig",
+    ],
+)
+def test_r21_artikel_ohne_zahlen_wird_nicht_gefunden(tmp_path, text):
+    _schreibe_eintraege(
+        tmp_path,
+        [{"titel": "Verbraucherpreise steigen im Dezember", "url": EINTRAG_URL}],
+    )
+    agent = FakeAgentRunner([])
+
+    lauf = recherchiere_gebuendelt(
+        [_auftrag("t1")],
+        projekt_root=tmp_path,
+        agent_runner=agent,
+        artikel_lader=_artikel_lader(text),
+    )
+
+    assert agent.aufrufe == []
+    assert lauf.recherchiert == 0
+    assert lauf.nicht_gefunden == 1
+    assert lauf.ergebnisse[0].ergebnis == ""
+    assert lauf.ergebnisse[0].quellen == ()
+    hinweis = lauf.ergebnisse[0].hinweis or ""
+    assert "Verbraucherpreise" in hinweis
+    assert "Zahlen" in hinweis

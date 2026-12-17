@@ -425,7 +425,15 @@ def haupt(
         bericht.fehler_code = ergebnis.fehler_code
 
         schritt_belege_schreiben()
-        schreibe_nachrichten_eintraege(ergebnis, bezugsdatum, root)
+        eintraege_pfad = schreibe_nachrichten_eintraege(
+            ergebnis, bezugsdatum, root
+        )
+        if eintraege_pfad is not None:
+            beleg_schreiben(
+                "nachrichten_eintraege",
+                eintraege_pfad.name,
+                eintraege_pfad.read_bytes(),
+            )
 
         artikel_screenshot: bytes | None = None
         if ergebnis.status == "blockiert":
