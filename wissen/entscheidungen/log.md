@@ -56,6 +56,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 - **Begründung:** Alle vier Punkte sind fachlich tragfähig, reversibel und halten den Live-Nachweis für die Projektleitung prüfbar; Q1 bewahrt die S1-Belege, Q4 verhindert stille Erfolgsmeldungen ohne Beleg.
 - **Auswirkung:** Umsetzung P1–P5 startet; die Planung bleibt in der A9-Aufgabe dokumentiert, S1/S2 werden durch den `tester` ausgeführt.
 
+## 2026-12-17: A13 erweitert – PRESSESPIEGEL-Meldungen zusätzlich
+
+- **Aufgabe:** [A13: Morning-Briefing- und PRESSESPIEGEL-Artikel automatisch in den Tagestext einfügen](/aufgaben/a13-morning-briefing-in-tagentext.md)
+- **Kontext:** Die Projektleitung hat direkt im Chat eine zweite Screenshot-Vorgabe geliefert: `06:34 PRESSESPIEGEL/Unternehmen` (`Marktberichte/Unternehmensnachrichten / Dow Jones Newswires`) – „auch benötigt werden die Presse Spiegel Nachrichten". In `daten/roh/2026-12-16/nachrichten_eintraege.json` finden sich vier passende Einträge: `PRESSESPIEGEL/Unternehmen` (06:24 Dow Jones, 06:34 dpa-AFX) und `PRESSESPIEGEL/Zinsen, Konjunktur, Kapitalmärkte, Branchen` (06:22 Dow Jones, 06:37 dpa-AFX).
+- **Entscheidung:** A13-Titel, Ziel, Akzeptanzkriterien, Testfälle, Kontext und betroffene Dateien um `PRESSESPIEGEL/` erweitert; Modul neutral `aggregator/nachrichten_texte.py` genannt (statt nur Morning Briefing). Neue Frage **Q5**: beide Quellenvarianten chronologisch übernehmen (Default) oder nach Ressort deduplizieren? Index-Eintrag und Titel angepasst. `freigabe` bleibt `false`, keine Beauftragung.
+- **Begründung:** Beide Präfixe sind gleichartige tägliche Nachrichtengattungen im selben Kanal und gehören in dieselbe Automatisierung; die Duplikatfrage ist eine fachliche Entscheidung der Projektleitung.
+- **Auswirkung:** Kein Produktivcode, keine Beauftragung. A12 bleibt offen, A11 zur Abnahme. Die vier PRESSESPIEGEL-Einträge und beide Screenshots bleiben als Belege erhalten.
+
 ## 2026-12-17: A13 angenommen – Morning Briefings automatisch in den Tagestext
 
 - **Aufgabe:** [A13: Morning-Briefing-Artikel automatisch finden und in den Tagestext einfügen](/aufgaben/a13-morning-briefing-in-tagentext.md)

@@ -1,7 +1,7 @@
 ---
 type: Task
-title: 'A13: Morning-Briefing-Artikel automatisch finden und in den Tagestext einfügen'
-description: Die täglichen Morning-Briefing-Meldungen von Börse Stuttgart (Deutschland/Europa sowie USA/Asien) automatisch in der Nachrichtenliste erkennen, ihre Artikeltexte auslesen und in die Tagesdatei einfügen.
+title: 'A13: Morning-Briefing- und PRESSESPIEGEL-Artikel automatisch in den Tagestext einfügen'
+description: Die täglichen Morning-Briefing- und PRESSESPIEGEL-Meldungen von Börse Stuttgart automatisch in der Nachrichtenliste erkennen, ihre Artikeltexte auslesen und in die Tagesdatei einfügen.
 task_status: offen
 phase: 2 Planung
 priority: hoch
@@ -13,14 +13,14 @@ freigabe: false
 
 # Ziel
 
-Als Projektleitung möchte ich, dass die **Morning-Briefing-Veröffentlichungen** von Börse Stuttgart jeden Morgen automatisch gefunden und in den **Tages-Text** eingefügt werden. Die Artikel beginnen immer mit der Bezeichnung `MORNING BRIEFING` – einmal für **Deutschland/Europa**, einmal für **USA/Asien**. Die Projektleitung hat dazu ein Screenshot-Beispiel geliefert (Uhrzeit 07:31, Titel `MORNING BRIEFING - Deutschland/Europa -2-` bzw. `MORNING BRIEFING - Deutschland/Europa`, Quelle `Marktberichte/Unternehmensnachrichten / Dow Jones Newswires`).
+Als Projektleitung möchte ich, dass die **Morning-Briefing- und PRESSESPIEGEL-Veröffentlichungen** von Börse Stuttgart jeden Morgen automatisch gefunden und in den **Tages-Text** eingefügt werden. Die Artikel beginnen immer mit der Bezeichnung `MORNING BRIEFING` – einmal für **Deutschland/Europa**, einmal für **USA/Asien** – bzw. mit `PRESSESPIEGEL/` (u. a. `Unternehmen` sowie `Zinsen, Konjunktur, Kapitalmärkte, Branchen`). Die Projektleitung hat dazu zwei Screenshot-Beispiele geliefert: `07:31 MORNING BRIEFING - Deutschland/Europa -2-` und `06:34 PRESSESPIEGEL/Unternehmen` (jeweils `Marktberichte/Unternehmensnachrichten / Dow Jones Newswires`).
 
  Es reicht nicht, nur die Schlagzeilen zu übernehmen – der **Artikeltext** soll in die Tagesdatei aufgenommen werden (analog zur vollständigen Artikelauswertung aus A11).
 
 # Akzeptanzkriterien
 
-- Die Erkennung findet in der Nachrichtenliste von Börse Stuttgart alle Einträge, deren Titel mit `MORNING BRIEFING` beginnt; die Zuordnung zu **Deutschland/Europa** und **USA/Asien** erfolgt anhand des Titels.
-- Fortsetzungsausgaben (z. B. `-2-`, `-3-`) werden als eigene Einträge erkannt und nicht überschrieben oder fälschlich zusammengeführt.
+- Die Erkennung findet in der Nachrichtenliste von Börse Stuttgart alle Einträge, deren Titel mit `MORNING BRIEFING` **oder** `PRESSESPIEGEL/` beginnt; die Zuordnung zu **Deutschland/Europa** und **USA/Asien** bzw. zu den PRESSESPIEGEL-Ressorts erfolgt anhand des Titels.
+- Fortsetzungsausgaben (z. B. `-2-`, `-3-`) und gleichlautende Meldungen unterschiedlicher Quellen (dpa-AFX vs. Dow Jones Newswires) werden als eigene Einträge erkannt und nicht überschrieben oder fälschlich zusammengeführt.
 - Für jeden erkannten Eintrag wird der **vollständige Artikeltext** über die vorhandene Moli-Browser-Anbindung gelesen (wie in A11, inklusive Blockade-Erkennung, ohne HTTP-Fallback, ohne Boilerplate/Video-Blöcke).
 - Jeder übernommene Text nennt eine **echte Quellen-URL**; ohne echten Fund bleibt der Eintrag leer mit Hinweis (`nicht_gefunden`), es werden keine Texte erfunden.
 - Die Texte werden als neuer Abschnitt `MORNING BRIEFING` in die **Tagesdatei des aktuellen Tages** (`donnerstag.txt`, 17.12.) geschrieben – additiv, ohne bestehende Abschnitte (`[TERMINE …]`, A11-Ergebnisse, Archivblöcke) zu verändern.
@@ -30,7 +30,8 @@ Als Projektleitung möchte ich, dass die **Morning-Briefing-Veröffentlichungen*
 # Testfälle (TDD)
 
 - Erkennung: Titel `MORNING BRIEFING - Deutschland/Europa`, `…-2-`, `…USA/Asien` → drei Einträge mit korrekter Kategorie und Reihenfolge.
-- Negativ: Titel ohne `MORNING BRIEFING`-Präfix → kein Treffer; `Video`-Einträge → kein Treffer.
+- Erkennung: `PRESSESPIEGEL/Unternehmen` und `PRESSESPIEGEL/Zinsen, Konjunktur, Kapitalmärkte, Branchen` → Einträge mit korrektem Ressort; beide Quellenvarianten bleiben erhalten.
+- Negativ: Titel ohne `MORNING BRIEFING`- bzw. `PRESSESPIEGEL/`-Präfix → kein Treffer; `Video`-Einträge → kein Treffer.
 - Extraktion: vollständiger Artikeltext mitten im Text (jenseits 600 Zeichen) landet im Eintrag; Boilerplate (`Wertpapiere im Kontext`, `Weitere relevante Nachrichten`, `Videos`) wird abgeschnitten; Quelle ist die echte Artikel-URL.
 - Fail-closed: Blockade/403 oder fehlender Artikel → `nicht_gefunden` mit Hinweis, keine Quelle, kein erfundener Text.
 - Writer: `MORNING BRIEFING`-Abschnitt erscheint in `donnerstag.txt`, bestehende Blöcke bleiben byte-identisch erhalten; ohne Schalter kein Abschnitt.
@@ -38,13 +39,13 @@ Als Projektleitung möchte ich, dass die **Morning-Briefing-Veröffentlichungen*
 
 # Kontext
 
-Im Projekt liegen bereits strukturierte Belege vor: `daten/roh/2026-12-16/nachrichten_eintraege.json` enthält **fünf** Morning-Briefing-Einträge (07:30 `MORNING BRIEFING - Deutschland/Europa` samt `-2-`/`-3-`, 07:45 `MORNING BRIEFING - USA/Asien` samt `-2-`), jeweils mit Titel und URL. Die Wochendateien `montag.txt`, `freitag.txt` enthalten bereits Abschnitte `# MORNING BRIEFING - Deutschland/Europa` und `# MORNING BRIEFING - USA/Asien` – diese Formatkonvention ist zu übernehmen. A11 stellt den Moli-Artikel-Lader, die Blockade-Erkennung, die vollständige Artikelauswertung und den Boilerplate-Schnitt bereit; diese Logik ist wiederzuverwenden, nicht zu duplizieren. A4 schreibt die Wochendateien; der neue Abschnitt wird additiv ergänzt.
+Im Projekt liegen bereits strukturierte Belege vor: `daten/roh/2026-12-16/nachrichten_eintraege.json` enthält **fünf** Morning-Briefing-Einträge (07:30 `MORNING BRIEFING - Deutschland/Europa` samt `-2-`/`-3-`, 07:45 `MORNING BRIEFING - USA/Asien` samt `-2-`) und **vier** PRESSESPIEGEL-Einträge (06:22/06:37 `PRESSESPIEGEL/Zinsen, Konjunktur, Kapitalmärkte, Branchen`, 06:24/06:34 `PRESSESPIEGEL/Unternehmen` – je einmal dpa-AFX und Dow Jones Newswires), jeweils mit Titel und URL. Die Wochendateien `montag.txt`, `freitag.txt` enthalten bereits Abschnitte `# MORNING BRIEFING - Deutschland/Europa` und `# MORNING BRIEFING - USA/Asien` – diese Formatkonvention ist zu übernehmen. A11 stellt den Moli-Artikel-Lader, die Blockade-Erkennung, die vollständige Artikelauswertung und den Boilerplate-Schnitt bereit; diese Logik ist wiederzuverwenden, nicht zu duplizieren. A4 schreibt die Wochendateien; der neue Abschnitt wird additiv ergänzt.
 
 Zeitmodell: Die Morning Briefings erscheinen **am Morgen des aktuellen Handelstags**; die Tagesvorschau des Vortags liefert die Termine. Ziel ist die Tagesdatei des aktuellen Tages (17.12. → `donnerstag.txt`). Die bereits erfassten Einträge vom 16.12. dienen als Beleg und Fallback, aber die Briefings des 17.12. müssen eigens beschafft werden (siehe Fragen).
 
 # Betroffene Dateien
 
-- neu: `aggregator/morning_briefing.py` (Erkennung + Extraktion) und `aggregator/tests/test_morning_briefing.py`
+- neu: `aggregator/nachrichten_texte.py` (Erkennung beider Präfixe + Extraktion) und `aggregator/tests/test_nachrichten_texte.py`
 - `aggregator/writer.py` (additiv: Abschnitt `MORNING BRIEFING`)
 - `aggregator/e2e_lauf.py` (additiv: opt-in-Schalter, Default unverändert)
 - Wiederverwendung aus A11: `aggregator/recherche_runner.py` (Moli-Loader, Blockade, Artikelauswertung, Boilerplate-Schnitt)
@@ -60,6 +61,8 @@ Keine Änderung an `aggregator/parser.py`, A9-/A11-Logik selbst, `donnerstag.txt
 - Q3 – Textumfang: Soll der **vollständige Artikeltext** (wie bei A11) übernommen werden – oder genügt ein Auszug? Offene Entscheidung: Umfang pro Eintrag. Bis zur Antwort prüfe ich die Wiederverwendbarkeit des A11-Extraktors. **Default-Annahme:** vollständiger Artikeltext, echte Quelle, keine Boilerplate/Video-Blöcke.
 
 - Q4 – Zeitmodell/Quelle: Die Morning Briefings erscheinen am Morgen des **17.12.**, die vorhandenen 250 Einträge stammen vom **16.12.**. Soll A13 einen eigenen Börse-Stuttgart-Browse für den 17.12. machen und die 16.12.-Einträge nur als Fallback nutzen? Offene Entscheidung: Beschaffungsweg. Bis zur Antwort prüfe ich, wie `recherche_lauf`/`recherche_browser` datumsgesteuert arbeiten. **Default-Annahme:** eigener Browse für den aktuellen Tag, vorhandene Einträge als Fallback und Beleg.
+
+- Q5 – PRESSESPIEGEL-Doppelungen: Von beiden PRESSESPIEGEL-Ressorts gibt es je zwei Einträge (06:22 Dow Jones und 06:37 dpa-AFX für `Zinsen, Konjunktur, Kapitalmärkte, Branchen`; 06:24 Dow Jones und 06:34 dpa-AFX für `Unternehmen`). Sollen beide Versionen übernommen oder nach Ressort dedupliziert werden? Offene Entscheidung: Duplikatstrategie. Bis zur Antwort vergleiche ich die vier Einträge inklusive URLs. **Default-Annahme:** beide Versionen chronologisch übernehmen, jeweils mit eigener Quelle – die Erkennung darf keine Meldung stillschweigend verwerfen.
 
 # Ergebnisse
 
