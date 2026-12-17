@@ -69,7 +69,7 @@ python3 -m aggregator.e2e_lauf [--datum YYYY-MM-DD] [--termin-datum YYYY-MM-DD] 
 
 # OpenCode-Live-Verfahren (Hy4 flash)
 
-- **Modellwahl verbindlich:** `opencode-go/hy4-flash` (Hy4 flash) für den Hauptagenten, alle Subagenten und den Live-Lauf; gesetzt in `opencode.jsonc` (`"model": "opencode-go/hy4-flash"`) und im Frontmatter von `.opencode/agents/news-browser.md` (`model: opencode-go/hy4-flash`). Bei direkter Ausführung kann `--model opencode-go/hy4-flash` ergänzt werden; der Runner selbst überlässt die Modellwahl der Konfiguration.
+- **Modellwahl verbindlich:** `opencode-go/hy4-flash` (Hy4 flash) für den Hauptagenten, alle Subagenten und den Live-Lauf; gesetzt in `opencode.jsonc` (`"model": "opencode-go/hy4-flash"`) und im Frontmatter von `.opencode/agents/news-browser.md` (`model: opencode-go/hy4-flash`). Der Live-E2E (`e2e_lauf --mit-agent`) übergibt `--model opencode-go/hy4-flash` explizit über den A9-eigenen `prozess_start`-Wrapper an `opencode run`; `aggregator/opencode_runner.py` (A6) bleibt unverändert.
 - **Nicht-interaktiver Aufrufvertrag:**
 
 ```bash
