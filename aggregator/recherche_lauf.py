@@ -41,6 +41,30 @@ PNG_SIGNATUR = b"\x89PNG\r\n\x1a\n"
 # die Finanznachrichten-Liste. Über die CLI ist die Wahl bewusst nicht erreichbar.
 _STANDARD_LAYOUT = "mock"
 
+_CLOUDFLARE_MARKER = ("cloudflare", "just a moment", "cf-chl")
+_CAPTCHA_MARKER = ("captcha",)
+
+
+def _erkenne_bot_hinweis(titel: str, text: str) -> str | None:
+    """Erkennt Bot-/Blockade-Marker in Titel und sichtbarem Text eines Schritts."""
+
+    wert = f"{titel} {text}".lower()
+    if any(marker in wert for marker in _CLOUDFLARE_MARKER):
+        return "cloudflare_marker"
+    if any(marker in wert for marker in _CAPTCHA_MARKER):
+        return "captcha_marker"
+    return None
+
+
+def _ist_cloudflare_blockade(ergebnis: Blaetterergebnis) -> bool:
+    if ergebnis.fehler_code == "cloudflare_marker":
+        return True
+    texte = [ergebnis.uebersicht_html]
+    for schritt in ergebnis.schritte:
+        if schritt.get("schritt") == "blockade":
+            texte.append(f"{schritt.get('titel', '')} {schritt.get('text_auszug', '')}")
+    return _erkenne_bot_hinweis("", " ".join(texte)) == "cloudflare_marker"
+
 
 class _AufrufFehler(Exception):
     """Fehlerhafte Kommandozeilenargumente."""
@@ -278,9 +302,13 @@ def haupt(
         belege[key] = pfad
         bericht.belege.append(_relativ(pfad, root))
 
+    def kopiere_beleg(key: str, dateiname: str, quell_key: str) -> None:
+        if quell_key in belege:
+            beleg_schreiben(key, dateiname, belege[quell_key].read_bytes())
+
     def screenshot_sichern(
         key: str, dateiname: str, *, strikt: bool = False
-    ) -> bool:
+    ) -> bytes | None:
         try:
             png = browser.screenshot()
         except AbrufFehler as exc:
@@ -290,16 +318,73 @@ def haupt(
             )
             if strikt:
                 bericht.fehler_code = "screenshot_fehler"
-            return False
+            return None
         if strikt and not _ist_gueltiges_png(png):
             hinweis = "Screenshot ungültig (keine gültigen PNG-Bytes)"
             bericht.fehler = (
                 f"{bericht.fehler}; {hinweis}" if bericht.fehler else hinweis
             )
             bericht.fehler_code = "screenshot_fehler"
-            return False
+            return None
         beleg_schreiben(key, dateiname, png)
-        return True
+        return png
+
+    def schritt_beleg_key(name: object) -> str | None:
+        if name == "hydration":
+            return "uebersicht_hydration"
+        if isinstance(name, str) and name.startswith("seite_"):
+            return f"uebersicht_{name}"
+        if name == "artikel":
+            return "tagesvorschau_artikel"
+        if name == "blockade":
+            if ergebnis is not None and _ist_cloudflare_blockade(ergebnis):
+                return "blockade_cloudflare"
+            if ergebnis is not None and ergebnis.artikel_url is not None:
+                return "blockade_artikel"
+            return "blockade_uebersicht"
+        return None
+
+    def schritt_belege_schreiben() -> None:
+        if ergebnis is None:
+            return
+        for schritt in ergebnis.schritte:
+            name = schritt.get("schritt")
+            if name != "hydration" and not (
+                isinstance(name, str) and name.startswith("seite_")
+            ):
+                continue
+            png = schritt.get("screenshot")
+            if not isinstance(png, (bytes, bytearray)) or not _ist_gueltiges_png(png):
+                continue
+            key = schritt_beleg_key(name)
+            if key is not None:
+                beleg_schreiben(key, f"{key}.png", bytes(png))
+
+    def schritt_json(schritt: dict) -> dict:
+        name = schritt.get("schritt")
+        fehler = schritt.get("screenshot_fehler")
+        if not fehler:
+            key = schritt_beleg_key(name)
+            pfad = belege.get(key) if key is not None else None
+        else:
+            pfad = None
+        titel = str(schritt.get("titel") or "")
+        text_auszug = str(schritt.get("text_auszug") or "")
+        eintrag: dict = {
+            "schritt": name,
+            "titel": titel,
+            "url": str(schritt.get("url") or ""),
+            "text_auszug": text_auszug,
+            "screenshot": _relativ(pfad, root) if pfad is not None else None,
+        }
+        if fehler:
+            eintrag["screenshot_fehler"] = str(fehler)
+            eintrag["hinweis"] = f"Screenshot nicht verfügbar: {fehler}"
+        hinweis = _erkenne_bot_hinweis(titel, text_auszug)
+        if hinweis is not None:
+            eintrag["bot_hinweis"] = hinweis
+            eintrag["blockiert"] = True
+        return eintrag
 
     def abschluss(status: str) -> int:
         bericht.status = status
@@ -338,6 +423,40 @@ def haupt(
         bericht.fehler = ergebnis.fehler
         bericht.fehler_code = ergebnis.fehler_code
 
+        schritt_belege_schreiben()
+
+        artikel_screenshot: bytes | None = None
+        if ergebnis.status == "blockiert":
+            if ergebnis.artikel_url is None:
+                blockade_key = "blockade_uebersicht"
+                screenshot_sichern(blockade_key, "blockade_uebersicht.png")
+            else:
+                blockade_key = "blockade_artikel"
+                screenshot_sichern(blockade_key, "blockade_artikel.png")
+            if _ist_cloudflare_blockade(ergebnis):
+                kopiere_beleg(
+                    "blockade_cloudflare",
+                    f"blockade_cloudflare_{datum_text}.png",
+                    blockade_key,
+                )
+
+        if ergebnis.status == "erfolg" and ergebnis.artikel is not None:
+            # Nach erfolgreicher Suche zeigt der Browser auf den Artikel; `html()`
+            # liefert dessen Seitenquelle als Beleg.
+            beleg_schreiben("artikel", "artikel.html", browser.html().encode("utf-8"))
+            beleg_schreiben(
+                "artikel_text", "artikel.txt", ergebnis.artikel.text.encode("utf-8")
+            )
+            artikel_screenshot = screenshot_sichern(
+                "artikel_screenshot", "artikel.png", strikt=True
+            )
+            if artikel_screenshot is not None and _ist_gueltiges_png(artikel_screenshot):
+                beleg_schreiben(
+                    "tagesvorschau_artikel",
+                    "tagesvorschau_artikel.png",
+                    artikel_screenshot,
+                )
+
         klick_daten = {
             "bezugsdatum": datum_text,
             "klicks": ergebnis.klicks,
@@ -352,6 +471,7 @@ def haupt(
             "max_klicks": args.max_klicks,
             "timeout_s": args.timeout,
             "protokoll": list(ergebnis.klick_protokoll),
+            "schritte": [schritt_json(eintrag) for eintrag in ergebnis.schritte],
         }
         beleg_schreiben(
             "uebersicht_klicks",
@@ -368,22 +488,10 @@ def haupt(
             )
 
         if ergebnis.status == "blockiert":
-            if ergebnis.artikel_url is None:
-                screenshot_sichern("blockade_uebersicht", "blockade_uebersicht.png")
-            else:
-                screenshot_sichern("blockade_artikel", "blockade_artikel.png")
             return abschluss("blockiert")
 
         if ergebnis.status == "erfolg" and ergebnis.artikel is not None:
-            # Nach erfolgreicher Suche zeigt der Browser auf den Artikel; `html()`
-            # liefert dessen Seitenquelle als Beleg.
-            beleg_schreiben("artikel", "artikel.html", browser.html().encode("utf-8"))
-            beleg_schreiben(
-                "artikel_text", "artikel.txt", ergebnis.artikel.text.encode("utf-8")
-            )
-            if not screenshot_sichern(
-                "artikel_screenshot", "artikel.png", strikt=True
-            ):
+            if not _ist_gueltiges_png(artikel_screenshot or b""):
                 return abschluss("fehler")
             bericht.fehler = None
             bericht.fehler_code = None

@@ -88,6 +88,7 @@ class FakePagingBrowser:
         warte_auf_handler=None,
         screenshot_bytes: bytes | None = None,
         screenshot_fehler: Exception | None = None,
+        schritt_screenshot_fehler: Exception | None = None,
         **optionen,
     ) -> None:
         self.html_text = html
@@ -98,10 +99,12 @@ class FakePagingBrowser:
         self._warte_auf_handler = warte_auf_handler
         self._screenshot_bytes = PNG if screenshot_bytes is None else screenshot_bytes
         self._screenshot_fehler = screenshot_fehler
+        self._schritt_screenshot_fehler = schritt_screenshot_fehler
         self.optionen = optionen
         self.lade_aufrufe: list[str] = []
         self.klicke_aufrufe: list[str] = []
         self.warte_auf_aufrufe: list[tuple[str, float]] = []
+        self.screenshot_html_aufrufe: list[tuple[str, str]] = []
         self.screenshot_aufrufe = 0
         self.geschlossen = False
 
@@ -137,6 +140,12 @@ class FakePagingBrowser:
         if self._screenshot_fehler is not None:
             raise self._screenshot_fehler
         return self._screenshot_bytes
+
+    def screenshot_html(self, html: str, basis_url: str) -> bytes:
+        self.screenshot_html_aufrufe.append((html, basis_url))
+        if self._schritt_screenshot_fehler is not None:
+            raise self._schritt_screenshot_fehler
+        return PNG
 
     def schliesse(self) -> None:
         self.geschlossen = True
@@ -242,6 +251,12 @@ def test_t79_erfolg_belege_klickprotokoll_und_laufbericht(tmp_path):
         "daten/roh/2026-12-16/artikel.html",
         "daten/roh/2026-12-16/artikel.txt",
         "daten/roh/2026-12-16/artikel.png",
+        "daten/roh/2026-12-16/uebersicht_hydration.png",
+        "daten/roh/2026-12-16/uebersicht_seite_1.png",
+        "daten/roh/2026-12-16/uebersicht_seite_2.png",
+        "daten/roh/2026-12-16/uebersicht_seite_3.png",
+        "daten/roh/2026-12-16/uebersicht_seite_4.png",
+        "daten/roh/2026-12-16/tagesvorschau_artikel.png",
     }
 
     klick_protokoll = json.loads(
@@ -385,7 +400,9 @@ def test_t80e_erfolg_mit_screenshot_fehler_wird_zum_fehler(tmp_path, screenshot_
     assert daten["fehler_code"] == "screenshot_fehler"
     assert (tmp_path / ROH / "artikel.txt").is_file()
     assert not (tmp_path / ROH / "artikel.png").exists()
+    assert not (tmp_path / ROH / "tagesvorschau_artikel.png").exists()
     assert "beleg_artikel_screenshot=" not in ausgabe
+    assert "beleg_tagesvorschau_artikel=" not in ausgabe
     assert erzeugte[0].geschlossen is True
     assert erzeugte[0].screenshot_aufrufe == 1
 
@@ -553,3 +570,124 @@ def test_t81g_kein_layout_in_cli_und_hilfe_beschreibt_echten_standardmodus(
     assert ausgabe == ""
     assert erzeugte == []
     assert not tmp_path.exists() or not any(tmp_path.rglob("*"))
+
+
+# --- P15: Schritt-Belege, Schritt-Metadaten und Bot-Erkennung ---------------
+
+
+def test_t82_lauf_schreibt_schritt_screenshots_und_metadaten(tmp_path):
+    zustaende = [_seite(20, "seite1"), _uebersicht_mit_treffer(extra=30)]
+    erzeugte: list[FakePagingBrowser] = []
+    fabrik = _fabrik(
+        erzeugte,
+        html=zustaende[0],
+        seiten={ARTIKEL_URL: _abruf(ARTIKEL_URL, ARTIKEL_HTML)},
+        klick_handler=_klick_kette(zustaende),
+        warte_auf_handler=lambda browser, ausdruck, timeout: True,
+    )
+
+    exit_code, ausgabe, _ = _aufruf(
+        tmp_path, fabrik, ["--datum", "2026-12-16"]
+    )
+
+    assert exit_code == 0
+    roh = tmp_path / ROH
+    assert (roh / "uebersicht_hydration.png").read_bytes() == PNG
+    assert (roh / "uebersicht_seite_1.png").read_bytes() == PNG
+    assert (roh / "artikel.png").read_bytes() == PNG
+    assert (roh / "tagesvorschau_artikel.png").read_bytes() == PNG
+    assert f"beleg_uebersicht_hydration={ROH}/uebersicht_hydration.png" in ausgabe
+    assert f"beleg_uebersicht_seite_1={ROH}/uebersicht_seite_1.png" in ausgabe
+    assert f"beleg_tagesvorschau_artikel={ROH}/tagesvorschau_artikel.png" in ausgabe
+
+    daten = json.loads((tmp_path / LAUFBERICHT).read_text(encoding="utf-8"))
+    for name in (
+        "uebersicht_hydration.png",
+        "uebersicht_seite_1.png",
+        "tagesvorschau_artikel.png",
+    ):
+        assert f"{ROH}/{name}" in daten["belege"]
+
+    roh_json = (roh / "uebersicht_klicks.json").read_text(encoding="utf-8")
+    schritte = json.loads(roh_json)["schritte"]
+    assert [s["schritt"] for s in schritte] == ["hydration", "seite_1", "artikel"]
+    for schritt in schritte:
+        assert set(schritt) >= {
+            "schritt",
+            "titel",
+            "url",
+            "text_auszug",
+            "screenshot",
+        }
+        assert schritt["screenshot"].startswith(f"{ROH}/")
+        assert len(schritt["text_auszug"]) <= 300
+    assert schritte[0]["url"] == UEBERSICHT_URL
+    assert schritte[-1]["url"] == ARTIKEL_URL
+    assert "<html" not in roh_json
+    assert "<main>" not in roh_json
+    assert len(roh_json) < 5000
+    assert len(erzeugte[0].screenshot_html_aufrufe) == 3
+    assert erzeugte[0].screenshot_aufrufe == 1
+
+
+def test_t83_cloudflare_blockade_schreibt_extra_beleg_und_bot_hinweis(tmp_path):
+    html = (
+        "<html><head><title>Just a moment...</title></head>"
+        "<body><main>Cloudflare prüft die Verbindung</main></body></html>"
+    )
+    erzeugte: list[FakePagingBrowser] = []
+    fabrik = _fabrik(erzeugte, html=html)
+
+    exit_code, ausgabe, _ = _aufruf(
+        tmp_path, fabrik, ["--datum", "2026-12-16"]
+    )
+
+    assert exit_code == 3
+    assert "fehler_code=cloudflare_marker" in ausgabe
+    roh = tmp_path / ROH
+    assert (roh / "blockade_uebersicht.png").read_bytes() == PNG
+    assert (roh / "blockade_cloudflare_2026-12-16.png").read_bytes() == PNG
+    daten = json.loads((tmp_path / LAUFBERICHT).read_text(encoding="utf-8"))
+    assert f"{ROH}/blockade_cloudflare_2026-12-16.png" in daten["belege"]
+
+    schritte = json.loads(
+        (roh / "uebersicht_klicks.json").read_text(encoding="utf-8")
+    )["schritte"]
+    assert [s["schritt"] for s in schritte] == ["blockade"]
+    assert schritte[0]["titel"] == "Just a moment..."
+    assert schritte[0]["bot_hinweis"] == "cloudflare_marker"
+    assert schritte[0]["blockiert"] is True
+    assert schritte[0]["screenshot"] == (
+        f"{ROH}/blockade_cloudflare_2026-12-16.png"
+    )
+
+
+def test_t84_schritt_screenshot_fehler_dokumentiert_aber_kein_abbruch(tmp_path):
+    erzeugte: list[FakePagingBrowser] = []
+    fabrik = _fabrik(
+        erzeugte,
+        html=_uebersicht_mit_treffer(),
+        seiten={ARTIKEL_URL: _abruf(ARTIKEL_URL, ARTIKEL_HTML)},
+        schritt_screenshot_fehler=AbrufFehler("moli nicht verfügbar"),
+    )
+
+    exit_code, ausgabe, _ = _aufruf(
+        tmp_path, fabrik, ["--datum", "2026-12-16"]
+    )
+
+    assert exit_code == 0
+    assert "status=erfolg" in ausgabe
+    roh = tmp_path / ROH
+    assert not (roh / "uebersicht_hydration.png").exists()
+    assert (roh / "tagesvorschau_artikel.png").read_bytes() == PNG
+    daten = json.loads((tmp_path / LAUFBERICHT).read_text(encoding="utf-8"))
+    assert daten["fehler"] is None
+    assert daten["fehler_code"] is None
+    schritte = json.loads(
+        (roh / "uebersicht_klicks.json").read_text(encoding="utf-8")
+    )["schritte"]
+    assert [s["schritt"] for s in schritte] == ["hydration", "artikel"]
+    for schritt in schritte:
+        assert schritt["screenshot"] is None
+        assert "moli nicht verfügbar" in schritt["screenshot_fehler"]
+        assert "moli nicht verfügbar" in schritt["hinweis"]

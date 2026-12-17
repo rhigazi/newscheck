@@ -14,6 +14,7 @@ from aggregator.recherche_browser import (
     _JS_HYDRATION,
     _eintraege_info,
     _js_eintraege_geaendert,
+    MoliPagingBrowser,
     PagingBrowser,
     suche_und_extrahiere,
 )
@@ -142,15 +143,18 @@ class _FakePagingBrowser:
         seiten: dict[str, Seitenabruf] | None = None,
         klick_handler=None,
         warte_auf_handler=None,
+        screenshot_html_fehler: Exception | None = None,
     ) -> None:
         self.html_text = html
         self.status_code = status_code
         self.seiten = dict(seiten or {})
         self._klick_handler = klick_handler
         self._warte_auf_handler = warte_auf_handler
+        self._screenshot_html_fehler = screenshot_html_fehler
         self.lade_aufrufe: list[str] = []
         self.warte_auf_aufrufe: list[tuple[str, float]] = []
         self.klicke_aufrufe: list[str] = []
+        self.screenshot_html_aufrufe: list[tuple[str, str]] = []
         self.geschlossen = False
 
     def lade(self, url: str) -> Seitenabruf:
@@ -182,6 +186,12 @@ class _FakePagingBrowser:
         return False
 
     def screenshot(self) -> bytes:
+        return PNG
+
+    def screenshot_html(self, html: str, basis_url: str) -> bytes:
+        self.screenshot_html_aufrufe.append((html, basis_url))
+        if self._screenshot_html_fehler is not None:
+            raise self._screenshot_html_fehler
         return PNG
 
     def schliesse(self) -> None:
@@ -622,3 +632,155 @@ def test_t76b_keine_neuen_dpa_afx_eintraege():
     )
     assert klick_ereignis["eintraege_vorher"] == 10
     assert klick_ereignis["eintraege_nachher"] == 10
+
+
+# --- T82–T85: Schritt-Belege und echter DOM-Screenshot (P15) ----------------
+
+
+def _seite_mit_titel(anzahl: int, titel: str, praefix: str = "meldung") -> str:
+    return (
+        f"<html><head><title>{titel}</title></head><body><main>"
+        f"{_eintraege_links(anzahl, praefix)}</main></body></html>"
+    )
+
+
+def _uebersicht_mit_titel_treffer() -> str:
+    return (
+        "<html><head><title>Übersicht Treffer</title></head><body><main>"
+        '<article><a href="/de-de/nachrichten/detail/'
+        'tagesvorschau-termine-am-17-dezember-2026">'
+        "TAGESVORSCHAU: Termine am 17. Dezember 2026</a></article>"
+        "</main></body></html>"
+    )
+
+
+def _artikel_seite_mit_titel() -> dict[str, Seitenabruf]:
+    html = (
+        "<html><head><title>  Artikel   Titel  </title></head><body>"
+        "<script>geheimer script text</script><main><article>"
+        "<h1>TAGESVORSCHAU: Termine am 17. Dezember 2026</h1>"
+        '<time datetime="2026-12-16T17:45:00+01:00">16.12.2026 17:45</time>'
+        "<p>Vollständiger Artikeltext für den Test.</p>"
+        "</article></main><style>.geheim{color:red}</style></body></html>"
+    )
+    return {
+        ARTIKEL_URL: Seitenabruf(
+            url=ARTIKEL_URL, html=html, status_code=200, abgerufen_am=FESTE_ZEIT
+        )
+    }
+
+
+def test_t82_schritte_enthalten_metadaten_und_echte_png_bytes():
+    zustaende = [
+        _seite_mit_titel(20, "Seite 1"),
+        _uebersicht_mit_titel_treffer(),
+    ]
+    fake = _FakePagingBrowser(
+        _seite_mit_titel(10, "Übersicht Start"),
+        seiten=_artikel_seite_mit_titel(),
+    )
+
+    def klick(browser, text):
+        if text != WEITERE:
+            return False
+        browser.html_text = zustaende[len(fake.klicke_aufrufe) - 1]
+        return True
+
+    fake._klick_handler = klick
+    fake._warte_auf_handler = lambda browser, ausdruck, timeout: True
+    ergebnis = suche_und_extrahiere(fake, BEZUGSDATUM, uhr=FIXE_UHR)
+
+    assert ergebnis.status == "erfolg"
+    assert [s["schritt"] for s in ergebnis.schritte] == [
+        "hydration",
+        "seite_1",
+        "seite_2",
+        "artikel",
+    ]
+    for schritt in ergebnis.schritte:
+        assert schritt["titel"]
+        assert schritt["url"]
+        assert schritt["text_auszug"]
+        assert schritt["screenshot"] == PNG
+        assert "screenshot_fehler" not in schritt
+    assert [s["titel"] for s in ergebnis.schritte] == [
+        "Übersicht Start",
+        "Seite 1",
+        "Übersicht Treffer",
+        "Artikel Titel",
+    ]
+    assert [s["url"] for s in ergebnis.schritte[:-1]] == [UEBERSICHT_URL] * 3
+    assert ergebnis.schritte[-1]["url"] == ARTIKEL_URL
+    assert "geheimer" not in ergebnis.schritte[-1]["text_auszug"]
+    assert "Vollständiger Artikeltext" in ergebnis.schritte[-1]["text_auszug"]
+    assert len(fake.screenshot_html_aufrufe) == 4
+    assert all(basis == UEBERSICHT_URL for _, basis in fake.screenshot_html_aufrufe[:3])
+    assert fake.screenshot_html_aufrufe[-1][1] == ARTIKEL_URL
+
+
+def test_t83_screenshot_fehler_laesst_suche_erfolgreich_laufen():
+    fake = _FakePagingBrowser(
+        _uebersicht_mit_treffer(),
+        seiten=_artikel_seite(),
+        screenshot_html_fehler=AbrufFehler("moli nicht verfügbar"),
+    )
+
+    ergebnis = suche_und_extrahiere(fake, BEZUGSDATUM, uhr=FIXE_UHR)
+
+    assert ergebnis.status == "erfolg"
+    assert [s["schritt"] for s in ergebnis.schritte] == ["hydration", "artikel"]
+    for schritt in ergebnis.schritte:
+        assert schritt["screenshot"] is None
+        assert "moli nicht verfügbar" in schritt["screenshot_fehler"]
+
+
+class _FetchErgebnis:
+    def __init__(
+        self, returncode: int = 0, stdout: bytes = PNG, stderr: bytes = b""
+    ) -> None:
+        self.returncode = returncode
+        self.stdout = stdout
+        self.stderr = stderr
+
+
+def test_t84_moli_screenshot_html_schreibt_live_dom_mit_basis_und_file_uri():
+    args_gesehen: list[list[str]] = []
+    htmls: list[str] = []
+
+    def fetch(args: list[str]) -> _FetchErgebnis:
+        args_gesehen.append(args)
+        htmls.append(Path(args[2][len("file://") :]).read_text(encoding="utf-8"))
+        return _FetchErgebnis()
+
+    browser = MoliPagingBrowser(transport=object(), fetch_runner=fetch)
+    png = browser.screenshot_html(
+        "<html><head><title>Live</title></head><body>x</body></html>",
+        "https://example.org/nachrichten/",
+    )
+
+    assert png == PNG
+    args = args_gesehen[0]
+    assert args[1] == "fetch"
+    assert args[2].startswith("file://")
+    assert "--lazy" in args
+    assert "--disable-js" in args
+    assert "screenshot_full" in args
+    assert '<base href="https://example.org/nachrichten/">' in htmls[0]
+    assert htmls[0].index("<base") < htmls[0].index("</head>")
+    assert not Path(args[2][len("file://") :]).exists()
+
+
+@pytest.mark.parametrize(
+    "ergebnis",
+    [
+        _FetchErgebnis(returncode=1, stderr=b"boom"),
+        _FetchErgebnis(stdout=b"kein png"),
+    ],
+)
+def test_t85_moli_screenshot_html_wirft_bei_fehler_abruffehler(ergebnis):
+    browser = MoliPagingBrowser(transport=object(), fetch_runner=lambda args: ergebnis)
+
+    with pytest.raises(AbrufFehler):
+        browser.screenshot_html(
+            "<html><head></head><body>x</body></html>", "https://example.org/"
+        )

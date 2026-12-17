@@ -3,7 +3,9 @@
 from __future__ import annotations
 
 import json
+import re
 import subprocess
+import tempfile
 from dataclasses import dataclass, field
 from datetime import date, datetime, timedelta
 from pathlib import Path
@@ -117,6 +119,27 @@ def _eintraege_info(html: str) -> tuple[int, str]:
     return len(teile), "\n".join(teile)
 
 
+def _normalisiere_text(text: str) -> str:
+    return " ".join((text or "").split())
+
+
+def _schritt_metadaten(html: str) -> tuple[str, str]:
+    """Titel und sichtbaren Textauszug eines echten Live-DOM-Standes."""
+
+    soup = BeautifulSoup(html or "", "html.parser")
+    titel_knoten = soup.find("title")
+    titel = (
+        _normalisiere_text(titel_knoten.get_text(" ", strip=True))
+        if titel_knoten is not None
+        else ""
+    )
+    for knot in soup(["script", "style"]):
+        knot.decompose()
+    body = soup.body or soup
+    text_auszug = _normalisiere_text(body.get_text(" ", strip=True))[:300]
+    return titel, text_auszug
+
+
 @dataclass
 class Blaetterergebnis:
     """Ergebnis des hydrierten Rückwärtsblätterns samt Belegdaten."""
@@ -132,6 +155,7 @@ class Blaetterergebnis:
     fehler: str | None = None
     fehler_code: str | None = None
     quellen_abrufe: list[dict] = field(default_factory=list)
+    schritte: list[dict] = field(default_factory=list)
 
 
 @runtime_checkable
@@ -258,6 +282,71 @@ class MoliPagingBrowser:
         stdout = getattr(ergebnis, "stdout", b"") or b""
         return bytes(stdout)
 
+    @staticmethod
+    def _html_mit_basis(html: str, basis_url: str) -> str:
+        """Injiziert `<base href="...">` in den `<head>` des Live-DOM-HTML."""
+
+        basis = (
+            basis_url.replace("&", "&amp;")
+            .replace('"', "&quot;")
+            .replace("<", "&lt;")
+            .replace(">", "&gt;")
+        )
+        tag = f'<base href="{basis}">'
+        for ausdruck in (r"(<head\b[^>]*>)", r"(<html\b[^>]*>)", r"(<!doctype\b[^>]*>)"):
+            treffer = re.search(ausdruck, html or "", flags=re.IGNORECASE)
+            if treffer is not None:
+                position = treffer.end()
+                return html[:position] + tag + html[position:]
+        return tag + (html or "")
+
+    def screenshot_html(self, html: str, basis_url: str) -> bytes:
+        """Echter Moli-Screenshot des übergebenen Live-DOM-Zustands per `file://`.
+
+        `moli serve` im Standardmodus beherrscht kein `Page.captureScreenshot`;
+        die Layout-Modi hydratisieren die Finanznachrichten nicht. Daher wird
+        der aktuelle DOM-Stand als HTML-Datei mit Basis-URL gespeichert und
+        davon ein Fullpage-Screenshot erzeugt.
+        """
+
+        with tempfile.NamedTemporaryFile(
+            mode="w", suffix=".html", encoding="utf-8", delete=False
+        ) as temporaer:
+            temporaer.write(self._html_mit_basis(html, basis_url))
+            pfad = Path(temporaer.name)
+        try:
+            args = [
+                str(self.moli_bin),
+                "fetch",
+                pfad.as_uri(),
+                "--lazy",
+                "--disable-js",
+                "-d",
+                "screenshot_full",
+            ]
+            try:
+                ergebnis = self._fetch_runner(args)
+            except Exception as exc:
+                raise AbrufFehler(f"moli fetch DOM-Screenshot fehlgeschlagen: {exc}") from exc
+            returncode = getattr(ergebnis, "returncode", 0)
+            if returncode:
+                stderr = getattr(ergebnis, "stderr", b"") or b""
+                if isinstance(stderr, bytes):
+                    stderr_text = stderr.decode("utf-8", errors="replace")
+                else:
+                    stderr_text = str(stderr)
+                raise AbrufFehler(
+                    f"moli fetch DOM-Screenshot fehlgeschlagen "
+                    f"(Exit-Code {returncode}): {stderr_text.strip()}"
+                )
+            stdout = getattr(ergebnis, "stdout", b"") or b""
+            png = bytes(stdout)
+            if not png.startswith(b"\x89PNG\r\n\x1a\n"):
+                raise AbrufFehler("moli fetch DOM-Screenshot lieferte kein gültiges PNG")
+            return png
+        finally:
+            pfad.unlink(missing_ok=True)
+
     def schliesse(self) -> None:
         if self._geschlossen:
             return
@@ -300,6 +389,23 @@ def suche_und_extrahiere(
         ergebnis.fehler_code = code
         ergebnis.fehler = meldung
         return ergebnis
+
+    def erfasse_schritt(name: str, html: str, url: str | None) -> None:
+        titel, text_auszug = _schritt_metadaten(html)
+        eintrag: dict = {
+            "schritt": name,
+            "titel": titel,
+            "url": url or "",
+            "text_auszug": text_auszug,
+            "screenshot": None,
+        }
+        screenshot_fn = getattr(browser, "screenshot_html", None)
+        if callable(screenshot_fn):
+            try:
+                eintrag["screenshot"] = screenshot_fn(html, url or "")
+            except Exception as exc:
+                eintrag["screenshot_fehler"] = str(exc)
+        ergebnis.schritte.append(eintrag)
 
     def warte_hydration() -> bool:
         rest = restzeit()
@@ -355,6 +461,9 @@ def suche_und_extrahiere(
         protokolliere_abruf(artikel_abruf, treffer.url)
         blockade_code = erkenne_blockade(artikel_abruf)
         if blockade_code is not None:
+            erfasse_schritt(
+                "blockade", artikel_abruf.html or "", artikel_abruf.url or treffer.url
+            )
             return beende(
                 "blockiert",
                 blockade_code,
@@ -365,12 +474,18 @@ def suche_und_extrahiere(
                 artikel_abruf.html, artikel_abruf.url or treffer.url
             )
         except LeererInhaltFehler as exc:
+            erfasse_schritt(
+                "blockade", artikel_abruf.html or "", artikel_abruf.url or treffer.url
+            )
             return beende(
                 "blockiert",
                 "leerer_inhalt",
                 f"Artikelinhalt leer: {exc}",
             )
         ergebnis.artikel = artikel
+        erfasse_schritt(
+            "artikel", artikel_abruf.html or "", artikel_abruf.url or treffer.url
+        )
         return beende("erfolg", None, None)
 
     try:
@@ -383,14 +498,15 @@ def suche_und_extrahiere(
         )
     protokolliere_abruf(uebersicht_abruf, uebersicht_url)
     ergebnis.uebersicht_html = uebersicht_abruf.html or ""
+    basis_url = uebersicht_abruf.url or uebersicht_url
     blockade_code = erkenne_blockade(uebersicht_abruf)
     if blockade_code is not None:
+        erfasse_schritt("blockade", ergebnis.uebersicht_html, basis_url)
         return beende(
             "blockiert",
             blockade_code,
             f"Übersicht blockiert ({blockade_code})",
         )
-    basis_url = uebersicht_abruf.url or uebersicht_url
 
     hydriert = warte_hydration()
     protokoll.append(
@@ -409,6 +525,7 @@ def suche_und_extrahiere(
                 "hydration_timeout",
                 "Finanznachrichten-Liste nicht hydratisiert (hydration_timeout)",
             )
+    erfasse_schritt("hydration", ergebnis.uebersicht_html, basis_url)
 
     treffer = finde_tagesvorschau(
         ergebnis.uebersicht_html, basis_url, bezugsdatum
@@ -472,6 +589,9 @@ def suche_und_extrahiere(
                 "hydration": bool(geaendert),
                 "zustand": "neue_eintraege",
             }
+        )
+        erfasse_schritt(
+            f"seite_{ergebnis.klicks}", ergebnis.uebersicht_html, basis_url
         )
         letzte_anzahl, letzte_signatur = neue_anzahl, neue_signatur
         treffer = finde_tagesvorschau(
