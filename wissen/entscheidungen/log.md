@@ -16,6 +16,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 
 **Regeln:** Genau ein Eintrag je Entscheidung (kein Sammelabschnitt; Codezäune zählen nicht mit). Der Bestand wird nicht nachträglich umgeschrieben — Korrekturen laufen über eine Revision. Werte dürfen umbrochen werden (Fortsetzungszeilen ohne Feldnamen). Fragment-Links können nach Split/Archiv ins Leere zeigen; stabil bleiben Datum und Kernsatz (QMD).
 
+## 2026-12-17: A6 nutzt eigenen Laufbericht, optionalen Writer-Port und Exit-Codes 0–3
+
+- **Aufgabe:** [A6: Täglichen Gesamtlauf über OpenCode automatisieren](/aufgaben/a6-opencode-tageslauf.md)
+- **Kontext:** A6 automatisiert den täglichen Gesamtlauf über `opencode run` und darf die gesperrten Dateien von A2/A3/A4/A9 nicht ändern; die Planung hatte die offenen Punkte Q1–Q9 als Default-Annahmen festgehalten.
+- **Entscheidung:** A6 definiert in `aggregator/lauf.py` eine eigene `TageslaufBericht`-Struktur (statt der gesperrten A3-Datei `laufbericht.py`) und einen optionalen Writer-Port mit Fallback auf die A4-API `schreibe_wochendateien`; Exit-Codes sind 0 (Erfolg, übersprungen oder Dry-Run), 1 (teilweise, nicht_gefunden, Fehler), 2 (Aufruf-/CLI-Fehler) und 3 (blockiert). `--dry-run` läuft ohne Seiteneffekte, Idempotenz überspringt vorhandene erfolgreiche Läufe, `--force` erzwingt sie, eine Lock-Datei sperrt parallele Läufe, und der OpenCode-Timeout beträgt standardmäßig 1200 s (`--timeout` überschreibbar).
+- **Begründung:** Parallelaufgaben bleiben unberührt, die Schnittstellen sind injizierbar und testbar, und deterministische Exit-Codes sowie ein atomar geschriebener Laufbericht machen Läufe nachvollziehbar und sicher wiederholbar.
+- **Auswirkung:** Neue Dateien `aggregator/opencode_runner.py`, `aggregator/lauf.py`, `aggregator/cli.py`, `aggregator/__main__.py` samt Tests; Laufbericht und Protokolle unter `daten/laeufe/<datum>/`. Feature [OpenCode-Tageslauf](/features/opencode-tageslauf.md) steht auf `umgesetzt`, A6 auf `zur Abnahme`.
+
 ## 2026-12-17: A2-Planung akzeptiert; Q1–Q3 als Defaults festgelegt
 
 - **Aufgabe:** [A2: Termine aus der Tagesvorschau strukturiert zerlegen](/aufgaben/a2-termine-strukturieren.md)
