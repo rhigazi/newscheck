@@ -47,12 +47,16 @@ Zeitmodell: Die Morning Briefings und PRESSESPIEGEL-Meldungen erscheinen **am Mo
 
 # Betroffene Dateien
 
-- neu: `aggregator/nachrichten_texte.py` (Erkennung beider Präfixe + Extraktion) und `aggregator/tests/test_nachrichten_texte.py`
-- `aggregator/writer.py` (additiv: Abschnitt `MORNING BRIEFING`)
-- `aggregator/e2e_lauf.py` (additiv: opt-in-Schalter, Default unverändert)
-- Wiederverwendung aus A11: `aggregator/recherche_runner.py` (Moli-Loader, Blockade, Artikelauswertung, Boilerplate-Schnitt)
+- `aggregator/nachrichten_texte.py`
+- `aggregator/tests/test_nachrichten_texte.py`
+- `aggregator/writer.py`
+- `aggregator/e2e_lauf.py`
 
-Keine Änderung an `aggregator/parser.py`, A9-/A11-Logik selbst, `donnerstag.txt` von Hand. Kein Video-Parser (A10 verworfen, Kennung nicht wiederverwenden).
+# Abgrenzung
+
+Keine Änderung an `aggregator/parser.py`, A9-/A11-Logik selbst oder `donnerstag.txt` von Hand. Wiederverwendung aus A11 per Import aus `aggregator/recherche_runner.py` (Moli-Loader, Blockade, Artikelauswertung, Boilerplate-Schnitt), keine inhaltliche Änderung dort. Kein Video-Parser (A10 verworfen, Kennung nicht wiederverwenden).
+
+Der Abschnitt `# Betroffene Dateien` enthält ausschließlich tatsächlich zu ändernde Pfade: `session.py claim` liest dort alle Backtick-Pfade als Dateisperren; Ausschlüsse und Erwähnungen gehören in `# Abgrenzung`, sonst entstehen Scheinkonflikte (2026-12-17).
 
 # Fragen an die Projektleitung
 

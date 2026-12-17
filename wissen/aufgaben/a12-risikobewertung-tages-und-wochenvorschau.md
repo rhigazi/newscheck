@@ -43,11 +43,16 @@ Für die Stimmungsbewertung liegen bereits verhaltensökonomische Kausalregeln v
 
 # Betroffene Dateien
 
-- `donnerstag.txt` (additiv: Abschnitte `WOCHENVORSCHAU` und `RISIKOBEWERTUNG`)
-- `aggregator/` (additiv: Wochenvorschau-Quelle, Bewertungslogik, Writer-Erweiterung) – genaue Dateien nach Planung durch `planner`
-- `okf-regeln/` / `erwartung.md` nur bei Bedarf; dann Skill `market-causal-patterns` anwenden
+- `donnerstag.txt`
+- `aggregator/risikobewertung_lauf.py`
+- `aggregator/tests/test_risikobewertung_lauf.py`
+- `aggregator/tests/fixtures/risikobewertung/`
 
-Keine Änderung an A9-/A11-Läufen, `aggregator/parser.py` (nur additiv), `e2e_lauf.py` (Default unverändert). Kein Video-/Parser-Fix (A10 verworfen).
+# Abgrenzung
+
+Additive Abschnitte WOCHENVORSCHAU und RISIKOBEWERTUNG in `donnerstag.txt`; Wochenvorschau-Quelle, Bewertungslogik und Writer im eigenen Modul. Keine Änderung an A9-/A11-Läufen, `aggregator/parser.py`, `aggregator/e2e_lauf.py` oder `aggregator/writer.py`. `okf-regeln/` und `erwartung.md` nur bei Bedarf mit dem Skill market-causal-patterns. Kein Video-/Parser-Fix (A10 verworfen).
+
+Der Abschnitt `# Betroffene Dateien` enthält ausschließlich tatsächlich zu ändernde Pfade: `session.py claim` liest dort alle Backtick-Pfade als Dateisperren; Ausschlüsse und Erwähnungen gehören in `# Abgrenzung`, sonst entstehen Scheinkonflikte (2026-12-17).
 
 # Fragen an die Projektleitung
 
