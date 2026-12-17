@@ -56,6 +56,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 - **Begründung:** Alle vier Punkte sind fachlich tragfähig, reversibel und halten den Live-Nachweis für die Projektleitung prüfbar; Q1 bewahrt die S1-Belege, Q4 verhindert stille Erfolgsmeldungen ohne Beleg.
 - **Auswirkung:** Umsetzung P1–P5 startet; die Planung bleibt in der A9-Aufgabe dokumentiert, S1/S2 werden durch den `tester` ausgeführt.
 
+## 2026-12-17: A11 – datumsgebundener Merge gegen Agenten-Variabilität
+
+- **Aufgabe:** [A11: Ergebnisse der Vortags-Termine im Internet recherchieren](/aufgaben/a11-ergebnisrecherche-im-internet.md)
+- **Kontext:** Der zweite Vollauf lieferte 31/31 Ergebnisse mit echten Zahlen, der dritte nach der Boilerplate-Korrektur nur 19/31 – obwohl zehn der zwölf fehlgeschlagenen Termine im vorigen Lauf saubere Werte mit Quellen hatten (Japan-PMI 53,0, UK-Erzeugerpreise 10,0 %, Kapazitätsauslastung 76,7 %, US-Lager +0,7 %, BDEW-Zahlen). Ursache ist die Variabilität des externen Agenten bei gleicher Suche und gleichem Datum, nicht ein Codefehler; die Boilerplate-/Video-/Selbstreferenz-Korrektur ist sauber (0 Treffer). Zwei Einträge sind Video-Dauerzeilen als Termine und bleiben bewusst unrepariert (A10 verworfen).
+- **Entscheidung:** Erfolgreiche Ergebnisse früherer Läufe **desselben Bezugsdatums** werden nach `termin_id` beibehalten, wenn ein späterer Lauf für denselben Termin kein belastbares Ergebnis findet. Übernahme nur bei `status` gefunden/veroeffentlicht, echter URL und mindestens einer Kennzahl; sonst fail-closed `nicht_gefunden`. Neue Funde gewinnen. Cache strikt datumsgebunden. Rücklauf an den `coder`, danach erneuter Vollauf und Abnahme.
+- **Begründung:** Ohne Merge schwankt die Ergebnisqualität zwischen Läufen und die gelieferten Zahlen wären vom Zufall abhängig – das widerspricht dem Zweck der Recherche. Das Beibehalten nur für denselben Bezugszeitraum verhindert veraltete Daten aus anderen Tagen.
+- **Auswirkung:** Kein Produktivcode durch den Master; A11 bleibt `in Umsetzung`. `donnerstag.txt` wird nach dem erneuten Vollauf geschrieben und erst dann zur Abnahme gebracht.
+
 ## 2026-12-17: A11 Ergebnisse zurückgewiesen – vollständiger Artikel und echte Zahlen gefordert
 
 - **Aufgabe:** [A11: Ergebnisse der Vortags-Termine im Internet recherchieren](/aufgaben/a11-ergebnisrecherche-im-internet.md)
