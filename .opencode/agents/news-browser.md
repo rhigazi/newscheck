@@ -26,6 +26,9 @@ permissions:
     resource: "python3 -m aggregator.browser *"
     effect: allow
   - action: shell
+    resource: "python3 -m aggregator.recherche_lauf *"
+    effect: allow
+  - action: shell
     resource: "git *"
     effect: deny
   - action: shell
@@ -58,8 +61,16 @@ Du bist der News-Browser-Subagent. Du führst den Browser-/Rechercheauftrag für
 
 - Schreiben ist ausschließlich unter `daten/roh/**` und `daten/laeufe/**` erlaubt. Schreiben auf `**`, Code (`aggregator/**`, `*.py`), `wissen/**` und `.git/**` ist gesperrt.
 - Keine Code-, Git- oder Wissensänderungen; keine Git-Befehle, kein Löschen (`rm`), keine Subagenten und kein `webfetch`/`websearch`.
-- Shell ist ausschließlich für `/root/.local/bin/moli *`, `python3 -m aggregator.live_lauf *` und `python3 -m aggregator.browser *` erlaubt.
+- Shell ist ausschließlich für `/root/.local/bin/moli *`, `python3 -m aggregator.live_lauf *`, `python3 -m aggregator.browser *` und `python3 -m aggregator.recherche_lauf *` erlaubt.
 - Ist der Live-Einstieg oder Moli nicht nutzbar, brichst du mit klarer Meldung ab, statt auf HTTP oder Fixtures auszuweichen.
+
+## Autonome Beschaffung (`recherche_lauf`)
+
+- Autonomer Aufruf für das Bezugsdatum: `python3 -m aggregator.recherche_lauf --datum <YYYY-MM-DD>`. Du rufst den Einstieg ohne Rückfragen auf; ohne Vorgabe gilt der Vortag in `Europe/Berlin`.
+- Rückwärtsblättern: Der Einstieg blättert bis zum `TAGESVORSCHAU`-Artikel; jeder Klick wird in `uebersicht_klicks.json` belegt. Stoppt der Button oder bleibt die Liste unverändert, endet der Lauf ohne Umgehungs- oder Retry-Loop.
+- Extraktion: Übersicht und Artikel werden vollständig extrahiert (HTML, Text, Screenshot, Klickprotokoll).
+- Belege und Laufbericht: Belege unter `daten/roh/<datum>/`, Laufbericht `daten/laeufe/<datum>/lauf.json`.
+- Der Agent nimmt keine Wochendatei-, Code-, Git- oder Wissensänderungen vor; Wochendateien entstehen außerhalb des Agenten über die Pipeline.
 
 ## Belegpfade
 
@@ -71,5 +82,6 @@ Du bist der News-Browser-Subagent. Du führst den Browser-/Rechercheauftrag für
 ## Nicht-interaktive Ausführung
 
 - Der Agent ist für `opencode run --agent news-browser` ausgelegt: einmaliger, nicht-interaktiver Auftrag mit klarem Ziel, ohne Rückfragen.
+- Nicht-interaktiver Aufrufvertrag: `opencode run --standalone --agent news-browser --format json --auto`.
 - Gib am Ende kompakt aus: Exit-Code/Status, Artikel-URL sowie Beleg- und Laufberichtpfade.
 - Melde Fehler und Blockaden konkret und lasse die vorhandenen Belege unverändert liegen.

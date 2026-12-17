@@ -1386,11 +1386,13 @@ def test_t60_agentendatei_erlaubt_browser_cli_fail_closed():
         "/root/.local/bin/moli *",
         "python3 -m aggregator.live_lauf *",
         "python3 -m aggregator.browser *",
+        "python3 -m aggregator.recherche_lauf *",
     } <= shell_erlaubt
     assert shell_erlaubt <= {
         "/root/.local/bin/moli *",
         "python3 -m aggregator.live_lauf *",
         "python3 -m aggregator.browser *",
+        "python3 -m aggregator.recherche_lauf *",
     }
     assert "python3 -m aggregator.browser --url" in text
     assert "--bezugsdatum" in text
