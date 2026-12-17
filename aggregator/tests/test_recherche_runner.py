@@ -1,0 +1,271 @@
+"""Tests für den gebündelten Internet-Recherche-Runner (A11)."""
+
+from __future__ import annotations
+
+import json
+import subprocess
+from pathlib import Path
+
+import pytest
+import yaml
+
+from aggregator.recherche import RechercheAuftrag
+from aggregator.recherche_runner import (
+    AgentenErgebnis,
+    recherchiere_gebuendelt,
+)
+
+BEZUG = "2026-12-16"
+AGENT_DATEI = (
+    Path(__file__).resolve().parents[2]
+    / ".opencode"
+    / "agents"
+    / "rechercheur.md"
+)
+
+
+def _auftrag(termin_id: str, bezugsdatum: str = BEZUG) -> RechercheAuftrag:
+    return RechercheAuftrag(
+        termin_id=termin_id,
+        termin_datum="2026-12-17",
+        kategorie="konjunktur",
+        uhrzeit="14:00",
+        land="DE",
+        subjekt="Verbraucherpreise",
+        beschreibung="Veröffentlichung der Verbraucherpreise",
+        bezugsdatum=bezugsdatum,
+    )
+
+
+class FakeAgentRunner:
+    """Schreibt eine vorbereitete Ergebnisdatei, ohne Netz aufzurufen."""
+
+    def __init__(self, antwort=None, *, fehler=None):
+        self.antwort = antwort
+        self.fehler = fehler
+        self.aufrufe: list[dict] = []
+
+    def __call__(self, befehl, *, cwd, timeout_sekunden):
+        self.aufrufe.append(
+            {
+                "befehl": list(befehl),
+                "cwd": Path(cwd),
+                "timeout_sekunden": timeout_sekunden,
+            }
+        )
+        if self.fehler is not None:
+            raise self.fehler
+        if self.antwort is None:
+            return None
+        ziel = (
+            Path(befehl[befehl.index("--file") + 1]).parent
+            / "recherche_ergebnisse.json"
+        )
+        if isinstance(self.antwort, str):
+            ziel.write_text(self.antwort, encoding="utf-8")
+        else:
+            ziel.write_text(
+                json.dumps(self.antwort, ensure_ascii=False), encoding="utf-8"
+            )
+        return None
+
+
+def test_r1_gebuendelt_gefunden_und_nicht_gefunden(tmp_path):
+    antwort = [
+        {
+            "termin_id": "t1",
+            "status": "gefunden",
+            "ergebnis": "Die Inflationsrate lag bei 3,2 %.",
+            "quellen": ["https://www.destatis.de/presse/2026/inflation"],
+            "hinweis": "dpa-AFX",
+        },
+        {
+            "termin_id": "t2",
+            "status": "nicht_gefunden",
+            "ergebnis": "",
+            "quellen": [],
+            "hinweis": "Kein Treffer für Suchbegriff 'Q3 Zahlen'",
+        },
+    ]
+    runner = FakeAgentRunner(antwort)
+
+    lauf = recherchiere_gebuendelt(
+        [_auftrag("t1"), _auftrag("t2")],
+        projekt_root=tmp_path,
+        agent_runner=runner,
+    )
+
+    assert lauf.recherchiert == 1
+    assert lauf.nicht_gefunden == 1
+    assert [e.termin_id for e in lauf.ergebnisse] == ["t1", "t2"]
+    erstes = lauf.ergebnisse[0]
+    assert erstes.status == "veroeffentlicht"
+    assert erstes.ergebnis == "Die Inflationsrate lag bei 3,2 %."
+    assert len(erstes.quellen) == 1
+    assert erstes.quellen[0].url == "https://www.destatis.de/presse/2026/inflation"
+    assert erstes.konfidenz == "hoch"
+    zweites = lauf.ergebnisse[1]
+    assert zweites.status == "nicht_gefunden"
+    assert zweites.ergebnis == ""
+    assert zweites.quellen == ()
+    assert zweites.hinweis and "Q3 Zahlen" in zweites.hinweis
+
+    auftrag_pfad = tmp_path / "daten" / "laeufe" / BEZUG / "recherche_auftrag.json"
+    assert auftrag_pfad.is_file()
+    daten = json.loads(auftrag_pfad.read_text(encoding="utf-8"))
+    assert daten["bezug"] == BEZUG
+    assert [eintrag["termin_id"] for eintrag in daten["termine"]] == ["t1", "t2"]
+
+
+@pytest.mark.parametrize(
+    "antwort",
+    [None, "{ kein gültiges JSON", '{"kein": "array"}'],
+)
+def test_r2_fehlende_oder_ungueltige_ergebnisdatei_fail_closed(tmp_path, antwort):
+    lauf = recherchiere_gebuendelt(
+        [_auftrag("t1"), _auftrag("t2")],
+        projekt_root=tmp_path,
+        agent_runner=FakeAgentRunner(antwort),
+    )
+
+    assert lauf.recherchiert == 0
+    assert lauf.nicht_gefunden == 2
+    for ergebnis in lauf.ergebnisse:
+        assert ergebnis.status == "nicht_gefunden"
+        assert ergebnis.ergebnis == ""
+        assert ergebnis.quellen == ()
+        assert ergebnis.hinweis
+
+
+def test_r3_gefunden_ohne_quellen_wird_nicht_gefunden(tmp_path):
+    antwort = [
+        {"termin_id": "t1", "status": "gefunden", "ergebnis": "Zahl ohne Beleg", "quellen": []},
+        {"termin_id": "t2", "status": "gefunden", "ergebnis": "Zahl ohne Beleg"},
+        {
+            "termin_id": "t3",
+            "status": "gefunden",
+            "ergebnis": "Zahl mit ungültiger Quelle",
+            "quellen": ["keine-url"],
+        },
+    ]
+
+    lauf = recherchiere_gebuendelt(
+        [_auftrag("t1"), _auftrag("t2"), _auftrag("t3")],
+        projekt_root=tmp_path,
+        agent_runner=FakeAgentRunner(antwort),
+    )
+
+    assert lauf.recherchiert == 0
+    assert lauf.nicht_gefunden == 3
+    for ergebnis in lauf.ergebnisse:
+        assert ergebnis.status == "nicht_gefunden"
+        assert ergebnis.quellen == ()
+        assert ergebnis.hinweis
+
+
+def test_r4_argv_enthaelt_modell_agent_und_auftragsdatei(tmp_path):
+    runner = FakeAgentRunner([])
+
+    recherchiere_gebuendelt(
+        [_auftrag("t1")],
+        projekt_root=tmp_path,
+        agent_runner=runner,
+    )
+
+    assert len(runner.aufrufe) == 1
+    befehl = runner.aufrufe[0]["befehl"]
+    assert befehl[:2] == ["opencode", "run"]
+    assert "--standalone" in befehl
+    assert befehl[befehl.index("--agent") + 1] == "rechercheur"
+    assert befehl[befehl.index("--format") + 1] == "json"
+    assert "--auto" in befehl
+    assert befehl[befehl.index("--model") + 1] == "opencode-go/hy4-flash"
+    auftrag_pfad = befehl[befehl.index("--file") + 1]
+    assert Path(auftrag_pfad) == (
+        tmp_path / "daten" / "laeufe" / BEZUG / "recherche_auftrag.json"
+    )
+    assert befehl[-1]
+    assert "recherche_ergebnisse.json" in befehl[-1]
+    assert runner.aufrufe[0]["cwd"] == tmp_path
+
+
+@pytest.mark.parametrize(
+    "fehler",
+    [
+        RuntimeError("Agent kaputt"),
+        subprocess.TimeoutExpired(cmd="opencode", timeout=1),
+        AgentenErgebnis(erfolg=False, fehler="Agentenfehler exit 1"),
+    ],
+)
+def test_r5_agentenfehler_fail_closed(tmp_path, fehler):
+    def agent_runner(befehl, *, cwd, timeout_sekunden):
+        if isinstance(fehler, AgentenErgebnis):
+            return fehler
+        raise fehler
+
+    lauf = recherchiere_gebuendelt(
+        [_auftrag("t1")],
+        projekt_root=tmp_path,
+        agent_runner=agent_runner,
+    )
+
+    assert lauf.recherchiert == 0
+    assert lauf.nicht_gefunden == 1
+    assert lauf.ergebnisse[0].hinweis
+
+
+def test_r6_zielverzeichnis_ist_injizierbar(tmp_path):
+    ziel = tmp_path / "eigenes-ziel"
+    runner = FakeAgentRunner(
+        [
+            {
+                "termin_id": "t1",
+                "status": "gefunden",
+                "ergebnis": "Ergebnis mit Beleg",
+                "quellen": ["https://www.boerse-stuttgart.de/nachrichten"],
+            }
+        ]
+    )
+
+    lauf = recherchiere_gebuendelt(
+        [_auftrag("t1")],
+        projekt_root=tmp_path,
+        ziel_verzeichnis=ziel,
+        agent_runner=runner,
+    )
+
+    assert lauf.recherchiert == 1
+    assert (ziel / "recherche_auftrag.json").is_file()
+    assert runner.aufrufe[0]["befehl"][runner.aufrufe[0]["befehl"].index("--file") + 1] == str(
+        ziel / "recherche_auftrag.json"
+    )
+
+
+def test_r7_agentendatei_rechercheur_fail_closed():
+    assert AGENT_DATEI.is_file()
+    teile = AGENT_DATEI.read_text(encoding="utf-8").split("---", 2)
+    assert len(teile) == 3
+    daten = yaml.safe_load(teile[1])
+    assert isinstance(daten, dict)
+    assert daten["mode"] == "subagent"
+    assert daten["model"] == "opencode-go/hy4-flash"
+    assert daten["description"]
+
+    eintraege = {
+        (eintrag["action"], eintrag["resource"], eintrag["effect"])
+        for eintrag in daten["permissions"]
+    }
+    assert ("websearch", "*", "allow") in eintraege
+    assert ("webfetch", "*", "allow") in eintraege
+    assert ("edit", "daten/laeufe/**", "allow") in eintraege
+    assert ("edit", "daten/roh/**", "allow") in eintraege
+    assert ("edit", "**", "deny") in eintraege
+    assert ("shell", "*", "deny") in eintraege
+    assert ("shell", "git *", "deny") in eintraege
+    assert ("subagent", "*", "deny") in eintraege
+
+    body = teile[2]
+    assert "recherche_ergebnisse.json" in body
+    assert "dpa-AFX" in body
+    assert "Börse Stuttgart" in body
+    assert "Nie Zahlen erfinden" in body
