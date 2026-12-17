@@ -27,6 +27,9 @@ Die Ebenen kommunizieren über ein definiertes JSON-Ergebnis und Datei-Belege. D
 | Quellen-Adapter | `aggregator/quellen/boerse_stuttgart.py` | Prompt/Extraktionsauftrag für TAGESVORSCHAU, Normalisierung der Termine, Quellen-Metadaten |
 | Browser-Helfer | `aggregator/browser.py` + `moli serve` | menschenähnliche Navigationsprimitive über CDP/WebDriver (Scrollen, Maus, Klick, Warten), persistente Profile, Screenshots |
 | Live-Einstieg | `aggregator/live_lauf.py` | `python3 -m aggregator.live_lauf`: startet `moli serve` über `MoliBrowser`, führt die Tagesvorschau-Erfassung aus, legt Belege/Laufbericht unter `daten/` ab und bildet den Status auf Exit-Codes ab |
+| Beschaffungseinstieg | `aggregator/recherche_lauf.py` | `python3 -m aggregator.recherche_lauf`: hydratisierte Suche mit Rückwärtsblättern über `MoliPagingBrowser`; schreibt Belege inkl. `uebersicht_klicks.json` und `lauf.json`, Exit-Codes `0/1/2/3` |
+| Paging-Browser | `aggregator/recherche_browser.py` | `MoliPagingBrowser`/`suche_und_extrahiere`: Hydration-Warten, begrenztes Klicken „Weitere Finanznachrichten“, einmaliger Filter „Termine“, Artikel-Extraktion; Screenshot via `moli fetch --lazy -d screenshot` nach Sitzungsende |
+| E2E-Einstieg | `aggregator/e2e_lauf.py` | `python3 -m aggregator.e2e_lauf`: A2 → A3 → A4 aus Beschaffungsbelegen, `e2e.json`, Wochendatei/Archiv, optional `--mit-agent` über `opencode_runner` |
 | Parser/Normalizer | `aggregator/parser.py` | zerlegt Artikeltext in Termine, erkennt Kategorien, Uhrzeiten, Länder, mehrzeilige Einträge |
 | Recherche-Orchestrierung | im Agenten + `aggregator/recherche.py` | je Termin Ergebnis recherchieren, Status/Quelle normalisieren |
 | Writer | `aggregator/writer.py` | tagesgenaue, idempotente Ausgabe in `montag.txt` … `samstag.txt` |
@@ -43,6 +46,7 @@ Die Ebenen kommunizieren über ein definiertes JSON-Ergebnis und Datei-Belege. D
 6. Orchestrator validiert das JSON, normalisiert Termine, prüft Pflichtfelder und Quellen.
 7. Writer hängt je Kalendertag einen eindeutig markierten Block an die passende Wochendatei an; bereits vorhandene Laufmarker werden übersprungen.
 8. Laufbericht `daten/laeufe/<datum>/lauf.json` schreiben (Status, Terminanzahl, Treffer, Blockaden, Session-ID, Dauer, Belegpfade); Exit-Code setzen.
+9. (Erweiterung Option (c)) Der dokumentierte Live-E2E-Nachweis läuft über `python3 -m aggregator.e2e_lauf --datum <D> --mit-agent`: `news-browser` beschafft über `recherche_lauf` (Rückwärtsblättern/Hydration), danach führt `e2e_lauf` A2 → A3 → A4 außerhalb des Agenten aus und schreibt `e2e.json` sowie die Wochendatei. A2/A3/A4/A6 bleiben unverändert.
 
 ## OpenCode-Automatisierung
 
@@ -67,6 +71,7 @@ opencode run --standalone --agent news-browser --format json --auto \
 - `--auto` genehmigt nur, was die Agenten-Berechtigungen erlauben; gefährliche Aktionen bleiben per `deny` gesperrt.
 - Der Runner setzt einen harten Timeout (Default 20 Minuten) und beendet bei Überschreitung den Prozess; Wiederholung mit `--session <ID>` ist vorgesehen.
 - Für spätere Steuerung über Web/API steht `opencode serve` mit HTTP-API bzw. `opencode api` bereit; im MVP genügt `opencode run`.
+- **Modellwahl verbindlich:** `opencode-go/hy4-flash` (Hy4 flash) für den Hauptagenten, alle Subagenten und den Live-Lauf; gesetzt in `opencode.jsonc` (`"model": "opencode-go/hy4-flash"`) und im Frontmatter von `.opencode/agents/news-browser.md` (`model: opencode-go/hy4-flash`). Bei direkter Ausführung kann `--model opencode-go/hy4-flash` ergänzt werden; `aggregator/opencode_runner.py` baut den Aufruf ohne `--model` (die Modellwahl kommt aus der Konfiguration) und optional mit `--session <ID>`. Der Runner-Timeout beträgt Default 20 Minuten; Events/Antwort werden unter `daten/laeufe/<datum>/` protokolliert.
 
 **Rechte des Agenten `news-browser` (fail-closed, Stand A9):**
 - Schreiben nur in `daten/roh/**` und `daten/laeufe/**`; Schreiben auf `**` (u. a. Code, `wissen/`, Wochendateien, `.git/**`) ist gesperrt.
@@ -74,6 +79,7 @@ opencode run --standalone --agent news-browser --format json --auto \
 - `webfetch` und `websearch` sind gesperrt; Subagenten sind gesperrt.
 - Kein Rückfall auf HTTP/`curl`; ist Moli oder der Live-Einstieg nicht nutzbar, bricht der Agent mit klarer Meldung ab.
 - **Geplante Erweiterung A5/A6 (nicht Teil von A9):** Die für A5/A6 benötigten Rechte — `python3 -m aggregator.browser *` für die Navigationsausbaustufe und ggf. `webfetch`/`websearch` für die Terminrecherche — werden erst additiv und in einer eigenen, separaten Änderung an `.opencode/agents/news-browser.md` ergänzt.
+- **Stand Erweiterung Option (c) (umgesetzt):** `.opencode/agents/news-browser.md` enthält zusätzlich das Shell-Allow `python3 -m aggregator.recherche_lauf *`; das A5-Recht `python3 -m aggregator.browser *` bleibt erhalten. Edit-Rechte weiterhin nur `daten/roh/**` und `daten/laeufe/**`; Denies für `**`/Code/`wissen/**`/`.git/**`, `git *`, `rm *`, Subagenten, `webfetch`, `websearch` (fail-closed). `webfetch`/`websearch` bleiben gesperrt. Der Agent schreibt keine Wochendateien; `e2e_lauf --mit-agent` führt die Pipeline außerhalb des Agenten aus.
 
 ## Agentischer Browser-Worker (Moli)
 
@@ -102,6 +108,29 @@ opencode run --standalone --agent news-browser --format json --auto \
 - **Gitignore:** `daten/roh/`, `daten/laeufe/` und `.browser-profile/` sind gitignored; Belege werden bis zur Abnahme aufbewahrt.
 - **Live-Prüfmuster:** Pflichten je `tester`-Szenario, S1/S2-Vorlagen und Blockade-Nachweis stehen in [Live-Prüfmuster](/projekt/live-pruefung.md).
 
+## Beschaffungseinstieg `recherche_lauf` (Option c)
+
+- **CLI:** `python3 -m aggregator.recherche_lauf [--datum YYYY-MM-DD] [--profil PFAD] [--uebersicht-url URL] [--port N] [--moli-bin PFAD] [--max-klicks N] [--layout lazy|realtime|mock] [--timeout S]`.
+- **Optionen/Defaults:** `--datum` = Vortag in `Europe/Berlin` (`bezugsdatum_standard`), `--profil` = `.browser-profile/`, `--uebersicht-url` = Börse-Stuttgart-Übersicht, `--port` = freier Port, `--moli-bin` = `/root/.local/bin/moli`, `--max-klicks` = `15`, `--layout` = `mock` (Hydration; `MoliServeTransport` selbst bleibt Default `lazy`), `--timeout` = `60.0` s. Ungültige Argumente → Exit `2` (stderr, keine Dateien).
+- **Ablageorte:** `daten/roh/<datum>/uebersicht.html`, `uebersicht_klicks.json`, `artikel.html`, `artikel.txt`, `artikel.png` (Erfolg) bzw. `blockade_uebersicht.png`/`blockade_artikel.png` (Blockade); `daten/laeufe/<datum>/lauf.json` im bestehenden `Laufbericht`-Format. Stdout nennt `status`, `artikel_url`, `klicks`, `laufbericht`, `beleg_*`, ggf. `fehler_code`/`fehler`.
+- **Exit-Codes:** `0` = erfolg, `3` = blockiert, `1` = `nicht_gefunden`/`fehler` (inkl. `hydration_timeout`, `screenshot_fehler`), `2` = Aufruffehler. `aggregator/live_lauf.py` bleibt für den Ein-Seiten-Pfad und T28–T30 unverändert.
+
+## Autonomes Rückwärtsblättern / Hydration (Option c)
+
+- **Modul:** `aggregator/recherche_browser.py` mit `Blaetterergebnis`, Protocol `PagingBrowser` und `MoliPagingBrowser` (kombiniert `MoliServeTransport` und `MoliBrowser`; `MoliTransport`/`MoliBrowser`-Protocol in `aggregator/beschaffung.py` bleiben unverändert).
+- **Layout-Befund:** `MoliPagingBrowser` nutzt `moli serve` im Standardmodus `layout="mock"` (kein Layout-Flag), weil nur dort der Bereich „Finanznachrichten“ real hydratisiert (`aria-busy=0`, 10 dpa-Einträge; Befund 2026-12-17). Mit `--lazy`/`--realtime` blieben in Proben `aria-busy=true`-Skeletons. `MoliServeTransport` akzeptiert additiv `layout="lazy"|"realtime"|"mock"` (Default `lazy`) sowie `js_auswerten`, `html_auslesen`, `warte_auf_bedingung` und `klicke_text` (CDP-Mausklick, kein JS-`.click()`-Bypass).
+- **Ablauf:** JS-Prädikat wartet auf gerenderte Nachrichten-Links ohne `aria-busy="true"` (Timeout statt Endlosschleife); `finde_tagesvorschau` erkennt ausgeschriebene deutsche Monatsnamen. Ohne Treffer klickt der Ablauf sichtbar/aktiv „Weitere Finanznachrichten“, wartet auf neue Einträge und wiederholt bis Treffer oder Abbruchgrenze: `max_klicks` (Default 15), Gesamt-Timeout, kein/deaktivierter Button (`kein_weiterer_button`), unveränderte Einträge (`keine_neuen_eintraege`), `max_klicks_erreicht`. Einmaliger Fallback „Termine“-Filter, kein zweiter Versuch.
+- **Screenshot:** `MoliPagingBrowser.screenshot()` schließt zuerst die Serve-Sitzung (Profil-Lock) und ruft dann `/root/.local/bin/moli fetch --lazy -d screenshot --profile-dir <profil> <url>` auf; echter Moli-Browser, kein HTTP-/Fixture-Fallback, kein Layout-Wechsel-Loop.
+- **Grenzen:** Kein HTTP-/`curl`-/`requests`-Fallback, kein Fixture-Ersatz im Live-Pfad, kein Retry-/Umgehungs-Loop; Blockade beendet sofort (0 Klicks); Hydration-Timeout endet als `fehler`/`hydration_timeout` mit Belegen.
+
+## End-to-End-Pipeline `e2e_lauf` (Option c)
+
+- **CLI:** `python3 -m aggregator.e2e_lauf [--datum YYYY-MM-DD] [--termin-datum YYYY-MM-DD] [--quelle ID] [--mit-agent]`; Default-Quelle `boerse-stuttgart`, Default-Datum Vortag in `Europe/Berlin`.
+- **Pipeline:** liest `daten/roh/<datum>/artikel.txt` und `daten/laeufe/<datum>/lauf.json`, leitet `termin_datum` via `extrahiere_termin_datum` aus der Überschrift ab (Override `--termin-datum`), ruft A2 `parse_tagesvorschau` → A3 `recherchiere_termine` → A4 `schreibe_wochendateien(..., ergebnisse=...)` und schreibt `daten/laeufe/<datum>/e2e.json` atomar. A2/A3/A4/A6 werden nur genutzt, nicht geändert.
+- **KeinErgebnisRunner:** Default-Runner liefert je Termin `nicht_gefunden` mit Hinweis (`"Keine Ergebnisrecherche im A9-Browser-Live-Nachweis"`); keine erfundenen Ergebnisse/Quellen. Für die Akzeptanz ist ein Runner injizierbar (T83: `veroeffentlicht` mit offizieller Quelle bis in die Wochendatei). Die eigentliche Live-Recherche-Anbindung bleibt A3/A5/A6.
+- **Ausgabe/Exit-Codes:** Stdout `status datum termin_datum terminanzahl recherchiert nicht_gefunden schreibziele laufbericht e2e_bericht fehler`; `0` = erfolg, `3` = blockiert, `1` = sonstige Status (mit `e2e.json`), `2` = Aufruffehler (keine Dateien). Fehlerpfade schreiben keine Wochendatei.
+- **`--mit-agent`:** ruft `aggregator.opencode_runner.run_opencode` mit `agent="news-browser"`, `cwd=projekt_root` und exakt `opencode run --standalone --agent news-browser --format json --auto --title "Newscheck <datum>" --file <auftrag.json> "<prompt>"` (Modell `opencode-go/hy4-flash`); protokolliert `auftrag.json`, `opencode_events.jsonl`, `agent_antwort.txt`; die Pipeline läuft nur bei Agent-Erfolg und außerhalb des Agenten (kein Wochendatei-Schreiben durch den Agenten).
+
 ## Quellen-Adapter & Erweiterbarkeit
 
 - Jede Quelle ist ein Adapter mit stabilem Vertrag: `id`, `name`, `basis_url`, `bezugsdatum`, `auftragstext`, `normalisiere(rohdaten) -> Termine`.
@@ -121,6 +150,8 @@ opencode run --standalone --agent news-browser --format json --auto \
 - **Build:** kein Build-Schritt (Python).
 - **Tageslauf:** `python3 -m aggregator run --datum 2026-12-16 --quelle boerse-stuttgart`
 - **Live-Einstieg (A9):** `python3 -m aggregator.live_lauf --datum 2026-12-16` (startet `moli serve` selbst; Belege unter `daten/roh/<datum>/`, Laufbericht `daten/laeufe/<datum>/lauf.json`)
+- **Beschaffung (Option c):** `python3 -m aggregator.recherche_lauf --datum 2026-12-16` (Default-Layout `mock`, `--max-klicks 15`, `--timeout 60`)
+- **Live-E2E (Option c):** `python3 -m aggregator.e2e_lauf --datum 2026-12-16 --mit-agent` (OpenCode/Hy4 flash plus A2 → A3 → A4; `e2e.json`, Wochendatei, Archiv)
 - **Trockenlauf/Plan:** `python3 -m aggregator run --dry-run`
 - **Tests:** `python3 -m pytest aggregator/tests/ -q`
 - **Bestehende Tests:** `python3 -m pytest tools/tests/ -q` (dürfen nicht regressieren)
@@ -160,6 +191,11 @@ opencode run --standalone --agent news-browser --format json --auto \
 - `lauf_id`, `datum`, `quelle`, `status` (`erfolg` | `teilweise` | `blockiert` | `fehler` | `nicht_gefunden`; `nicht_gefunden` gilt, wenn kein passender Quellenartikel für das Bezugsdatum existiert)
 - `session_id` (OpenCode), `dauer_sekunden`, `artikel_url`, `terminanzahl`, `recherchiert`, `nicht_gefunden`, `schreibziele`, `fehler`, `belege`
 - Im Live-Einstieg (`aggregator/live_lauf.py`) enthält der Laufbericht `lauf_id`, `datum`, `quelle`, `status`, `artikel_url`, `abgerufen_am`, `bezugsdatum`, `belege`, `fehler`, `fehler_code` und `quellen_abrufe`; `belege` listet die Pfade der erzeugten Rohbelege inkl. `artikel.png` (Erfolg) bzw. `blockade_*.png` (Blockade).
+- **Beschaffung/`recherche_lauf` (additiv):** `daten/roh/<datum>/uebersicht_klicks.json` mit `bezugsdatum`, `klicks`, `eintraege`, `filter_versuch`, `hydration`, `layout`, `max_klicks`, `timeout_s` und `protokoll`; der `Laufbericht` behält sein Format, `quellen_abrufe` listet je Abruf `url`, `abgerufen_am` und `status`, die Klickzahl erscheint auf Stdout (`klicks=…`).
+
+**E2E-Bericht (`daten/laeufe/<datum>/e2e.json`):**
+- `lauf_id`, `datum`, `bezugsdatum`, `termin_datum`, `quelle`, `status`, `artikel_url`, `terminanzahl`, `recherchiert`, `nicht_gefunden`, `schreibziele`, `archiviert`, `uebersprungen`, `belege`, `laufbericht`, `e2e_bericht`, `auftrag`, `opencode_events`, `agent_antwort`, `session_id`, `fehler`, `fehler_code`, `erstellt_am`.
+- Mit `--mit-agent` sind `auftrag`, `opencode_events` und `agent_antwort` gesetzt und zeigen auf `auftrag.json`, `opencode_events.jsonl` und `agent_antwort.txt` unter `daten/laeufe/<datum>/`.
 
 # Ausgabeformat der Wochendateien
 
@@ -184,12 +220,14 @@ Quellen: https://... (abgerufen 2026-12-16T18:00:00+01:00)
 ```
 
 - **Idempotenz:** Vor dem Schreiben wird geprüft, ob der Laufmarker bereits in der Zieldatei steht; wenn ja, wird nicht erneut geschrieben. Schreiben atomar (temporäre Datei + Ersetzen) unter Datei-Lock.
-- **Altbestand:** Vor dem ersten Schreiben wird der Altbestand gesichert/archiviert (siehe offene Frage Q1 im Konzept; Default: archivieren und leer starten).
+- **Altbestand:** Vor dem ersten Schreiben wird der Altbestand gesichert/archiviert (siehe offene Frage Q1 im Konzept; Default: archivieren und leer starten). Im E2E-Lauf liegt das Archiv unter `daten/archiv/wochendateien/<lauf_id>/<dateiname>` (gitignored); die Ziel-Wochendatei bleibt als sichtbarer Beleg im Projektroot.
 
 # Schnittstellen
 
 - **CLI:** `python3 -m aggregator run [--datum YYYY-MM-DD] [--quelle ID] [--dry-run] [--force]`
 - **Live-Einstieg:** `python3 -m aggregator.live_lauf [--datum YYYY-MM-DD] [--profil PFAD] [--uebersicht-url URL] [--port N] [--moli-bin PFAD]`; Belege `daten/roh/<datum>/uebersicht.html`, `artikel.html`, `artikel.txt`, `artikel.png` (Erfolg; Pflicht) bzw. `blockade_uebersicht.png`/`blockade_artikel.png`, Laufbericht `daten/laeufe/<datum>/lauf.json`.
+- **Beschaffung:** `python3 -m aggregator.recherche_lauf [--datum YYYY-MM-DD] [--profil PFAD] [--uebersicht-url URL] [--port N] [--moli-bin PFAD] [--max-klicks N] [--layout lazy|realtime|mock] [--timeout S]`; Belege `daten/roh/<datum>/{uebersicht.html,uebersicht_klicks.json,artikel.html,artikel.txt,artikel.png}` (bei Blockade `blockade_*.png`), `daten/laeufe/<datum>/lauf.json`, Exit `0/1/2/3`, Stdout inkl. `klicks=…`.
+- **Live-E2E:** `python3 -m aggregator.e2e_lauf [--datum YYYY-MM-DD] [--termin-datum YYYY-MM-DD] [--quelle ID] [--mit-agent]`; `daten/laeufe/<datum>/e2e.json`, Wochendatei `montag.txt` … `samstag.txt`, Archiv `daten/archiv/wochendateien/<lauf_id>/`, optional `auftrag.json`/`opencode_events.jsonl`/`agent_antwort.txt`.
 - **OpenCode-Auftrag:** JSON-Datei mit Quelle, Bezugsdatum, Zielstruktur, Ausgabepfad für Agenten-Ergebnis; Antwort des Agenten als JSON.
 - **Dateien:** Wochendateien, `daten/roh/<datum>/`, `daten/laeufe/<datum>/lauf.json`.
 - **Ausgabe-Exit-Codes:** `0` = `erfolg`, `1` = `nicht_gefunden` oder `fehler` (mit Laufbericht), `2` = Aufruffehler (keine Dateien), `3` = `blockiert`. Live-Prüfmuster: [live-pruefung.md](/projekt/live-pruefung.md).
@@ -220,4 +258,5 @@ Quellen: https://... (abgerufen 2026-12-16T18:00:00+01:00)
 - **Unit-Tests:** Parser mit dem Beispieltext aus der Anforderung (drei Kategorien, mehrzeilige Termine, Termine ohne Uhrzeit), Datums-Mapping inkl. Sonntag→`samstag.txt`, Writer-Idempotenz/Locking, Schema-Validierung, Quellen-Registry.
 - **Runner-Tests:** Mock von `opencode`-Subprozess mit JSON-Events; Timeout- und Fehlerpfade.
 - **Browser-Tests:** Moli-Szenarien gegen die Live-Seite durch `tester` (Navigation, Blockade-Erkennung, Beleg-Screenshots inkl. `artikel.png`), nicht in Unit-Suiten; Nachweispflichten und S1/S2-Vorlagen siehe [Live-Prüfmuster](/projekt/live-pruefung.md).
+- **Live-/E2E-Nachweis (Option c):** S1 über `python3 -m aggregator.e2e_lauf --datum <D> --mit-agent` mit echtem OpenCode-Lauf (`opencode-go/hy4-flash`), Rückwärtsblättern/Hydration, Belegen, `e2e.json`, Wochendatei und Archiv; S2 über `recherche_lauf --uebersicht-url http://127.0.0.1:8765/blockade` mit eigenem Datum (bestehender S2-Beleg 2026-12-15 bleibt unangetastet). Pflicht je Szenario: konkretes reales Ergebnis + Ablageort. Mock-/Fixture-Tests allein sind kein Abnahme-Nachweis; Dokumentationsabnahme T88.
 - **Regression:** bestehende `tools/`- und App-Tests bleiben grün.
