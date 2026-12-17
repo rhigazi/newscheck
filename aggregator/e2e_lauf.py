@@ -12,7 +12,7 @@ import sys
 import tempfile
 import uuid
 from dataclasses import dataclass, field
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Callable, Sequence, TextIO
 
@@ -185,8 +185,9 @@ def _erstelle_parser() -> argparse.ArgumentParser:
         default=None,
         metavar="YYYY-MM-DD",
         help=(
-            "Terminsdatum als expliziter Override; ohne Override muss das Datum "
-            "aus der Artikelüberschrift exakt dem Bezugsdatum entsprechen"
+            "Terminsdatum als expliziter Override; ohne Override ist das "
+            "Schreibziel der Folgetag des Bezugsdatums und das Datum aus der "
+            "Artikelüberschrift muss exakt dem Bezugsdatum entsprechen"
         ),
     )
     parser.add_argument(
@@ -614,7 +615,7 @@ def fuehre_e2e_aus(
                 ),
                 fehler_code="termin_datum_abweichung",
             )
-    effektives_termin_datum = termin_override or titel_datum or bezug
+    effektives_termin_datum = termin_override or bezug + timedelta(days=1)
     bericht["termin_datum"] = effektives_termin_datum.isoformat()
 
     try:

@@ -289,13 +289,14 @@ def _fall_wochendatei(
 
 
 def test_t84_tagesgenaue_zuordnung_nur_exakt_mit_bezugsdatum(tmp_path):
-    # Ohne Override muss das Titel-Datum exakt dem Bezugsdatum entsprechen.
+    # Ohne Override muss das Titel-Datum exakt dem Bezugsdatum entsprechen;
+    # das Schreibziel ist der Folgetag des Bezugsdatums.
     _fall_wochendatei(
         tmp_path / "a",
         titel="TAGESVORSCHAU: Termine am 16. Dezember 2026",
         argv=["--datum", "2026-12-16"],
-        erwartete_datei="mittwoch.txt",
-        erwartetes_datum="2026-12-16",
+        erwartete_datei="donnerstag.txt",
+        erwartetes_datum="2026-12-17",
         mit_altbestand=True,
     )
     # Der explizite Override bleibt möglich und bestimmt das Schreibziel.
@@ -347,6 +348,71 @@ def test_t84b_abweichendes_titel_datum_bricht_ohne_writer_ab(
         if dateiname != "montag.txt":
             assert not (root / dateiname).exists(), dateiname
     assert not (root / "daten" / "archiv").exists()
+
+
+def test_regression_bezug_16_12_schreibt_donnerstag_nicht_mittwoch(tmp_path):
+    """Korrektur A9: 16.12.-Artikel bleibt Treffer, Ziel ist der 17.12."""
+    _schreibe_beschaffung(
+        tmp_path,
+        artikel_text=_artikel_mit_titel(
+            "TAGESVORSCHAU: Termine am 16. Dezember 2026"
+        ),
+    )
+    (tmp_path / "donnerstag.txt").write_text("Altbestand\n", encoding="utf-8")
+    exit_code, ausgabe, fehler_ausgabe = _haupt(tmp_path, ["--datum", DATUM])
+    assert exit_code == 0
+    assert fehler_ausgabe == ""
+    e2e = _e2e_daten(tmp_path)
+    assert e2e["status"] == "erfolg"
+    assert e2e["bezugsdatum"] == DATUM
+    assert e2e["termin_datum"] == "2026-12-17"
+    assert e2e["schreibziele"] == ["donnerstag.txt"]
+    lauf_id = e2e["lauf_id"]
+    ziel = tmp_path / "donnerstag.txt"
+    assert ziel.is_file()
+    assert ziel.read_text(encoding="utf-8").startswith(
+        "===== NEWSCHECK-AGGREGAT | 2026-12-17 "
+        f"| boerse-stuttgart | lauf={lauf_id} ====="
+    )
+    assert not (tmp_path / "mittwoch.txt").exists()
+    archiv = (
+        tmp_path / "daten" / "archiv" / "wochendateien" / lauf_id
+        / "donnerstag.txt"
+    )
+    assert archiv.read_text(encoding="utf-8") == "Altbestand\n"
+    assert "termin_datum=2026-12-17" in ausgabe
+    assert "schreibziele=donnerstag.txt" in ausgabe
+    for dateiname in WOCHENDATEIEN:
+        if dateiname != "donnerstag.txt":
+            assert not (tmp_path / dateiname).exists(), dateiname
+
+
+def test_regression_artikel_17_12_bei_bezug_16_12_bricht_ab(tmp_path):
+    """Kein +1-Fallback bei der Artikelauswahl: 17.12. ist eine Abweichung."""
+    _schreibe_beschaffung(
+        tmp_path,
+        artikel_text=_artikel_mit_titel(
+            "TAGESVORSCHAU: Termine am 17. Dezember 2026"
+        ),
+    )
+    (tmp_path / "donnerstag.txt").write_text("Altbestand\n", encoding="utf-8")
+    exit_code, ausgabe, _ = _haupt(tmp_path, ["--datum", DATUM])
+    assert exit_code == 1
+    assert "status=fehler" in ausgabe
+    e2e = _e2e_daten(tmp_path)
+    assert e2e["status"] == "fehler"
+    assert e2e["fehler_code"] == "termin_datum_abweichung"
+    assert "2026-12-17" in e2e["fehler"]
+    assert e2e["schreibziele"] == []
+    assert e2e["archiviert"] == []
+    assert (
+        (tmp_path / "donnerstag.txt").read_text(encoding="utf-8")
+        == "Altbestand\n"
+    )
+    assert not (tmp_path / "daten" / "archiv").exists()
+    for dateiname in WOCHENDATEIEN:
+        if dateiname != "donnerstag.txt":
+            assert not (tmp_path / dateiname).exists(), dateiname
 
 
 def test_t85_standard_runner_erfindet_nichts_und_e2e_bericht_vollstaendig(
