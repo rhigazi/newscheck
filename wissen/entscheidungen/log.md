@@ -16,6 +16,22 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 
 **Regeln:** Genau ein Eintrag je Entscheidung (kein Sammelabschnitt; Codezäune zählen nicht mit). Der Bestand wird nicht nachträglich umgeschrieben — Korrekturen laufen über eine Revision. Werte dürfen umbrochen werden (Fortsetzungszeilen ohne Feldnamen). Fragment-Links können nach Split/Archiv ins Leere zeigen; stabil bleiben Datum und Kernsatz (QMD).
 
+## 2026-12-17: Erste Aufgaben A1–A8 entsprechen je einer User Story
+
+- **Aufgabe:** keine Aufgabe (Projektleitung)
+- **Kontext:** Zum Projektstart unter `wissen/aufgaben/` gab es noch keine Aufgaben-Dateien; die Projektleitung bat um Zuweisung von A-Nummern. Die Anforderungen liegen als acht User Stories US-01 bis US-08 und vier offene Features vor.
+- **Entscheidung:** Aus jeder User Story wird genau eine Aufgabe als Startpaket angelegt und fortlaufend nummeriert: A1 (US-01) bis A8 (US-08). Ziel, Akzeptanzkriterien und technische Hinweise werden unverändert aus der jeweiligen User Story übernommen; Testfälle und betroffene Dateien ergänzt später der `planner`. Alle Aufgaben sind mit Feature-Links in `wissen/features.md` verknüpft, stehen auf `task_status: offen`, `phase: 2 Planung` und sind nicht freigegeben (`freigabe: false`).
+- **Begründung:** Die 1:1-Abbildung macht jede Anforderung eindeutig mit einer A-Nummer referenzierbar und hält die Aufgaben klein genug für die anschließende TDD-Planung. Eine andere Aufteilung kann der `planner` beim Planen über Unter-Aufgaben oder neue Aufgaben vornehmen.
+- **Auswirkung:** `wissen/aufgaben/a1-…md` bis `a8-…md`, `wissen/aufgaben/index.md` und die Aufgaben-Links in `wissen/features.md` sind angelegt. Es wird noch nichts umgesetzt; die Freigabe bleibt bei der Projektleitung.
+
+## 2026-12-17: Aufgaben erhalten eindeutige, fortlaufende A-Nummern ohne Wiederverwendung
+
+- **Aufgabe:** keine Aufgabe (Projektleitung)
+- **Kontext:** Zur Feinplanung der vier offenen Features entstehen die ersten Aufgaben; die Projektleitung verlangt, dass jede Aufgabe eine A-Nummer trägt und keine Nummer doppelt vergeben wird.
+- **Entscheidung:** Jede neu angelegte Aufgabe erhält bei der Annahme eine eindeutige Kennung: Hauptaufgaben `A<N>` (Titel `A<N>: …`, Datei `a<N>-<slug>.md`), Unter-Aufgaben `A{xxx}.{uuu}` (Datei `a{xxx}.{uuu}-<slug>.md`). Die nächste freie Top-Level-Nummer ist das Maximum aller vorhandenen Aufgabenkennungen + 1 (Werkzeug `naechste_kennung`); Lücken werden nicht wiederverwendet. Vor der Vergabe wird der Bestand unter `wissen/aufgaben/` geprüft; eine bereits belegte Nummer wird nie erneut vergeben.
+- **Begründung:** Eindeutige, fortlaufende Kennungen machen Aufgaben dauerhaft referenzierbar in Index, Tagesplan, Entscheidungslog und Git-Historie. Das Maximum+1-Verfahren ist bereits im Bestandswerkzeug umgesetzt und verhindert Doppelvergaben.
+- **Auswirkung:** Aufgabenanlage und Index-Eintrag in `wissen/aufgaben/index.md` sowie Tagesplan führen dieselben Kennungen. Der Planner liefert Aufgaben ohne Nummer; die Nummer vergibt der Master bei der Annahme. Eine Aufgabe mit doppelter oder fehlender Kennung wird nicht angenommen, sondern korrigiert.
+
 ## 2026-12-16: Neues Projekt auf leerer OKF-Wissensvorlage begonnen
 
 - **Aufgabe:** keine Aufgabe (Projektleitung)

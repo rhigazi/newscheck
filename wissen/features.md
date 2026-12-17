@@ -19,9 +19,18 @@ tags: [features, steuerung]
 # Offene Features
 
 - [Tagesvorschau-Aggregation](/features/tagesvorschau-aggregation.md) — Börse-Stuttgart-TAGESVORSCHAU finden, Termine zerlegen, Ergebnisse recherchieren, Wochendateien befüllen. **Priorität hoch** **Status offen**
+  - [A1: Tagesvorschau auf Börse Stuttgart finden und Artikel extrahieren](/aufgaben/a1-tagesvorschau-erfassen.md)
+  - [A2: Termine aus der Tagesvorschau strukturiert zerlegen](/aufgaben/a2-termine-strukturieren.md)
+  - [A3: Ergebnis je Termin im Internet recherchieren](/aufgaben/a3-ergebnisse-recherchieren.md)
+  - [A4: Informationen tagesgenau in Wochendateien ablegen](/aufgaben/a4-wochendateien-befuellen.md)
 - [Agentischer Browser-Worker](/features/agentischer-browser-worker.md) — Menschenähnliche Moli-Navigation über OpenCode mit Blockade- und Beleg-Erkennung. **Priorität hoch** **Status offen**
+  - [A5: Agentischer Browser-Worker mit menschenähnlicher Navigation](/aufgaben/a5-agentischer-browser-worker.md)
+  - [A8: Laufnachweis, Fehlerbehandlung und manueller Fallback](/aufgaben/a8-laufnachweis-und-fallback.md)
 - [OpenCode-Tageslauf](/features/opencode-tageslauf.md) — Täglicher nicht-interaktiver Gesamtlauf mit CLI, Timeout und Laufbericht. **Priorität hoch** **Status offen**
+  - [A6: Täglichen Gesamtlauf über OpenCode automatisieren](/aufgaben/a6-opencode-tageslauf.md)
+  - [A8: Laufnachweis, Fehlerbehandlung und manueller Fallback](/aufgaben/a8-laufnachweis-und-fallback.md)
 - [Erweiterbare Informationsquellen](/features/erweiterbare-quellen.md) — Quellen-Registry und gemeinsames Modell für zehn weitere Aggregationsaufgaben. **Priorität mittel** **Status offen**
+  - [A7: Erweiterbare Quellenarchitektur für zehn weitere Aggregationsaufgaben](/aufgaben/a7-erweiterbare-quellen.md)
 
 # Umgesetzte Features
 
