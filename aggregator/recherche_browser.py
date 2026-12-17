@@ -322,6 +322,8 @@ class MoliPagingBrowser:
                 pfad.as_uri(),
                 "--lazy",
                 "--disable-js",
+                "--force-device-scale-factor",
+                "0.5",
                 "-d",
                 "screenshot_full",
             ]
@@ -363,8 +365,8 @@ def suche_und_extrahiere(
     bezugsdatum: date,
     uebersicht_url: str = UEBERSICHT_URL,
     *,
-    max_klicks: int = 15,
-    timeout_s: float = 60.0,
+    max_klicks: int = 40,
+    timeout_s: float = 180.0,
     uhr: Callable[[], datetime] = uhr_jetzt,
 ) -> Blaetterergebnis:
     """Blättert die Übersicht rückwärts bis zum TAGESVORSCHAU-Treffer."""

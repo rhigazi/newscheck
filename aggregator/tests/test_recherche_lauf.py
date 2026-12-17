@@ -596,6 +596,17 @@ def test_t81g_kein_layout_in_cli_und_hilfe_beschreibt_echten_standardmodus(
     assert not tmp_path.exists() or not any(tmp_path.rglob("*"))
 
 
+def test_t81h_cli_defaults_decken_live_lauf_ab():
+    parser = _erstelle_parser()
+    optionen = vars(parser.parse_args([]))
+    assert optionen["max_klicks"] == 40
+    assert optionen["timeout"] == 180.0
+
+    hilfe = parser.format_help()
+    assert "(Standard: 40)" in hilfe
+    assert "(Standard: 180)" in hilfe
+
+
 # --- P15: Schritt-Belege, Schritt-Metadaten und Bot-Erkennung ---------------
 
 

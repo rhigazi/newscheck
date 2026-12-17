@@ -187,16 +187,16 @@ def _erstelle_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--max-klicks",
         type=_max_klicks_parsen,
-        default=15,
+        default=40,
         metavar="N",
-        help="Maximale Anzahl Rückwärts-Klicks (Standard: 15)",
+        help="Maximale Anzahl Rückwärts-Klicks (Standard: 40)",
     )
     parser.add_argument(
         "--timeout",
         type=_timeout_parsen,
-        default=60.0,
+        default=180.0,
         metavar="S",
-        help="Gesamt-Timeout je Lauf in Sekunden (Standard: 60)",
+        help="Gesamt-Timeout je Lauf in Sekunden (Standard: 180)",
     )
     return parser
 

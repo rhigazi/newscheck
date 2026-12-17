@@ -1,6 +1,7 @@
 """Tests des Rückwärtsblätterns über die Börse-Stuttgart-Übersicht (A9, P10)."""
 from __future__ import annotations
 
+import inspect
 from datetime import date, datetime
 from pathlib import Path
 from urllib.parse import urljoin
@@ -817,6 +818,8 @@ def test_t84_moli_screenshot_html_schreibt_live_dom_mit_basis_und_file_uri():
     assert args[2].startswith("file://")
     assert "--lazy" in args
     assert "--disable-js" in args
+    assert "--force-device-scale-factor" in args
+    assert "0.5" in args
     assert "screenshot_full" in args
     assert '<base href="https://example.org/nachrichten/">' in htmls[0]
     assert htmls[0].index("<base") < htmls[0].index("</head>")
@@ -837,3 +840,9 @@ def test_t85_moli_screenshot_html_wirft_bei_fehler_abruffehler(ergebnis):
         browser.screenshot_html(
             "<html><head></head><body>x</body></html>", "https://example.org/"
         )
+
+
+def test_default_grenzen_decken_live_lauf_ab():
+    parameter = inspect.signature(suche_und_extrahiere).parameters
+    assert parameter["max_klicks"].default == 40
+    assert parameter["timeout_s"].default == 180.0
