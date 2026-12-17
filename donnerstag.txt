@@ -987,3 +987,1587 @@ Quellen: -
 ## 07:45 MORNING BRIEFING - USA/Asien Marktberichte/Unternehmensnachrichten / Dow Jones Newswires
 
 17.12.2026 / MORNING BRIEFING - USA/Asien (Dow Jones Newswires) === +++++ TAGESTHEMA +++++ Anthropic verhandelt laut einem Bloomberg-Bericht mit Kreditgebern über die Aufnahme von 17 Milliarden Dollar, um damit hochmoderne KI-Chips von Nvidia zu kaufen. Es wäre das erste Geschäft im Rahmen einer Anfang des Jahres angekündigten Partnerschaft im Umfang von 500 Milliarden Dollar zur Finanzierung weiterer KI-Infrastrukturinvestitionen. Nvidia-Chef Jensen Huang hatte erklärt, sein Unternehmen könne dabei bis zu 25 Prozent der Geschäfte finanziell absichern. An den Gesprächen zur Strukturierung der Chipfinanzierung sollen laut Bloomberg Apollo Global, Blackstone und Goldman Sachs beteiligt sein. Reuters zufolge soll die Vereinbarung im neuen Jahr abgeschlossen werden. Zuvor hatte das Wall Street Journal berichtet, dass die Wall-Street-Unternehmen bislang noch keine Mittel im Rahmen der 500-Milliarden-Dollar-Partnerschaft bereitgestellt hätten. Hintergrund sei die zunehmende Skepsis der Anleger gegenüber dem KI-Anlagethema. +++++ AUSBLICK UNTERNEHMEN ++++++ US/Micron Technology Inc, Ergebnis 1Q US/Nike Inc, Ergebnis 2Q +++++ AUSBLICK KONJUNKTUR +++++ - US Baubeginne/-genehmigungen November Baubeginne PROGNOSE: -4,5% gg Vm zuvor: +9,9% gg Vm Baugenehmigungen PROGNOSE: +0,4% gg Vm zuvor: -7,4% gg Vm Erstanträge Arbeitslosenhilfe (Woche) PROGNOSE: 195.000 zuvor: 193.000 Import- und Exportpreise November Importpreise PROGNOSE: -0,2% gg Vm zuvor: +1,1% gg Vm Philadelphia-Fed-Index Dezember PROGNOSE: 10,0 zuvor: 6,3 +++++ ÜBERSICHT INDIZES +++++ zuletzt +/- % E-Mini-Future S&P-500 7.020,75 +0,7 E-Mini-Future Nasdaq-100 26.577,75 +1,3 S&P/ASX 200 (Sydney) 8.724,40 +0,0 Topix-500 (Tokio) 3.815,97 +1,8 Kospi (Seoul) 5.153,66 +2,3 Shanghai-Composite 3.613,86 -0,2 Hang-Seng-Index (Hongkong) 21.904,05 -0,2 +++++ FINANZMÄRKTE +++++ OSTASIEN (VERLAUF) Uneinheitlich - Die Erholung an der Wall Street sorgt für Kaufbereitschaft, wenngleich die Börsen in China die Erholung nicht mitmachen, nachdem sie zsich zuvor aber auch den starken Verlusten teils hatten entziehen können. Treiber der Aufwärtsbewegung in den USA waren Technologiewerte. Besonders Halbleiteraktien legten zu vor dem Hintergrund einer Reihe neuer Vereinbarungen in der Branche. Unter anderem soll Micron Technology für über 8,5 Milliarden Dollar Speicherchips für Apple fertigen und Samsung Electronics plant, seine Halbleiterproduktion in den USA auszubauen. Daneben wirkten die am Vortag bereits bekannt gewordenen Berichte positiv, über eine mögliche Ausweitung der US-Chipexporte nach China. Unterdessen soll Anthropic laut einem Bloomberg-Bericht mit Kreditgebern über die Aufnahme von 17 Milliarden Dollar verhandeln, um damit moderne KI-Chips von Nvidia zu kaufen. Trotz der Erholung hielten sich Zweifel, ob die hohen Ausgaben für KI-Infrastruktur in den kommenden Jahren anhielten und sich für die Unternehmen rentierten, werden Marktteilnehmer nicht müde, zu betonen. Auch die politischen und finanziellen Risiken im Chipgeschäft blieben ein Thema. Im Blick habe man daher den Auftritt von US-Handelsminister Howard Lutnick, der vom Kongress zu den Exporten fortschrittlicher KI-Chips nach China befragt werde. Zumindest leicht bremsend könnten die anstehenden, allgemein erwarteten Zinserhöhungen der Notenbanken wirken. Entscheidender für die Börsen dürfte sein, welche Zinssignale die Notenbanken für die Zeit danach senden. WALL STREET INDEX zuletzt +/- % +/- abs. Schluss Vortag DJIA 47.916,42 +0,4 +202,91 47.713,51 S&P-500 6.974,08 +1,2 +80,62 6.893,46 NASDAQ Comp 23.448,50 +1,5 +342,07 23.448,50 NASDAQ 100 26.252,68 +2,0 +524,20 26.252,68 Mittwoch Dienstag Umsatz NYSE (Aktien) 1,58 Mrd 1,36 Mrd Gewinner 1.343 605 Verlierer 1.346 2.098 Unverändert 69 64 Freundlich - Händler sprachen von einer Gegenreaktion auf die Verluste der Vortage, als Erholungsversuche jeweils gescheitert waren. Vor allem Technologiewerte legten zu, auch wenn übergeordnet die Erwartung weiterer Zinserhöhungen durch die US-Notenbank weiter Thema war. Nvidia legten um 3,4 Prozent zu. Hier wie auch bei anderen Branchenaktien trieb ein Bericht des chinesischen Außenministeriums, wonach die USA mehr Chips nach China exportieren wollen. AMD machten einen Satz um 9,3 Prozent, Intel gewannen 4,5 Prozent. Micron stiegen um 7,9 Prozent mit der Nachricht eines 8,5 Milliarden Dollar schweren Auftrags von Apple zur Lieferung von Speicherchips. Apple tendierten knapp behauptet. Nach Vorlage überzeugender Geschäftszahlen und einer Ausblickerhöhung legten Jabil um 21 Prozent zu. Das Unternehmen ist ein Dienstleister für die Infrastruktur von Rechenzentren. Positive Studienergebnisse sorgten bei Alkermes für ein Plus von 27,2 Prozent und bei Xenon Pharmaceuticals für ein Plus von 25 Prozent. US-ANLEIHEN Rendite +/- 2 Jahre 4,71 +0,02 10 Jahre 4,89 +0,05 Mit der endlich gelungenen Erholung am Aktienmarkt wurden wieder Gelder aus dem Anleihemarkt in Aktien zurückgesteuert, wie Marktbeobachter sagten. Daneben hätten die weiter schwelenden Zinserhöhungserwartungen dazu beigetragen, dass es mit den Renditen der Anleihen nach oben ging, verstärkt durch entsprechende Signale von US-Notenbankern. DEVISEN zuletzt +/- % Mi, % YTD EUR/USD 1,0679 +0,1 1,0666 1,0740 -9,1 EUR/JPY 173,11 +0,1 173,01 174,01 -5,9 EUR/GBP 0,8362 +0,1 0,8358 0,8385 -4,1 USD/JPY 162,07 -0,1 162,22 162,02 +3,5 USD/KRW 1.345,40 -0,7 1.354,69 1.349,47 -6,6 USD/CNY 6,7133 +0,0 6,7110 6,7075 -4,0 USD/CNH 6,7187 0,0 6,7189 6,7127 -3,7 USD/HKD 7,8322 -0,0 7,8354 7,8326 +0,6 AUD/USD 0,6405 +0,3 0,6387 0,6413 -4,0 NZD/USD 0,5315 -0,0 0,5317 0,5343 -7,7 BTC/USD 45.118,45 +2,7 43.927,71 44.224,90 -48,6 Der Dollar folgte den US-Marktzinsen nach oben und erreichte den höchsten Stand seit März 2025. Damit steuert er laut Marktexperten auf sein bestes Jahr seit 2015 zu. Dem Euro hätten zugleich enttäuschende europäische Einkaufsmanagerindizes zugesetzt, er kostete zuletzt im US-Handel rund 1,0670 Dollar. ++++ ROHSTOFFE +++++ METALLE zuletzt +/- % +/- abs. Schluss Vortag Gold 3.680,81 +0,6 22,36 3.658,45 Silber 43,18 +1,8 0,77 42,41 Platin 1.314,13 +1,8 22,68 1.291,45 Der Anstieg der Anleiherenditen und der festere Dollar drückten auf den Goldpreis. Die Feinunze verbilligte sich um 0,8 Prozent auf 3.662 Dollar im späten US-Geschäft. ÖL zuletzt +/- % +/- abs. Schluss Vortag WTI/Nymex 79,61 +1,6 1,27 78,34 Brent/ICE 87,96 +2,1 1,78 86,18 Bei den Ölpreisen kam es zu einer Gegenreaktion auf die zuletzt fast kontinuierliche Abwärtsbewegung. Das Barrel Brentöl verteuerte sich um 3,6 Prozent auf 86,18 Dollar. +++++ MELDUNGEN SEIT MITTWOCH 20.00 UHR +++++ AUSTRALIEN - Konjunktur Australiens Arbeitslosenquote ist im November leicht auf 4,8 (Oktober: 4,9) Prozent gesunken, während die Beschäftigung um 17.900 Stellen zulegte. NEUSEELAND - Konjunktur Die neuseeländische Wirtschaft ist im dritten Quartal lediglich um 0,3 (Konsens: 0,5) Prozent zum Vorquartal und um 1,7 (2,1) Prozent im Jahresvergleich gewachsen. Während acht Dienstleistungsbranchen - allen voran die Unternehmensdienstleistungen - das BIP stützten, verzeichneten der Primärsektor sowie das warenproduzierende Gewerbe (insbesondere das Baugewerbe) Rückgänge. SINGAPUR - Außenhandel Singapurs Nicht-Öl-Exporte sind im November im Jahresvergleich um 28,3 Prozent gewachsen und blieben damit deutlich unter dem Oktober-Plus von 79,8 Prozent sowie der Ökonomenprognose von 49,6 Prozent. === HINWEIS: Dieses Briefing kann Meldungselemente enthalten, die mit Künstlicher Intelligenz automatisch aus der ursprünglich englischen Version ins Deutsche übersetzt wurden. Die englischsprachige Version sollte als die maßgebliche Fassung betrachtet werden. Kontakt zum Autor: maerkte.de@dowjones.com DJG/cln/ros/gos (END) Dow Jones Newswires December 17, 2026 ET ( GMT)
+
+===== NEWSCHECK-RISIKOBEWERTUNG | 2026-12-16 | boerse-stuttgart | lauf=master-live-a12-20261216 =====
+# WOCHENVORSCHAU
+Quelle: WOCHENVORSCHAU: Termine bis 30. Dezember 2026 Marktberichte/Unternehmensnachrichten, Termine / dpa-AFX
+Quervergleich: dienstag.txt: WOCHENVORSCHAU: Termine bis 28. Dezember 2026; freitag.txt: WOCHENVORSCHAU: Termine bis 24. Dezember 2026; mittwoch.txt: WOCHENVORSCHAU: Termine bis 29. Dezember 2026; montag.txt: WOCHENVORSCHAU: Termine bis 25. Dezember 2026; montag.txt: WOCHENVORSCHAU: Termine bis 25. Dezember 2026; termine.md: WOCHENVORSCHAU: Termine bis 20. November 2026
+Erwartungsbeleg: erwartung.md (okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig)
+Termin: 2026-12-17 | 08:00 | unternehmen | Accenture
+Beschreibung: Accenture, Q1-Zahlen
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-17 | 10:00 | unternehmen | Metro
+Beschreibung: Metro, Jahres-Pk, Düsseldorf
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-17 | 10:00 | unternehmen | Zeiss Gruppe
+Beschreibung: Zeiss Gruppe, Jahreszahlen, Oberkochen
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-17 | 10:00 | unternehmen | Bertrandt
+Beschreibung: Bertrandt, Bilanz-Pk
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-17 | 11:00 | unternehmen | Telecom Italia
+Beschreibung: Telecom Italia, Hauptversammlung
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-17 | 13:00 | unternehmen | General Mills
+Beschreibung: General Mills, Q2-Zahlen
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-17 | 22:00 | unternehmen | Micron Technology
+Beschreibung: Micron Technology, Q1-Zahlen
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-17 | 22:15 | unternehmen | Nike
+Beschreibung: Nike, Q2-Zahlen
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-17 | 06:30 | konjunktur | Arbeitslosenquote 11/26
+Beschreibung: Arbeitslosenquote 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-17 | 08:00 | konjunktur | Verarbeitendes Gewerbe (Auftragsbestand) 10/26
+Beschreibung: Verarbeitendes Gewerbe (Auftragsbestand) 10/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-17 | 08:30 | konjunktur | Im- und Exportpreise 11/26
+Beschreibung: Im- und Exportpreise 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-17 | 08:45 | konjunktur | Geschäftsklima 12/26
+Beschreibung: Geschäftsklima 12/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-17 | 08:45 | konjunktur | Produzentenvertrauen 12/26
+Beschreibung: Produzentenvertrauen 12/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-17 | 09:00 | konjunktur | Arbeitskosten Q3/26
+Beschreibung: Arbeitskosten Q3/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-17 | 09:00 | konjunktur | Verbraucherpreise 11/26 (endgültig)
+Beschreibung: Verbraucherpreise 11/26 (endgültig)
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-17 | 10:00 | konjunktur | Ifo-Geschäftsklima 12/26
+Beschreibung: Ifo-Geschäftsklima 12/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-17 | 10:00 | konjunktur | Zentralbank
+Beschreibung: Zentralbank, Zinsentscheid
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-17 | 11:00 | konjunktur | Arbeitskosten Q3/26 (endgültig)
+Beschreibung: Arbeitskosten Q3/26 (endgültig)
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-17 | 11:00 | konjunktur | Verbraucherpreise 11/26 (endgültig)
+Beschreibung: Verbraucherpreise 11/26 (endgültig)
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-17 | 13:00 | konjunktur | BoE
+Beschreibung: BoE, Zinsentscheid
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-17 | 14:15 | konjunktur | EZB Zinsentscheid (14.45 Pk)
+Beschreibung: EZB Zinsentscheid (14.45 Pk)
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-17 | 14:30 | konjunktur | Philadelphia Fed Business Outlook 12/26
+Beschreibung: Philadelphia Fed Business Outlook 12/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-17 | 14:30 | konjunktur | Importpreise 11/26
+Beschreibung: Importpreise 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-17 | 14:30 | konjunktur | Baubeginne- und genehmigungen 11/26
+Beschreibung: Baubeginne- und genehmigungen 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-17 | 14:30 | konjunktur | Erstanträge Arbeitslosenhilfe (Woche)
+Beschreibung: Erstanträge Arbeitslosenhilfe (Woche)
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-17 | 16:00 | konjunktur | Schwebende Hausverkäufe 11/26
+Beschreibung: Schwebende Hausverkäufe 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-17 | 08:45 | sonstiges | Bundesgerichtshof entscheidet zu Urheberrecht beim Erstellen eines Datensatzes für KI-Training
+Beschreibung: Bundesgerichtshof entscheidet zu Urheberrecht beim Erstellen eines Datensatzes für KI-Training, Karlsruhe
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-17 | 08:45 | sonstiges | Bundesgerichtshof entscheidet zu Haftung von Drittanbietern für Cookie-Speicherung
+Beschreibung: Bundesgerichtshof entscheidet zu Haftung von Drittanbietern für Cookie-Speicherung, Karlsruhe
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-17 | 09:30 | sonstiges | Urteil geplant im Prozess gegen Ex-Bundesverkehrsminister Andreas Scheuer im Zusammenhang mit der gescheiterten Pkw-Maut
+Beschreibung: Urteil geplant im Prozess gegen Ex-Bundesverkehrsminister Andreas Scheuer im Zusammenhang mit der gescheiterten Pkw-Maut, Berlin
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-18 | - | unternehmen | TK Accelis
+Beschreibung: TK Accelis, Geschäftsbericht
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-18 | - | unternehmen | Großer Verfallstag an der Börse
+Beschreibung: Großer Verfallstag an der Börse, Frankfurt/M.
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-18 | - | konjunktur | BoJ
+Beschreibung: BoJ, Zinsentscheid
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-18 | 00:30 | konjunktur | Verbraucherpreise landesweit 11/26
+Beschreibung: Verbraucherpreise landesweit 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-18 | 01:01 | konjunktur | GfK-Verbrauchervertrauen 12/26
+Beschreibung: GfK-Verbrauchervertrauen 12/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-18 | 08:00 | konjunktur | Einzelhandelsumsatz 11/26
+Beschreibung: Einzelhandelsumsatz 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-18 | 08:00 | konjunktur | Außenhandel (Detailergebnisse) 10/26
+Beschreibung: Außenhandel (Detailergebnisse) 10/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-18 | 08:00 | konjunktur | Erzeugerpreise gewerblicher Produkte 11/26
+Beschreibung: Erzeugerpreise gewerblicher Produkte 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-18 | 08:00 | konjunktur | Erzeugerpreise für Dienstleistungen Q3/26
+Beschreibung: Erzeugerpreise für Dienstleistungen Q3/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-18 | 08:00 | konjunktur | Umsatz im Gastgewerbe 10/26
+Beschreibung: Umsatz im Gastgewerbe 10/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-18 | 08:00 | konjunktur | Baugenehmigungen 10/26
+Beschreibung: Baugenehmigungen 10/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-18 | 08:00 | konjunktur | NIM-Konsumklima 1/27
+Beschreibung: NIM-Konsumklima 1/27
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-18 | 08:00 | konjunktur | Arbeitslosenquote 12/26
+Beschreibung: Arbeitslosenquote 12/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-18 | 08:45 | konjunktur | Erzeugerpreise 11/26
+Beschreibung: Erzeugerpreise 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-18 | 10:00 | konjunktur | EZB Leistungsbilanz 10/26
+Beschreibung: EZB Leistungsbilanz 10/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-18 | 11:00 | konjunktur | Bauproduktion 10/26
+Beschreibung: Bauproduktion 10/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-18 | 11:30 | konjunktur | Zentralbank
+Beschreibung: Zentralbank, Zinsentscheid
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-18 | 14:30 | konjunktur | Leistungsbilanz Q3/26
+Beschreibung: Leistungsbilanz Q3/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-18 | 15:00 | konjunktur | Geschäftsklima 12/26
+Beschreibung: Geschäftsklima 12/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-18 | 16:00 | konjunktur | Frühindikator 11/26
+Beschreibung: Frühindikator 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-18 | 16:00 | konjunktur | UsA: Uni Michigan Verbrauchervertrauen 12/26 (endgültig)
+Beschreibung: UsA: Uni Michigan Verbrauchervertrauen 12/26 (endgültig)
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-18 | - | sonstiges | Erste Verhandlungsrunde zum Tarifvertrag der nordwestdeutschen Stahlindustrie
+Beschreibung: Erste Verhandlungsrunde zum Tarifvertrag der nordwestdeutschen Stahlindustrie, Düsseldorf
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-18 | - | sonstiges | US-Senat tagt erstmals nach der Sommerpause
+Beschreibung: US-Senat tagt erstmals nach der Sommerpause, Washington
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-21 | - | konjunktur | DIW-Konjunkturbarometer
+Beschreibung: DIW-Konjunkturbarometer
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-21 | 09:30 | konjunktur | Industrieproduktion 11/26
+Beschreibung: Industrieproduktion 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-21 | 09:30 | konjunktur | Erzeugerpreise 11/26
+Beschreibung: Erzeugerpreise 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-21 | 12:00 | konjunktur | Bundesbank
+Beschreibung: Bundesbank, Monatsbericht
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-21 | 14:30 | konjunktur | CFNA-Index 11/26
+Beschreibung: CFNA-Index 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-21 | 16:00 | konjunktur | Verbrauchervertrauen 12/26 (vorläufig)
+Beschreibung: Verbrauchervertrauen 12/26 (vorläufig)
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-22 | 06:00 | unternehmen | Acea
+Beschreibung: Acea, Pkw-Neuzulassungen 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-22 | 07:00 | unternehmen | Hornbach
+Beschreibung: Hornbach, Q3-Zahlen (detailliert)
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-22 | 14:00 | unternehmen | Baywa
+Beschreibung: Baywa, Jahreszahlen
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-22 | - | unternehmen | Paychex
+Beschreibung: Paychex, Q2-Zahlen
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-22 | 07:00 | konjunktur | Erzeugerpreise 11/26
+Beschreibung: Erzeugerpreise 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-22 | 07:00 | konjunktur | Arbeitslosenquote 11/26
+Beschreibung: Arbeitslosenquote 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-22 | 08:00 | konjunktur | Verbrauchervertrauen 12/26
+Beschreibung: Verbrauchervertrauen 12/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-22 | 08:00 | konjunktur | Einzelhandelsumsatz 11/26
+Beschreibung: Einzelhandelsumsatz 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-22 | 08:00 | konjunktur | BIP Q3726 (2. Veröffentlichung)
+Beschreibung: BIP Q3726 (2. Veröffentlichung)
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-22 | 08:00 | konjunktur | BIP Q3/26 (2. Veröffentlichung)
+Beschreibung: BIP Q3/26 (2. Veröffentlichung)
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-22 | 08:00 | konjunktur | Privatkonsum Q3/26 (2. Veröffentlichung)
+Beschreibung: Privatkonsum Q3/26 (2. Veröffentlichung)
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-22 | 08:00 | konjunktur | Staatsausgaben Q3/26 (2. Veröffentlichung)
+Beschreibung: Staatsausgaben Q3/26 (2. Veröffentlichung)
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-22 | 08:00 | konjunktur | Im- und Exporte Q3/26 (2. Veröffentlichung)
+Beschreibung: Im- und Exporte Q3/26 (2. Veröffentlichung)
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-22 | 08:00 | konjunktur | Leistungsbilanz Q3/26
+Beschreibung: Leistungsbilanz Q3/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-22 | 09:30 | konjunktur | Einzelhandelsumsatz 11/26
+Beschreibung: Einzelhandelsumsatz 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-22 | 10:00 | konjunktur | Handelsbilanz 10/26
+Beschreibung: Handelsbilanz 10/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-22 | 10:00 | konjunktur | Erzeugerpreise 11/26
+Beschreibung: Erzeugerpreise 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-22 | 14:15 | konjunktur | ADP Beschäftigung (Woche)
+Beschreibung: ADP Beschäftigung (Woche)
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-22 | 16:00 | konjunktur | Richmond Fed-Index 12/26
+Beschreibung: Richmond Fed-Index 12/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-22 | 16:00 | konjunktur | Verbrauchervertrauen 12/26
+Beschreibung: Verbrauchervertrauen 12/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-23 | 07:00 | konjunktur | Maschinenwerkzeugaufträge 11/26 (endgültig)
+Beschreibung: Maschinenwerkzeugaufträge 11/26 (endgültig)
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-23 | 08:00 | konjunktur | Erzeugerpreise 11/26
+Beschreibung: Erzeugerpreise 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-23 | 09:00 | konjunktur | BIP Q3/26 (2. Veröffentlichung)
+Beschreibung: BIP Q3/26 (2. Veröffentlichung)
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-23 | 09:30 | konjunktur | Arbeitslosenquote 11/26
+Beschreibung: Arbeitslosenquote 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-23 | 11:30 | konjunktur | Verbraucherpreise 12/26
+Beschreibung: Verbraucherpreise 12/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-23 | 14:30 | konjunktur | Private Einkommen und Ausgaben 11/26
+Beschreibung: Private Einkommen und Ausgaben 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-23 | 14:30 | konjunktur | Realeinkommen 11/26
+Beschreibung: Realeinkommen 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-23 | 14:30 | konjunktur | PCE-Preisindex 11/26
+Beschreibung: PCE-Preisindex 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-23 | 14:30 | konjunktur | BIP Q3/26 (3. Veröffentlichung)
+Beschreibung: BIP Q3/26 (3. Veröffentlichung)
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-23 | 14:30 | konjunktur | Auftragseingang langlebige Güter 11/26 (vorläufig)
+Beschreibung: Auftragseingang langlebige Güter 11/26 (vorläufig)
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-23 | 16:00 | konjunktur | Verkauf neuer Häuser 11/26
+Beschreibung: Verkauf neuer Häuser 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-23 | 16:30 | konjunktur | EIA-Ölbericht (Woche)
+Beschreibung: EIA-Ölbericht (Woche)
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-24 | 06:00 | konjunktur | CI-Index: Frühindikatoren 10/26 (endgültig)
+Beschreibung: CI-Index: Frühindikatoren 10/26 (endgültig)
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-24 | 06:30 | konjunktur | BIP Q3/26 (2. Veröffentlichung)
+Beschreibung: BIP Q3/26 (2. Veröffentlichung)
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-24 | 14:30 | konjunktur | Erstanträge Arbeitslosenhilfe (Woche)
+Beschreibung: Erstanträge Arbeitslosenhilfe (Woche)
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-25 | 00:30 | konjunktur | Verbraucherpreise Tokio 12/26
+Beschreibung: Verbraucherpreise Tokio 12/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-28 | 00:50 | konjunktur | Einzelhandelsumsatz 11/26
+Beschreibung: Einzelhandelsumsatz 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-28 | 00:50 | konjunktur | Industrieproduktion 11/26 (vorläufig)
+Beschreibung: Industrieproduktion 11/26 (vorläufig)
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-28 | 07:00 | konjunktur | Verbrauchervertrauen 12/26
+Beschreibung: Verbrauchervertrauen 12/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-28 | 08:00 | konjunktur | Handelsbilanz 11/26
+Beschreibung: Handelsbilanz 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-28 | 12:00 | konjunktur | Einzelhandelsumsatz 11/26
+Beschreibung: Einzelhandelsumsatz 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-28 | 14:30 | konjunktur | Lagerbestände Großhandel 11/26 (vorläufig)
+Beschreibung: Lagerbestände Großhandel 11/26 (vorläufig)
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-28 | 16:30 | konjunktur | Dallas Fed Verarbeitende Industrie 12/26
+Beschreibung: Dallas Fed Verarbeitende Industrie 12/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-28 | - | sonstiges | Fortsetzung Kongress des Chaos Computer Clubs (CCC)
+Beschreibung: Fortsetzung Kongress des Chaos Computer Clubs (CCC), Hamburg
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-29 | 15:00 | konjunktur | FHFA Hauspreisindex 10/26
+Beschreibung: FHFA Hauspreisindex 10/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-29 | - | sonstiges | Fortsetzung Kongress des Chaos Computer Clubs (CCC)
+Beschreibung: Fortsetzung Kongress des Chaos Computer Clubs (CCC), Hamburg
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-30 | 08:00 | konjunktur | Handelsbilanz 10/26 (endgültig)
+Beschreibung: Handelsbilanz 10/26 (endgültig)
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-30 | 09:00 | konjunktur | KOF Frühindikator 12/26
+Beschreibung: KOF Frühindikator 12/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-30 | 09:00 | konjunktur | Verbraucherpreise 12/26 (vorläufig)
+Beschreibung: Verbraucherpreise 12/26 (vorläufig)
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-30 | 09:00 | konjunktur | Einzelhandelsumsatz 11/26
+Beschreibung: Einzelhandelsumsatz 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-30 | 10:00 | konjunktur | Verbrauchervertrauen 12/26
+Beschreibung: Verbrauchervertrauen 12/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-30 | 10:00 | konjunktur | Produzentenvertrauen 12/26
+Beschreibung: Produzentenvertrauen 12/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-30 | 10:00 | konjunktur | Geldmenge M3 11/26
+Beschreibung: Geldmenge M3 11/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-30 | 15:45 | konjunktur | MNI Chicago PMI 12/26
+Beschreibung: MNI Chicago PMI 12/26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-30 | 17:00 | konjunktur | BIP Q3/26 (2. Veröffentlichung)
+Beschreibung: BIP Q3/26 (2. Veröffentlichung)
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-30 | 20:00 | konjunktur | FOMC Sitzungsprotokoll 9.12.26
+Beschreibung: FOMC Sitzungsprotokoll 9.12.26
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+Termin: 2026-12-30 | - | sonstiges | Fortsetzung und Abschluss Kongress des Chaos Computer Clubs (CCC)
+Beschreibung: Fortsetzung und Abschluss Kongress des Chaos Computer Clubs (CCC), Hamburg
+Beleg: https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106
+# TAGESVORSCHAU (A11-Block, nur lesend übernommen)
+Termin: 2026-12-17 | 07:00 | unternehmen | Thyssenkrupp Nucera
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 14:00 | unternehmen | Uhr USA: Unitedhealth Group
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 00:50 | konjunktur | Handelsbilanz 11/26
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 00:50 | konjunktur | Kernrate Maschinenaufträge 10/26
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 01:30 | konjunktur | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 05:30 | konjunktur | Dienstleistungsindex 10/26
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 08:00 | konjunktur | Verbraucherpreise 11/26
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 08:00 | konjunktur | Erzeugerpreise 11/26
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 09:15 | konjunktur | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 09:30 | konjunktur | Zentralbank
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 09:30 | konjunktur | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 10:00 | konjunktur | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 10:00 | konjunktur | Verbraucherpreise 11/26 (endgültig)
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 10:30 | konjunktur | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 11:00 | konjunktur | Handelsbilanz 10/26
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 11:00 | konjunktur | Handelsbilanz 10/26
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 14:30 | konjunktur | Einzelhandelsumsatz 11/26
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 15:15 | konjunktur | Kapazitätsauslastung 11/26
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 15:15 | konjunktur | Industrieproduktion 11/26
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 15:45 | konjunktur | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 16:00 | konjunktur | Lagerbestände 10/26
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 16:00 | konjunktur | NAHB-Wohnungsmarkt-Index 12/26
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 16:30 | konjunktur | EIA-Ölbericht (Woche)
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 10:00 | sonstiges | Aufsichtsrat der Deutschen Bahn
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 10:00 | sonstiges | Hybrid-Pressegespräch Bundesverband der Energie- und Wasserwirtschaft e.V. (BDEW) zu aktuellen energiepolitischen Entwicklungen
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 11:00 | sonstiges | Pk Ifo Institut Dresden zu Wirtschaftsperspektiven und Konjunkturentwicklung in Ostdeutschland sowie Sachsen im Winter 2026
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 12:00 | sonstiges | Bundesbank veröffentlicht Aufsatz aus Monatsbericht Dezember zur Kapitalrente
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | - | sonstiges | EU-Gipfel: Mit Vertagung der Haushaltsberatungen wurde der für zwei Tage geplante Gipfel (17.+18.12.26) auf ein Treffen am Abend des 16. Dezember verkürzt.
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 30:15 | sonstiges | In diesem Video spricht Richard „Richy“ Dittrich (Boerse Stuttgart Group) mit Tim Schäfer (Wall Street-Korrespondent) über Dividenden-Chancen abseits des KI-Hypes. ►► Verpasse keinen regelmäßigen Blogbeitrag von Tim Schäfer! Melde dich jetzt im Anlege...
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 55:46 | sonstiges | Im letzten Krypto-Update des Jahres ordnen Richard „Richy“ Dittrich (Boerse Stuttgart Group) und Experte Markus Miller (Gründer von KRYPTO-X.BIZ) die jüngsten Turbulenzen am Markt nüchtern ein. 📈 Exklusive Infos direkt vom Parkett in Stuttgart ► Abon...
+Beleg: nicht_gefunden
+Termin: 2026-12-17 | 29:55 | sonstiges | Über 80 % der Basiskonsum-Aktien wirken aktuell historisch günstig – doch Vorsicht vor vermeintlichen Schnäppchen! Im Jahresabschluss-Gespräch mit Richard „Richy“ Dittrich (Börse Stuttgart Group) erklärt Experte Alex Fischer (Reich mit Plan)
+Beleg: nicht_gefunden
+# RISIKOBEWERTUNG
+Termin: 2026-12-17 | 07:00 | Thyssenkrupp Nucera
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 14:00 | Uhr USA: Unitedhealth Group
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 00:50 | Handelsbilanz 11/26
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 00:50 | Kernrate Maschinenaufträge 10/26
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 01:30 | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 05:30 | Dienstleistungsindex 10/26
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 08:00 | Verbraucherpreise 11/26
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 08:00 | Erzeugerpreise 11/26
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 09:15 | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 09:30 | Zentralbank
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 09:30 | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 10:00 | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 10:00 | Verbraucherpreise 11/26 (endgültig)
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 10:30 | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 11:00 | Handelsbilanz 10/26
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 11:00 | Handelsbilanz 10/26
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 14:30 | Einzelhandelsumsatz 11/26
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 15:15 | Kapazitätsauslastung 11/26
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 15:15 | Industrieproduktion 11/26
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 15:45 | S&P Global PMI Verarbeitendes Gewerbe und Dienste 12/26 (1. Veröffentlichung)
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 16:00 | Lagerbestände 10/26
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 16:00 | NAHB-Wohnungsmarkt-Index 12/26
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 16:30 | EIA-Ölbericht (Woche)
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 10:00 | Aufsichtsrat der Deutschen Bahn
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 10:00 | Hybrid-Pressegespräch Bundesverband der Energie- und Wasserwirtschaft e.V. (BDEW) zu aktuellen energiepolitischen Entwicklungen
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 11:00 | Pk Ifo Institut Dresden zu Wirtschaftsperspektiven und Konjunkturentwicklung in Ostdeutschland sowie Sachsen im Winter 2026
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 12:00 | Bundesbank veröffentlicht Aufsatz aus Monatsbericht Dezember zur Kapitalrente
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | - | EU-Gipfel: Mit Vertagung der Haushaltsberatungen wurde der für zwei Tage geplante Gipfel (17.+18.12.26) auf ein Treffen am Abend des 16. Dezember verkürzt.
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 30:15 | In diesem Video spricht Richard „Richy“ Dittrich (Boerse Stuttgart Group) mit Tim Schäfer (Wall Street-Korrespondent) über Dividenden-Chancen abseits des KI-Hypes. ►► Verpasse keinen regelmäßigen Blogbeitrag von Tim Schäfer! Melde dich jetzt im Anlege...
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 55:46 | Im letzten Krypto-Update des Jahres ordnen Richard „Richy“ Dittrich (Boerse Stuttgart Group) und Experte Markus Miller (Gründer von KRYPTO-X.BIZ) die jüngsten Turbulenzen am Markt nüchtern ein. 📈 Exklusive Infos direkt vom Parkett in Stuttgart ► Abon...
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 29:55 | Über 80 % der Basiskonsum-Aktien wirken aktuell historisch günstig – doch Vorsicht vor vermeintlichen Schnäppchen! Im Jahresabschluss-Gespräch mit Richard „Richy“ Dittrich (Börse Stuttgart Group) erklärt Experte Alex Fischer (Reich mit Plan)
+Marktrelevanz: nicht_gefunden
+Risiko: nicht_bewertbar
+Marktstimmung: nicht_erfassbar
+Regel: nicht_gefunden
+Begründung: Kein Beleg und keine Quelle vorhanden – nicht bewertbar; es werden keine Fakten oder Zahlen erfunden.
+Quelle: nicht_gefunden
+Status: nicht_gefunden
+Termin: 2026-12-17 | 08:00 | Accenture
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: paralyse
+Regel: okf-regeln/regel-pre-event-paralyse
+Begründung: Erwartungsgetriebener Termin: Vorab sinkt die Handelsaktivität und die Volatilität komprimiert; nach der Bekanntgabe kann die Kota abrupt springen. Eine offene Position sollte vor der Uhrzeit abgesichert werden. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-17 | 10:00 | Metro
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-17 | 10:00 | Zeiss Gruppe
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: paralyse
+Regel: okf-regeln/regel-pre-event-paralyse
+Begründung: Erwartungsgetriebener Termin: Vorab sinkt die Handelsaktivität und die Volatilität komprimiert; nach der Bekanntgabe kann die Kota abrupt springen. Eine offene Position sollte vor der Uhrzeit abgesichert werden. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-17 | 10:00 | Bertrandt
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-17 | 11:00 | Telecom Italia
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: paralyse
+Regel: okf-regeln/regel-pre-event-paralyse
+Begründung: Erwartungsgetriebener Termin: Vorab sinkt die Handelsaktivität und die Volatilität komprimiert; nach der Bekanntgabe kann die Kota abrupt springen. Eine offene Position sollte vor der Uhrzeit abgesichert werden. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-17 | 13:00 | General Mills
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: paralyse
+Regel: okf-regeln/regel-pre-event-paralyse
+Begründung: Erwartungsgetriebener Termin: Vorab sinkt die Handelsaktivität und die Volatilität komprimiert; nach der Bekanntgabe kann die Kota abrupt springen. Eine offene Position sollte vor der Uhrzeit abgesichert werden. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-17 | 22:00 | Micron Technology
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: paralyse
+Regel: okf-regeln/regel-pre-event-paralyse
+Begründung: Erwartungsgetriebener Termin: Vorab sinkt die Handelsaktivität und die Volatilität komprimiert; nach der Bekanntgabe kann die Kota abrupt springen. Eine offene Position sollte vor der Uhrzeit abgesichert werden. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-17 | 22:15 | Nike
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: paralyse
+Regel: okf-regeln/regel-pre-event-paralyse
+Begründung: Erwartungsgetriebener Termin: Vorab sinkt die Handelsaktivität und die Volatilität komprimiert; nach der Bekanntgabe kann die Kota abrupt springen. Eine offene Position sollte vor der Uhrzeit abgesichert werden. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-17 | 06:30 | Arbeitslosenquote 11/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-17 | 08:00 | Verarbeitendes Gewerbe (Auftragsbestand) 10/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-17 | 08:30 | Im- und Exportpreise 11/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-17 | 08:45 | Geschäftsklima 12/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-17 | 08:45 | Produzentenvertrauen 12/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-17 | 09:00 | Arbeitskosten Q3/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-17 | 09:00 | Verbraucherpreise 11/26 (endgültig)
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: zinsangst
+Regel: okf-regeln/regel-zinsangst-good-news-bad-news
+Begründung: Inflations- oder Zinstermin: Preiserwartungen reagieren unmittelbar auf die Veröffentlichung. Vorab herrscht Pre-Event-Paralyse mit Volatilitätskompression, danach kann die 'Good-News-is-Bad-News'-Logik die Richtung drehen. Die Uhrzeit ist handelsentscheidend. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-17 | 10:00 | Ifo-Geschäftsklima 12/26
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: paralyse
+Regel: okf-regeln/regel-pre-event-paralyse
+Begründung: Erwartungsgetriebener Termin: Vorab sinkt die Handelsaktivität und die Volatilität komprimiert; nach der Bekanntgabe kann die Kota abrupt springen. Eine offene Position sollte vor der Uhrzeit abgesichert werden. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-17 | 10:00 | Zentralbank
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: zinsangst
+Regel: okf-regeln/regel-zinsangst-good-news-bad-news
+Begründung: Inflations- oder Zinstermin: Preiserwartungen reagieren unmittelbar auf die Veröffentlichung. Vorab herrscht Pre-Event-Paralyse mit Volatilitätskompression, danach kann die 'Good-News-is-Bad-News'-Logik die Richtung drehen. Die Uhrzeit ist handelsentscheidend. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-17 | 11:00 | Arbeitskosten Q3/26 (endgültig)
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-17 | 11:00 | Verbraucherpreise 11/26 (endgültig)
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: zinsangst
+Regel: okf-regeln/regel-zinsangst-good-news-bad-news
+Begründung: Inflations- oder Zinstermin: Preiserwartungen reagieren unmittelbar auf die Veröffentlichung. Vorab herrscht Pre-Event-Paralyse mit Volatilitätskompression, danach kann die 'Good-News-is-Bad-News'-Logik die Richtung drehen. Die Uhrzeit ist handelsentscheidend. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-17 | 13:00 | BoE
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: zinsangst
+Regel: okf-regeln/regel-zinsangst-good-news-bad-news
+Begründung: Inflations- oder Zinstermin: Preiserwartungen reagieren unmittelbar auf die Veröffentlichung. Vorab herrscht Pre-Event-Paralyse mit Volatilitätskompression, danach kann die 'Good-News-is-Bad-News'-Logik die Richtung drehen. Die Uhrzeit ist handelsentscheidend. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-17 | 14:15 | EZB Zinsentscheid (14.45 Pk)
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: zinsangst
+Regel: okf-regeln/regel-zinsangst-good-news-bad-news
+Begründung: Inflations- oder Zinstermin: Preiserwartungen reagieren unmittelbar auf die Veröffentlichung. Vorab herrscht Pre-Event-Paralyse mit Volatilitätskompression, danach kann die 'Good-News-is-Bad-News'-Logik die Richtung drehen. Die Uhrzeit ist handelsentscheidend. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-17 | 14:30 | Philadelphia Fed Business Outlook 12/26
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: zinsangst
+Regel: okf-regeln/regel-zinsangst-good-news-bad-news
+Begründung: Inflations- oder Zinstermin: Preiserwartungen reagieren unmittelbar auf die Veröffentlichung. Vorab herrscht Pre-Event-Paralyse mit Volatilitätskompression, danach kann die 'Good-News-is-Bad-News'-Logik die Richtung drehen. Die Uhrzeit ist handelsentscheidend. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-17 | 14:30 | Importpreise 11/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-17 | 14:30 | Baubeginne- und genehmigungen 11/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-17 | 14:30 | Erstanträge Arbeitslosenhilfe (Woche)
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-17 | 16:00 | Schwebende Hausverkäufe 11/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-17 | 08:45 | Bundesgerichtshof entscheidet zu Urheberrecht beim Erstellen eines Datensatzes für KI-Training
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: ungewissheit
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Binäres Event-Ungewissheitsregime: Der Ausgang ist nicht vorhersehbar; bis zur Entscheidung bleibt die Richtung offen, danach kann die Reaktion sprunghaft erfolgen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-17 | 08:45 | Bundesgerichtshof entscheidet zu Haftung von Drittanbietern für Cookie-Speicherung
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: ungewissheit
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Binäres Event-Ungewissheitsregime: Der Ausgang ist nicht vorhersehbar; bis zur Entscheidung bleibt die Richtung offen, danach kann die Reaktion sprunghaft erfolgen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-17 | 09:30 | Urteil geplant im Prozess gegen Ex-Bundesverkehrsminister Andreas Scheuer im Zusammenhang mit der gescheiterten Pkw-Maut
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: ungewissheit
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Binäres Event-Ungewissheitsregime: Der Ausgang ist nicht vorhersehbar; bis zur Entscheidung bleibt die Richtung offen, danach kann die Reaktion sprunghaft erfolgen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-18 | - | TK Accelis
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-18 | - | Großer Verfallstag an der Börse
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-18 | - | BoJ
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: zinsangst
+Regel: okf-regeln/regel-zinsangst-good-news-bad-news
+Begründung: Inflations- oder Zinstermin: Preiserwartungen reagieren unmittelbar auf die Veröffentlichung. Vorab herrscht Pre-Event-Paralyse mit Volatilitätskompression, danach kann die 'Good-News-is-Bad-News'-Logik die Richtung drehen. Die Uhrzeit ist handelsentscheidend. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-18 | 00:30 | Verbraucherpreise landesweit 11/26
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: zinsangst
+Regel: okf-regeln/regel-zinsangst-good-news-bad-news
+Begründung: Inflations- oder Zinstermin: Preiserwartungen reagieren unmittelbar auf die Veröffentlichung. Vorab herrscht Pre-Event-Paralyse mit Volatilitätskompression, danach kann die 'Good-News-is-Bad-News'-Logik die Richtung drehen. Die Uhrzeit ist handelsentscheidend. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-18 | 01:01 | GfK-Verbrauchervertrauen 12/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-18 | 08:00 | Einzelhandelsumsatz 11/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-18 | 08:00 | Außenhandel (Detailergebnisse) 10/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-18 | 08:00 | Erzeugerpreise gewerblicher Produkte 11/26
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: zinsangst
+Regel: okf-regeln/regel-zinsangst-good-news-bad-news
+Begründung: Inflations- oder Zinstermin: Preiserwartungen reagieren unmittelbar auf die Veröffentlichung. Vorab herrscht Pre-Event-Paralyse mit Volatilitätskompression, danach kann die 'Good-News-is-Bad-News'-Logik die Richtung drehen. Die Uhrzeit ist handelsentscheidend. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-18 | 08:00 | Erzeugerpreise für Dienstleistungen Q3/26
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: zinsangst
+Regel: okf-regeln/regel-zinsangst-good-news-bad-news
+Begründung: Inflations- oder Zinstermin: Preiserwartungen reagieren unmittelbar auf die Veröffentlichung. Vorab herrscht Pre-Event-Paralyse mit Volatilitätskompression, danach kann die 'Good-News-is-Bad-News'-Logik die Richtung drehen. Die Uhrzeit ist handelsentscheidend. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-18 | 08:00 | Umsatz im Gastgewerbe 10/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-18 | 08:00 | Baugenehmigungen 10/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-18 | 08:00 | NIM-Konsumklima 1/27
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-18 | 08:00 | Arbeitslosenquote 12/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-18 | 08:45 | Erzeugerpreise 11/26
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: zinsangst
+Regel: okf-regeln/regel-zinsangst-good-news-bad-news
+Begründung: Inflations- oder Zinstermin: Preiserwartungen reagieren unmittelbar auf die Veröffentlichung. Vorab herrscht Pre-Event-Paralyse mit Volatilitätskompression, danach kann die 'Good-News-is-Bad-News'-Logik die Richtung drehen. Die Uhrzeit ist handelsentscheidend. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-18 | 10:00 | EZB Leistungsbilanz 10/26
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: zinsangst
+Regel: okf-regeln/regel-zinsangst-good-news-bad-news
+Begründung: Inflations- oder Zinstermin: Preiserwartungen reagieren unmittelbar auf die Veröffentlichung. Vorab herrscht Pre-Event-Paralyse mit Volatilitätskompression, danach kann die 'Good-News-is-Bad-News'-Logik die Richtung drehen. Die Uhrzeit ist handelsentscheidend. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-18 | 11:00 | Bauproduktion 10/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-18 | 11:30 | Zentralbank
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: zinsangst
+Regel: okf-regeln/regel-zinsangst-good-news-bad-news
+Begründung: Inflations- oder Zinstermin: Preiserwartungen reagieren unmittelbar auf die Veröffentlichung. Vorab herrscht Pre-Event-Paralyse mit Volatilitätskompression, danach kann die 'Good-News-is-Bad-News'-Logik die Richtung drehen. Die Uhrzeit ist handelsentscheidend. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-18 | 14:30 | Leistungsbilanz Q3/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-18 | 15:00 | Geschäftsklima 12/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-18 | 16:00 | Frühindikator 11/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-18 | 16:00 | UsA: Uni Michigan Verbrauchervertrauen 12/26 (endgültig)
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-18 | - | Erste Verhandlungsrunde zum Tarifvertrag der nordwestdeutschen Stahlindustrie
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-18 | - | US-Senat tagt erstmals nach der Sommerpause
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-21 | - | DIW-Konjunkturbarometer
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-21 | 09:30 | Industrieproduktion 11/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-21 | 09:30 | Erzeugerpreise 11/26
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: zinsangst
+Regel: okf-regeln/regel-zinsangst-good-news-bad-news
+Begründung: Inflations- oder Zinstermin: Preiserwartungen reagieren unmittelbar auf die Veröffentlichung. Vorab herrscht Pre-Event-Paralyse mit Volatilitätskompression, danach kann die 'Good-News-is-Bad-News'-Logik die Richtung drehen. Die Uhrzeit ist handelsentscheidend. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-21 | 12:00 | Bundesbank
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-21 | 14:30 | CFNA-Index 11/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-21 | 16:00 | Verbrauchervertrauen 12/26 (vorläufig)
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-22 | 06:00 | Acea
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-22 | 07:00 | Hornbach
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: paralyse
+Regel: okf-regeln/regel-pre-event-paralyse
+Begründung: Erwartungsgetriebener Termin: Vorab sinkt die Handelsaktivität und die Volatilität komprimiert; nach der Bekanntgabe kann die Kota abrupt springen. Eine offene Position sollte vor der Uhrzeit abgesichert werden. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-22 | 14:00 | Baywa
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: paralyse
+Regel: okf-regeln/regel-pre-event-paralyse
+Begründung: Erwartungsgetriebener Termin: Vorab sinkt die Handelsaktivität und die Volatilität komprimiert; nach der Bekanntgabe kann die Kota abrupt springen. Eine offene Position sollte vor der Uhrzeit abgesichert werden. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-22 | - | Paychex
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: paralyse
+Regel: okf-regeln/regel-pre-event-paralyse
+Begründung: Erwartungsgetriebener Termin: Vorab sinkt die Handelsaktivität und die Volatilität komprimiert; nach der Bekanntgabe kann die Kota abrupt springen. Eine offene Position sollte vor der Uhrzeit abgesichert werden. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-22 | 07:00 | Erzeugerpreise 11/26
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: zinsangst
+Regel: okf-regeln/regel-zinsangst-good-news-bad-news
+Begründung: Inflations- oder Zinstermin: Preiserwartungen reagieren unmittelbar auf die Veröffentlichung. Vorab herrscht Pre-Event-Paralyse mit Volatilitätskompression, danach kann die 'Good-News-is-Bad-News'-Logik die Richtung drehen. Die Uhrzeit ist handelsentscheidend. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-22 | 07:00 | Arbeitslosenquote 11/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-22 | 08:00 | Verbrauchervertrauen 12/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-22 | 08:00 | Einzelhandelsumsatz 11/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-22 | 08:00 | BIP Q3726 (2. Veröffentlichung)
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: paralyse
+Regel: okf-regeln/regel-pre-event-paralyse
+Begründung: Erwartungsgetriebener Termin: Vorab sinkt die Handelsaktivität und die Volatilität komprimiert; nach der Bekanntgabe kann die Kota abrupt springen. Eine offene Position sollte vor der Uhrzeit abgesichert werden. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-22 | 08:00 | BIP Q3/26 (2. Veröffentlichung)
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: paralyse
+Regel: okf-regeln/regel-pre-event-paralyse
+Begründung: Erwartungsgetriebener Termin: Vorab sinkt die Handelsaktivität und die Volatilität komprimiert; nach der Bekanntgabe kann die Kota abrupt springen. Eine offene Position sollte vor der Uhrzeit abgesichert werden. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-22 | 08:00 | Privatkonsum Q3/26 (2. Veröffentlichung)
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-22 | 08:00 | Staatsausgaben Q3/26 (2. Veröffentlichung)
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-22 | 08:00 | Im- und Exporte Q3/26 (2. Veröffentlichung)
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-22 | 08:00 | Leistungsbilanz Q3/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-22 | 09:30 | Einzelhandelsumsatz 11/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-22 | 10:00 | Handelsbilanz 10/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-22 | 10:00 | Erzeugerpreise 11/26
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: zinsangst
+Regel: okf-regeln/regel-zinsangst-good-news-bad-news
+Begründung: Inflations- oder Zinstermin: Preiserwartungen reagieren unmittelbar auf die Veröffentlichung. Vorab herrscht Pre-Event-Paralyse mit Volatilitätskompression, danach kann die 'Good-News-is-Bad-News'-Logik die Richtung drehen. Die Uhrzeit ist handelsentscheidend. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-22 | 14:15 | ADP Beschäftigung (Woche)
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: zinsangst
+Regel: okf-regeln/regel-zinsangst-good-news-bad-news
+Begründung: Inflations- oder Zinstermin: Preiserwartungen reagieren unmittelbar auf die Veröffentlichung. Vorab herrscht Pre-Event-Paralyse mit Volatilitätskompression, danach kann die 'Good-News-is-Bad-News'-Logik die Richtung drehen. Die Uhrzeit ist handelsentscheidend. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-22 | 16:00 | Richmond Fed-Index 12/26
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: zinsangst
+Regel: okf-regeln/regel-zinsangst-good-news-bad-news
+Begründung: Inflations- oder Zinstermin: Preiserwartungen reagieren unmittelbar auf die Veröffentlichung. Vorab herrscht Pre-Event-Paralyse mit Volatilitätskompression, danach kann die 'Good-News-is-Bad-News'-Logik die Richtung drehen. Die Uhrzeit ist handelsentscheidend. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-22 | 16:00 | Verbrauchervertrauen 12/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-23 | 07:00 | Maschinenwerkzeugaufträge 11/26 (endgültig)
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-23 | 08:00 | Erzeugerpreise 11/26
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: zinsangst
+Regel: okf-regeln/regel-zinsangst-good-news-bad-news
+Begründung: Inflations- oder Zinstermin: Preiserwartungen reagieren unmittelbar auf die Veröffentlichung. Vorab herrscht Pre-Event-Paralyse mit Volatilitätskompression, danach kann die 'Good-News-is-Bad-News'-Logik die Richtung drehen. Die Uhrzeit ist handelsentscheidend. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-23 | 09:00 | BIP Q3/26 (2. Veröffentlichung)
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: paralyse
+Regel: okf-regeln/regel-pre-event-paralyse
+Begründung: Erwartungsgetriebener Termin: Vorab sinkt die Handelsaktivität und die Volatilität komprimiert; nach der Bekanntgabe kann die Kota abrupt springen. Eine offene Position sollte vor der Uhrzeit abgesichert werden. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-23 | 09:30 | Arbeitslosenquote 11/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-23 | 11:30 | Verbraucherpreise 12/26
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: zinsangst
+Regel: okf-regeln/regel-zinsangst-good-news-bad-news
+Begründung: Inflations- oder Zinstermin: Preiserwartungen reagieren unmittelbar auf die Veröffentlichung. Vorab herrscht Pre-Event-Paralyse mit Volatilitätskompression, danach kann die 'Good-News-is-Bad-News'-Logik die Richtung drehen. Die Uhrzeit ist handelsentscheidend. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-23 | 14:30 | Private Einkommen und Ausgaben 11/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-23 | 14:30 | Realeinkommen 11/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-23 | 14:30 | PCE-Preisindex 11/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-23 | 14:30 | BIP Q3/26 (3. Veröffentlichung)
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: paralyse
+Regel: okf-regeln/regel-pre-event-paralyse
+Begründung: Erwartungsgetriebener Termin: Vorab sinkt die Handelsaktivität und die Volatilität komprimiert; nach der Bekanntgabe kann die Kota abrupt springen. Eine offene Position sollte vor der Uhrzeit abgesichert werden. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-23 | 14:30 | Auftragseingang langlebige Güter 11/26 (vorläufig)
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-23 | 16:00 | Verkauf neuer Häuser 11/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-23 | 16:30 | EIA-Ölbericht (Woche)
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-24 | 06:00 | CI-Index: Frühindikatoren 10/26 (endgültig)
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-24 | 06:30 | BIP Q3/26 (2. Veröffentlichung)
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: paralyse
+Regel: okf-regeln/regel-pre-event-paralyse
+Begründung: Erwartungsgetriebener Termin: Vorab sinkt die Handelsaktivität und die Volatilität komprimiert; nach der Bekanntgabe kann die Kota abrupt springen. Eine offene Position sollte vor der Uhrzeit abgesichert werden. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-24 | 14:30 | Erstanträge Arbeitslosenhilfe (Woche)
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-25 | 00:30 | Verbraucherpreise Tokio 12/26
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: zinsangst
+Regel: okf-regeln/regel-zinsangst-good-news-bad-news
+Begründung: Inflations- oder Zinstermin: Preiserwartungen reagieren unmittelbar auf die Veröffentlichung. Vorab herrscht Pre-Event-Paralyse mit Volatilitätskompression, danach kann die 'Good-News-is-Bad-News'-Logik die Richtung drehen. Die Uhrzeit ist handelsentscheidend. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-28 | 00:50 | Einzelhandelsumsatz 11/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-28 | 00:50 | Industrieproduktion 11/26 (vorläufig)
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-28 | 07:00 | Verbrauchervertrauen 12/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-28 | 08:00 | Handelsbilanz 11/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-28 | 12:00 | Einzelhandelsumsatz 11/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-28 | 14:30 | Lagerbestände Großhandel 11/26 (vorläufig)
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-28 | 16:30 | Dallas Fed Verarbeitende Industrie 12/26
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: zinsangst
+Regel: okf-regeln/regel-zinsangst-good-news-bad-news
+Begründung: Inflations- oder Zinstermin: Preiserwartungen reagieren unmittelbar auf die Veröffentlichung. Vorab herrscht Pre-Event-Paralyse mit Volatilitätskompression, danach kann die 'Good-News-is-Bad-News'-Logik die Richtung drehen. Die Uhrzeit ist handelsentscheidend. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-28 | - | Fortsetzung Kongress des Chaos Computer Clubs (CCC)
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-29 | 15:00 | FHFA Hauspreisindex 10/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-29 | - | Fortsetzung Kongress des Chaos Computer Clubs (CCC)
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-30 | 08:00 | Handelsbilanz 10/26 (endgültig)
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-30 | 09:00 | KOF Frühindikator 12/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-30 | 09:00 | Verbraucherpreise 12/26 (vorläufig)
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: zinsangst
+Regel: okf-regeln/regel-zinsangst-good-news-bad-news
+Begründung: Inflations- oder Zinstermin: Preiserwartungen reagieren unmittelbar auf die Veröffentlichung. Vorab herrscht Pre-Event-Paralyse mit Volatilitätskompression, danach kann die 'Good-News-is-Bad-News'-Logik die Richtung drehen. Die Uhrzeit ist handelsentscheidend. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-30 | 09:00 | Einzelhandelsumsatz 11/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-30 | 10:00 | Verbrauchervertrauen 12/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-30 | 10:00 | Produzentenvertrauen 12/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-30 | 10:00 | Geldmenge M3 11/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-30 | 15:45 | MNI Chicago PMI 12/26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-30 | 17:00 | BIP Q3/26 (2. Veröffentlichung)
+Marktrelevanz: hoch
+Risiko: hoch
+Marktstimmung: paralyse
+Regel: okf-regeln/regel-pre-event-paralyse
+Begründung: Erwartungsgetriebener Termin: Vorab sinkt die Handelsaktivität und die Volatilität komprimiert; nach der Bekanntgabe kann die Kota abrupt springen. Eine offene Position sollte vor der Uhrzeit abgesichert werden. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-30 | 20:00 | FOMC Sitzungsprotokoll 9.12.26
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+Termin: 2026-12-30 | - | Fortsetzung und Abschluss Kongress des Chaos Computer Clubs (CCC)
+Marktrelevanz: mittel
+Risiko: mittel
+Marktstimmung: neutral
+Regel: okf-regeln/synthese-verhaltensregeln
+Begründung: Allgemeiner Marktttermin mit vorhandenem Beleg; ohne spezifische Kausalregel nur allgemein als uhrzeitsensitiv einzustufen. Erwartungsbeleg erwartung.md: Bezugsregel okf-regeln/regel-pre-event-paralyse, Richtung neutral, Volumen niedrig; die historische Preisspanne wird nicht als Risikomaß verwendet.
+Quelle: 6253425828455213106; https://www.boerse-stuttgart.de/de-de/nachrichten/uebersicht/nachricht/?id=6253425828455213106; /content/newscheck/daten/roh/2026-12-16/nachrichten_eintraege_mit_text.json; boerse-stuttgart; erwartung.md (okf-regeln/regel-pre-event-paralyse)
+Status: veroeffentlicht
+===== ENDE NEWSCHECK-RISIKOBEWERTUNG | lauf=master-live-a12-20261216 =====
