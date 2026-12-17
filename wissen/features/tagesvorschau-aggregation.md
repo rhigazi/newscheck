@@ -21,7 +21,8 @@ Die tägliche Börse-Stuttgart-`TAGESVORSCHAU` wird automatisch gefunden, in ihr
 # Umsetzungsstand
 
 - [A1: Tagesvorschau auf Börse Stuttgart finden und Artikel extrahieren](/aufgaben/a1-tagesvorschau-erfassen.md) — zur Abnahme (Phase 9 Abnahme): deterministischer Kern in `aggregator/`, 30 Tests grün; Live-Anbindung über Moli/OpenCode folgt mit A5/A6.
-- A2–A4: offen.
+- [A2: Termine aus der Tagesvorschau strukturiert zerlegen](/aufgaben/a2-termine-strukturieren.md) — zur Abnahme (Phase 9 Abnahme): deterministischer Parser `aggregator/parser.py` mit Fixture und 13 Tests grün; Review und Test ohne Befunde zu A2.
+- A3–A4: offen.
 
 # User Stories
 

@@ -16,6 +16,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 
 **Regeln:** Genau ein Eintrag je Entscheidung (kein Sammelabschnitt; Codezäune zählen nicht mit). Der Bestand wird nicht nachträglich umgeschrieben — Korrekturen laufen über eine Revision. Werte dürfen umbrochen werden (Fortsetzungszeilen ohne Feldnamen). Fragment-Links können nach Split/Archiv ins Leere zeigen; stabil bleiben Datum und Kernsatz (QMD).
 
+## 2026-12-17: A2-Planung akzeptiert; Q1–Q3 als Defaults festgelegt
+
+- **Aufgabe:** [A2: Termine aus der Tagesvorschau strukturiert zerlegen](/aufgaben/a2-termine-strukturieren.md)
+- **Kontext:** Der `planner` hat die TDD-Feinplanung für den Parser geliefert. Drei Punkte waren als nicht blockierende Default-Annahmen (Q1–Q3) markiert; eine Antwort der Projektleitung liegt noch nicht vor.
+- **Entscheidung:** Die Defaults gelten: Q1 Die `termin_id` nutzt das effektive `termin_datum` (ohne explizites `termin_datum` identisch mit `bezugsdatum`); Q2 `subjekt` ist der Text vor dem ersten Komma der ersten Terminzeile, ohne Komma die gesamte erste Zeile; Q3 Da der Originaltext der Anforderung nicht im Repo liegt, ist die synthetische Fixture `aggregator/tests/fixtures/tagesvorschau_beispiel.txt` mit 12 erwarteten Terminen die verbindliche Prüfgrundlage für „Anzahl stimmt mit der Vorlage überein“.
+- **Begründung:** Alle drei Punkte sind fachlich tragfähig und zentral anpassbar (`berechne_termin_id`, `parse_tagesvorschau`); die Fixture ist am echten Börse-Stuttgart-Tagesvorschauformat orientiert und macht die Anforderung ohne Originaltext reproduzierbar prüfbar.
+- **Auswirkung:** Umsetzung P1–P3 und die Unit-Tests T1–T13 bauen auf diesen Festlegungen auf; die Planung bleibt in der A2-Aufgabe dokumentiert. Andere Aufgaben, die `Termin`/`termin_id` nutzen, müssen diese Heuristiken berücksichtigen.
+
 ## 2026-12-17: A9-Planung akzeptiert; Q1–Q4 als Defaults festgelegt
 
 - **Aufgabe:** [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md)
