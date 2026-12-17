@@ -48,6 +48,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 - **Begründung:** Alle vier Punkte sind fachlich tragfähig, reversibel und halten den Live-Nachweis für die Projektleitung prüfbar; Q1 bewahrt die S1-Belege, Q4 verhindert stille Erfolgsmeldungen ohne Beleg.
 - **Auswirkung:** Umsetzung P1–P5 startet; die Planung bleibt in der A9-Aufgabe dokumentiert, S1/S2 werden durch den `tester` ausgeführt.
 
+## 2026-12-17: Tagesvorschau-Agent blättert selbstständig rückwärts; Q1 in A9 mit Option (c) beantwortet
+
+- **Aufgabe:** [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md)
+- **Kontext:** Der erste echte Moli-Live-Lauf (S1) lud die Börse-Stuttgart-Übersicht real, fand dort aber keinen `TAGESVORSCHAU:`-Artikel (nur Einträge 14.–16.12.). A9 steht deshalb auf `im Test`; Q1 fragte, wie weiter verfahren werden soll. Die Projektleitung hat klargestellt: Derselbe Ablauf wie bei manueller Arbeit wird erwartet – die KI soll selbstständig durch die Nachrichten blättern, bis sie die passende Tagesvorschau findet, sie abrufen und in die zugehörige Textdatei schreiben.
+- **Entscheidung:** Q1 wird mit **Option (c)** beantwortet. Der Scope von A9 wird erweitert: Der OpenCode-Agent `news-browser` (Modell DeepSeek V4.1 Flash) soll auf Börse Stuttgart die Nachrichten selbstständig rückwärts durchblättern (weitere Seiten/Archiv/Scrollen), bis er den passenden `TAGESVORSCHAU:`-Artikel findet, ihn öffnet, den vollständigen Inhalt extrahiert und Belege unter `daten/roh/<datum>/` ablegt. Der echte Live-Lauf muss über `opencode run --standalone --agent news-browser --format json --auto` belegt werden; die gefundenen Informationen müssen über die bestehende Pipeline (A2 Parser → A3 Recherche → A4 Writer) tagesgenau in die passende Wochendatei (`montag.txt` … `samstag.txt`) geschrieben werden. Kein Mock-/Fixture-Ersatz für den Live-Nachweis und kein Umgehungs-Loop.
+- **Begründung:** Der manuelle Arbeitsablauf ist der Maßstab; die KI muss die Beschaffung autonom erledigen. Die einmalige Übersichtsseite reicht dafür nicht, da passende Artikel auch auf älteren Seiten/Archivbeständen liegen können.
+- **Auswirkung:** A9 geht aus dem Test zurück in die Umplanung (Rücklauf an `planner`) und erhält neue TDD-Pakete für autonomes Rückwärtsblättern, echten OpenCode/DeepSeek-Live-Lauf und End-to-End-Nachweis bis zur Wochendatei. Tagesplan-Schritt 40 wird wieder `offen`; Schreibzugriffe auf `.opencode/agents/news-browser.md`/Moli-Dateien sind mit A5 (P5/P6) zu sequenzieren.
+
 ## 2026-12-17: Statusprüfung alle 15 Minuten als Automation eingerichtet
 
 - **Aufgabe:** keine Aufgabe (Projektleitung)
