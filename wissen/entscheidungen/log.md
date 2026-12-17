@@ -56,6 +56,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 - **Begründung:** Alle vier Punkte sind fachlich tragfähig, reversibel und halten den Live-Nachweis für die Projektleitung prüfbar; Q1 bewahrt die S1-Belege, Q4 verhindert stille Erfolgsmeldungen ohne Beleg.
 - **Auswirkung:** Umsetzung P1–P5 startet; die Planung bleibt in der A9-Aufgabe dokumentiert, S1/S2 werden durch den `tester` ausgeführt.
 
+## 2026-12-17: Review-Befund K2 in A9 ohne A6-Änderung lösen
+
+- **Aufgabe:** [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md)
+- **Kontext:** Der Review-Befund K2 verlangt `--model opencode-go/hy4-flash` für den echten Live-Lauf. Der gemeinsame `opencode_runner` aus A6 übergibt bisher kein `--model`; A6 ist abgeschlossen (`zur Abnahme`) und reagierte auf die Anfrage von A9 nicht.
+- **Entscheidung:** A9 ergänzt die Modell-Option im **eigenen** `e2e_lauf`-Wrapper (`opencode run … --model opencode-go/hy4-flash`). A6-Dateien bleiben unverändert; A6 wird nicht reaktiviert. Damit ist K2 ohne Rücklauf in A6 zu beheben.
+- **Begründung:** Einhaltung der Dateigrenzen (A9 darf A6-Dateien nicht eigenmächtig ändern) und der Modellvorgabe der Projektleitung bei gleichzeitiger Vermeidung eines Rücklaufs in eine bereits abgenommene Aufgabe.
+- **Auswirkung:** A6-Session wurde über die Entscheidung informiert; A9 setzt K2 im eigenen Wrapper um und führt P15 (echter Hy4-Live-E2E mit Belegen und `lauf.json`) aus. Beide Sessions wurden per Postfach/nativem Anstoß benachrichtigt.
+
 ## 2026-12-17: A9-OpenCode-Umsetzung und Live-Lauf auf Hy4 flash
 
 - **Aufgabe:** [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md)
