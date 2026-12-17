@@ -220,6 +220,17 @@ _STOPWORTER = frozenset(
 _TOKEN_MUSTER = re.compile(r"[^a-z0-9äöüß]+")
 _SATZ_MUSTER = re.compile(r"(?<=[.!?])\s+")
 _ZAHL_TOKEN_MUSTER = re.compile(r"[+-]?\d[\d.,]*")
+_BOILERPLATE_MUSTER = re.compile(
+    r"\b(?:Wertpapiere im Kontext|Weitere relevante Nachrichten|"
+    r"Aktuelle Videos|Videos)\b",
+    re.IGNORECASE,
+)
+_DAUER_MUSTER = re.compile(r"\b\d{1,3}:\d{2}(?::\d{2})?\b")
+_AUTOREN_MUSTER = re.compile(
+    r"(?<![A-Za-z0-9])/[a-z]{2,}(?:/[a-z]{2,})+(?:/)?(?![A-Za-z0-9])",
+    re.IGNORECASE,
+)
+_TAGESVORSCHAU_MUSTER = re.compile(r"TAGESVORSCHAU\s*/", re.IGNORECASE)
 _EINHEITEN = (
     "prozent", "%", "euro", "eur", "dollar", "$", "mrd", "mio",
     "milliard", "million", "punkte", "pkt", "basispunkte", "bps",
@@ -369,15 +380,27 @@ def _hat_konkrete_zahl(satz: str) -> bool:
     )
 
 
+def _ist_selbstreferenz(text: object) -> bool:
+    """Erkennt TAGESVORSCHAU-Meldungen, die kein Terminergebnis sind."""
+
+    return _TAGESVORSCHAU_MUSTER.search(str(text or "")) is not None
+
+
 def _ergebnis_aus_artikel(text: object) -> str:
     """Wertet den gesamten Artikel aus und liefert Sätze mit konkreten Zahlen.
 
-    Reine Headlines, Stimmungsurteile und Artikel ohne belastbare Kennzahl
-    liefern einen leeren Text; der Termin wird dann als nicht_gefunden
-    geführt. Es gibt keine Kürzung auf eine feste Zeichenzahl.
+    Boilerplate (Wertpapiere im Kontext, Weitere relevante Nachrichten,
+    Videos), Video-Dauerzeilen und Autorenkürzel werden entfernt; der
+    eigentliche Artikeltext bleibt vollständig. Reine Headlines,
+    Stimmungsurteile und Artikel ohne belastbare Kennzahl liefern einen
+    leeren Text.
     """
 
-    normalisiert = " ".join(str(text or "").split())
+    roh = str(text or "")
+    roh = _BOILERPLATE_MUSTER.split(roh, maxsplit=1)[0]
+    roh = _DAUER_MUSTER.sub(" ", roh)
+    roh = _AUTOREN_MUSTER.sub(" ", roh)
+    normalisiert = " ".join(roh.split())
     if not normalisiert:
         return ""
     saetze = [satz.strip() for satz in _SATZ_MUSTER.split(normalisiert) if satz.strip()]
@@ -410,6 +433,20 @@ def _lokale_ergebnisse(
         for eintrag in eintraege:
             if not _passt_eintrag(auftrag, eintrag):
                 continue
+            titel = str(eintrag.get("titel") or "").strip()
+            if _ist_selbstreferenz(titel):
+                gefunden[auftrag.termin_id] = normalisiere_rechercheergebnis(
+                    auftrag.termin_id,
+                    {
+                        "status": "nicht_gefunden",
+                        "hinweis": (
+                            f"TAGESVORSCHAU-Selbstreferenz '{titel}' "
+                            f"für Suchbegriff '{auftrag.subjekt}'"
+                        ),
+                    },
+                    uhr=uhr,
+                )
+                break
             url = _gueltige_url(eintrag.get("url"))
             if url is None:
                 continue
@@ -418,6 +455,20 @@ def _lokale_ergebnisse(
                 if not html:
                     continue
                 artikel = extrahiere_artikeltext(html, url)
+                if _ist_selbstreferenz(f"{artikel.titel} {artikel.text}"):
+                    gefunden[auftrag.termin_id] = normalisiere_rechercheergebnis(
+                        auftrag.termin_id,
+                        {
+                            "status": "nicht_gefunden",
+                            "hinweis": (
+                                "TAGESVORSCHAU-Selbstreferenz "
+                                f"'{artikel.titel}' "
+                                f"für Suchbegriff '{auftrag.subjekt}'"
+                            ),
+                        },
+                        uhr=uhr,
+                    )
+                    break
                 veroeffentlicht = artikel.veroeffentlicht_am
                 if (
                     bezug_datum is not None

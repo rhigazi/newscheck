@@ -773,3 +773,93 @@ def test_r21_artikel_ohne_zahlen_wird_nicht_gefunden(tmp_path, text):
     hinweis = lauf.ergebnisse[0].hinweis or ""
     assert "Verbraucherpreise" in hinweis
     assert "Zahlen" in hinweis
+
+
+BOILERPLATE_ARTIKEL = (
+    "Der Absatz stieg im ersten Quartal um 12,4 Prozent auf 1,8 Milliarden Euro. "
+    "Die Marge lag bei 8,2 Prozent. "
+    "Weitere relevante Nachrichten: Konkurrent B meldet 44,4 Prozent mehr. "
+    "Wertpapiere im Kontext: Aktie C plus 99,9 Prozent. "
+    "Aktuelle Videos: 30:15 Marktcheck, 55:46 Spezial."
+)
+
+
+def test_r22_boilerplate_wird_abgeschnitten_zahlen_bleiben(tmp_path):
+    _schreibe_eintraege(
+        tmp_path,
+        [{"titel": "Verbraucherpreise steigen im Dezember", "url": EINTRAG_URL}],
+    )
+    agent = FakeAgentRunner([])
+
+    lauf = recherchiere_gebuendelt(
+        [_auftrag("t1")],
+        projekt_root=tmp_path,
+        agent_runner=agent,
+        artikel_lader=_artikel_lader(BOILERPLATE_ARTIKEL),
+    )
+
+    assert agent.aufrufe == []
+    assert lauf.recherchiert == 1
+    ergebnis = lauf.ergebnisse[0].ergebnis
+    assert "12,4 Prozent" in ergebnis
+    assert "1,8 Milliarden Euro" in ergebnis
+    assert "8,2 Prozent" in ergebnis
+    for boilerplate in (
+        "Weitere relevante Nachrichten",
+        "Wertpapiere im Kontext",
+        "Aktuelle Videos",
+        "44,4 Prozent",
+        "99,9 Prozent",
+    ):
+        assert boilerplate not in ergebnis
+
+
+def test_r23_keine_video_dauerzeilen_und_autorenkuerzel(tmp_path):
+    text = (
+        "Der Dienstleistungsindex legte um 1,1 Prozent zu /stw/mis/lew/jha/. "
+        "Aktuelle Videos: 30:15 Marktcheck mit 55,5 Prozent, 55:46 Spezial."
+    )
+    _schreibe_eintraege(
+        tmp_path,
+        [{"titel": "Verbraucherpreise steigen im Dezember", "url": EINTRAG_URL}],
+    )
+
+    lauf = recherchiere_gebuendelt(
+        [_auftrag("t1")],
+        projekt_root=tmp_path,
+        agent_runner=FakeAgentRunner([]),
+        artikel_lader=_artikel_lader(text),
+    )
+
+    ergebnis = lauf.ergebnisse[0].ergebnis
+    assert "1,1 Prozent" in ergebnis
+    for unerwuenscht in ("30:15", "55:46", "55,5 Prozent", "Marktcheck", "/stw/", "/jha/"):
+        assert unerwuenscht not in ergebnis
+
+
+@pytest.mark.parametrize("im_titel", [True, False])
+def test_r24_tagesvorschau_selbstreferenz_wird_nicht_uebernommen(
+    tmp_path, im_titel
+):
+    self_ref = "17.12.2026 / 05:11:04 TAGESVORSCHAU/Donnerstag Verbraucherpreise"
+    titel = self_ref if im_titel else "Verbraucherpreise steigen im Dezember"
+    text = self_ref if not im_titel else "Die Verbraucherpreise stiegen um 3,2 Prozent."
+    _schreibe_eintraege(
+        tmp_path, [{"titel": titel, "url": EINTRAG_URL}]
+    )
+    agent = FakeAgentRunner([])
+
+    lauf = recherchiere_gebuendelt(
+        [_auftrag("t1")],
+        projekt_root=tmp_path,
+        agent_runner=agent,
+        artikel_lader=_artikel_lader(text),
+    )
+
+    assert agent.aufrufe == []
+    assert lauf.recherchiert == 0
+    assert lauf.nicht_gefunden == 1
+    assert lauf.ergebnisse[0].status == "nicht_gefunden"
+    assert lauf.ergebnisse[0].ergebnis == ""
+    assert lauf.ergebnisse[0].quellen == ()
+    assert "TAGESVORSCHAU" in (lauf.ergebnisse[0].hinweis or "")
