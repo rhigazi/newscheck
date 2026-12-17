@@ -20,7 +20,7 @@ Ein täglicher CLI-Befehl orchestriert den gesamten Aggregationslauf, steuert Op
 # Umsetzungsstand
 
 - [A6: Täglichen Gesamtlauf über OpenCode automatisieren](/aufgaben/a6-opencode-tageslauf.md) — umgesetzt, zur Abnahme (Phase 9 Abnahme): `aggregator/opencode_runner.py` (OpenCode-Runner mit injizierbaren Prozess-/Uhr-Schnittstellen), `aggregator/lauf.py` (Validierung, eigener `TageslaufBericht`, Lock/Idempotenz, optionaler Writer-Port) und CLI/Modul-Einstieg `aggregator/cli.py`/`aggregator/__main__.py`; 65 fokussierte Tests und 122 Nachbartests grün.
-- [A8: Laufnachweis, Fehlerbehandlung und manueller Fallback](/aufgaben/a8-laufnachweis-und-fallback.md) — offen.
+- [A8: Laufnachweis, Fehlerbehandlung und manueller Fallback](/aufgaben/a8-laufnachweis-und-fallback.md) — umgesetzt, zur Abnahme (Phase 9 Abnahme): `aggregator/nachweis.py` mit Status-/Exit-Mapping (`teilweise`/`nicht_gefunden`/`fehler`→1, `blockiert`→3, Aufruffehler→2), Blockade-/Fehler-Klassifikation, fail-closed `effektiver_status`, Teilresultaten, rein lesender Nachweis-CLI `python3 -m aggregator.nachweis pruefen` (eigene Exit-Codes 0/1/2), Idempotenz/Nachlauf (`--force`/neue `lauf_id`, Archiv `lauf_<alte_lauf_id>.json`, Belegaufbewahrung) sowie additive Laufbericht-Felder in `aggregator/laufbericht.py` (A3-Felder erhalten); 26 fokussierte Tests, Gesamtsuite 248 passed, Review freigegeben, Tester-Regression/K1/K2 bestanden; S3 extern blockiert (wartet auf A9-S1).
 
 # User Stories
 

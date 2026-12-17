@@ -26,7 +26,7 @@ tags: [features, steuerung]
   - [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md)
 - [Agentischer Browser-Worker](/features/agentischer-browser-worker.md) — Menschenähnliche Moli-Navigation über OpenCode mit Blockade- und Beleg-Erkennung. **Priorität hoch** **Status offen**
   - [A5: Agentischer Browser-Worker mit menschenähnlicher Navigation](/aufgaben/a5-agentischer-browser-worker.md)
-  - [A8: Laufnachweis, Fehlerbehandlung und manueller Fallback](/aufgaben/a8-laufnachweis-und-fallback.md)
+  - [A8: Laufnachweis, Fehlerbehandlung und manueller Fallback](/aufgaben/a8-laufnachweis-und-fallback.md) — umgesetzt, zur Abnahme (Phase 9 Abnahme)
   - [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md)
 - [Erweiterbare Informationsquellen](/features/erweiterbare-quellen.md) — Quellen-Registry und gemeinsames Modell für zehn weitere Aggregationsaufgaben. **Priorität mittel** **Status offen**
   - [A7: Erweiterbare Quellenarchitektur für zehn weitere Aggregationsaufgaben](/aufgaben/a7-erweiterbare-quellen.md)
@@ -35,4 +35,4 @@ tags: [features, steuerung]
 
 - [OpenCode-Tageslauf](/features/opencode-tageslauf.md) — Täglicher nicht-interaktiver Gesamtlauf mit CLI, Timeout und Laufbericht. **Priorität hoch** **Status umgesetzt** (A6 zur Abnahme)
   - [A6: Täglichen Gesamtlauf über OpenCode automatisieren](/aufgaben/a6-opencode-tageslauf.md)
-  - [A8: Laufnachweis, Fehlerbehandlung und manueller Fallback](/aufgaben/a8-laufnachweis-und-fallback.md)
+  - [A8: Laufnachweis, Fehlerbehandlung und manueller Fallback](/aufgaben/a8-laufnachweis-und-fallback.md) — umgesetzt, zur Abnahme (Phase 9 Abnahme)

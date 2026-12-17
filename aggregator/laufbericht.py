@@ -24,6 +24,14 @@ class Laufbericht:
     quellen_abrufe: list[dict] = field(default_factory=list)
     recherchiert: int = 0
     nicht_gefunden: int = 0
+    gestartet_am: str = ""
+    beendet_am: str = ""
+    dauer_sekunden: float | None = None
+    session_id: str | None = None
+    terminanzahl: int = 0
+    schreibziele: list[str] = field(default_factory=list)
+    teilresultate: list[dict] = field(default_factory=list)
+    vorlauf_lauf_id: str | None = None
 
 
 def schreibe_laufbericht(pfad: Path, bericht: Laufbericht) -> None:

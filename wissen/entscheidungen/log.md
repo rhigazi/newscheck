@@ -32,6 +32,14 @@ Alle Projektentscheidungen, neueste zuerst. `tools/log_schema.py` prüft dieses 
 - **Begründung:** Alle drei Punkte sind fachlich tragfähig und zentral anpassbar (`berechne_termin_id`, `parse_tagesvorschau`); die Fixture ist am echten Börse-Stuttgart-Tagesvorschauformat orientiert und macht die Anforderung ohne Originaltext reproduzierbar prüfbar.
 - **Auswirkung:** Umsetzung P1–P3 und die Unit-Tests T1–T13 bauen auf diesen Festlegungen auf; die Planung bleibt in der A2-Aufgabe dokumentiert. Andere Aufgaben, die `Termin`/`termin_id` nutzen, müssen diese Heuristiken berücksichtigen.
 
+## 2026-12-17: A8 durch die Projektleitung freigegeben
+
+- **Aufgabe:** [A8: Laufnachweis, Fehlerbehandlung und manueller Fallback](/aufgaben/a8-laufnachweis-und-fallback.md)
+- **Kontext:** Die Projektleitung hat A8 ausdrücklich im Chat mit „freigegeben“ freigegeben; in der Aufgabe steht `freigabe: true`.
+- **Entscheidung:** A8 ist mit `freigabe: true` freigegeben; Planung und anschließende Umsetzung durch die Session A8 dürfen laufen. Die Freigabe wurde von der Projektleitung erteilt.
+- **Begründung:** Ohne Freigabe ist die Umsetzung fail-closed gesperrt; die Freigabe ist ein Menschen-Recht.
+- **Auswirkung:** Der `planner` schließt die TDD-Feinplanung ab; danach werden Umsetzung, Review, Test und Dokumentation nach dem Aufgaben-Gate gestartet.
+
 ## 2026-12-17: A9-Planung akzeptiert; Q1–Q4 als Defaults festgelegt
 
 - **Aufgabe:** [A9: Moli-Browser integrieren und echte Live-Tests mit sichtbarem Ergebnis ermöglichen](/aufgaben/a9-moli-browser-live-tests.md)
